@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ASA",
+    "PDP",
+    "AIA"
+  ],
+  "key": {
+    "A": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "S": {
+      "item": "underneathtime:star_core"
+    },
+    "P": {
+      "item": "underneathtime:zenith_prism"
+    },
+    "D": {
+      "item": "underneathtime:day_producer"
+    },
+    "I": {
+      "item": "kubejs:line_index"
+    }
+  },
+  "result": {
+    "item": "underneathtime:month_producer"
+  }
+}

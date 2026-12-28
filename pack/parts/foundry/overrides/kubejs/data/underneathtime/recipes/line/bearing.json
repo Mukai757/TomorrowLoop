@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "GAG",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:line_magnet"
+    },
+    "G": {
+      "item": "thermal:invar_gear"
+    },
+    "A": {
+      "item": "underneathtime:orbital_gear"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_bearing",
+    "count": 2
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "ae2:charger",
+  "ingredient": {
+    "item": "kubejs:line_pulse"
+  },
+  "result": {
+    "item": "kubejs:line_charged"
+  }
+}

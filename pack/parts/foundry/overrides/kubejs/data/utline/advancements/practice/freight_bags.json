@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "obtain_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bread"
+            ],
+            "count": {
+              "min": 12
+            }
+          }
+        ]
+      }
+    },
+    "obtain_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:torch"
+            ],
+            "count": {
+              "min": 32
+            }
+          }
+        ]
+      }
+    }
+  }
+}

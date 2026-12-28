@@ -1,0 +1,12 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "underneathtime:rift_glass"
+  },
+  "result": [
+    {
+      "item": "underneathtime:space_dust"
+    }
+  ],
+  "energy": 4200
+}

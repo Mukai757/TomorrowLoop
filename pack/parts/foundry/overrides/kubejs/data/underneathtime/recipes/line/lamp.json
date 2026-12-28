@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "underneathtime:chronostice_petals"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "item": "minecraft:poppy"
+    },
+    {
+      "item": "underneathtime:time_sand"
+    }
+  ],
+  "result": {
+    "item": "underneathtime:chronostice",
+    "count": 2
+  }
+}

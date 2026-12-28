@@ -1,0 +1,14 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "underneathtime:memory_foil"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_band",
+      "count": 4
+    }
+  ]
+}

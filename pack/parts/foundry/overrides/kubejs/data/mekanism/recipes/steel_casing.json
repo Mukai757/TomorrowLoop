@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SGS",
+    "CIC",
+    "SGS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "C": {
+      "item": "kubejs:line_seal"
+    },
+    "I": {
+      "item": "mekanism:ingot_osmium"
+    }
+  },
+  "result": {
+    "item": "mekanism:steel_casing"
+  }
+}

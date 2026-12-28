@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UBU",
+    "KHK",
+    "SRS"
+  ],
+  "key": {
+    "U": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "B": {
+      "item": "kubejs:line_blackbox"
+    },
+    "K": {
+      "item": "ae2:cell_component_64k"
+    },
+    "H": {
+      "item": "kubejs:mm_meridian_heart"
+    },
+    "S": {
+      "item": "ae2:singularity"
+    },
+    "R": {
+      "item": "kubejs:line_relay"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_singularity"
+  }
+}

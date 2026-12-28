@@ -1,0 +1,13 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "underneathtime:void_ore"
+  },
+  "result": [
+    {
+      "item": "underneathtime:void_crystal",
+      "count": 3
+    }
+  ],
+  "energy": 4200
+}

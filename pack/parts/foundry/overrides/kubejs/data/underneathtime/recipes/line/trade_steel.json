@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "ICI",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "utline:punch"
+    },
+    "C": {
+      "item": "minecraft:charcoal"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "mekanism:ingot_steel",
+    "count": 4
+  }
+}

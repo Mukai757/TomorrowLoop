@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AZA",
+    "HSH",
+    "BCB"
+  ],
+  "key": {
+    "A": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "Z": {
+      "item": "underneathtime:zenith_prism"
+    },
+    "H": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "S": {
+      "item": "underneathtime:star_core"
+    },
+    "B": {
+      "item": "kubejs:line_bearing"
+    },
+    "C": {
+      "item": "underneathtime:brass_casing"
+    }
+  },
+  "result": {
+    "item": "underneathtime:distiller"
+  }
+}

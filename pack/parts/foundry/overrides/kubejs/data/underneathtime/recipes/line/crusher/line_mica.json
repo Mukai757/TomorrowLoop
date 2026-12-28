@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 4600,
+  "input": {
+    "item": "kubejs:line_mica"
+  },
+  "result": {
+    "item": "kubejs:line_cinder"
+  },
+  "secondaries": []
+}

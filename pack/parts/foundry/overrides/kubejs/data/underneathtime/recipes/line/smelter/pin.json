@@ -1,0 +1,21 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "mekanism:alloy_reinforced"
+    },
+    {
+      "item": "thermal:enderium_ingot"
+    },
+    {
+      "item": "kubejs:line_dark_ice"
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_magnet",
+      "count": 3
+    }
+  ],
+  "energy": 22800
+}

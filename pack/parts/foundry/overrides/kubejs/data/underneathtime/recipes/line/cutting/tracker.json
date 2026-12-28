@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "kubejs:mm_conductor"
+    }
+  ],
+  "results": [
+    {
+      "item": "create:track",
+      "count": 6
+    }
+  ],
+  "processingTime": 220
+}

@@ -1,0 +1,14 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "item": "kubejs:line_charged"
+  },
+  "input1": {
+    "item": "thermal:signalum_ingot"
+  },
+  "result": {
+    "item": "kubejs:line_resonator",
+    "count": 2
+  },
+  "time": 240
+}

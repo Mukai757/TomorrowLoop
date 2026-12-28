@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PXP",
+    "QMQ",
+    "CTC"
+  ],
+  "key": {
+    "P": {
+      "item": "kubejs:line_prism"
+    },
+    "X": {
+      "item": "kubejs:mm_horizon_core"
+    },
+    "Q": {
+      "item": "kubejs:mm_phase_shuttle"
+    },
+    "M": {
+      "item": "kubejs:line_engine"
+    },
+    "C": {
+      "item": "kubejs:line_charged"
+    },
+    "T": {
+      "item": "mekanism:teleportation_core"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_relay"
+  }
+}

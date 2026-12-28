@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "kubejs:line_charged"
+    }
+  },
+  "output": {
+    "item": "kubejs:line_resonator"
+  }
+}

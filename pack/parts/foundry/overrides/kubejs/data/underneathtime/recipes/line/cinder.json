@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:charcoal"
+    },
+    {
+      "item": "underneathtime:time_sand"
+    },
+    {
+      "item": "minecraft:brick"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "result": {
+    "item": "kubejs:line_cinder",
+    "count": 4
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "  A  ",
+    " BCB ",
+    "DEFGD",
+    " BCB ",
+    "  A  "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:line_bearing"
+    },
+    "B": {
+      "item": "kubejs:line_magnet"
+    },
+    "C": {
+      "item": "kubejs:line_processor"
+    },
+    "D": {
+      "item": "create:precision_mechanism"
+    },
+    "E": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "F": {
+      "item": "kubejs:line_resonator"
+    },
+    "G": {
+      "item": "underneathtime:orbital_gear"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_engine",
+    "count": 2
+  },
+  "acceptMirrored": true
+}

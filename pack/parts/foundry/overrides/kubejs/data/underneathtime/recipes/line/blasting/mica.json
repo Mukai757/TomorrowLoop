@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "kubejs:line_cinder"
+  },
+  "result": "kubejs:line_mica",
+  "experience": 0.4,
+  "cookingtime": 100
+}

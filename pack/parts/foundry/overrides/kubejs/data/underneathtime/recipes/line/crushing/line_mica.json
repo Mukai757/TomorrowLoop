@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "kubejs:line_mica"
+    }
+  },
+  "output": {
+    "item": "kubejs:line_cinder"
+  }
+}

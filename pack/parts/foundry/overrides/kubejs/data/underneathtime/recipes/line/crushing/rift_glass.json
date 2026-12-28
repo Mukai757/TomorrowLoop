@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "underneathtime:rift_glass"
+    }
+  },
+  "output": {
+    "item": "underneathtime:space_dust"
+  }
+}

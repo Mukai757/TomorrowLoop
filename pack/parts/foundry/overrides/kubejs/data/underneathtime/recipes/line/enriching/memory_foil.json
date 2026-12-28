@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "underneathtime:memory_foil"
+    }
+  },
+  "output": {
+    "item": "kubejs:line_band",
+    "count": 3
+  }
+}

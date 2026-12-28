@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "CAC",
+    " F "
+  ],
+  "key": {
+    "F": {
+      "item": "kubejs:line_filament"
+    },
+    "C": {
+      "item": "ae2:logic_processor"
+    },
+    "A": {
+      "item": "kubejs:line_processor"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_matrix"
+  }
+}

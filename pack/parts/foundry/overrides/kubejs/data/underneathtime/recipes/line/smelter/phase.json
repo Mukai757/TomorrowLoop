@@ -1,0 +1,21 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "thermal:signalum_ingot"
+    },
+    {
+      "item": "kubejs:line_pulse"
+    },
+    {
+      "item": "underneathtime:time_crystal"
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_resonator",
+      "count": 2
+    }
+  ],
+  "energy": 12000
+}

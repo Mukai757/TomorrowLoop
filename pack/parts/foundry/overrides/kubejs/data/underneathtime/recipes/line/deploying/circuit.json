@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "kubejs:line_band"
+    },
+    {
+      "item": "ae2:logic_processor"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_processor"
+    }
+  ]
+}

@@ -1,0 +1,6935 @@
+[
+  {
+    "key": "boiler",
+    "title": "炉火点亮的码头",
+    "group": "industry",
+    "order": 5,
+    "icon": "thermal:machine_smelter",
+    "summary": "用最早一批铜锭造出能反哺主线的热力工厂。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "补给单上的第一枚铜片",
+        "icon": "underneathtime:brass_plate",
+        "desc": [
+          "打第一批黄铜压板。主线辊压机要空间合金前后的材料，开局直接在工作台用铜和金粒。",
+          "&6本章&r会做红石通量线圈、机器框架、感应炉和流明导丝。中途缺电可以改用核心模组的空间燃机。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_start",
+            "title": "曾获得 · 补给单上的第一枚铜片"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:copper_ingot",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "wire",
+        "title": "铜有弹性",
+        "icon": "kubejs:line_strip",
+        "desc": [
+          "游丝最少只要两铜一板。手工大批量用四片板和三铜换四枚，压床一片板能压出三枚。",
+          "早期先留两枚做第一台机器的线圈。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_wire",
+            "title": "曾获得 · 铜有弹性"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "coil",
+        "title": "一根斜线",
+        "icon": "thermal:rf_coil",
+        "desc": [
+          "本包线圈在工作台用红石、黄铜游丝、红石沿斜线摆。再找一根游丝，下一台动力炉也要用。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_coil",
+            "title": "曾获得 · 一根斜线"
+          }
+        ],
+        "deps": [
+          "wire"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:coal",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "power",
+        "title": "把热量送出去",
+        "icon": "thermal:dynamo_stirling",
+        "desc": [
+          "斯特林能源炉吃可燃物。先紧贴耗电机器，让红色线圈那面朝着用电器，用新月锤调方向。",
+          "也可以让管道从发电机抽出 FE。机器只在区块加载时工作。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_power",
+            "title": "曾获得 · 把热量送出去"
+          }
+        ],
+        "deps": [
+          "coil"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "ash",
+        "title": "炉下捡来的第一分钟",
+        "icon": "kubejs:line_cinder",
+        "desc": [
+          "木炭、时之砂、红砖和红石做余烬砂。普通熔炉、高炉都能烧成云母时晶。挖黏土时多留半组黏土球。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_ash",
+            "title": "曾获得 · 炉下捡来的第一分钟"
+          }
+        ],
+        "deps": [
+          "power"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:clay_ball",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "shell",
+        "title": "会隔热的刻度",
+        "icon": "kubejs:line_ceramic",
+        "desc": [
+          "烧好的云母时晶配红砖和黏土球做炉心陶片。第一次手工一批四片，感应炉投两砖、一份云母和一团黏土可做八片。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_shell",
+            "title": "曾获得 · 会隔热的刻度"
+          }
+        ],
+        "deps": [
+          "ash"
+        ],
+        "rewards": [
+          {
+            "item": "thermal:tin_ingot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "frame",
+        "title": "机器框架改造",
+        "icon": "thermal:machine_frame",
+        "desc": [
+          "这个包把机器框架腰部的两块玻璃换成了炉心陶片。中央是锡齿轮，顶底是玻璃，角上四铁。",
+          "做两到三台框架。先造磨粉机和感应炉，其余留给时流车间。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_frame",
+            "title": "曾获得 · 机器框架改造"
+          }
+        ],
+        "deps": [
+          "shell"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:flint",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "grind",
+        "title": "挑出灰里的金属",
+        "icon": "thermal:machine_pulverizer",
+        "desc": [
+          "将原矿送入磨粉机，看见副产物后再接管道。主产物和副产物都要有去处。",
+          "一块时砂矿可磨出五份时之砂。要搬运整块矿石，用精准采集。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_grind",
+            "title": "曾获得 · 挑出灰里的金属"
+          }
+        ],
+        "deps": [
+          "frame"
+        ],
+        "rewards": [
+          {
+            "item": "thermal:nickel_ingot",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "steel",
+        "title": "殷钢的第一炉",
+        "icon": "thermal:invar_ingot",
+        "desc": [
+          "没有感应炉时，先用两份铁粉和一份镍粉调成殷钢粉，再烧成锭。或者在交货后用联运戳加铁镍锭小批量换取。",
+          "接下来要做两个殷钢齿轮。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_steel",
+            "title": "曾获得 · 殷钢的第一炉"
+          }
+        ],
+        "deps": [
+          "grind"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "mix",
+        "title": "一炉三口",
+        "icon": "thermal:machine_smelter",
+        "desc": [
+          "感应炉能同时接收多种输入。先用铁和镍做殷钢。然后试试两份铜、一粒金和一份时之砂的压板配方。",
+          "不要把所有输入都设成没有限制的整组，给第三样材料留槽位。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_mix",
+            "title": "曾获得 · 一炉三口"
+          }
+        ],
+        "deps": [
+          "steel"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:glowstone_dust",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "lum",
+        "title": "车灯有点暗",
+        "icon": "thermal:lumium_ingot",
+        "desc": [
+          "在 JEI 点开流明锭的合金配方，按需要准备锡、银和荧石。暂时缺荧石就先去下界。",
+          "白陶城也有关于流明的委托。为自己留四枚再交货。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_lum",
+            "title": "曾获得 · 车灯有点暗"
+          }
+        ],
+        "deps": [
+          "mix"
+        ],
+        "rewards": [
+          {
+            "item": "underneathtime:resonant_wire",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "灯火沿铁轨流动",
+        "icon": "kubejs:line_filament",
+        "desc": [
+          "用两份共振线夹一枚流明锭可得六份流明导丝。在感应炉补一份荧石粉，数量翻倍。",
+          "给下一站的换线背板留足供料。这条主生产线也会把材料送去始发站。"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_end",
+            "title": "曾获得 · 灯火沿铁轨流动"
+          }
+        ],
+        "deps": [
+          "lum"
+        ],
+        "rewards": [
+          {
+            "xp": 85
+          },
+          {
+            "item": "thermal:invar_ingot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "extra",
+        "title": "别把矿石都敲碎",
+        "icon": "underneathtime:time_sand",
+        "desc": [
+          "开局直接挖足够好用。解锁精准采集之后，时砂矿、深层时间矿、虚空矿都有多条机器处理路线。",
+          "按 U 看矿石用途，按 R 从目标倒推。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_extra",
+            "title": "曾获得 · 别把矿石都敲碎"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:bread",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "press",
+        "title": "一枚模具能用多久",
+        "icon": "thermal:machine_press",
+        "desc": [
+          "多驱冲压机的压板配方不加模具。做齿轮再放齿轮模具。",
+          "用黄铜压板测试游丝配方，做一整组送到零件箱。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_press",
+            "title": "曾获得 · 一枚模具能用多久"
+          }
+        ],
+        "deps": [
+          "wire"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:copper_ingot",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "servo",
+        "title": "让机器自己退料",
+        "icon": "thermal:redstone_servo",
+        "desc": [
+          "红石伺服器是常用零件。热力机器的侧面配置能定义输入、输出和自动推送，先用一只紧贴的空箱验证。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_servo",
+            "title": "曾获得 · 让机器自己退料"
+          }
+        ],
+        "deps": [
+          "coil"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "pipe",
+        "title": "看清是哪头在抽",
+        "icon": "pipez:energy_pipe",
+        "desc": [
+          "Pipez 能量管必须设置抽取端。把管子铺到两台机器之间，使用管道扳手在发电端对应的管口潜行右击。",
+          "接收器已满时没有流量，先让耗电器工作。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_pipe",
+            "title": "曾获得 · 看清是哪头在抽"
+          }
+        ],
+        "deps": [
+          "power"
+        ],
+        "rewards": [
+          {
+            "xp": 30
+          }
+        ]
+      },
+      {
+        "key": "cured",
+        "title": "下雨也能烧瓷",
+        "icon": "kubejs:line_mica",
+        "desc": [
+          "烧一炉带刻度的云母。手头有通用机械富集仓后，也可以直接精炼余烬砂。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_cured",
+            "title": "曾获得 · 下雨也能烧瓷"
+          }
+        ],
+        "deps": [
+          "ash"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:brick",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "seal",
+        "title": "密封比耐热更难",
+        "icon": "kubejs:line_seal",
+        "desc": [
+          "用陶片、游丝和黏液球做封腔垫环。没有黏液球时，机械动力的搅拌盆可以用干海带替代黏合剂。",
+          "通用机械钢制机壳和 ME 驱动器都要留。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_seal",
+            "title": "曾获得 · 密封比耐热更难"
+          }
+        ],
+        "deps": [
+          "shell"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:dried_kelp",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "buffer",
+        "title": "停机前的余电",
+        "icon": "thermal:energy_cell",
+        "desc": [
+          "在发电与生产之间加能量单元。试关两边电源，空转五分钟后看余量。持续缺电应优先扩大供给。"
+        ],
+        "x": -5.625,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_buffer",
+            "title": "曾获得 · 停机前的余电"
+          }
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "bottle",
+        "title": "灌进昨天",
+        "icon": "thermal:machine_bottler",
+        "desc": [
+          "流体灌装机可以把 500 mB 时流灌进方位载带，得到冻结底片。脉冲簧灌入 900 mB 就能充相。用能识别 Forge 流体的管道进料。"
+        ],
+        "x": -1.125,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_bottle",
+            "title": "曾获得 · 灌进昨天"
+          }
+        ],
+        "deps": [
+          "mix"
+        ],
+        "rewards": [
+          {
+            "item": "kubejs:line_band",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "ice",
+        "title": "冷却一段过去",
+        "icon": "thermal:machine_chiller",
+        "desc": [
+          "急速冷冻机每次从 3,600 mB 时流结出一块黑冰时晶。用时级集时器供给，别拿身上的生命去填工业罐。"
+        ],
+        "x": 1.125,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_ice",
+            "title": "曾获得 · 冷却一段过去"
+          }
+        ],
+        "deps": [
+          "steel"
+        ],
+        "rewards": [
+          {
+            "xp": 55
+          }
+        ]
+      },
+      {
+        "key": "mag",
+        "title": "将固体时间还给河流",
+        "icon": "thermal:machine_crucible",
+        "desc": [
+          "熔岩炉可以熔化时间碎片、时间钻石和时之晶体。后方先接储罐，再选配方。",
+          "这条路线用于处理闲置物资。早期续命前，记得给自己留几枚碎片。"
+        ],
+        "x": 3.375,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_mag",
+            "title": "曾获得 · 将固体时间还给河流"
+          }
+        ],
+        "deps": [
+          "grind"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:glass_bottle",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "augment",
+        "title": "先扩产哪一台",
+        "icon": "thermal:upgrade_augment_1",
+        "desc": [
+          "在热力机器的升级槽放入第一级整合组件，再测试单批耗时和耗电。优先给一直排队的那台机器。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/boiler_augment",
+            "title": "曾获得 · 先扩产哪一台"
+          }
+        ],
+        "deps": [
+          "frame"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "rotary",
+    "title": "一列会掉头的车",
+    "group": "industry",
+    "order": 6,
+    "icon": "create:track_station",
+    "summary": "从水车与游丝开始，最终让一列车按表出发。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "一条不用电的线",
+        "icon": "create:andesite_alloy",
+        "desc": [
+          "安山岩和铁粒或锌粒构成机械动力的早期材料。准备一块去皮原木，拿安山合金右击它。",
+          "先看传动方向和应力。轴传递转速，两个相互啮合的轮会反向转。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_start",
+            "title": "曾获得 · 一条不用电的线"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:andesite",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "axle",
+        "title": "把力送到桌边",
+        "icon": "create:shaft",
+        "desc": [
+          "把轴接在动力输出面，潜行对准侧面摆放可控制方向。小齿轮传到大齿轮时降速。反过来提速。",
+          "先准备可以拆掉的练习台。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_axle",
+            "title": "曾获得 · 把力送到桌边"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:oak_log",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "flow",
+        "title": "顺水推舟",
+        "icon": "create:water_wheel",
+        "desc": [
+          "把水车侧面接上轴，让流动的水沿轮边流过。用工程师护目镜查看应力情况。",
+          "方向不对就换水流，或用一对齿轮给下一台机器反向。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_flow",
+            "title": "曾获得 · 顺水推舟"
+          }
+        ],
+        "deps": [
+          "axle"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "case",
+        "title": "木头穿上金属外衣",
+        "icon": "create:andesite_casing",
+        "desc": [
+          "在去皮原木上使用安山合金，取回安山机壳。给动力辊压机、搅拌器和工作盆各留一份。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_case",
+            "title": "曾获得 · 木头穿上金属外衣"
+          }
+        ],
+        "deps": [
+          "flow"
+        ],
+        "rewards": [
+          {
+            "item": "create:andesite_alloy",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "press",
+        "title": "压一匝游丝",
+        "icon": "create:mechanical_press",
+        "desc": [
+          "在辊压机下留一格空间，再放置置物台或传送带。传动轴接在机器侧面。",
+          "用一片黄铜压板试压，等它收回后取走三枚游丝。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_press",
+            "title": "曾获得 · 压一匝游丝"
+          }
+        ],
+        "deps": [
+          "case"
+        ],
+        "rewards": [
+          {
+            "item": "underneathtime:brass_plate",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "basin",
+        "title": "转动一盆海水",
+        "icon": "create:basin",
+        "desc": [
+          "在工作盆上方留出搅拌头伸展的位置，再装搅拌器。投一枚游丝、一片陶片与两份干海带，能省下黏液球。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_basin",
+            "title": "曾获得 · 转动一盆海水"
+          }
+        ],
+        "deps": [
+          "press"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:dried_kelp",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "mixer",
+        "title": "让齿轮快一倍",
+        "icon": "create:mechanical_mixer",
+        "desc": [
+          "顶部自带小齿轮，侧面啮合接入，速度过低就串联大小齿轮提速。",
+          "检查工作盆是否有多余物品。后面可以用时流、蓝冰和虚空晶调制黑冰时晶。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_mixer",
+            "title": "曾获得 · 让齿轮快一倍"
+          }
+        ],
+        "deps": [
+          "basin"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "burner",
+        "title": "从下界带回火焰",
+        "icon": "create:blaze_burner",
+        "desc": [
+          "带空的烈焰人燃烧室去下界要塞，靠近烈焰人或对应刷怪笼时右击捕捉。将装好的燃烧室放在盆下，右击喂燃料。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_burner",
+            "title": "曾获得 · 从下界带回火焰"
+          }
+        ],
+        "deps": [
+          "mixer"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:coal",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "brass",
+        "title": "同名异路",
+        "icon": "create:brass_ingot",
+        "desc": [
+          "在加热的盆中搅拌铜锭和锌锭，得到机械动力黄铜。它和港口的黄铜压板用途不同。",
+          "右击去皮原木可做黄铜机壳，压成黄铜板可做机械手。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_brass",
+            "title": "曾获得 · 同名异路"
+          }
+        ],
+        "deps": [
+          "burner"
+        ],
+        "rewards": [
+          {
+            "item": "create:zinc_ingot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "hand",
+        "title": "替手掌跑一圈",
+        "icon": "create:deployer",
+        "desc": [
+          "机械手可以把放在手中的部件装上输送带上的工件。拿扳手调整使用或攻击模式。",
+          "用游丝作底、齿轮作装配件，试制擒纵器。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_hand",
+            "title": "曾获得 · 替手掌跑一圈"
+          }
+        ],
+        "deps": [
+          "brass"
+        ],
+        "rewards": [
+          {
+            "item": "kubejs:line_strip",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "mech",
+        "title": "精密需要重复",
+        "icon": "create:precision_mechanism",
+        "desc": [
+          "在 JEI 查精密构件的序列组装。按顺序准备机械手，让半成品走回入口，成品和失败产物分流。",
+          "先让单件完整跑完，再向带上批量投料。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_mech",
+            "title": "曾获得 · 精密需要重复"
+          }
+        ],
+        "deps": [
+          "hand"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:gold_ingot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "起步时比世界慢一秒",
+        "icon": "kubejs:line_engine",
+        "desc": [
+          "时差引擎会用到沉浸工程的钢机械零件、精密构件和定相振子。工作台能做一台，五乘五动力合成的配方能做两台。",
+          "为转向架、子午换向器和后续扩展备货。"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_end",
+            "title": "曾获得 · 起步时比世界慢一秒"
+          }
+        ],
+        "deps": [
+          "mech"
+        ],
+        "rewards": [
+          {
+            "xp": 120
+          },
+          {
+            "item": "create:track",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "key": "tools",
+        "title": "扳手不是镐",
+        "icon": "create:wrench",
+        "desc": [
+          "遇到轴向装反、漏斗反向，先试着用扳手调整。潜行右击可快速取回多种机械动力方块。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_tools",
+            "title": "曾获得 · 扳手不是镐"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 20
+          }
+        ]
+      },
+      {
+        "key": "eyes",
+        "title": "看见看不见的压力",
+        "icon": "create:goggles",
+        "desc": [
+          "戴上工程师护目镜，在水车、搅拌器和轴之间来回观察。整线停转时，先区分应力过载和方向冲突。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_eyes",
+            "title": "曾获得 · 看见看不见的压力"
+          }
+        ],
+        "deps": [
+          "axle"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:glass",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "link",
+        "title": "两根平行的轴",
+        "icon": "create:belt_connector",
+        "desc": [
+          "用传送带连接两根平行传动轴，拿漏斗把物品送上带。先试两端同高的最短路径。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_link",
+            "title": "曾获得 · 两根平行的轴"
+          }
+        ],
+        "deps": [
+          "flow"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:dried_kelp",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "trim",
+        "title": "从晶体切出刻度",
+        "icon": "create:mechanical_saw",
+        "desc": [
+          "把云母时晶送进动力锯。一块能切三把十三格尺。用输出过滤避免带有多种切割结果的材料跑错产线。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_trim",
+            "title": "曾获得 · 从晶体切出刻度"
+          }
+        ],
+        "deps": [
+          "case"
+        ],
+        "rewards": [
+          {
+            "item": "kubejs:line_mica",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "rod",
+        "title": "第一声擒纵",
+        "icon": "kubejs:line_escapement",
+        "desc": [
+          "在工作台装配三枚游丝、一锭铁和红石，做出第一对机械擒纵器。织星机和动力合成器都要用。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_rod",
+            "title": "曾获得 · 第一声擒纵"
+          }
+        ],
+        "deps": [
+          "press"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "cast",
+        "title": "二十五个朝向",
+        "icon": "create:mechanical_crafter",
+        "desc": [
+          "本包动力合成器还要用两只擒纵器。拼装五乘五阵列，把箭头指向统一的出口，配方留空处用盖板处理。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_cast",
+            "title": "曾获得 · 二十五个朝向"
+          }
+        ],
+        "deps": [
+          "basin"
+        ],
+        "rewards": [
+          {
+            "xp": 60
+          }
+        ]
+      },
+      {
+        "key": "rails",
+        "title": "铺到海边",
+        "icon": "create:track",
+        "desc": [
+          "先铺直线，留出掉头的曲线半径。车站停靠段不要放坡道和急弯。",
+          "三世界有 128 格铁轨的长单，提交前留足自用轨道。"
+        ],
+        "x": -3.375,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_rails",
+            "title": "曾获得 · 铺到海边"
+          }
+        ],
+        "deps": [
+          "mech"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "stop",
+        "title": "把站名写在牌上",
+        "icon": "create:track_station",
+        "desc": [
+          "在轨道上选定目标再放置车站。组装模式中装转向架和控制器，给司机留座。要跑双向折返，记得安排反向驾驶。"
+        ],
+        "x": -3.375,
+        "y": 5.7,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_stop",
+            "title": "曾获得 · 把站名写在牌上"
+          }
+        ],
+        "deps": [
+          "rails"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "pilot",
+        "title": "汽笛在催人",
+        "icon": "create:controls",
+        "desc": [
+          "把列车控制器安装在已经粘好的车体上。补好粘合后再组装，上车试开一段短途。"
+        ],
+        "x": -1.125,
+        "y": 5.7,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_pilot",
+            "title": "曾获得 · 汽笛在催人"
+          }
+        ],
+        "deps": [
+          "stop"
+        ],
+        "rewards": [
+          {
+            "xp": 55
+          }
+        ]
+      },
+      {
+        "key": "clock",
+        "title": "乘客请不要下车",
+        "icon": "create:schedule",
+        "desc": [
+          "写一张列车时刻表，列出两个车站，设停靠时间。交给坐在驾驶位、能接触控制器的乘务员。",
+          "真实列车是运输工具。终局始发站会单独投射一列微缩列车。"
+        ],
+        "x": 1.125,
+        "y": 5.7,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_clock",
+            "title": "曾获得 · 乘客请不要下车"
+          }
+        ],
+        "deps": [
+          "pilot"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      },
+      {
+        "key": "signal",
+        "title": "同时开第二列",
+        "icon": "create:track_signal",
+        "desc": [
+          "在重要交汇口布置列车信号机，把长轨道拆成几个互不冲突的区段。列车卡住时检查停车段能否容纳整列。"
+        ],
+        "x": -5.625,
+        "y": 5.7,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_signal",
+            "title": "曾获得 · 同时开第二列"
+          }
+        ],
+        "deps": [
+          "stop"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "proud",
+        "title": "锅炉工的仪式",
+        "icon": "create:steam_engine",
+        "desc": [
+          "给储液罐持续供水，罐底布置热源，侧面装蒸汽引擎并接好传动轴。",
+          "工程师护目镜会告诉你现在缺水、热量还是引擎数量。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/rotary_proud",
+            "title": "曾获得 · 锅炉工的仪式"
+          }
+        ],
+        "deps": [
+          "mixer"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "electric",
+    "title": "配电间夜班",
+    "group": "industry",
+    "order": 7,
+    "icon": "mekanism:metallurgic_infuser",
+    "summary": "把几种电力标准接到一起，练习从锇到原子合金的生产。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "比铁更白的金属",
+        "icon": "mekanism:ingot_osmium",
+        "desc": [
+          "挖掘锇矿后先烧几锭。通用机械的机器、导线和基础电路都要用它。",
+          "时间工业的空间燃机提供 FE，通用机械会按自身单位换算。两边显示的数字不一定相同。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_start",
+            "title": "曾获得 · 比铁更白的金属"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "heat",
+        "title": "地热井",
+        "icon": "mekanismgenerators:heat_generator",
+        "desc": [
+          "热力发电机可以消耗燃料，也可利用附近的熔岩。给没有被岩浆覆盖的一面留出引线位置。",
+          "若已接上空间燃机，保留这台作停机时的备用电源。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_heat",
+            "title": "曾获得 · 地热井"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:coal",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "cables",
+        "title": "同一根母线",
+        "icon": "mekanism:basic_universal_cable",
+        "desc": [
+          "基础通用线缆可以向许多 FE 机器送电。用配置器查看机器侧面的输出与输入，接线前先看能量端。",
+          "时流属于流体，另铺机械管道或时流网络。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_cables",
+            "title": "曾获得 · 同一根母线"
+          }
+        ],
+        "deps": [
+          "heat"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:copper_ingot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "infuser",
+        "title": "第一次灌注",
+        "icon": "mekanism:metallurgic_infuser",
+        "desc": [
+          "在冶金灌注机放入红石与锇锭，取基础控制电路。改用铁锭和红石得到灌注合金。",
+          "一个储槽里只放一种灌注材料，切换前先用完剩余介质。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_infuser",
+            "title": "曾获得 · 第一次灌注"
+          }
+        ],
+        "deps": [
+          "cables"
+        ],
+        "rewards": [
+          {
+            "item": "mekanism:ingot_osmium",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "infused",
+        "title": "红色骨架",
+        "icon": "mekanism:alloy_infused",
+        "desc": [
+          "造出灌注合金。它会用于合成进阶电路和无影磁极。不要把刚出炉的所有合金都升级，给低阶零件单独留一箱。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_infused",
+            "title": "曾获得 · 红色骨架"
+          }
+        ],
+        "deps": [
+          "infuser"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "ingot",
+        "title": "两遍加碳",
+        "icon": "mekanism:ingot_steel",
+        "desc": [
+          "铁锭加碳变为富集铁，富集铁再加碳变成钢粉，最后冶炼为钢锭。按配方确认输出属于哪一套模组。",
+          "整合包的钢制机壳接受钢锭标签。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_ingot",
+            "title": "曾获得 · 两遍加碳"
+          }
+        ],
+        "deps": [
+          "infused"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:coal",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "casing",
+        "title": "给机壳封边",
+        "icon": "mekanism:steel_casing",
+        "desc": [
+          "四角填钢，中央为锇。上下两块玻璃，左右两个封腔垫环。缺垫环可以用动力盆里的干海带路线，也可以用沉浸工程合金窑。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_casing",
+            "title": "曾获得 · 给机壳封边"
+          }
+        ],
+        "deps": [
+          "ingot"
+        ],
+        "rewards": [
+          {
+            "item": "kubejs:line_ceramic",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "enrich",
+        "title": "少用钻石的办法",
+        "icon": "mekanism:enrichment_chamber",
+        "desc": [
+          "将钻石、红石等先送入富集仓，所得富集物能提供更多对应的灌注材料。",
+          "本包还能把脉冲簧直接充成蓄相簧，再送入第二次可制成定相振子。注意不要让循环输入吃掉全部在制品。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_enrich",
+            "title": "曾获得 · 少用钻石的办法"
+          }
+        ],
+        "deps": [
+          "casing"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:diamond",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "key": "reinforce",
+        "title": "给第一批合金镀钻",
+        "icon": "mekanism:alloy_reinforced",
+        "desc": [
+          "用钻石介质继续灌注红色合金。工作台升级电路要留两种材料，完全升级再拆回去很麻烦。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_reinforce",
+            "title": "曾获得 · 给第一批合金镀钻"
+          }
+        ],
+        "deps": [
+          "enrich"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "obsidian",
+        "title": "来自熔岩深处的粉",
+        "icon": "mekanism:dust_refined_obsidian",
+        "desc": [
+          "粉碎黑曜石，再用钻石介质灌注黑曜石粉。强化黑曜石粉可以送进锇压缩机，也可以继续做下一阶段灌注材料。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_obsidian",
+            "title": "曾获得 · 来自熔岩深处的粉"
+          }
+        ],
+        "deps": [
+          "reinforce"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:obsidian",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "atomic",
+        "title": "黑曜石的第二次用途",
+        "icon": "mekanism:alloy_atomic",
+        "desc": [
+          "用强化黑曜石介质灌注强化合金。原子合金是转向架的一部分，也是终极控制电路最贵的一条边。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_atomic",
+            "title": "曾获得 · 黑曜石的第二次用途"
+          }
+        ],
+        "deps": [
+          "obsidian"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "深紫色的回执",
+        "icon": "mekanism:ultimate_control_circuit",
+        "desc": [
+          "用对应阶段的合金围着上一档控制电路逐级升级。终局的子午线阵列总共需要两枚终极控制电路。",
+          "把一份成品先放到成品库并给普通过滤器加白名单，避免又送回前一层机器。"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_end",
+            "title": "曾获得 · 深紫色的回执"
+          }
+        ],
+        "deps": [
+          "atomic"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          },
+          {
+            "item": "mekanism:alloy_infused",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "wires",
+        "title": "工程师的锤子",
+        "icon": "immersiveengineering:hammer",
+        "desc": [
+          "用工程师锤制作金属板，并用它在沉浸工程的指定面上组装多方块。工程师手册能显示结构和最后要点的位置。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_wires",
+            "title": "曾获得 · 工程师的锤子"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "kiln",
+        "title": "焦炉还出液体",
+        "icon": "immersiveengineering:cokebrick",
+        "desc": [
+          "焦炉是三乘三乘三的实心结构。用工程师锤敲正中央，投入煤。",
+          "杂酚油罐满会停产。先准备容器，把油送去做防腐木。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_kiln",
+            "title": "曾获得 · 焦炉还出液体"
+          }
+        ],
+        "deps": [
+          "wires"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:clay_ball",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "blast",
+        "title": "高炉里的炉渣",
+        "icon": "immersiveengineering:blastbrick",
+        "desc": [
+          "按手册拼高炉，用焦煤将铁炼成钢。记得给炉渣留出口。若想更早投产，可以先走通用机械的加碳法。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_blast",
+            "title": "曾获得 · 高炉里的炉渣"
+          }
+        ],
+        "deps": [
+          "kiln"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:netherrack",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "cut",
+        "title": "薄板的公差",
+        "icon": "immersiveengineering:plate_steel",
+        "desc": [
+          "用锤和钢锭加工钢板。批量生产可用金属冲压机。",
+          "冲压机还能用线模从黄铜压板压出四枚游丝。模具不同，产物也不同。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_cut",
+            "title": "曾获得 · 薄板的公差"
+          }
+        ],
+        "deps": [
+          "blast"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:copper_ingot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "wheel",
+        "title": "将钢留给轮轴",
+        "icon": "immersiveengineering:component_steel",
+        "desc": [
+          "钢机械零件是时差引擎和转向架的用料。多做几组，留给四相环城的斜阳报站货单。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_wheel",
+            "title": "曾获得 · 将钢留给轮轴"
+          }
+        ],
+        "deps": [
+          "cut"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      },
+      {
+        "key": "motor",
+        "title": "给配电室留一盏灯",
+        "icon": "immersiveengineering:capacitor_mv",
+        "desc": [
+          "把中压蓄电器当成临时电池。工程师锤切换输入输出面，配相同电压等级的接线器和线圈。",
+          "先建低压或中压试验台，通电后不要站进裸露架空线。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_motor",
+            "title": "曾获得 · 给配电室留一盏灯"
+          }
+        ],
+        "deps": [
+          "wheel"
+        ],
+        "rewards": [
+          {
+            "xp": 60
+          }
+        ]
+      },
+      {
+        "key": "miner",
+        "title": "先限定矿层",
+        "icon": "mekanism:digital_miner",
+        "desc": [
+          "本包数字采矿机的上边中点改用远星折光镜。先设小半径、上下界和矿物过滤，确认预览数量再启动。",
+          "挖掉矿床后无法靠原地重启再生。要长期供应基础矿，回主线看裂隙采矿机。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_miner",
+            "title": "曾获得 · 先限定矿层"
+          }
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "xp": 100
+          }
+        ]
+      },
+      {
+        "key": "tele",
+        "title": "在两个点同时读秒",
+        "icon": "mekanism:teleportation_core",
+        "desc": [
+          "传送核心会装进子午换向器。粒子运输看似省了路程，工厂却仍要给两端留足能量。"
+        ],
+        "x": 3.375,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_tele",
+            "title": "曾获得 · 在两个点同时读秒"
+          }
+        ],
+        "deps": [
+          "atomic"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      },
+      {
+        "key": "gas",
+        "title": "另一根输入管线",
+        "icon": "mekanism:osmium_compressor",
+        "desc": [
+          "锇压缩机既用主材料也消耗锇，先用一小份强化黑曜石粉试车。",
+          "液体和气体的管道在通用机械中是不同种类，接线时先看配置界面的槽位颜色。"
+        ],
+        "x": 1.125,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_gas",
+            "title": "曾获得 · 另一根输入管线"
+          }
+        ],
+        "deps": [
+          "obsidian"
+        ],
+        "rewards": [
+          {
+            "item": "mekanism:ingot_osmium",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "sort",
+        "title": "把不该进炉的挡在外面",
+        "icon": "mekanism:logistical_sorter",
+        "desc": [
+          "物流分拣机要贴着容器，输出接物流管。先加一条精确物品过滤器，再考虑标签筛选。",
+          "分色时给机器端设同色输入。"
+        ],
+        "x": -1.125,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_sort",
+            "title": "曾获得 · 把不该进炉的挡在外面"
+          }
+        ],
+        "deps": [
+          "reinforce"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "moving",
+        "title": "一条蓝色支线",
+        "icon": "mekanism:basic_mechanical_pipe",
+        "desc": [
+          "在管道端口设置抽取，把少量时流送入测试罐。确认介质正确再连接大型液体仓。不要让水流进空仓占位。"
+        ],
+        "x": -3.375,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_moving",
+            "title": "曾获得 · 一条蓝色支线"
+          }
+        ],
+        "deps": [
+          "enrich"
+        ],
+        "rewards": [
+          {
+            "xp": 30
+          }
+        ]
+      },
+      {
+        "key": "wind",
+        "title": "不占锅炉的风",
+        "icon": "mekanismgenerators:wind_generator",
+        "desc": [
+          "在空旷高处架设风力发电机，先试接一只储能方块。它可以维持观测台的低负载昼夜运行。"
+        ],
+        "x": -5.625,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/electric_wind",
+            "title": "曾获得 · 不占锅炉的风"
+          }
+        ],
+        "deps": [
+          "casing"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "storage",
+    "title": "把仓库折进一块石英",
+    "group": "industry",
+    "order": 9,
+    "icon": "ae2:drive",
+    "summary": "从陨石坑走进 ME 网络，保留一条不依赖控制器的维修线。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "指针原地转圈",
+        "icon": "ae2:meteorite_compass",
+        "desc": [
+          "在零世界找一颗陨石。跟着陨石指南针走，它在目标附近会快速转动。",
+          "带镐、食物和火把。挖到天石后，向陨石内部寻找神秘残骸或压印模板。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_start",
+            "title": "曾获得 · 指针原地转圈"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:torch",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "key": "press",
+        "title": "四种凹痕",
+        "icon": "ae2:logic_processor_press",
+        "desc": [
+          "收集逻辑、运算、工程和硅四种压印模板。砸开中心的神秘方块后把掉落物全部收好。",
+          "拿回基地后可以用铁块和原模板复制，先把母版留在安全的箱子里。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_press",
+            "title": "曾获得 · 四种凹痕"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "quartz",
+        "title": "给晶簇留一面空气",
+        "icon": "ae2:certus_quartz_crystal",
+        "desc": [
+          "赛特斯石英母岩相邻留出空气，等晶簇完全长成再挖。高品质母岩值得留在原地，先观察品质再动手。",
+          "急缺普通晶体时，本包允许用联运戳、石英和紫水晶碎片换取。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_quartz",
+            "title": "曾获得 · 给晶簇留一面空气"
+          }
+        ],
+        "deps": [
+          "press"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:quartz",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "charger",
+        "title": "一块石英怎样带电",
+        "icon": "ae2:charger",
+        "desc": [
+          "从顶部或底部接入能量。对充能器右击放入普通赛特斯石英，完成后再取回。早期也可在侧面可接处装木制曲柄。",
+          "充能器还可以给脉冲簧充相。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_charger",
+            "title": "曾获得 · 一块石英怎样带电"
+          }
+        ],
+        "deps": [
+          "quartz"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "fluix",
+        "title": "丢进同一格水",
+        "icon": "ae2:fluix_crystal",
+        "desc": [
+          "把充能赛特斯石英、下界石英和红石粉一起丢进水里。看到紫色晶体后再回收。",
+          "这类世界内转化也能在 JEI 看用量。先拿一颗留给脉冲簧。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_fluix",
+            "title": "曾获得 · 丢进同一格水"
+          }
+        ],
+        "deps": [
+          "charger"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "inscriber",
+        "title": "模板的方向",
+        "icon": "ae2:inscriber",
+        "desc": [
+          "压印器上格放模板，中格放材料，先做印刷硅板和印刷逻辑电路。按 JEI 把两片放在红石上下完成处理器。",
+          "印制时模板会留下，最终三合一会吃掉三个材料。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_inscriber",
+            "title": "曾获得 · 模板的方向"
+          }
+        ],
+        "deps": [
+          "fluix"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:gold_ingot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "logic",
+        "title": "把三种处理器分开放",
+        "icon": "ae2:logic_processor",
+        "desc": [
+          "金对应逻辑，纯净的赛特斯材料对应运算，钻石对应工程。具体物料按 JEI 所示。",
+          "自动化时每种模板独占一台机器，成品压合另用一台，能省去反复换版。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_logic",
+            "title": "曾获得 · 把三种处理器分开放"
+          }
+        ],
+        "deps": [
+          "inscriber"
+        ],
+        "rewards": [
+          {
+            "item": "ae2:silicon",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "channel",
+        "title": "先点亮一条短网",
+        "icon": "ae2:energy_acceptor",
+        "desc": [
+          "用能源接收器将外部电力接入。核心的空间燃机也能供电。",
+          "先连终端、驱动器和少量总线，不放控制器的临时网络最多支持八个用频道的设备。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_channel",
+            "title": "曾获得 · 先点亮一条短网"
+          }
+        ],
+        "deps": [
+          "logic"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:copper_ingot",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "glass",
+        "title": "信号路过的地方",
+        "icon": "ae2:fluix_glass_cable",
+        "desc": [
+          "用福鲁伊克斯玻璃线缆接上刚才的设备。终端要安在线缆裸露的一面。",
+          "普通线缆最多承载八个频道，密集线缆能带三十二个。能量不足和缺少频道是两种故障。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_glass",
+            "title": "曾获得 · 信号路过的地方"
+          }
+        ],
+        "deps": [
+          "channel"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:glass",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "drive",
+        "title": "一只空盘柜",
+        "icon": "ae2:drive",
+        "desc": [
+          "本包 ME 驱动器在中央额外使用一个封腔垫环。把驱动器接入网络后需要插入存储元件，空柜没有物品容量。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_drive",
+            "title": "曾获得 · 一只空盘柜"
+          }
+        ],
+        "deps": [
+          "glass"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "cell",
+        "title": "从一千字节开始",
+        "icon": "ae2:item_storage_cell_1k",
+        "desc": [
+          "做 1k 物品存储元件并插入驱动器。传统物品元件还有种类上限，先放成组的材料。",
+          "附魔书、独特装备和背包分开存，避免占满类型。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_cell",
+            "title": "曾获得 · 从一千字节开始"
+          }
+        ],
+        "deps": [
+          "drive"
+        ],
+        "rewards": [
+          {
+            "xp": 55
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "一面会记东西的墙",
+        "icon": "ae2:crafting_terminal",
+        "desc": [
+          "终端升级为合成终端。拿手边的一组压板测试存入和取出，再用 JEI 的配方转移完成一次合成。",
+          "停电时终端打不开。在外面留应急发电机、燃料和一套修理用线。"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_end",
+            "title": "曾获得 · 一面会记东西的墙"
+          }
+        ],
+        "deps": [
+          "cell"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          },
+          {
+            "item": "ae2:quartz_glass",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "boots",
+        "title": "带回四块天石",
+        "icon": "ae2:smooth_sky_stone_block",
+        "desc": [
+          "回到工作台前烧一批天石块。控制器的四角各用一块平滑天石，先带足一炉，省得跑回陨石坑。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_boots",
+            "title": "曾获得 · 带回四块天石"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:coal",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "spare",
+        "title": "硅板专线",
+        "icon": "ae2:silicon_press",
+        "desc": [
+          "将硅模板留在另一台压印器。通过漏斗或物流网络按对应侧插入硅，配一个独立输出箱，看自动化是否可靠。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_spare",
+            "title": "曾获得 · 硅板专线"
+          }
+        ],
+        "deps": [
+          "press"
+        ],
+        "rewards": [
+          {
+            "xp": 30
+          }
+        ]
+      },
+      {
+        "key": "roots",
+        "title": "生长不等于复制",
+        "icon": "ae2:growth_accelerator",
+        "desc": [
+          "把生长加速器贴在母岩旁并供能。划一面作为采收口，其他面保持可生长。",
+          "不要让破坏装置对准母岩本身。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_roots",
+            "title": "曾获得 · 生长不等于复制"
+          }
+        ],
+        "deps": [
+          "quartz"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "charged",
+        "title": "红石表针的另一面",
+        "icon": "kubejs:line_charged",
+        "desc": [
+          "空之尘、游丝与福鲁伊克斯水晶做脉冲簧，充能器或富集仓把它变成蓄相簧。",
+          "蓄相簧可做定相振子，也能和方位载带、印刷硅板一起压成时序处理器。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_charged",
+            "title": "曾获得 · 红石表针的另一面"
+          }
+        ],
+        "deps": [
+          "charger"
+        ],
+        "rewards": [
+          {
+            "xp": 30
+          }
+        ]
+      },
+      {
+        "key": "time",
+        "title": "这条线只走一次",
+        "icon": "kubejs:line_processor",
+        "desc": [
+          "压印器的&6上格&r放方位载带，&6中格&r放蓄相簧，&6下格&r放印刷硅板。三件都消耗。",
+          "这是日级集时器、ME 控制器以及合成单元的共同零件。机械手装配或通用机械组合也能生产。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_time",
+            "title": "曾获得 · 这条线只走一次"
+          }
+        ],
+        "deps": [
+          "charged"
+        ],
+        "rewards": [
+          {
+            "xp": 60
+          }
+        ]
+      },
+      {
+        "key": "controller",
+        "title": "第九个频道",
+        "icon": "ae2:controller",
+        "desc": [
+          "摆平滑天石四角。上下两个福鲁伊克斯水晶，左右两个时序处理器，中间工程处理器。",
+          "用控制器替代临时网络的供能入口时，先让控制器接到电。多块控制器应连成一个合法整体。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_controller",
+            "title": "曾获得 · 第九个频道"
+          }
+        ],
+        "deps": [
+          "time"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      },
+      {
+        "key": "outside",
+        "title": "把旧箱子保留下来",
+        "icon": "ae2:storage_bus",
+        "desc": [
+          "在大容量箱柜背面贴存储总线，另一端连 ME。给常用散装材料的外部库设高优先级，先用同一种物品试存取。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_outside",
+            "title": "曾获得 · 把旧箱子保留下来"
+          }
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "filter",
+        "title": "把类型留给它该存的东西",
+        "icon": "ae2:cell_workbench",
+        "desc": [
+          "在元件工作台中对空存储元件做分区。先固定一种时砂的仓位，再决定是否让其他元件也接收它。"
+        ],
+        "x": 3.375,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_filter",
+            "title": "曾获得 · 把类型留给它该存的东西"
+          }
+        ],
+        "deps": [
+          "cell"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "water",
+        "title": "给时流留个液体盘",
+        "icon": "ae2:fluid_storage_cell_1k",
+        "desc": [
+          "流体盘只接收流体。先用少量时流验证导入，再从终端取一桶试试。",
+          "工业储罐往往比小盘更省空间，优先把 ME 作为调度层。"
+        ],
+        "x": 1.125,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_water",
+            "title": "曾获得 · 给时流留个液体盘"
+          }
+        ],
+        "deps": [
+          "drive"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:bucket",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "key": "meter",
+        "title": "一条线上的灯数",
+        "icon": "ae2:fluix_smart_cable",
+        "desc": [
+          "在主干和支路的连接处换上智能线缆，看当前占用了几个频道。石英纤维可以只传电能，在两张子网间隔开数据。"
+        ],
+        "x": -1.125,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_meter",
+            "title": "曾获得 · 一条线上的灯数"
+          }
+        ],
+        "deps": [
+          "glass"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "cellpower",
+        "title": "夜间断电预案",
+        "icon": "ae2:energy_cell",
+        "desc": [
+          "在主网接一块能源元件，蓄满后短暂断开外界供电，记录终端还能工作多久。",
+          "跨维和无线设备都要额外用电，建立之前先留冗余。"
+        ],
+        "x": -3.375,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_cellpower",
+            "title": "曾获得 · 夜间断电预案"
+          }
+        ],
+        "deps": [
+          "channel"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "copper",
+        "title": "取出和送出常常反着想",
+        "icon": "ae2:import_bus",
+        "desc": [
+          "输入总线把箱中东西送进 ME，输出总线把 ME 中的东西送给设备。先挑一个常用零件设过滤，避免全仓误送入炉。"
+        ],
+        "x": -5.625,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/storage_copper",
+            "title": "曾获得 · 取出和送出常常反着想"
+          }
+        ],
+        "deps": [
+          "logic"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "network",
+    "title": "借一枚星星压住仓库",
+    "group": "industry",
+    "order": 10,
+    "icon": "ae2:singularity",
+    "summary": "自动合成、物质聚合与跨界网络。请在最后一章前开始生产奇点。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "一块空白，一种做法",
+        "icon": "ae2:blank_pattern",
+        "desc": [
+          "在合成终端背后留出一面独立的自动化墙。空白样板负责抄配方，样板供应器保存配方，CPU 负责分配材料。",
+          "&6长交期预警&r本章末的两枚普通奇点一共需要聚合 512000 个普通物品。提前投产，去做别的事时让基地继续运转。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_start",
+            "title": "曾获得 · 一块空白，一种做法"
+          }
+        ],
+        "deps": [
+          "storage.end"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "key": "write",
+        "title": "让第一个样板足够简单",
+        "icon": "ae2:pattern_encoding_terminal",
+        "desc": [
+          "放好样板编码终端，选择工作台合成模式。把四根木板合成工作台的配方写入一张空白样板。",
+          "第一次练习只用同一种木板，先关闭替代，减少网络挑错材料的机会。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_write",
+            "title": "曾获得 · 让第一个样板足够简单"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:oak_planks",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "rack",
+        "title": "这一格归谁管",
+        "icon": "ae2:pattern_provider",
+        "desc": [
+          "把样板供应器装在线上。给一面留出位置接分子装配室，把合成好的样板放进去。",
+          "若机器堵塞，先检查供应器是否在向错误的方向推料。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_rack",
+            "title": "曾获得 · 这一格归谁管"
+          }
+        ],
+        "deps": [
+          "write"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:glass",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "assemble",
+        "title": "会照图施工的房间",
+        "icon": "ae2:molecular_assembler",
+        "desc": [
+          "分子装配室与供应器相邻。本包底部中间是&6定相振子&r，左右是铁，工作台居中。",
+          "它擅长普通合成。要让外部机器干活，在编码终端改用处理样板。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_assemble",
+            "title": "曾获得 · 会照图施工的房间"
+          }
+        ],
+        "deps": [
+          "rack"
+        ],
+        "rewards": [
+          {
+            "item": "ae2:silicon",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "unit",
+        "title": "芯片里藏着一个时钟",
+        "icon": "ae2:crafting_unit",
+        "desc": [
+          "本包合成单元中心换成时序处理器。左右玻璃线缆、上下运算处理器，角上放铁。",
+          "单独的合成单元装不下一项工作。先把它升级为带合成存储器的方块。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_unit",
+            "title": "曾获得 · 芯片里藏着一个时钟"
+          }
+        ],
+        "deps": [
+          "assemble"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "small",
+        "title": "第一次委托",
+        "icon": "ae2:1k_crafting_storage",
+        "desc": [
+          "把 1k 合成存储器接上网，终端里发起一份工作台合成。若显示缺料，展开计划看看需要的木板种类。",
+          "一组 CPU 同时执行一单。增加存储器扩展单次能承载的工作，另建一组可并发接单。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_small",
+            "title": "曾获得 · 第一次委托"
+          }
+        ],
+        "deps": [
+          "unit"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          },
+          {
+            "item": "ae2:blank_pattern",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "medium",
+        "title": "用三枚换一级",
+        "icon": "ae2:cell_component_4k",
+        "desc": [
+          "先编码 1k 存储组件，再编码 4k 组件。让系统从石英、处理器等材料递归合成。",
+          "如果提示缺少处理器，可用处理样板指向压印器。不要把重复使用的压印模板写进消耗栏。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_medium",
+            "title": "曾获得 · 用三枚换一级"
+          }
+        ],
+        "deps": [
+          "small"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "key": "large",
+        "title": "给黑匣留个副本",
+        "icon": "ae2:cell_component_16k",
+        "desc": [
+          "16k 存储组件有两条去路。继续合成 64k，或者直接装入旧车黑匣。",
+          "这趟旅程至少需要两只黑匣。请保留这张中间样板，免得每次都要重新计算。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_large",
+            "title": "曾获得 · 给黑匣留个副本"
+          }
+        ],
+        "deps": [
+          "medium"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      },
+      {
+        "key": "giant",
+        "title": "先别装外壳",
+        "icon": "ae2:cell_component_64k",
+        "desc": [
+          "做一枚裸的&664k ME 存储组件&r，放在随身物品栏，别封进存储元件。它是聚合器的缓存。",
+          "子午线阵列还需要两枚。生产结束后把暂借的那一枚取下来，检查库存再追加。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_giant",
+            "title": "曾获得 · 先别装外壳"
+          }
+        ],
+        "deps": [
+          "large"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          }
+        ]
+      },
+      {
+        "key": "sink",
+        "title": "往无底洞里扔什么",
+        "icon": "ae2:condenser",
+        "desc": [
+          "在物质聚合器插入刚才的组件，输出模式切换到&6奇点&r。先用一组圆石核对进度，再接圆石机。",
+          "输入的东西会被销毁。用单独的白名单和缓冲箱，严禁把主网无过滤地接进去。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_sink",
+            "title": "曾获得 · 往无底洞里扔什么"
+          }
+        ],
+        "deps": [
+          "giant"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:cobblestone",
+            "count": 48
+          }
+        ]
+      },
+      {
+        "key": "one",
+        "title": "一枚普通奇点",
+        "icon": "ae2:singularity",
+        "desc": [
+          "这套配置每枚需要 256000 点。每件普通物品算一点，水每 125 mB 算一点，整桶水可换八点。",
+          "若每秒真能送入 64 块圆石，一枚约 67 分钟。读表测一段时间，瓶颈可能是搬运而非产量。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_one",
+            "title": "曾获得 · 一枚普通奇点"
+          }
+        ],
+        "deps": [
+          "sink"
+        ],
+        "rewards": [
+          {
+            "xp": 140
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "把两颗星放在一起",
+        "icon": "ae2:singularity",
+        "desc": [
+          "让&6两枚普通奇点以一组&r经过你的背包。完成后留给五号部件。不要把它们引爆成纠缠态。",
+          "能量不断、目标区块持续加载才能积累。多人服外出前先确认区块加载规则。"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_end",
+            "title": "曾获得 · 把两颗星放在一起"
+          }
+        ],
+        "deps": [
+          "one"
+        ],
+        "rewards": [
+          {
+            "xp": 200
+          },
+          {
+            "item": "ae2:blank_pattern",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "speed",
+        "title": "加速最忙的那一台",
+        "icon": "ae2:speed_card",
+        "desc": [
+          "观察配方卡住时，哪台设备一直有材料却加工不过来。把加速卡放在那一台，检查网络电量。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_speed",
+            "title": "曾获得 · 加速最忙的那一台"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 25
+          }
+        ]
+      },
+      {
+        "key": "monitor",
+        "title": "不拆墙改样板",
+        "icon": "ae2:pattern_access_terminal",
+        "desc": [
+          "样板管理终端能集中访问接入网络的供应器。把供应器按机器重命名，分开熔炉、压印和装配的样板。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_monitor",
+            "title": "曾获得 · 不拆墙改样板"
+          }
+        ],
+        "deps": [
+          "write"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "bus",
+        "title": "加工样板的回路",
+        "icon": "ae2:export_bus",
+        "desc": [
+          "输出总线可以稳定供给燃料或催化剂。加工的原料交给样板供应器投送，产物必须有路回到 ME。",
+          "机器有副产物时，给副产物单独出口。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_bus",
+            "title": "曾获得 · 加工样板的回路"
+          }
+        ],
+        "deps": [
+          "rack"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "expand",
+        "title": "让一次委托并行",
+        "icon": "ae2:crafting_accelerator",
+        "desc": [
+          "把并行处理单元放在合成存储器旁。整组 CPU 要填成实心长方体。多台装配室并排时，并行处理才有发挥的地方。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_expand",
+            "title": "曾获得 · 让一次委托并行"
+          }
+        ],
+        "deps": [
+          "assemble"
+        ],
+        "rewards": [
+          {
+            "xp": 55
+          }
+        ]
+      },
+      {
+        "key": "arm",
+        "title": "隔墙盘点",
+        "icon": "ae2:wireless_access_point",
+        "desc": [
+          "无线访问点装在线上，装入无线增幅卡可扩大覆盖。先按实际厂房范围测试，别把待机耗电提得太高。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_arm",
+            "title": "曾获得 · 隔墙盘点"
+          }
+        ],
+        "deps": [
+          "unit"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "pocket",
+        "title": "站在机器旁下单",
+        "icon": "ae2:wireless_crafting_terminal",
+        "desc": [
+          "无线合成终端需要先与网络绑定并充电。离开访问点后若失联，逐步走回测试覆盖边界。",
+          "下单时多留一双眼睛看供应器的输入面。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_pocket",
+            "title": "曾获得 · 站在机器旁下单"
+          }
+        ],
+        "deps": [
+          "arm"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      },
+      {
+        "key": "pair",
+        "title": "第三颗星的命运",
+        "icon": "ae2:quantum_entangled_singularity",
+        "desc": [
+          "另做一枚普通奇点，按 JEI 使用末影粉尘和爆炸转化。选在远离工厂的空地，保护自己。",
+          "成对的量子缠绕态奇点要分别装进两端，别混用另一对。"
+        ],
+        "x": -5.625,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_pair",
+            "title": "曾获得 · 第三颗星的命运"
+          }
+        ],
+        "deps": [
+          "one"
+        ],
+        "rewards": [
+          {
+            "xp": 95
+          }
+        ]
+      },
+      {
+        "key": "link",
+        "title": "陨石也抵达不了的地方",
+        "icon": "ae2:quantum_link",
+        "desc": [
+          "每端用八个量子环围着一个量子链接仓。链接仓中心要远星折光镜，两端都需要供电并加载。",
+          "和二号部件共用量子环，先给主线留两只。"
+        ],
+        "x": -3.375,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_link",
+            "title": "曾获得 · 陨石也抵达不了的地方"
+          }
+        ],
+        "deps": [
+          "ring"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ]
+      },
+      {
+        "key": "ring",
+        "title": "环的八分之一",
+        "icon": "ae2:quantum_ring",
+        "desc": [
+          "制作一块量子环。始发站只把两块作为隧道零件，想另搭真正的量子桥，请额外准备十六块。"
+        ],
+        "x": -1.125,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_ring",
+            "title": "曾获得 · 环的八分之一"
+          }
+        ],
+        "deps": [
+          "giant"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          }
+        ]
+      },
+      {
+        "key": "space",
+        "title": "这只盘装的是地方",
+        "icon": "ae2:spatial_cell_component_16",
+        "desc": [
+          "合成一枚 16³ 空间存储组件。它吃四枚 2³ 空间组件和工程处理器。",
+          "不要把它封装成空间存储元件。二号部件用裸件。"
+        ],
+        "x": 1.125,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_space",
+            "title": "曾获得 · 这只盘装的是地方"
+          }
+        ],
+        "deps": [
+          "large"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      },
+      {
+        "key": "tunnel",
+        "title": "一条隧道，两个端点",
+        "icon": "ae2:me_p2p_tunnel",
+        "desc": [
+          "在独立承载网接两个 ME 点对点通道，用内存卡把输入端设置复制到输出端。不要让传输的网络首尾连回同一主干。"
+        ],
+        "x": 3.375,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_tunnel",
+            "title": "曾获得 · 一条隧道，两个端点"
+          }
+        ],
+        "deps": [
+          "medium"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          }
+        ]
+      },
+      {
+        "key": "dense",
+        "title": "从八到三十二",
+        "icon": "ae2:fluix_smart_dense_cable",
+        "desc": [
+          "从控制器某一面接出致密智能线缆，沿线分支改成普通线缆。用亮灯数分配频道，留下检修余量。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/network_dense",
+            "title": "曾获得 · 从八到三十二"
+          }
+        ],
+        "deps": [
+          "small"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "calibration",
+    "title": "刻度与底片",
+    "group": "industry",
+    "order": 8,
+    "icon": "kubejs:line_index",
+    "summary": "一张车票从哪来。把时之砂、印刷电路和观测台的产品接到同一条线上。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "多出来的一格",
+        "icon": "kubejs:line_scale",
+        "desc": [
+          "石英、金粒、石英排在三片黄铜压板上，一次得到三把十三格尺。有机械锯时，切开一枚云母时晶也能得到三把。",
+          "&6工序图&r上排从左向右，下排从右向左。任一取得方式都能记下样品。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_start",
+            "title": "曾获得 · 多出来的一格"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:quartz",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "band",
+        "title": "把坐标压平",
+        "icon": "kubejs:line_band",
+        "desc": [
+          "廉价方案是夹着时之晶体的两张纸，下铺三锭锡。另一条路把十三格尺放进充能器。",
+          "后期用金属冲压机和板模加工记忆箔，一次能出五片载带。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_band",
+            "title": "曾获得 · 把坐标压平"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:paper",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "pulse",
+        "title": "第一次脉冲",
+        "icon": "kubejs:line_pulse",
+        "desc": [
+          "福鲁伊克斯水晶居中，左右黄铜游丝，上下空之尘，合成两枚脉冲簧。富集仓处理方位载带也能得到。",
+          "有时流可用动力搅拌器混入水晶与两根游丝，500 mB 得三枚。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_pulse",
+            "title": "曾获得 · 第一次脉冲"
+          }
+        ],
+        "deps": [
+          "band"
+        ],
+        "rewards": [
+          {
+            "xp": 25
+          }
+        ]
+      },
+      {
+        "key": "charged",
+        "title": "正反两种读法",
+        "icon": "kubejs:line_charged",
+        "desc": [
+          "让脉冲簧走一遍充能器、富集仓或带 900 mB 时流的流体灌装机。得到蓝紫色的蓄相簧。",
+          "给下一道压印机留几枚，余下的才送去做振子。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_charged",
+            "title": "曾获得 · 正反两种读法"
+          }
+        ],
+        "deps": [
+          "pulse"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "resonator",
+        "title": "把误差锁在一拍以内",
+        "icon": "kubejs:line_resonator",
+        "desc": [
+          "蓄相簧左右接共振线，上下放红石。另一条路是让蓄相簧再走一遍富集仓。",
+          "时级集时器和分子装配室都要这件零件。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_resonator",
+            "title": "曾获得 · 把误差锁在一拍以内"
+          }
+        ],
+        "deps": [
+          "charged"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "processor",
+        "title": "三层芯片",
+        "icon": "kubejs:line_processor",
+        "desc": [
+          "压印器上中下分别放方位载带、蓄相簧、印刷硅板。每一片都会消耗。",
+          "如果你有机械手，让它拿着逻辑处理器按压方位载带。组合机还可以用流明导丝与逻辑处理器批量生产。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_processor",
+            "title": "曾获得 · 三层芯片"
+          }
+        ],
+        "deps": [
+          "resonator"
+        ],
+        "rewards": [
+          {
+            "xp": 55
+          }
+        ]
+      },
+      {
+        "key": "matrix",
+        "title": "切换列车所在的轨道",
+        "icon": "kubejs:line_matrix",
+        "desc": [
+          "以时序处理器为中心，上下放流明导丝，左右放逻辑处理器。也能让机械手把定相振子装在时序处理器上。",
+          "旧车黑匣和时差引擎都会吃掉背板，预留五片省得来回开机。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_matrix",
+            "title": "曾获得 · 切换列车所在的轨道"
+          }
+        ],
+        "deps": [
+          "processor"
+        ],
+        "rewards": [
+          {
+            "xp": 60
+          }
+        ]
+      },
+      {
+        "key": "snapshot",
+        "title": "冰面里有一张纸",
+        "icon": "kubejs:line_snapshot",
+        "desc": [
+          "两块浮冰中间夹一片方位载带，载带下方放虚空珠，一次两张冻结底片。",
+          "工厂也能直接给载带灌入 500 mB 时流。用底片存记忆，比记忆箔多了一道显影。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_snapshot",
+            "title": "曾获得 · 冰面里有一张纸"
+          }
+        ],
+        "deps": [
+          "matrix"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:packed_ice",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "prism",
+        "title": "在同一面镜子里看两座城",
+        "icon": "kubejs:line_prism",
+        "desc": [
+          "裂隙玻璃左右两张底片，上面月相透镜，下面虚空晶。也可在组合机用一张底片配一颗虚空晶。",
+          "第一副镜片给裂隙采矿机，其他可做数字采矿机和子午换向器。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_prism",
+            "title": "曾获得 · 在同一面镜子里看两座城"
+          }
+        ],
+        "deps": [
+          "snapshot"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      },
+      {
+        "key": "magnet",
+        "title": "隐藏磁极",
+        "icon": "kubejs:line_magnet",
+        "desc": [
+          "两块灌注合金夹一份悖论尘，下放殷钢。沉浸工程合金窑也能用殷钢和余烬砂慢慢熔成磁极。",
+          "有足够的流体供应时，感应炉能用黑冰时晶走另一条路。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_magnet",
+            "title": "曾获得 · 隐藏磁极"
+          }
+        ],
+        "deps": [
+          "prism"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      },
+      {
+        "key": "bearing",
+        "title": "让两端反向转动",
+        "icon": "kubejs:line_bearing",
+        "desc": [
+          "轨道齿轮上下无影磁极，两侧殷钢齿轮，一次得到两个双相轴承。锻压或金属冲压也行。",
+          "这一步连着空间燃机第三档和岁月蒸馏塔。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_bearing",
+            "title": "曾获得 · 让两端反向转动"
+          }
+        ],
+        "deps": [
+          "magnet"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "列车动起来之前",
+        "icon": "kubejs:line_engine",
+        "desc": [
+          "轴承、背板、定相振子、精密构件、轨道齿轮和钢机械零件，按 JEI 摆成第一台时差引擎。",
+          "有五乘五动力合成墙时查第二张配方，一轮能做两台，耗材结构不同。始发站的转向架和两只换向器共需三台。"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_end",
+            "title": "曾获得 · 列车动起来之前"
+          }
+        ],
+        "deps": [
+          "bearing"
+        ],
+        "rewards": [
+          {
+            "xp": 130
+          }
+        ]
+      },
+      {
+        "key": "glass",
+        "title": "一场雨换来一天",
+        "icon": "kubejs:mm_hourglass",
+        "desc": [
+          "观测站篇先建雨滴塔，取到时间玻片。它嵌在日级集时器上边的正中。",
+          "所有时流管路都要预留回收口，别把最后一桶封在机器里。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_glass",
+            "title": "曾获得 · 一场雨换来一天"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "binder",
+        "title": "经纬相交的地方",
+        "icon": "underneathtime:spindle",
+        "desc": [
+          "做出时轴耦合器。先在观测站篇推进到织机，核对配方中心的相位丝。导管分网接线，等供给稳定再连下一座站。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_binder",
+            "title": "曾获得 · 经纬相交的地方"
+          }
+        ],
+        "deps": [
+          "band"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      },
+      {
+        "key": "wire",
+        "title": "把脆弱的光拉成长丝",
+        "icon": "kubejs:line_filament",
+        "desc": [
+          "共振线、流明锭、共振线手工做六枚流明导丝。动力机械手配流明粒也可以，适合消化仓库零头。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_wire",
+            "title": "曾获得 · 把脆弱的光拉成长丝"
+          }
+        ],
+        "deps": [
+          "pulse"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "ice",
+        "title": "冻住的时针",
+        "icon": "kubejs:line_dark_ice",
+        "desc": [
+          "急速冷冻机投 3600 mB 时流可以冻出一枚黑冰时晶。蓝冰、虚空晶和 750 mB 时流在动力盆里搅拌，一次得三枚。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_ice",
+            "title": "曾获得 · 冻住的时针"
+          }
+        ],
+        "deps": [
+          "charged"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "index",
+        "title": "把站名写回来",
+        "icon": "kubejs:line_index",
+        "desc": [
+          "先在记忆蚀刻室拿到记忆矩阵。压印器上中下依次放冻结底片、记忆矩阵、时序处理器，可得一枚站点索引。",
+          "工作台配方额外需要 1k 存储组件，但一次给两枚。它关系到月级集时器和第六档空间燃机。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_index",
+            "title": "曾获得 · 把站名写回来"
+          }
+        ],
+        "deps": [
+          "processor"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          }
+        ]
+      },
+      {
+        "key": "year",
+        "title": "星光落在旧年那一面",
+        "icon": "kubejs:mm_parallax_lens",
+        "desc": [
+          "在观测站路线拿到视差透镜。年级集时器、渡口钟鸣和第三号部件消耗的是这种镜片。",
+          "远星折光镜和月相透镜各有自己的用途，三种不可混放。"
+        ],
+        "x": -1.125,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_year",
+            "title": "曾获得 · 星光落在旧年那一面"
+          }
+        ],
+        "deps": [
+          "prism"
+        ],
+        "rewards": [
+          {
+            "xp": 95
+          }
+        ]
+      },
+      {
+        "key": "relay",
+        "title": "换向器要做两只",
+        "icon": "kubejs:line_relay",
+        "desc": [
+          "视界核居上、时差引擎居中、传送核心居下，左右配折光镜、折跃梭和蓄相簧。",
+          "五号阵列和最后的发车令各消耗一个换向器。"
+        ],
+        "x": -5.625,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_relay",
+            "title": "曾获得 · 换向器要做两只"
+          }
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "xp": 105
+          }
+        ]
+      },
+      {
+        "key": "echo",
+        "title": "是谁先按响了一声铃",
+        "icon": "kubejs:line_echo",
+        "desc": [
+          "村庄的钟是渡口钟鸣的中心。上放视差透镜，左右时锭，底排两团光线轴夹定相振子。带它去四号车间。"
+        ],
+        "x": -3.375,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_echo",
+            "title": "曾获得 · 是谁先按响了一声铃"
+          }
+        ],
+        "deps": [
+          "bearing"
+        ],
+        "rewards": [
+          {
+            "xp": 85
+          }
+        ]
+      },
+      {
+        "key": "manual",
+        "title": "一页装得下四季",
+        "icon": "kubejs:line_almanac",
+        "desc": [
+          "星历算片、流明导丝、冻结底片和时序处理器抄进一本书。总计&6四本&r，三号和六号各两本。",
+          "请先在星圃篇排好晨露花与月晷稻的种植。"
+        ],
+        "x": 3.375,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_manual",
+            "title": "曾获得 · 一页装得下四季"
+          }
+        ],
+        "deps": [
+          "snapshot"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      },
+      {
+        "key": "box",
+        "title": "请留下两份录音",
+        "icon": "kubejs:line_blackbox",
+        "desc": [
+          "工程处理器、两块换线背板、站点索引和 16k 存储组件，加末影锭与空间合金，装一只旧车黑匣。",
+          "一只埋进始发站，另一只随五号部件上车。"
+        ],
+        "x": 1.125,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_box",
+            "title": "曾获得 · 请留下两份录音"
+          }
+        ],
+        "deps": [
+          "magnet"
+        ],
+        "rewards": [
+          {
+            "xp": 95
+          }
+        ]
+      },
+      {
+        "key": "power",
+        "title": "工厂跨过第一条河",
+        "icon": "fluxnetworks:flux_core",
+        "desc": [
+          "通量核心中排左右两格改用时序处理器，中间仍是末影之眼。",
+          "插头从电源取电，通量点给机器供电。留一组本地备用电源，检修时不用拆主网。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_power",
+            "title": "曾获得 · 工厂跨过第一条河"
+          }
+        ],
+        "deps": [
+          "matrix"
+        ],
+        "rewards": [
+          {
+            "xp": 60
+          }
+        ]
+      },
+      {
+        "key": "watch",
+        "title": "你手腕上也有一列车",
+        "icon": "underneathtime:grand_watch",
+        "desc": [
+          "精密怀表除了常规路线还有动力合成墙的配方。中央是机械手表，两边夹蓄相簧，外面是殷钢与流明导丝。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/calibration_watch",
+            "title": "曾获得 · 你手腕上也有一列车"
+          }
+        ],
+        "deps": [
+          "resonator"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "twilight",
+    "title": "落日以西的加班车",
+    "group": "explore",
+    "order": 3,
+    "icon": "twilightforest:magic_map",
+    "summary": "去另一个永远停在黄昏的世界。主线只取一锭铁木，后面的冒险可以慢慢来。",
+    "stamp": {
+      "x": -3.3,
+      "y": 1.65,
+      "width": 5,
+      "height": 1.875
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "出现了没有夜晚的森林",
+        "icon": "twilightforest:torchberries",
+        "desc": [
+          "在零世界草地挖二乘二的浅池，装满水，周遭一圈铺满花草。向池中投一颗钻石，退后，等雷声过去再下水。",
+          "记好回程坐标，去洞顶采一串&6火炬浆果&r。四号部件只要一锭铁木，赶工可看外圈的兑换路线。"
+        ],
+        "x": -7.35,
+        "y": -0.9,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_start",
+            "title": "曾获得 · 出现了没有夜晚的森林"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:torch",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "key": "focus",
+        "title": "乌鸦也认识路",
+        "icon": "twilightforest:magic_map_focus",
+        "desc": [
+          "在暮色森林找乌鸦羽毛，混合荧石粉与火炬浆果。记得先留下一颗浆果，白陶城的收货员也在找它。"
+        ],
+        "x": -5.369999999999999,
+        "y": -0.9,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_focus",
+            "title": "曾获得 · 乌鸦也认识路"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:paper",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "chart",
+        "title": "铺开第一张魔法地图",
+        "icon": "twilightforest:filled_magic_map",
+        "desc": [
+          "用八张纸围着地图核心做空白魔法地图。进入暮色森林后右击展开，图上不同标记指向地标。",
+          "遇到刺眼特效和保护区就退回。先走蛇与高塔，再走三条分支。"
+        ],
+        "x": -3.3899999999999997,
+        "y": -0.9,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_chart",
+            "title": "曾获得 · 铺开第一张魔法地图"
+          }
+        ],
+        "deps": [
+          "focus"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:bread",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "naga",
+        "title": "庭院里追着尾巴跑",
+        "icon": "twilightforest:naga_trophy",
+        "desc": [
+          "找娜迦庭院。利用石柱和盾挡开正面冲锋，等它折返再打头。拾起战利品，检查暮色森林本身的进度。"
+        ],
+        "x": -1.4100000000000001,
+        "y": -0.9,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_naga",
+            "title": "庭院里追着尾巴跑"
+          }
+        ],
+        "deps": [
+          "chart"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:golden_apple",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "key": "lich",
+        "title": "三个人里只有一个有影子",
+        "icon": "twilightforest:lich_trophy",
+        "desc": [
+          "登上巫妖塔。把能反弹的弹丸打回有盾的本体，解除护盾后再追击。别站在楼梯缺口。",
+          "此后湿地、黑森林与雪地三路可任意调换。每条路都带上魔法地图。"
+        ],
+        "x": 0.5700000000000003,
+        "y": -0.9,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_lich",
+            "title": "三个人里只有一个有影子"
+          }
+        ],
+        "deps": [
+          "naga"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:arrow",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "key": "maze",
+        "title": "湿地线 · 热汤",
+        "icon": "twilightforest:meef_stroganoff",
+        "desc": [
+          "从沼泽地表的遗迹下到迷宫第二层，沿一边插火把，给楼梯留路标。找到米诺菇，留一点饥饿值吃掉牛头人沙拉酱肉。",
+          "若已经饱了，跑几步再吃。确认暮色进度完成再进火焰沼泽。"
+        ],
+        "x": 2.68,
+        "y": -2.94,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_labyrinth",
+            "title": "湿地线 · 热汤"
+          }
+        ],
+        "deps": [
+          "lich"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          }
+        ]
+      },
+      {
+        "key": "altar",
+        "title": "黑森林线 · 亮出战利品",
+        "icon": "twilightforest:trophy_pedestal",
+        "desc": [
+          "在黑森林地下骑士要塞的入口寻找战利品台座。放上一枚战利品解锁，等屏障消失。",
+          "保护区还在时别硬挖，从地表另一侧找入口。"
+        ],
+        "x": 2.68,
+        "y": -0.8999999999999999,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_trophy_pedestal",
+            "title": "黑森林线 · 亮出战利品"
+          }
+        ],
+        "deps": [
+          "lich"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:torch",
+            "count": 24
+          }
+        ]
+      },
+      {
+        "key": "yeti",
+        "title": "冰原线 · 被抛起来的那个人",
+        "icon": "twilightforest:alpha_yeti_fur",
+        "desc": [
+          "去雪地中央的洞穴，躲开首领抛掷和坠冰。击败雪怪首领取毛皮，等进度生效再登冰川。"
+        ],
+        "x": 2.68,
+        "y": 1.1400000000000001,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_yeti",
+            "title": "冰原线 · 被抛起来的那个人"
+          }
+        ],
+        "deps": [
+          "lich"
+        ],
+        "rewards": [
+          {
+            "xp": 70
+          }
+        ]
+      },
+      {
+        "key": "hydra",
+        "title": "火焰沼泽的三副牙齿",
+        "icon": "twilightforest:hydra_trophy",
+        "desc": [
+          "走完湿地线，在火焰沼泽找九头蛇。保持视野，等头部张口再输出，躲开爆炸落点。",
+          "拾起炽热的血，做一枚适合当站灯的炽铁锭。"
+        ],
+        "x": 4.8,
+        "y": -2.94,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_hydra",
+            "title": "火焰沼泽的三副牙齿"
+          }
+        ],
+        "deps": [
+          "maze"
+        ],
+        "rewards": [
+          {
+            "xp": 95
+          }
+        ]
+      },
+      {
+        "key": "ghast",
+        "title": "黑塔顶上的回声",
+        "icon": "twilightforest:ur_ghast_trophy",
+        "desc": [
+          "在要塞清除整队幻影骑士再去黑暗高塔。塔顶利用陷阱和小恶魂创造攻击窗口，提醒队友别从平台摔下去。"
+        ],
+        "x": 4.8,
+        "y": -0.8999999999999999,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_ur_ghast",
+            "title": "黑塔顶上的回声"
+          }
+        ],
+        "deps": [
+          "altar"
+        ],
+        "rewards": [
+          {
+            "xp": 110
+          }
+        ]
+      },
+      {
+        "key": "queen",
+        "title": "零下四度的王座",
+        "icon": "twilightforest:snow_queen_trophy",
+        "desc": [
+          "沿冰川往极光宫殿上层走。雪后会用冰盾挡住下方进攻，趁她俯冲或平视时找侧面空隙。",
+          "三地战利品已齐的话，暮色自己的进度会指向高原。"
+        ],
+        "x": 4.8,
+        "y": 1.1400000000000001,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_glacier",
+            "title": "零下四度的王座"
+          }
+        ],
+        "deps": [
+          "yeti"
+        ],
+        "rewards": [
+          {
+            "xp": 95
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "把火借给荆棘",
+        "icon": "twilightforest:lamp_of_cinders",
+        "desc": [
+          "三条线汇合后进入高原。在巨魔洞窟取魔豆，种在肥沃土壤上，沿豆茎上云取巨人镐。回洞窟打开巨型黑曜石宝库，拿到灰烬之灯。",
+          "旅客簿停在荆棘之后的城堡。把城堡坐标记下来，在车站挂一盏灯。"
+        ],
+        "x": 6.95,
+        "y": -0.9,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_troll",
+            "title": "把火借给荆棘"
+          }
+        ],
+        "deps": [
+          "hydra",
+          "ghast",
+          "queen"
+        ],
+        "rewards": [
+          {
+            "xp": 200
+          },
+          {
+            "item": "utline:punch",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "wood",
+        "title": "给列车长带一锭铁木",
+        "icon": "twilightforest:ironwood_ingot",
+        "desc": [
+          "把活根、粗铁和金粒合成粗铁木后冶炼。另一种做法是两枚联运戳加一串火炬浆果与一锭铁，换四锭铁木。",
+          "留一锭给四号部件。白陶城的回望大橡树货单另外要四锭。"
+        ],
+        "x": -7.35,
+        "y": -3.32,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_wood",
+            "title": "曾获得 · 给列车长带一锭铁木"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          }
+        ]
+      },
+      {
+        "key": "roots",
+        "title": "洞壁里会冒绿的根",
+        "icon": "twilightforest:liveroot",
+        "desc": [
+          "在地下观察树根的颜色，带斧头或其他合适工具取出活根。",
+          "森林中的材料也可以带回零世界，就在工厂旁处理。"
+        ],
+        "x": -5.369999999999999,
+        "y": -3.32,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_roots",
+            "title": "曾获得 · 洞壁里会冒绿的根"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "berries",
+        "title": "十二盏活的灯",
+        "icon": "twilightforest:torchberries",
+        "desc": [
+          "随身放够一组&612 串火炬浆果&r，留给白陶城的博物学者。不要先全做成地图核心。"
+        ],
+        "x": -3.3899999999999997,
+        "y": -3.32,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_berries",
+            "title": "曾获得 · 十二盏活的灯"
+          }
+        ],
+        "deps": [
+          "chart"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "coat",
+        "title": "留一块旧鳞片",
+        "icon": "twilightforest:naga_scale",
+        "desc": [
+          "带回一片娜迦鳞片。做成盔甲之前先试穿比较，别忘了身上其他模组的套装效果。"
+        ],
+        "x": -1.4100000000000001,
+        "y": -3.32,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_coat",
+            "title": "曾获得 · 留一块旧鳞片"
+          }
+        ],
+        "deps": [
+          "naga"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "wand",
+        "title": "巫妖的黄昏权杖",
+        "icon": "twilightforest:twilight_scepter",
+        "desc": [
+          "收一把黄昏权杖。不同巫妖可能掉不同装备，跨过一道森林边界寻找下一座塔。"
+        ],
+        "x": 0.5700000000000003,
+        "y": -3.32,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_wand",
+            "title": "曾获得 · 巫妖的黄昏权杖"
+          }
+        ],
+        "deps": [
+          "lich"
+        ],
+        "rewards": [
+          {
+            "xp": 85
+          }
+        ]
+      },
+      {
+        "key": "wafer",
+        "title": "迷宫里的口粮",
+        "icon": "twilightforest:maze_wafer",
+        "desc": [
+          "找到迷宫薄饼，朝来时的方向回看一次。若火把和墙壁看不出差异，趁早用特殊方块补路标。"
+        ],
+        "x": 2.68,
+        "y": -5.1,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_wafer",
+            "title": "曾获得 · 迷宫里的口粮"
+          }
+        ],
+        "deps": [
+          "maze"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "gem",
+        "title": "种一条登天的路",
+        "icon": "twilightforest:magic_beans",
+        "desc": [
+          "在高原洞穴找魔豆。提前清理正上方的阻挡，爬豆茎时备一桶水或防摔装备。"
+        ],
+        "x": 4.8,
+        "y": 3.37,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_gem",
+            "title": "曾获得 · 种一条登天的路"
+          }
+        ],
+        "deps": [
+          "hydra",
+          "ghast",
+          "queen"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          }
+        ],
+        "hideLines": true
+      },
+      {
+        "key": "giant",
+        "title": "比矿道还宽的镐",
+        "icon": "twilightforest:giant_pickaxe",
+        "desc": [
+          "上云后从巨人手中取得巨人镐。找洞内超大黑曜石方块，给巨型战利品留出背包空间。"
+        ],
+        "x": 6.95,
+        "y": 3.37,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_giant",
+            "title": "曾获得 · 比矿道还宽的镐"
+          }
+        ],
+        "deps": [
+          "gem"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          }
+        ]
+      },
+      {
+        "key": "fire",
+        "title": "余热回收",
+        "icon": "twilightforest:fiery_ingot",
+        "desc": [
+          "把炽热的血或可用的泪和铁锭一起处理，取到炽铁锭。选择一件你愿意留作纪念的装备。"
+        ],
+        "x": 4.8,
+        "y": -5.1,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_fire",
+            "title": "曾获得 · 余热回收"
+          }
+        ],
+        "deps": [
+          "hydra"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "knights",
+        "title": "被困在盔甲里的合唱",
+        "icon": "twilightforest:knight_phantom_trophy",
+        "desc": [
+          "找到要塞墓室，等所有幻影骑士现身。逐一处理，确认暮色进度完成。",
+          "这是去黑暗高塔的前置条件，整队都要留下等进度。"
+        ],
+        "x": 3.74,
+        "y": -1.94,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "twilightforest:progress_knights",
+            "title": "被困在盔甲里的合唱"
+          }
+        ],
+        "deps": [
+          "altar"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ],
+        "hideLines": true
+      },
+      {
+        "key": "yarn",
+        "title": "凑齐光的颜色",
+        "icon": "twilightforest:quest_ram_trophy",
+        "desc": [
+          "到魔法森林寻找任务羊。用十六种颜色的羊毛补齐它身上的花纹，带回最后的战利品。",
+          "有些列车会在某一站多等五分钟，那是车长看见了彩虹。"
+        ],
+        "x": 2.68,
+        "y": 3.37,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/twilight_yarn",
+            "title": "曾获得 · 凑齐光的颜色"
+          }
+        ],
+        "deps": [
+          "yeti"
+        ],
+        "rewards": [
+          {
+            "xp": 160
+          }
+        ]
+      },
+      {
+        "key": "castle",
+        "title": "最后一站没有售票口",
+        "icon": "twilightforest:lamp_of_cinders",
+        "desc": [
+          "穿过荆棘去看雪白的城堡，给它选一个站名，在自己的车站立一块路牌。",
+          "这一站留给你自己的故事，不要求击败额外首领。",
+          "&7完成这项练习后手动确认。"
+        ],
+        "x": 6.95,
+        "y": -3.32,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          "check"
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:oak_sign",
+            "count": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "utility",
+    "title": "站前小卖部与工具间",
+    "group": "life",
+    "order": 1,
+    "icon": "sophisticatedbackpacks:backpack",
+    "summary": "找路、装货、做饭和铺设第一段物流管。可以随时插入主线。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "远行前先找个袋子",
+        "icon": "sophisticatedbackpacks:backpack",
+        "desc": [
+          "皮革、线和箱子做基础背包。打开后检查可用升级槽。",
+          "要提交的货物从背包取回人物主物品栏。调度员不会替你翻包。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_start",
+            "title": "曾获得 · 远行前先找个袋子"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:bread",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "sleep",
+        "title": "一床不改家的被子",
+        "icon": "comforts:sleeping_bag_white",
+        "desc": [
+          "带上白色睡袋，在安全的地面过夜。它适合不想把出生点留在荒郊的旅行者。",
+          "游戏内跳过夜晚不会把工厂瞬间加速一夜。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_sleep",
+            "title": "曾获得 · 一床不改家的被子"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:torch",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "plain",
+        "title": "水边的方向",
+        "icon": "naturescompass:naturescompass",
+        "desc": [
+          "自然指南针可以按群系查找地点。搜索沼泽或河流，跟着指向前进，记下哪种植物生在哪一带。",
+          "大地图和任务书按键冲突时，在控制选项里搜索对应模组名。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_plain",
+            "title": "曾获得 · 水边的方向"
+          }
+        ],
+        "deps": [
+          "sleep"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:sugar_cane",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "building",
+        "title": "找一座能看清轮廓的建筑",
+        "icon": "structurecompass:structure_compass",
+        "desc": [
+          "使用结构指南针，先找一种本维度能生成的建筑。找不到时换一张地图或向外探索再试。",
+          "三座旧城属于时之书里的独立站点，用&6/ut&r打开航线。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_building",
+            "title": "曾获得 · 找一座能看清轮廓的建筑"
+          }
+        ],
+        "deps": [
+          "plain"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "home",
+        "title": "雨棚底下放一只桶",
+        "icon": "sophisticatedstorage:barrel",
+        "desc": [
+          "制作精妙存储的木桶。把样品与产线输出分开，给时砂、游丝、联运戳各留一格。",
+          "普通原版木桶可以做材料，交任务时拿升级后的那一只。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_home",
+            "title": "曾获得 · 雨棚底下放一只桶"
+          }
+        ],
+        "deps": [
+          "building"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:oak_planks",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "key": "pipe",
+        "title": "只有一头负责抽取",
+        "icon": "pipez:item_pipe",
+        "desc": [
+          "先放两只箱子，用物品管连接。再拿 Pipez 扳手潜行右击靠近来源箱的接头，看到抽取标记后放入一块石头。",
+          "如果东西回到了原箱，检查是否误设了两端抽取。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_pipe",
+            "title": "曾获得 · 只有一头负责抽取"
+          }
+        ],
+        "deps": [
+          "home"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "spanner",
+        "title": "每一头都有自己的方向",
+        "icon": "pipez:wrench",
+        "desc": [
+          "给发电、流体和物品用的三种管线留不同高度。扳手切换接口时尽量点靠近机器的那一段。",
+          "拆机前先断开输入，等最后一批产物出来后再动手。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_spanner",
+            "title": "曾获得 · 每一头都有自己的方向"
+          }
+        ],
+        "deps": [
+          "pipe"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:redstone",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "key": "upgrade",
+        "title": "改变流速",
+        "icon": "pipez:basic_upgrade",
+        "desc": [
+          "把基础升级放在抽取端。观察每次搬的量和两次搬运之间的间隔。更高等级可以提供更多过滤和分配方式。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_upgrade",
+            "title": "曾获得 · 改变流速"
+          }
+        ],
+        "deps": [
+          "spanner"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "energy",
+        "title": "电来了，机器却没动",
+        "icon": "pipez:energy_pipe",
+        "desc": [
+          "能量管要从储能设备可输出的一面抽取。看看耗电设备的能量条是否在升，满电不工作再去查配方、温度和输出。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_energy",
+            "title": "曾获得 · 电来了，机器却没动"
+          }
+        ],
+        "deps": [
+          "upgrade"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "fluid",
+        "title": "水和时间要分开",
+        "icon": "pipez:fluid_pipe",
+        "desc": [
+          "流体管连接两只相容的罐。别让水和时流共用无过滤的输入端。",
+          "给始发站供液时用空手右击读表，看每秒到底送进了几桶。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_fluid",
+            "title": "曾获得 · 水和时间要分开"
+          }
+        ],
+        "deps": [
+          "energy"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:bucket",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "key": "router",
+        "title": "绕过半堵墙",
+        "icon": "modularrouters:modular_router",
+        "desc": [
+          "用模块化路由器在机器旁造一座中转台。先装拉取模块读旁边的箱子，再装发送模块把东西送去另一边。",
+          "模块顺序和朝向都要检查，路由器中间有一格缓冲。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_router",
+            "title": "曾获得 · 绕过半堵墙"
+          }
+        ],
+        "deps": [
+          "fluid"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "整个仓库只有一扇门",
+        "icon": "sophisticatedstorage:controller",
+        "desc": [
+          "让精妙存储的控制器接到成组容器。用一根管道测试进出，再考虑给 ME 存储总线做外接仓。",
+          "对爆量物品锁定专用桶，溢出留一个能从门口看见的告警箱。"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_end",
+            "title": "曾获得 · 整个仓库只有一扇门"
+          }
+        ],
+        "deps": [
+          "router"
+        ],
+        "rewards": [
+          {
+            "xp": 85
+          },
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "iron",
+        "title": "缝一圈铁片",
+        "icon": "sophisticatedbackpacks:iron_backpack",
+        "desc": [
+          "把普通背包升级成铁背包。升级前留一点整理空间，独一份的任务道具最好单独放。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_iron",
+            "title": "曾获得 · 缝一圈铁片"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "food",
+        "title": "会提醒你的便当盒",
+        "icon": "sophisticatedbackpacks:feeding_upgrade",
+        "desc": [
+          "背包装上喂食升级，设置白名单，只让它动普通口粮。首领战前手动吃稀有料理，保留战略物资。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_food",
+            "title": "曾获得 · 会提醒你的便当盒"
+          }
+        ],
+        "deps": [
+          "iron"
+        ],
+        "rewards": [
+          {
+            "xp": 55
+          }
+        ]
+      },
+      {
+        "key": "flare",
+        "title": "工厂夜班",
+        "icon": "torchmaster:megatorch",
+        "desc": [
+          "给地下仓库入口装一根巨型火把，压制附近常规敌对生物自然生成。",
+          "刷怪笼和特殊事件另看机制。要靠刷怪收集材料时，先把区域分开。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_flare",
+            "title": "曾获得 · 工厂夜班"
+          }
+        ],
+        "deps": [
+          "plain"
+        ],
+        "rewards": [
+          {
+            "xp": 60
+          }
+        ]
+      },
+      {
+        "key": "wand",
+        "title": "一次铺一面墙",
+        "icon": "constructionwand:iron_wand",
+        "desc": [
+          "手持搭建杖看外框预览，先从地板的窄边试一次，留意背包消耗和耐久。",
+          "在自己的工地练习，旧城核心区受保护。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_wand",
+            "title": "曾获得 · 一次铺一面墙"
+          }
+        ],
+        "deps": [
+          "building"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:stone_bricks",
+            "count": 24
+          }
+        ]
+      },
+      {
+        "key": "lift",
+        "title": "上下楼不用转身",
+        "icon": "elevatorid:elevator_white",
+        "desc": [
+          "把两块同色电梯放在同一组 X、Z 上，中间先隔一层楼。站上去跳跃上楼，潜行下楼。",
+          "本任务只检测一块白色电梯。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_lift",
+            "title": "曾获得 · 上下楼不用转身"
+          }
+        ],
+        "deps": [
+          "home"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "cable",
+        "title": "把路线写进程序",
+        "icon": "sfm:cable",
+        "desc": [
+          "铺一段超级工厂管理器线缆，把物品柜和机器接到管理器。用标签工具给它们取名，在程序里引用这些名字。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_cable",
+            "title": "曾获得 · 把路线写进程序"
+          }
+        ],
+        "deps": [
+          "pipe"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "pot",
+        "title": "一只素烧盆",
+        "icon": "botanypots:terracotta_botany_pot",
+        "desc": [
+          "普通陶瓦植物盆放合适的土壤，再放种子。先用小麦测试，具体兼容列表看 JEI。",
+          "星圃的八阶段作物按星圃教程露天栽培。"
+        ],
+        "x": -5.625,
+        "y": 5.7,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_pot",
+            "title": "曾获得 · 一只素烧盆"
+          }
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:wheat_seeds",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "cook",
+        "title": "把食谱放在桌面上",
+        "icon": "cookingforblockheads:cooking_table",
+        "desc": [
+          "做烹饪桌，让它贴着冰箱等厨房方块。放进几种食材，观察菜单哪些菜可以当场做。"
+        ],
+        "x": -3.375,
+        "y": 5.7,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_cook",
+            "title": "曾获得 · 把食谱放在桌面上"
+          }
+        ],
+        "deps": [
+          "pot"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:carrot",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "key": "fridge",
+        "title": "把下一季留在冰箱",
+        "icon": "cookingforblockheads:fridge",
+        "desc": [
+          "冰箱贴着厨房网络，给熟肉、粮食与果蔬分格。这里不需要和工业金属用同一张仓储网。"
+        ],
+        "x": -1.125,
+        "y": 5.7,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_fridge",
+            "title": "曾获得 · 把下一季留在冰箱"
+          }
+        ],
+        "deps": [
+          "cook"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "pull",
+        "title": "一次只拿一种",
+        "icon": "modularrouters:puller_module_1",
+        "desc": [
+          "在路由器装入一级拉取模块，设置面对箱子的方向。先白名单一块铜，再开机核对。"
+        ],
+        "x": -3.375,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_pull",
+            "title": "曾获得 · 一次只拿一种"
+          }
+        ],
+        "deps": [
+          "router"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "send",
+        "title": "先拿，后送",
+        "icon": "modularrouters:sender_module_1",
+        "desc": [
+          "把一级发送模块放在拉取模块后面。确保目标端也接受指定物品，清空缓冲再试另一种。"
+        ],
+        "x": -1.125,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_send",
+            "title": "曾获得 · 先拿，后送"
+          }
+        ],
+        "deps": [
+          "pull"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "mgr",
+        "title": "给工厂装上另一只脑子",
+        "icon": "sfm:manager",
+        "desc": [
+          "管理器适合把多台设备的定时搬运统一起来。先从一个输入和一个输出练起，再用复制的程序扩到整个车间。",
+          "试车时不接总仓。错误的范围可能把所有机器都填满。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/utility_mgr",
+            "title": "曾获得 · 给工厂装上另一只脑子"
+          }
+        ],
+        "deps": [
+          "spanner"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "freight",
+    "title": "三城联运局",
+    "group": "explore",
+    "order": 1,
+    "icon": "utline:timetable",
+    "summary": "三座城市有二十四张长期订单。每城完成两种，就能在本篇取得运营资格。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 2.75,
+      "height": 1.04
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "翻开调度手册",
+        "icon": "utline:timetable",
+        "desc": [
+          "手持调度手册右击，或在聊天里输入&6/ring&r。每个站点下面有八张小票，选一张就能看到两类货物。",
+          "丢了手册也能用命令。工作台用书、铜、纸和两个红石可补做。不要对着任务书交货。"
+        ],
+        "x": -6.9,
+        "y": 0,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_start",
+            "title": "曾获得 · 翻开调度手册"
+          }
+        ],
+        "deps": [
+          "main1.start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:bread",
+            "count": 4
+          },
+          {
+            "item": "minecraft:torch",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "key": "bags",
+        "title": "第一笔生意",
+        "icon": "minecraft:bread",
+        "desc": [
+          "准备&612 个面包和 32 根普通火把&r，放在人物背包里。主城收货员不取背包道具和副手中的货，也不收改过名的货。",
+          "你可以选择其他第一单。如果还没备货，下面的练习不会影响已取得的站印。"
+        ],
+        "x": -6.9,
+        "y": -2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_bags",
+            "title": "曾获得 · 第一笔生意"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:wheat",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "key": "pay",
+        "title": "给清晨六点的柜台",
+        "icon": "utline:punch",
+        "desc": [
+          "站在一世界时砂矿港落点&613，109，364&r附近，用 /ring 选择矿港的第一张小票。按两次交付键，材料会被扣除，报酬打进你的时钟。",
+          "任意一单都能留下第一张票根。港口雾很大，想在山上远程交货时记得回到平地。"
+        ],
+        "x": -4.6,
+        "y": 0,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/first",
+            "title": "给清晨六点的柜台"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "port",
+        "title": "时砂矿港的站印",
+        "icon": "underneathtime:brass_plate",
+        "desc": [
+          "在矿港交两张&6不同&r的货单。可以带 32 张纸和 8 个墨囊帮战忽局寄信。",
+          "同一张单每次要等 20 分钟才能再交。已交的单仍能赚钱，但不会增加票根种类。"
+        ],
+        "x": -2.25,
+        "y": -2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/mine",
+            "title": "时砂矿港的站印"
+          }
+        ],
+        "deps": [
+          "pay"
+        ],
+        "rewards": [
+          {
+            "xp": 55
+          },
+          {
+            "item": "utline:punch",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "key": "terrace",
+        "title": "白陶城的站印",
+        "icon": "underneathtime:moon_lens",
+        "desc": [
+          "走通二世界航线，在&6−134，109，189&r附近交两种货。推荐 24 锭热力殷钢加 3 枚月相透镜，以及 16 块灌注合金加 8 个指南针。",
+          "也可以选先做好的其他货物。以调度室显示的模组与物品为准。"
+        ],
+        "x": 0,
+        "y": -2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/garden",
+            "title": "白陶城的站印"
+          }
+        ],
+        "deps": [
+          "pay"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          },
+          {
+            "item": "utline:punch",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "orbit",
+        "title": "四相环城的站印",
+        "icon": "underneathtime:star_core",
+        "desc": [
+          "三世界收货台在&6543，109，271&r一带。把 12 颗虚空晶与 6 块视界板送给失物招领处，再带 4 件精密构件和 8 件钢机械零件。",
+          "自己选两单交就够。这里的雾灯单能用一枚星历算片和两枚星核换整整一天，别误用预留给星历盘的那份。"
+        ],
+        "x": 2.25,
+        "y": -2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/orbit",
+            "title": "四相环城的站印"
+          }
+        ],
+        "deps": [
+          "pay"
+        ],
+        "rewards": [
+          {
+            "xp": 95
+          },
+          {
+            "item": "utline:punch",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "key": "licence",
+        "title": "三个章盖在同一面",
+        "icon": "underneathtime:station_clock",
+        "desc": [
+          "三个站都留下两种不同票根。路线图底部会显示三枚站印。",
+          "这份资格由个人持有。备一枚报时钟作为始发站的第一块材料。联机时团队任务能共享，启动始发站的人仍要自己跑够六趟，并在时之书写下任一结局。"
+        ],
+        "x": 4.6,
+        "y": 0,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_licence",
+            "title": "曾获得 · 三个章盖在同一面"
+          }
+        ],
+        "deps": [
+          "port",
+          "terrace",
+          "orbit"
+        ],
+        "rewards": [
+          {
+            "xp": 120
+          }
+        ]
+      },
+      {
+        "key": "first",
+        "title": "额外报酬写在票背",
+        "icon": "utline:punch",
+        "desc": [
+          "把&6六枚联运戳&r叠在一起。联运戳能在工作台换原料，用 JEI 查看它的用途。",
+          "三城的基础戳数依次是一、二、三。加急单每十分钟轮换，时间报酬多一半，另加一枚戳。"
+        ],
+        "x": -4.6,
+        "y": 2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_first",
+            "title": "曾获得 · 额外报酬写在票背"
+          }
+        ],
+        "deps": [
+          "pay"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "rations",
+        "title": "员工餐",
+        "icon": "farmersdelight:chicken_sandwich",
+        "desc": [
+          "一枚戳、一个面包和一份熟鸡肉能换三份鸡肉三明治。想查别的便当配方可以去星圃和厨房篇。",
+          "普通方法获得同款食品也计入。"
+        ],
+        "x": -2.3,
+        "y": 2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_rations",
+            "title": "曾获得 · 员工餐"
+          }
+        ],
+        "deps": [
+          "first"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "spores",
+        "title": "不必等一整晚",
+        "icon": "minecraft:slime_ball",
+        "desc": [
+          "仙人掌、海带和一枚戳换四团黏液球。用在炉心陶片、黄铜游丝的那张垫环配方里，开局不必在沼泽等怪。"
+        ],
+        "x": 0,
+        "y": 2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_spores",
+            "title": "曾获得 · 不必等一整晚"
+          }
+        ],
+        "deps": [
+          "rations"
+        ],
+        "rewards": [
+          {
+            "xp": 30
+          }
+        ]
+      },
+      {
+        "key": "quartz",
+        "title": "让陨石晚点到",
+        "icon": "ae2:certus_quartz_crystal",
+        "desc": [
+          "两枚戳配一片紫水晶碎片与两颗下界石英可换六枚赛特斯石英水晶。",
+          "它能解开最早的水晶需求。想印处理器还得去找模板。"
+        ],
+        "x": 2.3,
+        "y": 2.25,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_quartz",
+            "title": "曾获得 · 让陨石晚点到"
+          }
+        ],
+        "deps": [
+          "spores"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "一个人也能跑这条线",
+        "icon": "utline:punch",
+        "desc": [
+          "已有三枚站印。做完时之书七章后，翻到主线&6第八章&r。那里需要旧车黑匣与六个大型部件。",
+          "如果你还想留在这里，外圈是各地的备货练习。二十四张票根都不同，凑齐它们有独立纪念奖励。"
+        ],
+        "x": 6.9,
+        "y": 0,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/licensed",
+            "title": "一个人也能跑这条线"
+          }
+        ],
+        "deps": [
+          "licence"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          },
+          {
+            "item": "utline:punch",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "key": "sugar",
+        "title": "装进麻袋的思念",
+        "icon": "minecraft:paper",
+        "desc": [
+          "把&632 张纸和 8 枚墨囊&r备在身上。墨囊用普通鱿鱼产物，发光墨囊的墨是另一种颜色。",
+          "材料带回矿港，选写给零世界。"
+        ],
+        "x": -6.9,
+        "y": 2.25,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_sugar",
+            "title": "曾获得 · 装进麻袋的思念"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 35
+          }
+        ]
+      },
+      {
+        "key": "rail",
+        "title": "末端站台再往外十六格",
+        "icon": "minecraft:rail",
+        "desc": [
+          "矿港的工程队需要&648 根普通铁轨和 8 支红石火把&r。原版铁轨与机械动力列车轨道分别装箱。"
+        ],
+        "x": -6.9,
+        "y": -4.5,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_rail",
+            "title": "曾获得 · 末端站台再往外十六格"
+          }
+        ],
+        "deps": [
+          "bags"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "lamp",
+        "title": "抬头看错了一盏矿灯",
+        "icon": "thermal:tin_ingot",
+        "desc": [
+          "把&616 个热力锡锭和 16 份荧石粉&r带上。按 JEI 显示的模组核对锡的来源。",
+          "手头只有其他锡锭时，先挑另一张单。"
+        ],
+        "x": -4.6,
+        "y": -2.25,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_lamp",
+            "title": "曾获得 · 抬头看错了一盏矿灯"
+          }
+        ],
+        "deps": [
+          "pay"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "wild",
+        "title": "暮色进了玻璃柜",
+        "icon": "twilightforest:ironwood_ingot",
+        "desc": [
+          "把&612 串火炬浆果和 4 枚铁木锭&r带回白陶城，在回望大橡树货单上签字。",
+          "任务书记下备齐过样品，实际交货另在 /ring。"
+        ],
+        "x": -2.25,
+        "y": -4.5,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_wild",
+            "title": "曾获得 · 暮色进了玻璃柜"
+          }
+        ],
+        "deps": [
+          "port"
+        ],
+        "rewards": [
+          {
+            "xp": 60
+          }
+        ]
+      },
+      {
+        "key": "typed",
+        "title": "没有读过的电报",
+        "icon": "ae2:logic_processor",
+        "desc": [
+          "收集&66 枚逻辑处理器和 12 枚福鲁伊克斯水晶&r。有人说白陶城收到的第一份电报是明天的天气。"
+        ],
+        "x": 0,
+        "y": -4.5,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_typed",
+            "title": "曾获得 · 没有读过的电报"
+          }
+        ],
+        "deps": [
+          "terrace"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      },
+      {
+        "key": "sun",
+        "title": "第九十九层",
+        "icon": "thermal:signalum_gear",
+        "desc": [
+          "准备&612 枚工程处理器和 4 个热力信素齿轮&r。这是三世界的升降梯维修单，电路在最上层，齿轮在最下层。"
+        ],
+        "x": 2.25,
+        "y": -4.5,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_sun",
+            "title": "曾获得 · 第九十九层"
+          }
+        ],
+        "deps": [
+          "orbit"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ]
+      },
+      {
+        "key": "all",
+        "title": "装满二十四种声音",
+        "icon": "utline:punch",
+        "desc": [
+          "把三城整整&6二十四张不同货单&r各交一次。图上的票根计数和累计运输次数是两笔账。",
+          "你替邮局寄过信，替旧塔送过灯，也替一个梦里的人造出船笛。请拿好这张不会过期的收据。"
+        ],
+        "x": 6.9,
+        "y": -2.25,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:line/all",
+            "title": "装满二十四种声音"
+          }
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "xp": 350
+          },
+          {
+            "item": "minecraft:gold_block",
+            "count": 3
+          },
+          {
+            "item": "utline:punch",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "key": "receipt",
+        "title": "跨界的邮包有多硬",
+        "icon": "minecraft:shulker_shell",
+        "desc": [
+          "紫颂果、末地石、虚空晶和两枚戳换一片潜影壳。",
+          "记得留足联运戳。发车后若通票遗失，补办费用为十二枚。"
+        ],
+        "x": 2.3,
+        "y": 4.5,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_receipt",
+            "title": "曾获得 · 跨界的邮包有多硬"
+          }
+        ],
+        "deps": [
+          "quartz"
+        ],
+        "rewards": [
+          {
+            "xp": 65
+          }
+        ]
+      },
+      {
+        "key": "metal",
+        "title": "港口合金兑换处",
+        "icon": "thermal:invar_ingot",
+        "desc": [
+          "两枚戳、两份铁和一份热力镍锭能换八份殷钢。查工作台配方，把戳放在上中和下中。"
+        ],
+        "x": 0,
+        "y": 4.5,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_metal",
+            "title": "曾获得 · 港口合金兑换处"
+          }
+        ],
+        "deps": [
+          "spores"
+        ],
+        "rewards": [
+          {
+            "xp": 40
+          }
+        ]
+      },
+      {
+        "key": "steel",
+        "title": "补齐最后四块钢",
+        "icon": "mekanism:ingot_steel",
+        "desc": [
+          "两枚戳、两锭铁和一份木炭可换四锭通用机械钢。大量需求还是尽早建自己的钢铁生产线。"
+        ],
+        "x": -2.3,
+        "y": 4.5,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_steel",
+            "title": "曾获得 · 补齐最后四块钢"
+          }
+        ],
+        "deps": [
+          "rations"
+        ],
+        "rewards": [
+          {
+            "xp": 45
+          }
+        ]
+      },
+      {
+        "key": "room",
+        "title": "把找零留在身上",
+        "icon": "utline:punch",
+        "desc": [
+          "将十二枚戳放在同一组。给以后补办通票、换应急材料留一份储备。"
+        ],
+        "x": -4.6,
+        "y": 4.5,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_room",
+            "title": "曾获得 · 把找零留在身上"
+          }
+        ],
+        "deps": [
+          "first"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      },
+      {
+        "key": "timer",
+        "title": "十分钟的月台",
+        "icon": "minecraft:clock",
+        "desc": [
+          "做一只原版时钟。观察报时后 /ring 的加急倒计时，思考哪些工厂最适合在下一次发车前临时补货。",
+          "调度按世界运行刻数计算，调天色和睡觉都不能立即刷新货单。"
+        ],
+        "x": 4.6,
+        "y": -2.25,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/freight_timer",
+            "title": "曾获得 · 十分钟的月台"
+          }
+        ],
+        "deps": [
+          "licence"
+        ],
+        "rewards": [
+          {
+            "xp": 50
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "main8",
+    "title": "第八章 · 开往所有明天",
+    "group": "main",
+    "order": 8,
+    "icon": "utline:signal",
+    "summary": "三城发来同一封电报。请在明天之前，造出一条能送昨天回家的环线。",
+    "stamp": {
+      "x": 0,
+      "y": 0,
+      "width": 3.6,
+      "height": 1.35
+    },
+    "quests": [
+      {
+        "key": "start",
+        "title": "凌晨零点，六张回执",
+        "icon": "utline:timetable",
+        "desc": [
+          "你已写下第十三刻的结局。清晨，柜台上却出现了六张空白回执。背面有一行旧笔迹。",
+          "“每城送两趟货，回来找我。若我已下班，就让下一班车带你回家。”",
+          "打开&6/ring&r。每城交两种不同货单，拿齐三枚站印。具体坐标和选单在探索篇的三城联运局。本人需有站印和结局。"
+        ],
+        "x": -5.625,
+        "y": -1.45,
+        "shape": "diamond",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/licensed",
+            "title": "凌晨零点，六张回执"
+          }
+        ],
+        "deps": [
+          "main7.end"
+        ],
+        "rewards": [
+          {
+            "xp": 150
+          }
+        ]
+      },
+      {
+        "key": "box",
+        "title": "一份留在站里，一份随车",
+        "icon": "kubejs:line_blackbox",
+        "desc": [
+          "制作旧车黑匣。每只要一个站点索引、一个 16k 存储组件、两个换线背板和一枚工程处理器，再装合金。第一只留给车站，第二只留给五号阵列。",
+          "&6现在就开机&r物质聚合器装入 64k 存储组件，设为奇点模式，提前做两枚普通奇点。仓储篇有产量估算。"
+        ],
+        "x": -3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_box",
+            "title": "曾获得 · 一份留在站里，一份随车"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 110
+          }
+        ]
+      },
+      {
+        "key": "station",
+        "title": "第十三号始发站",
+        "icon": "utline:signal",
+        "desc": [
+          "两枚报时钟夹站点索引。旧车黑匣左右是潮生铜锭。底排两个虚空框架夹一颗永恒之心。",
+          "在自己能建设的地方留七乘七平地。中心方块放在地面上，周围留路给电缆与时流。输入&6/ring signal&r随时重看俯视图。"
+        ],
+        "x": -1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_station",
+            "title": "曾获得 · 第十三号始发站"
+          }
+        ],
+        "deps": [
+          "box"
+        ],
+        "rewards": [
+          {
+            "xp": 120
+          }
+        ]
+      },
+      {
+        "key": "foundation",
+        "title": "地面上的圆",
+        "icon": "underneathtime:obsidian_bricks",
+        "desc": [
+          "以控制器为中心，向四边各数三格，圈出七乘七的中空方框。地基比控制器低一格，外圈四条边的中点各一块星砂嵌板，另二十格全用黑曜砖。",
+          "本项记录拿过这两种材料。实际摆放错误时空手右击控制器，它会标出第一个缺口。"
+        ],
+        "x": 1.125,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_foundation",
+            "title": "曾获得 · 地面上的圆"
+          }
+        ],
+        "deps": [
+          "station"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ]
+      },
+      {
+        "key": "clock",
+        "title": "四个角同时报时",
+        "icon": "underneathtime:station_clock",
+        "desc": [
+          "四角的黑曜砖上各叠三层。从下到上为黄铜机壳、裂隙玻璃、报时钟，每种共四块。控制器放在第一层机壳的高度。",
+          "&6合计&r188400000 FE 和 457272000 mB 时流。容量放不下全部六段，边建边补。任意面可输入，长接电和时流两路。",
+          "&7自动化工厂可跳过中间件检测。首段试行完成会补记车站、黑匣和两层结构。"
+        ],
+        "x": 3.375,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_clock",
+            "title": "曾获得 · 四个角同时报时"
+          }
+        ],
+        "deps": [
+          "foundation"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ]
+      },
+      {
+        "key": "phase1",
+        "title": "Ⅰ  ·  鸣笛试行",
+        "icon": "kubejs:line_bogie",
+        "desc": [
+          "手持浮轨转向架，右击中央控制器。备好&62400000 FE，1080000 mB 时流&r。点火后等 20 秒，听矿港答复。",
+          "每段开工先扣资源。操作者要留在同维度 48 格内。中途离开或框架缺损会暂停，回来并修好即可续建。拆掉会退回在制部件，能量和时流不退。"
+        ],
+        "x": 5.625,
+        "y": -1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/phase1",
+            "title": "Ⅰ  ·  鸣笛试行"
+          }
+        ],
+        "deps": [
+          "clock"
+        ],
+        "rewards": [
+          {
+            "xp": 100
+          }
+        ]
+      },
+      {
+        "key": "phase2",
+        "title": "Ⅱ  ·  贯通隧道",
+        "icon": "kubejs:line_tunnel",
+        "desc": [
+          "白陶城有两条街连名字都一样，只隔着六个小时。今天，隧道会把那根线接起来。",
+          "递交折叠隧道锚，备好&66000000 FE，5184000 mB 时流&r。25 秒后检查记录。缺资源时手中部件会保留。"
+        ],
+        "x": 5.625,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/phase2",
+            "title": "Ⅱ  ·  贯通隧道"
+          }
+        ],
+        "deps": [
+          "phase1"
+        ],
+        "rewards": [
+          {
+            "xp": 130
+          }
+        ]
+      },
+      {
+        "key": "phase3",
+        "title": "Ⅲ  ·  校准星图",
+        "icon": "kubejs:line_ephemeron",
+        "desc": [
+          "昨夜星星比以往多了一颗。你把长满庄稼的夜空铺在掌心，发现它正向这里移动。",
+          "递交全天星历盘，备好&612000000 FE，15552000 mB 时流&r。30 秒后四相环城回电。"
+        ],
+        "x": 3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/phase3",
+            "title": "Ⅲ  ·  校准星图"
+          }
+        ],
+        "deps": [
+          "phase2"
+        ],
+        "rewards": [
+          {
+            "xp": 150
+          }
+        ]
+      },
+      {
+        "key": "phase4",
+        "title": "Ⅳ  ·  列车长就位",
+        "icon": "kubejs:line_conductor",
+        "desc": [
+          "把胸针别到旧制服上。衣袋里藏着一张边角泛白的纸，背后画了三座城。",
+          "备好&624000000 FE，31104000 mB 时流&r。36 秒后列车长接过控制台。缺铁木只需从暮色带回火炬浆果，按配方用联运戳换。"
+        ],
+        "x": 1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/phase4",
+            "title": "Ⅳ  ·  列车长就位"
+          }
+        ],
+        "deps": [
+          "phase3"
+        ],
+        "rewards": [
+          {
+            "xp": 180
+          }
+        ]
+      },
+      {
+        "key": "phase5",
+        "title": "Ⅴ  ·  接通子午线",
+        "icon": "kubejs:line_singularity",
+        "desc": [
+          "将子午线阵列放入等待了太久的接口。两枚普通奇点会在此消耗。别带量子缠绕态。",
+          "备好&648000000 FE，93312000 mB 时流&r。45 秒后，所有人都数到了十二。"
+        ],
+        "x": -1.125,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/phase5",
+            "title": "Ⅴ  ·  接通子午线"
+          }
+        ],
+        "deps": [
+          "phase4"
+        ],
+        "rewards": [
+          {
+            "xp": 210
+          }
+        ]
+      },
+      {
+        "key": "phase6",
+        "title": "Ⅵ  ·  谁来喊出十三",
+        "icon": "kubejs:line_midnight",
+        "desc": [
+          "最后一张回执是发车令。把昨日、午夜、明日留给同一个人。",
+          "备好&696000000 FE，311040000 mB 时流&r。右击装入，保持框架和距离 60 秒。想一起听这声汽笛的朋友，现在就请他们回来。"
+        ],
+        "x": -3.375,
+        "y": 1.45,
+        "shape": "rsquare",
+        "size": 1,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/phase6",
+            "title": "Ⅵ  ·  谁来喊出十三"
+          }
+        ],
+        "deps": [
+          "phase5"
+        ],
+        "rewards": [
+          {
+            "xp": 250
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "title": "有人在下一站等你",
+        "icon": "utline:commuter",
+        "desc": [
+          "首班车已离站。核对多出的一年与手里的明日通票，看看车窗里有没有你熟悉的人。",
+          "右击通票，给附近 18 格的旅客提供三分钟的急迫、速度与暂停倒数，冷却五分钟。带着通票再点车站，能让列车再次进站。丢失通票可持十二枚联运戳到站补办。",
+          "“下一趟开往哪里？” “看你。”"
+        ],
+        "x": -5.625,
+        "y": 1.45,
+        "shape": "hexagon",
+        "size": 1.35,
+        "optional": false,
+        "tasks": [
+          {
+            "advancement": "utline:line/last",
+            "title": "有人在下一站等你"
+          }
+        ],
+        "deps": [
+          "phase6"
+        ],
+        "rewards": [
+          {
+            "xp": 365
+          },
+          {
+            "item": "minecraft:firework_rocket",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "key": "gifts",
+        "title": "修一座不报时的碑",
+        "icon": "kubejs:mm_observatory",
+        "desc": [
+          "在七座观测站的支线中完成环线纪念碑。把它摆在最先看得见日出的地方，纪念那些送过你一程的旅客。"
+        ],
+        "x": -5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_gifts",
+            "title": "曾获得 · 修一座不报时的碑"
+          }
+        ],
+        "deps": [
+          "start"
+        ],
+        "rewards": [
+          {
+            "xp": 130
+          }
+        ]
+      },
+      {
+        "key": "clock2",
+        "title": "两只换向器",
+        "icon": "kubejs:line_relay",
+        "desc": [
+          "让一只子午换向器经过你的物品栏。它需要视界核、折跃梭、时差引擎和传送核心等材料。",
+          "五、六号部件各消耗一只。可以同时备齐材料，避免工厂刚停又要重新点火。"
+        ],
+        "x": -3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_clock2",
+            "title": "曾获得 · 两只换向器"
+          }
+        ],
+        "deps": [
+          "box"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          }
+        ]
+      },
+      {
+        "key": "fields",
+        "title": "稻田里的第三张夜空",
+        "icon": "kubejs:astral_orbit_weave",
+        "desc": [
+          "全天星历盘要一张天幕织网，发车令还要两张。先做一张，接着把种植区分成作物、留种和储备三份。",
+          "若缺星历算片，不要先接三世界的雾灯单。"
+        ],
+        "x": -1.125,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_fields",
+            "title": "曾获得 · 稻田里的第三张夜空"
+          }
+        ],
+        "deps": [
+          "station"
+        ],
+        "rewards": [
+          {
+            "xp": 80
+          }
+        ]
+      },
+      {
+        "key": "core",
+        "title": "第七站的心跳",
+        "icon": "kubejs:mm_meridian_heart",
+        "desc": [
+          "从最后一座观测站取得子午天枢。拿在手里再进合成网络。",
+          "检查机器端口、能量等级和储罐容量。游戏外的七站蓝图可逐层查任何一个方块。"
+        ],
+        "x": 1.125,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_core",
+            "title": "曾获得 · 第七站的心跳"
+          }
+        ],
+        "deps": [
+          "foundation"
+        ],
+        "rewards": [
+          {
+            "xp": 140
+          }
+        ]
+      },
+      {
+        "key": "pass",
+        "title": "车票的背面",
+        "icon": "utline:commuter",
+        "desc": [
+          "让通票经过你自己的背包。手持它离开车站，找一位还在挖第一条巷道的朋友，分享那些终于可以不用倒数的时光。"
+        ],
+        "x": -3.375,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_pass",
+            "title": "曾获得 · 车票的背面"
+          }
+        ],
+        "deps": [
+          "phase6"
+        ],
+        "rewards": [
+          {
+            "xp": 90
+          }
+        ]
+      },
+      {
+        "key": "one",
+        "title": "检件 01 · 转向架",
+        "icon": "kubejs:line_bogie",
+        "desc": [
+          "两套铁路机壳、两条列车轨道、两只钢机械零件，配双相轴承、时差引擎和一份原子合金。",
+          "轨道可以用机械锯切叠片铜柱获得。完成这一项无需交货，拿到再送站台。"
+        ],
+        "x": 3.375,
+        "y": -3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_one",
+            "title": "曾获得 · 检件 01 · 转向架"
+          }
+        ],
+        "deps": [
+          "clock"
+        ],
+        "rewards": [
+          {
+            "xp": 75
+          }
+        ]
+      },
+      {
+        "key": "six",
+        "title": "检件 06 · 发车令",
+        "icon": "kubejs:line_midnight",
+        "desc": [
+          "第一排从左到右排昨日、午夜、明日。第二排两张天幕织网夹永恒之心，最下一排两本白昼底本夹子午换向器。",
+          "你给这个世界写下的结局会改变首班车最后的答复。"
+        ],
+        "x": -1.125,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_six",
+            "title": "曾获得 · 检件 06 · 发车令"
+          }
+        ],
+        "deps": [
+          "phase5"
+        ],
+        "rewards": [
+          {
+            "xp": 135
+          }
+        ]
+      },
+      {
+        "key": "five",
+        "title": "检件 05 · 阵列",
+        "icon": "kubejs:line_singularity",
+        "desc": [
+          "两枚终极控制电路夹旧车黑匣，两个 64k 存储组件夹子午天枢，两枚普通奇点夹子午换向器。",
+          "聚合器里的存储组件可以在出货后拿回。"
+        ],
+        "x": 1.125,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_five",
+            "title": "曾获得 · 检件 05 · 阵列"
+          }
+        ],
+        "deps": [
+          "phase4"
+        ],
+        "rewards": [
+          {
+            "xp": 130
+          }
+        ]
+      },
+      {
+        "key": "four",
+        "title": "检件 04 · 胸针",
+        "icon": "kubejs:line_conductor",
+        "desc": [
+          "两束相位丝夹铁木锭，两枚四季种核夹渡口钟鸣，两块时空合金夹泰拉钢锭。",
+          "渡口钟鸣需要原版的钟，去看看村庄里的钟声来自哪。"
+        ],
+        "x": 3.375,
+        "y": 3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_four",
+            "title": "曾获得 · 检件 04 · 胸针"
+          }
+        ],
+        "deps": [
+          "phase3"
+        ],
+        "rewards": [
+          {
+            "xp": 105
+          }
+        ]
+      },
+      {
+        "key": "three",
+        "title": "检件 03 · 星历盘",
+        "icon": "kubejs:line_ephemeron",
+        "desc": [
+          "两枚视差透镜夹天顶棱镜，两册白昼底本夹天幕织网，两颗星核夹一枚运算处理器。",
+          "别把最后两本白昼底本也拿去做别的东西。"
+        ],
+        "x": 5.625,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_three",
+            "title": "曾获得 · 检件 03 · 星历盘"
+          }
+        ],
+        "deps": [
+          "phase2"
+        ],
+        "rewards": [
+          {
+            "xp": 95
+          }
+        ]
+      },
+      {
+        "key": "two",
+        "title": "检件 02 · 隧道锚",
+        "icon": "kubejs:line_tunnel",
+        "desc": [
+          "两块量子环、两只锚定环、两块无影磁极守在两侧，中央一列是视界核、虚空框架和 16³ 空间存储组件。",
+          "空间盘要拿未封壳的组件。"
+        ],
+        "x": 5.625,
+        "y": -3.85,
+        "shape": "octagon",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          {
+            "advancement": "utline:practice/main8_two",
+            "title": "曾获得 · 检件 02 · 隧道锚"
+          }
+        ],
+        "deps": [
+          "phase1"
+        ],
+        "rewards": [
+          {
+            "xp": 85
+          }
+        ]
+      },
+      {
+        "key": "last",
+        "title": "站台尽头的留言",
+        "icon": "minecraft:oak_sign",
+        "desc": [
+          "给你的基地定一个站名，在出口旁留一块牌。写下第一次抵达这里的日期和那时你最缺的东西。",
+          "以后哪怕只剩这张地图，你也知道这是一座谁修的车站。",
+          "&7完成这项练习后手动确认。"
+        ],
+        "x": -5.625,
+        "y": 3.85,
+        "shape": "circle",
+        "size": 1,
+        "optional": true,
+        "tasks": [
+          "check"
+        ],
+        "deps": [
+          "end"
+        ],
+        "rewards": [
+          {
+            "item": "minecraft:glow_ink_sac",
+            "count": 3
+          }
+        ]
+      }
+    ]
+  }
+]

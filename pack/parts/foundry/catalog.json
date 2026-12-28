@@ -1,0 +1,3616 @@
+{
+  "counts": {
+    "minecraft:crafting_shaped": 56,
+    "minecraft:crafting_shapeless": 10,
+    "minecraft:smelting": 1,
+    "minecraft:blasting": 1,
+    "create:pressing": 2,
+    "create:cutting": 2,
+    "create:milling": 1,
+    "create:deploying": 4,
+    "create:mixing": 4,
+    "create:splashing": 1,
+    "create:crushing": 3,
+    "create:mechanical_crafting": 2,
+    "thermal:pulverizer": 4,
+    "thermal:press": 3,
+    "thermal:smelter": 8,
+    "thermal:crucible": 3,
+    "thermal:chiller": 1,
+    "thermal:bottler": 3,
+    "immersiveengineering:metal_press": 5,
+    "immersiveengineering:alloy": 4,
+    "immersiveengineering:crusher": 4,
+    "mekanism:crushing": 5,
+    "mekanism:enriching": 7,
+    "mekanism:combining": 7,
+    "ae2:charger": 2,
+    "ae2:inscriber": 7
+  },
+  "removed": [
+    "thermal:machine_frame",
+    "thermal:rf_coil",
+    "ae2:network/blocks/controller",
+    "ae2:network/blocks/storage_drive",
+    "ae2:network/crafting/cpu_crafting_unit",
+    "ae2:network/crafting/molecular_assembler",
+    "ae2:network/blocks/quantum_link",
+    "mekanism:steel_casing",
+    "mekanism:digital_miner",
+    "fluxnetworks:fluxcore",
+    "create:crafting/kinetics/mechanical_crafter",
+    "underneathtime:chronicle/star_loom",
+    "underneathtime:chronicle/hour_producer",
+    "underneathtime:chronicle/day_producer",
+    "underneathtime:chronicle/spindle",
+    "underneathtime:chronicle/rift_miner",
+    "underneathtime:chronicle/month_producer",
+    "underneathtime:chronicle/distiller",
+    "underneathtime:chronicle/year_producer",
+    "underneathtime:chronicle/space_producer_3",
+    "underneathtime:chronicle/space_producer_5"
+  ],
+  "book": [
+    {
+      "id": "underneathtime:line/book",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " P ",
+          "RBR",
+          " C "
+        ],
+        "key": {
+          "P": {
+            "item": "minecraft:paper"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "B": {
+            "item": "minecraft:book"
+          },
+          "C": {
+            "item": "minecraft:copper_ingot"
+          }
+        },
+        "result": {
+          "item": "utline:timetable"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/strip",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " AB",
+          "ABA",
+          "BA "
+        ],
+        "key": {
+          "A": {
+            "item": "underneathtime:brass_plate"
+          },
+          "B": {
+            "item": "minecraft:copper_ingot"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_strip",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/cinder",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "minecraft:charcoal"
+          },
+          {
+            "item": "underneathtime:time_sand"
+          },
+          {
+            "item": "minecraft:brick"
+          },
+          {
+            "item": "minecraft:redstone"
+          }
+        ],
+        "result": {
+          "item": "kubejs:line_cinder",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelting/mica",
+      "recipe": {
+        "type": "minecraft:smelting",
+        "ingredient": {
+          "item": "kubejs:line_cinder"
+        },
+        "result": "kubejs:line_mica",
+        "experience": 0.4,
+        "cookingtime": 200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/blasting/mica",
+      "recipe": {
+        "type": "minecraft:blasting",
+        "ingredient": {
+          "item": "kubejs:line_cinder"
+        },
+        "result": "kubejs:line_mica",
+        "experience": 0.4,
+        "cookingtime": 100
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/ceramic",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " C ",
+          "BMB",
+          " C "
+        ],
+        "key": {
+          "C": {
+            "item": "minecraft:clay_ball"
+          },
+          "B": {
+            "item": "minecraft:brick"
+          },
+          "M": {
+            "item": "kubejs:line_mica"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_ceramic",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/escapement",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " S ",
+          "SIS",
+          " R "
+        ],
+        "key": {
+          "S": {
+            "item": "kubejs:line_strip"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_escapement",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/scale",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "QGQ",
+          "BBB"
+        ],
+        "key": {
+          "Q": {
+            "item": "minecraft:quartz"
+          },
+          "G": {
+            "item": "minecraft:gold_nugget"
+          },
+          "B": {
+            "item": "underneathtime:brass_plate"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_scale",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/seal",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " C ",
+          "BAB",
+          " C "
+        ],
+        "key": {
+          "C": {
+            "item": "kubejs:line_ceramic"
+          },
+          "B": {
+            "item": "minecraft:slime_ball"
+          },
+          "A": {
+            "item": "kubejs:line_strip"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_seal",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/filament",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "WLW"
+        ],
+        "key": {
+          "W": {
+            "item": "underneathtime:resonant_wire"
+          },
+          "L": {
+            "item": "thermal:lumium_ingot"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_filament",
+          "count": 6
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/band",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "PQP",
+          "TTT"
+        ],
+        "key": {
+          "P": {
+            "item": "minecraft:paper"
+          },
+          "Q": {
+            "item": "underneathtime:time_crystal"
+          },
+          "T": {
+            "item": "thermal:tin_ingot"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_band",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/pulse",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " R ",
+          "SCS",
+          " R "
+        ],
+        "key": {
+          "S": {
+            "item": "kubejs:line_strip"
+          },
+          "C": {
+            "item": "ae2:fluix_crystal"
+          },
+          "R": {
+            "item": "underneathtime:space_dust"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_pulse",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/reservoir",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "GRG",
+          "SPS",
+          "GRG"
+        ],
+        "key": {
+          "G": {
+            "tag": "forge:glass"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "kubejs:line_seal"
+          },
+          "P": {
+            "item": "underneathtime:brass_plate"
+          }
+        },
+        "result": {
+          "item": "underneathtime:conduit",
+          "count": 12
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/starter_strip",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " C ",
+          " A ",
+          " C "
+        ],
+        "key": {
+          "C": {
+            "item": "minecraft:copper_ingot"
+          },
+          "A": {
+            "item": "underneathtime:brass_plate"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_strip"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/treat",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "minecraft:amethyst_shard"
+          },
+          {
+            "item": "minecraft:redstone"
+          },
+          {
+            "item": "minecraft:glowstone_dust"
+          }
+        ],
+        "result": {
+          "item": "underneathtime:time_sand",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/lamp",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "underneathtime:chronostice_petals"
+          },
+          {
+            "item": "minecraft:bone_meal"
+          },
+          {
+            "item": "minecraft:poppy"
+          },
+          {
+            "item": "underneathtime:time_sand"
+          }
+        ],
+        "result": {
+          "item": "underneathtime:chronostice",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/transfer",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "minecraft:paper"
+          },
+          {
+            "item": "minecraft:ink_sac"
+          },
+          {
+            "item": "utline:punch"
+          }
+        ],
+        "result": {
+          "item": "underneathtime:dispatch",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/tune",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " B ",
+          "RCR",
+          "SSS"
+        ],
+        "key": {
+          "B": {
+            "item": "minecraft:note_block"
+          },
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "C": {
+            "item": "kubejs:line_escapement"
+          },
+          "S": {
+            "item": "minecraft:smooth_stone"
+          }
+        },
+        "result": {
+          "item": "underneathtime:metronome"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/punch_case",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " G ",
+          "PTP",
+          " G "
+        ],
+        "key": {
+          "G": {
+            "tag": "forge:glass"
+          },
+          "T": {
+            "type": "underneathtime:empty_vessel",
+            "item": "underneathtime:hourglass_1"
+          },
+          "P": {
+            "item": "utline:punch"
+          }
+        },
+        "result": {
+          "type": "underneathtime:empty_vessel",
+          "item": "underneathtime:hourglass_2"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/renew",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "minecraft:clock"
+          }
+        ],
+        "result": {
+          "item": "underneathtime:time_fragment",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_ration",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "minecraft:bread"
+          },
+          {
+            "item": "minecraft:cooked_chicken"
+          }
+        ],
+        "result": {
+          "item": "farmersdelight:chicken_sandwich",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_crystal",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " P ",
+          "QAQ",
+          " P "
+        ],
+        "key": {
+          "P": {
+            "item": "utline:punch"
+          },
+          "Q": {
+            "item": "minecraft:quartz"
+          },
+          "A": {
+            "item": "minecraft:amethyst_shard"
+          }
+        },
+        "result": {
+          "item": "ae2:certus_quartz_crystal",
+          "count": 6
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_metal",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " P ",
+          "INI",
+          " P "
+        ],
+        "key": {
+          "P": {
+            "item": "utline:punch"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "N": {
+            "item": "thermal:nickel_ingot"
+          }
+        },
+        "result": {
+          "item": "thermal:invar_ingot",
+          "count": 8
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_steel",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " P ",
+          "ICI",
+          " P "
+        ],
+        "key": {
+          "P": {
+            "item": "utline:punch"
+          },
+          "C": {
+            "item": "minecraft:charcoal"
+          },
+          "I": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        "result": {
+          "item": "mekanism:ingot_steel",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_ore",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "twilightforest:torchberries"
+          },
+          {
+            "item": "minecraft:iron_ingot"
+          }
+        ],
+        "result": {
+          "item": "twilightforest:ironwood_ingot",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_vine",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "minecraft:cactus"
+          },
+          {
+            "item": "minecraft:kelp"
+          }
+        ],
+        "result": {
+          "item": "minecraft:slime_ball",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_quartz",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "minecraft:diorite"
+          },
+          {
+            "item": "minecraft:glowstone_dust"
+          }
+        ],
+        "result": {
+          "item": "minecraft:quartz",
+          "count": 8
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/trade_shell",
+      "recipe": {
+        "type": "minecraft:crafting_shapeless",
+        "ingredients": [
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "utline:punch"
+          },
+          {
+            "item": "minecraft:chorus_fruit"
+          },
+          {
+            "item": "minecraft:end_stone"
+          },
+          {
+            "item": "underneathtime:void_crystal"
+          }
+        ],
+        "result": {
+          "item": "minecraft:shulker_shell"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/pressing/spring",
+      "recipe": {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "underneathtime:brass_plate"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_strip",
+            "count": 3
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/cutting/line",
+      "recipe": {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "kubejs:line_mica"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_scale",
+            "count": 3
+          }
+        ],
+        "processingTime": 85
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/milling/clay",
+      "recipe": {
+        "type": "create:milling",
+        "ingredients": [
+          {
+            "item": "kubejs:line_ceramic"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_cinder"
+          }
+        ],
+        "processingTime": 180
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/deploying/coil",
+      "recipe": {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:line_strip"
+          },
+          {
+            "item": "create:cogwheel"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_escapement"
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/deploying/filament",
+      "recipe": {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "underneathtime:resonant_wire"
+          },
+          {
+            "item": "thermal:lumium_nugget"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_filament",
+            "count": 2
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/mixing/gasket",
+      "recipe": {
+        "type": "create:mixing",
+        "ingredients": [
+          {
+            "item": "kubejs:line_ceramic"
+          },
+          {
+            "item": "kubejs:line_strip"
+          },
+          {
+            "item": "minecraft:dried_kelp"
+          },
+          {
+            "item": "minecraft:dried_kelp"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_seal",
+            "count": 3
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/splashing/wash",
+      "recipe": {
+        "type": "create:splashing",
+        "ingredients": [
+          {
+            "item": "kubejs:line_cinder"
+          }
+        ],
+        "results": [
+          {
+            "item": "underneathtime:time_sand"
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/pressing/band",
+      "recipe": {
+        "type": "create:pressing",
+        "ingredients": [
+          {
+            "item": "underneathtime:memory_foil"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_band",
+            "count": 4
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/mixing/airclock",
+      "recipe": {
+        "type": "create:mixing",
+        "ingredients": [
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 500
+          },
+          {
+            "item": "ae2:fluix_crystal"
+          },
+          {
+            "item": "kubejs:line_strip"
+          },
+          {
+            "item": "kubejs:line_strip"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_pulse",
+            "count": 3
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/mixing/dark",
+      "recipe": {
+        "type": "create:mixing",
+        "ingredients": [
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 750
+          },
+          {
+            "item": "minecraft:blue_ice"
+          },
+          {
+            "item": "underneathtime:void_crystal"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_dark_ice",
+            "count": 3
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/mixing/steam",
+      "recipe": {
+        "type": "create:mixing",
+        "ingredients": [
+          {
+            "item": "kubejs:line_filament"
+          },
+          {
+            "item": "ae2:fluix_crystal"
+          },
+          {
+            "item": "minecraft:redstone_block"
+          },
+          {
+            "item": "minecraft:gold_ingot"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_resonator",
+            "count": 2
+          }
+        ],
+        "heatRequirement": "heated"
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/deploying/circuit",
+      "recipe": {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:line_band"
+          },
+          {
+            "item": "ae2:logic_processor"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_processor"
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/deploying/chip",
+      "recipe": {
+        "type": "create:deploying",
+        "ingredients": [
+          {
+            "item": "kubejs:line_processor"
+          },
+          {
+            "item": "kubejs:line_resonator"
+          }
+        ],
+        "results": [
+          {
+            "item": "kubejs:line_matrix"
+          }
+        ]
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/dust",
+      "recipe": {
+        "type": "create:crushing",
+        "ingredients": [
+          {
+            "item": "underneathtime:deep_time_ore"
+          }
+        ],
+        "results": [
+          {
+            "item": "underneathtime:time_diamond"
+          }
+        ],
+        "processingTime": 380
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/one",
+      "recipe": {
+        "type": "create:crushing",
+        "ingredients": [
+          {
+            "item": "underneathtime:timesand_ore"
+          }
+        ],
+        "results": [
+          {
+            "item": "underneathtime:time_sand",
+            "count": 4
+          }
+        ],
+        "processingTime": 250
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/two",
+      "recipe": {
+        "type": "create:crushing",
+        "ingredients": [
+          {
+            "item": "underneathtime:void_ore"
+          }
+        ],
+        "results": [
+          {
+            "item": "underneathtime:void_crystal",
+            "count": 3
+          }
+        ],
+        "processingTime": 350
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/cutting/tracker",
+      "recipe": {
+        "type": "create:cutting",
+        "ingredients": [
+          {
+            "item": "kubejs:mm_conductor"
+          }
+        ],
+        "results": [
+          {
+            "item": "create:track",
+            "count": 6
+          }
+        ],
+        "processingTime": 220
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/precision/engine",
+      "recipe": {
+        "type": "create:mechanical_crafting",
+        "pattern": [
+          "  A  ",
+          " BCB ",
+          "DEFGD",
+          " BCB ",
+          "  A  "
+        ],
+        "key": {
+          "A": {
+            "item": "kubejs:line_bearing"
+          },
+          "B": {
+            "item": "kubejs:line_magnet"
+          },
+          "C": {
+            "item": "kubejs:line_processor"
+          },
+          "D": {
+            "item": "create:precision_mechanism"
+          },
+          "E": {
+            "item": "immersiveengineering:component_steel"
+          },
+          "F": {
+            "item": "kubejs:line_resonator"
+          },
+          "G": {
+            "item": "underneathtime:orbital_gear"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_engine",
+          "count": 2
+        },
+        "acceptMirrored": true
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/precision/watch",
+      "recipe": {
+        "type": "create:mechanical_crafting",
+        "pattern": [
+          "  A  ",
+          " BAB ",
+          "ACDCA",
+          " BAB ",
+          "  A  "
+        ],
+        "key": {
+          "A": {
+            "item": "kubejs:line_filament"
+          },
+          "B": {
+            "item": "thermal:invar_ingot"
+          },
+          "C": {
+            "item": "kubejs:line_charged"
+          },
+          "D": {
+            "type": "underneathtime:empty_vessel",
+            "item": "underneathtime:wristwatch"
+          }
+        },
+        "result": {
+          "type": "underneathtime:empty_vessel",
+          "item": "underneathtime:grand_watch"
+        },
+        "acceptMirrored": true
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/pulverizer/cinder",
+      "recipe": {
+        "type": "thermal:pulverizer",
+        "ingredient": {
+          "item": "kubejs:line_mica"
+        },
+        "result": [
+          {
+            "item": "kubejs:line_cinder"
+          }
+        ],
+        "energy": 4200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/pulverizer/sand",
+      "recipe": {
+        "type": "thermal:pulverizer",
+        "ingredient": {
+          "item": "underneathtime:timesand_ore"
+        },
+        "result": [
+          {
+            "item": "underneathtime:time_sand",
+            "count": 5
+          }
+        ],
+        "energy": 4200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/pulverizer/rift",
+      "recipe": {
+        "type": "thermal:pulverizer",
+        "ingredient": {
+          "item": "underneathtime:void_ore"
+        },
+        "result": [
+          {
+            "item": "underneathtime:void_crystal",
+            "count": 3
+          }
+        ],
+        "energy": 4200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/pulverizer/glass",
+      "recipe": {
+        "type": "thermal:pulverizer",
+        "ingredient": {
+          "item": "underneathtime:rift_glass"
+        },
+        "result": [
+          {
+            "item": "underneathtime:space_dust"
+          }
+        ],
+        "energy": 4200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/press/spring",
+      "recipe": {
+        "type": "thermal:press",
+        "ingredient": {
+          "item": "underneathtime:brass_plate"
+        },
+        "result": [
+          {
+            "item": "kubejs:line_strip",
+            "count": 3
+          }
+        ],
+        "energy": 2200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/press/panel",
+      "recipe": {
+        "type": "thermal:press",
+        "ingredient": {
+          "item": "underneathtime:memory_foil"
+        },
+        "result": [
+          {
+            "item": "kubejs:line_band",
+            "count": 4
+          }
+        ],
+        "energy": 3600
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/press/bearing",
+      "recipe": {
+        "type": "thermal:press",
+        "ingredients": [
+          {
+            "item": "kubejs:line_magnet",
+            "count": 2
+          },
+          {
+            "item": "thermal:press_gear_die"
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_bearing",
+            "count": 2
+          }
+        ],
+        "energy": 8500
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/brass",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "minecraft:copper_ingot",
+            "count": 2
+          },
+          {
+            "item": "minecraft:gold_nugget"
+          },
+          {
+            "item": "underneathtime:time_sand"
+          }
+        ],
+        "result": [
+          {
+            "item": "underneathtime:brass_plate",
+            "count": 6
+          }
+        ],
+        "energy": 3200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/mica",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "kubejs:line_cinder",
+            "count": 2
+          },
+          {
+            "item": "minecraft:amethyst_shard"
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_mica",
+            "count": 3
+          }
+        ],
+        "energy": 3900
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/hot",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "kubejs:line_mica"
+          },
+          {
+            "item": "minecraft:brick",
+            "count": 2
+          },
+          {
+            "item": "minecraft:clay_ball"
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_ceramic",
+            "count": 8
+          }
+        ],
+        "energy": 4800
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/silk",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "underneathtime:resonant_wire",
+            "count": 2
+          },
+          {
+            "item": "thermal:lumium_ingot"
+          },
+          {
+            "item": "minecraft:glowstone_dust"
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_filament",
+            "count": 12
+          }
+        ],
+        "energy": 5200
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/phase",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "thermal:signalum_ingot"
+          },
+          {
+            "item": "kubejs:line_pulse"
+          },
+          {
+            "item": "underneathtime:time_crystal"
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_resonator",
+            "count": 2
+          }
+        ],
+        "energy": 12000
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/film",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "kubejs:line_band"
+          },
+          {
+            "item": "kubejs:line_dark_ice"
+          },
+          {
+            "item": "underneathtime:void_pearl"
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_snapshot",
+            "count": 4
+          }
+        ],
+        "energy": 16800
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/ore",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "underneathtime:space_dust",
+            "count": 2
+          },
+          {
+            "item": "minecraft:iron_ingot",
+            "count": 2
+          },
+          {
+            "item": "thermal:invar_ingot"
+          }
+        ],
+        "result": [
+          {
+            "item": "underneathtime:space_alloy",
+            "count": 3
+          }
+        ],
+        "energy": 4600
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/smelter/pin",
+      "recipe": {
+        "type": "thermal:smelter",
+        "ingredients": [
+          {
+            "item": "mekanism:alloy_reinforced"
+          },
+          {
+            "item": "thermal:enderium_ingot"
+          },
+          {
+            "item": "kubejs:line_dark_ice"
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_magnet",
+            "count": 3
+          }
+        ],
+        "energy": 22800
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crucible/clock",
+      "recipe": {
+        "type": "thermal:crucible",
+        "ingredient": {
+          "item": "underneathtime:time_fragment"
+        },
+        "result": [
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 300
+          }
+        ],
+        "energy": 2800
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crucible/diamond",
+      "recipe": {
+        "type": "thermal:crucible",
+        "ingredient": {
+          "item": "underneathtime:time_diamond"
+        },
+        "result": [
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 3600
+          }
+        ],
+        "energy": 6000
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crucible/crystal",
+      "recipe": {
+        "type": "thermal:crucible",
+        "ingredient": {
+          "item": "underneathtime:time_crystal"
+        },
+        "result": [
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 180
+          }
+        ],
+        "energy": 1500
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/chiller/dark",
+      "recipe": {
+        "type": "thermal:chiller",
+        "ingredient": {
+          "fluid": "underneathtime:chronoplasm",
+          "amount": 3600
+        },
+        "result": [
+          {
+            "item": "kubejs:line_dark_ice"
+          }
+        ],
+        "energy": 14400
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/bottler/stamp",
+      "recipe": {
+        "type": "thermal:bottler",
+        "ingredients": [
+          {
+            "item": "kubejs:line_band"
+          },
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 500
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_snapshot"
+          }
+        ],
+        "energy": 5100
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/bottler/fill",
+      "recipe": {
+        "type": "thermal:bottler",
+        "ingredients": [
+          {
+            "item": "kubejs:line_pulse"
+          },
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 900
+          }
+        ],
+        "result": [
+          {
+            "item": "kubejs:line_charged"
+          }
+        ],
+        "energy": 8100
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/bottler/inductor",
+      "recipe": {
+        "type": "thermal:bottler",
+        "ingredients": [
+          {
+            "item": "kubejs:line_mica"
+          },
+          {
+            "fluid": "underneathtime:chronoplasm",
+            "amount": 900
+          }
+        ],
+        "result": [
+          {
+            "item": "underneathtime:time_crystal"
+          }
+        ],
+        "energy": 4600
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/stamp/line_strip",
+      "recipe": {
+        "type": "immersiveengineering:metal_press",
+        "energy": 2600,
+        "input": {
+          "item": "underneathtime:brass_plate"
+        },
+        "mold": "immersiveengineering:mold_wire",
+        "result": {
+          "item": "kubejs:line_strip",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/stamp/line_scale",
+      "recipe": {
+        "type": "immersiveengineering:metal_press",
+        "energy": 2600,
+        "input": {
+          "item": "kubejs:line_mica"
+        },
+        "mold": "immersiveengineering:mold_plate",
+        "result": {
+          "item": "kubejs:line_scale",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/stamp/line_bearing",
+      "recipe": {
+        "type": "immersiveengineering:metal_press",
+        "energy": 2600,
+        "input": {
+          "item": "kubejs:line_magnet"
+        },
+        "mold": "immersiveengineering:mold_gear",
+        "result": {
+          "item": "kubejs:line_bearing"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/stamp/line_band",
+      "recipe": {
+        "type": "immersiveengineering:metal_press",
+        "energy": 2600,
+        "input": {
+          "item": "underneathtime:memory_foil"
+        },
+        "mold": "immersiveengineering:mold_plate",
+        "result": {
+          "item": "kubejs:line_band",
+          "count": 5
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/stamp/line_resonator",
+      "recipe": {
+        "type": "immersiveengineering:metal_press",
+        "energy": 2600,
+        "input": {
+          "item": "kubejs:line_charged"
+        },
+        "mold": "immersiveengineering:mold_gear",
+        "result": {
+          "item": "kubejs:line_resonator"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/alloy/ceramic",
+      "recipe": {
+        "type": "immersiveengineering:alloy",
+        "input0": {
+          "item": "minecraft:brick"
+        },
+        "input1": {
+          "item": "kubejs:line_mica"
+        },
+        "result": {
+          "item": "kubejs:line_ceramic",
+          "count": 5
+        },
+        "time": 240
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/alloy/seal",
+      "recipe": {
+        "type": "immersiveengineering:alloy",
+        "input0": {
+          "item": "kubejs:line_strip"
+        },
+        "input1": {
+          "item": "kubejs:line_ceramic"
+        },
+        "result": {
+          "item": "kubejs:line_seal",
+          "count": 2
+        },
+        "time": 240
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/alloy/resonator",
+      "recipe": {
+        "type": "immersiveengineering:alloy",
+        "input0": {
+          "item": "kubejs:line_charged"
+        },
+        "input1": {
+          "item": "thermal:signalum_ingot"
+        },
+        "result": {
+          "item": "kubejs:line_resonator",
+          "count": 2
+        },
+        "time": 240
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/alloy/invar",
+      "recipe": {
+        "type": "immersiveengineering:alloy",
+        "input0": {
+          "item": "thermal:invar_ingot"
+        },
+        "input1": {
+          "item": "kubejs:line_cinder"
+        },
+        "result": {
+          "item": "kubejs:line_magnet"
+        },
+        "time": 240
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crusher/timesand_ore",
+      "recipe": {
+        "type": "immersiveengineering:crusher",
+        "energy": 4600,
+        "input": {
+          "item": "underneathtime:timesand_ore"
+        },
+        "result": {
+          "item": "underneathtime:time_sand",
+          "count": 5
+        },
+        "secondaries": []
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crusher/void_ore",
+      "recipe": {
+        "type": "immersiveengineering:crusher",
+        "energy": 4600,
+        "input": {
+          "item": "underneathtime:void_ore"
+        },
+        "result": {
+          "item": "underneathtime:void_crystal",
+          "count": 3
+        },
+        "secondaries": []
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crusher/line_mica",
+      "recipe": {
+        "type": "immersiveengineering:crusher",
+        "energy": 4600,
+        "input": {
+          "item": "kubejs:line_mica"
+        },
+        "result": {
+          "item": "kubejs:line_cinder"
+        },
+        "secondaries": []
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crusher/deep_time_ore",
+      "recipe": {
+        "type": "immersiveengineering:crusher",
+        "energy": 4600,
+        "input": {
+          "item": "underneathtime:deep_time_ore"
+        },
+        "result": {
+          "item": "underneathtime:time_diamond"
+        },
+        "secondaries": []
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/timesand_ore",
+      "recipe": {
+        "type": "mekanism:crushing",
+        "input": {
+          "ingredient": {
+            "item": "underneathtime:timesand_ore"
+          }
+        },
+        "output": {
+          "item": "underneathtime:time_sand",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/void_ore",
+      "recipe": {
+        "type": "mekanism:crushing",
+        "input": {
+          "ingredient": {
+            "item": "underneathtime:void_ore"
+          }
+        },
+        "output": {
+          "item": "underneathtime:void_crystal",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/deep_time_ore",
+      "recipe": {
+        "type": "mekanism:crushing",
+        "input": {
+          "ingredient": {
+            "item": "underneathtime:deep_time_ore"
+          }
+        },
+        "output": {
+          "item": "underneathtime:time_diamond"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/line_mica",
+      "recipe": {
+        "type": "mekanism:crushing",
+        "input": {
+          "ingredient": {
+            "item": "kubejs:line_mica"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_cinder"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/crushing/rift_glass",
+      "recipe": {
+        "type": "mekanism:crushing",
+        "input": {
+          "ingredient": {
+            "item": "underneathtime:rift_glass"
+          }
+        },
+        "output": {
+          "item": "underneathtime:space_dust"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/enriching/line_band",
+      "recipe": {
+        "type": "mekanism:enriching",
+        "input": {
+          "ingredient": {
+            "item": "kubejs:line_band"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_pulse"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/enriching/line_pulse",
+      "recipe": {
+        "type": "mekanism:enriching",
+        "input": {
+          "ingredient": {
+            "item": "kubejs:line_pulse"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_charged"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/enriching/line_charged",
+      "recipe": {
+        "type": "mekanism:enriching",
+        "input": {
+          "ingredient": {
+            "item": "kubejs:line_charged"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_resonator"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/enriching/line_cinder",
+      "recipe": {
+        "type": "mekanism:enriching",
+        "input": {
+          "ingredient": {
+            "item": "kubejs:line_cinder"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_mica"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/enriching/timesand_ore",
+      "recipe": {
+        "type": "mekanism:enriching",
+        "input": {
+          "ingredient": {
+            "item": "underneathtime:timesand_ore"
+          }
+        },
+        "output": {
+          "item": "underneathtime:time_sand",
+          "count": 5
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/enriching/void_ore",
+      "recipe": {
+        "type": "mekanism:enriching",
+        "input": {
+          "ingredient": {
+            "item": "underneathtime:void_ore"
+          }
+        },
+        "output": {
+          "item": "underneathtime:void_crystal",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/enriching/memory_foil",
+      "recipe": {
+        "type": "mekanism:enriching",
+        "input": {
+          "ingredient": {
+            "item": "underneathtime:memory_foil"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_band",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/combine/line_resonator",
+      "recipe": {
+        "type": "mekanism:combining",
+        "mainInput": {
+          "ingredient": {
+            "item": "kubejs:line_pulse"
+          }
+        },
+        "extraInput": {
+          "ingredient": {
+            "item": "mekanism:alloy_infused"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_resonator",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/combine/line_band",
+      "recipe": {
+        "type": "mekanism:combining",
+        "mainInput": {
+          "ingredient": {
+            "item": "kubejs:line_scale"
+          }
+        },
+        "extraInput": {
+          "ingredient": {
+            "item": "kubejs:line_filament"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_band",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/combine/line_prism",
+      "recipe": {
+        "type": "mekanism:combining",
+        "mainInput": {
+          "ingredient": {
+            "item": "kubejs:line_snapshot"
+          }
+        },
+        "extraInput": {
+          "ingredient": {
+            "item": "underneathtime:void_crystal"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_prism"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/combine/line_bearing",
+      "recipe": {
+        "type": "mekanism:combining",
+        "mainInput": {
+          "ingredient": {
+            "item": "kubejs:line_magnet"
+          }
+        },
+        "extraInput": {
+          "ingredient": {
+            "item": "immersiveengineering:component_steel"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_bearing",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/combine/line_processor",
+      "recipe": {
+        "type": "mekanism:combining",
+        "mainInput": {
+          "ingredient": {
+            "item": "kubejs:line_filament"
+          }
+        },
+        "extraInput": {
+          "ingredient": {
+            "item": "ae2:logic_processor"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_processor",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/combine/line_seal",
+      "recipe": {
+        "type": "mekanism:combining",
+        "mainInput": {
+          "ingredient": {
+            "item": "kubejs:line_ceramic"
+          }
+        },
+        "extraInput": {
+          "ingredient": {
+            "item": "kubejs:line_strip"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_seal",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/combine/line_escapement",
+      "recipe": {
+        "type": "mekanism:combining",
+        "mainInput": {
+          "ingredient": {
+            "item": "kubejs:line_mica"
+          }
+        },
+        "extraInput": {
+          "ingredient": {
+            "item": "create:andesite_alloy"
+          }
+        },
+        "output": {
+          "item": "kubejs:line_escapement"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/charge/charged",
+      "recipe": {
+        "type": "ae2:charger",
+        "ingredient": {
+          "item": "kubejs:line_pulse"
+        },
+        "result": {
+          "item": "kubejs:line_charged"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/charge/band",
+      "recipe": {
+        "type": "ae2:charger",
+        "ingredient": {
+          "item": "kubejs:line_scale"
+        },
+        "result": {
+          "item": "kubejs:line_band"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/inscriber/logic",
+      "recipe": {
+        "type": "ae2:inscriber",
+        "mode": "press",
+        "ingredients": {
+          "top": {
+            "item": "kubejs:line_band"
+          },
+          "middle": {
+            "item": "kubejs:line_charged"
+          },
+          "bottom": {
+            "item": "ae2:printed_silicon"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_processor"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/inscriber/matrix",
+      "recipe": {
+        "type": "ae2:inscriber",
+        "mode": "press",
+        "ingredients": {
+          "top": {
+            "item": "ae2:engineering_processor"
+          },
+          "middle": {
+            "item": "kubejs:line_filament"
+          },
+          "bottom": {
+            "item": "kubejs:line_processor"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_matrix"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/inscriber/phase",
+      "recipe": {
+        "type": "ae2:inscriber",
+        "mode": "press",
+        "ingredients": {
+          "top": {
+            "item": "underneathtime:time_crystal"
+          },
+          "middle": {
+            "item": "kubejs:line_filament"
+          },
+          "bottom": {
+            "item": "underneathtime:time_sand"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_resonator"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/inscriber/plate",
+      "recipe": {
+        "type": "ae2:inscriber",
+        "mode": "press",
+        "ingredients": {
+          "top": {
+            "item": "kubejs:line_scale"
+          },
+          "middle": {
+            "item": "kubejs:line_band"
+          },
+          "bottom": {
+            "item": "ae2:calculation_processor"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_snapshot"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/inscriber/record",
+      "recipe": {
+        "type": "ae2:inscriber",
+        "mode": "press",
+        "ingredients": {
+          "top": {
+            "item": "kubejs:line_snapshot"
+          },
+          "middle": {
+            "item": "kubejs:mm_memory_matrix"
+          },
+          "bottom": {
+            "item": "kubejs:line_processor"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_index"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/inscriber/gear",
+      "recipe": {
+        "type": "ae2:inscriber",
+        "mode": "press",
+        "ingredients": {
+          "top": {
+            "item": "kubejs:line_strip"
+          },
+          "middle": {
+            "item": "kubejs:line_charged"
+          },
+          "bottom": {
+            "item": "kubejs:line_strip"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_bearing"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/inscriber/key",
+      "recipe": {
+        "type": "ae2:inscriber",
+        "mode": "press",
+        "ingredients": {
+          "top": {
+            "item": "kubejs:line_charged"
+          },
+          "middle": {
+            "item": "underneathtime:time_crystal"
+          },
+          "bottom": {
+            "item": "kubejs:line_filament"
+          }
+        },
+        "result": {
+          "item": "underneathtime:time_fragment"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/oscillator",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " R ",
+          "ACA",
+          " R "
+        ],
+        "key": {
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "A": {
+            "item": "underneathtime:resonant_wire"
+          },
+          "C": {
+            "item": "kubejs:line_charged"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_resonator"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/motherboard",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " F ",
+          "CAC",
+          " F "
+        ],
+        "key": {
+          "F": {
+            "item": "kubejs:line_filament"
+          },
+          "C": {
+            "item": "ae2:logic_processor"
+          },
+          "A": {
+            "item": "kubejs:line_processor"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_matrix"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/image",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "IBI",
+          " S "
+        ],
+        "key": {
+          "I": {
+            "item": "minecraft:packed_ice"
+          },
+          "B": {
+            "item": "kubejs:line_band"
+          },
+          "S": {
+            "item": "underneathtime:void_pearl"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_snapshot",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/prism",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " L ",
+          "FQF",
+          " V "
+        ],
+        "key": {
+          "L": {
+            "item": "underneathtime:moon_lens"
+          },
+          "F": {
+            "item": "kubejs:line_snapshot"
+          },
+          "Q": {
+            "item": "underneathtime:rift_glass"
+          },
+          "V": {
+            "item": "underneathtime:void_crystal"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_prism",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/bearing",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " C ",
+          "GAG",
+          " C "
+        ],
+        "key": {
+          "C": {
+            "item": "kubejs:line_magnet"
+          },
+          "G": {
+            "item": "thermal:invar_gear"
+          },
+          "A": {
+            "item": "underneathtime:orbital_gear"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_bearing",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/magnet",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "RFR",
+          " I "
+        ],
+        "key": {
+          "R": {
+            "item": "mekanism:alloy_infused"
+          },
+          "F": {
+            "item": "underneathtime:paradox_dust"
+          },
+          "I": {
+            "item": "thermal:invar_ingot"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_magnet",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/engine",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "BMB",
+          "CRC",
+          "GIG"
+        ],
+        "key": {
+          "B": {
+            "item": "kubejs:line_bearing"
+          },
+          "M": {
+            "item": "kubejs:line_matrix"
+          },
+          "C": {
+            "item": "create:precision_mechanism"
+          },
+          "R": {
+            "item": "kubejs:line_resonator"
+          },
+          "G": {
+            "item": "underneathtime:orbital_gear"
+          },
+          "I": {
+            "item": "immersiveengineering:component_steel"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_engine"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/manual",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "SYS",
+          "FPF",
+          "SXS"
+        ],
+        "key": {
+          "S": {
+            "item": "kubejs:line_filament"
+          },
+          "Y": {
+            "item": "kubejs:astral_ephemeris"
+          },
+          "F": {
+            "item": "kubejs:line_snapshot"
+          },
+          "P": {
+            "item": "minecraft:book"
+          },
+          "X": {
+            "item": "kubejs:line_processor"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_almanac"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/directory",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "ACA",
+          "IMI",
+          "BDB"
+        ],
+        "key": {
+          "A": {
+            "item": "ae2:logic_processor"
+          },
+          "C": {
+            "item": "ae2:calculation_processor"
+          },
+          "I": {
+            "item": "kubejs:line_processor"
+          },
+          "M": {
+            "item": "kubejs:mm_memory_matrix"
+          },
+          "B": {
+            "item": "kubejs:line_band"
+          },
+          "D": {
+            "item": "ae2:cell_component_1k"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_index",
+          "count": 2
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/ringing",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " P ",
+          "CBC",
+          "LAL"
+        ],
+        "key": {
+          "P": {
+            "item": "kubejs:mm_parallax_lens"
+          },
+          "C": {
+            "item": "underneathtime:chrono_ingot"
+          },
+          "B": {
+            "item": "minecraft:bell"
+          },
+          "L": {
+            "item": "underneathtime:light_spool"
+          },
+          "A": {
+            "item": "kubejs:line_resonator"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_echo"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/box",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "EHE",
+          "CMC",
+          "SBS"
+        ],
+        "key": {
+          "E": {
+            "item": "thermal:enderium_ingot"
+          },
+          "H": {
+            "item": "ae2:engineering_processor"
+          },
+          "C": {
+            "item": "kubejs:line_matrix"
+          },
+          "M": {
+            "item": "kubejs:line_index"
+          },
+          "S": {
+            "item": "underneathtime:space_alloy"
+          },
+          "B": {
+            "item": "ae2:cell_component_16k"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_blackbox"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/relay",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "PXP",
+          "QMQ",
+          "CTC"
+        ],
+        "key": {
+          "P": {
+            "item": "kubejs:line_prism"
+          },
+          "X": {
+            "item": "kubejs:mm_horizon_core"
+          },
+          "Q": {
+            "item": "kubejs:mm_phase_shuttle"
+          },
+          "M": {
+            "item": "kubejs:line_engine"
+          },
+          "C": {
+            "item": "kubejs:line_charged"
+          },
+          "T": {
+            "item": "mekanism:teleportation_core"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_relay"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "thermal:machine_frame",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "IGI",
+          "CTC",
+          "IGI"
+        ],
+        "key": {
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "G": {
+            "tag": "forge:glass"
+          },
+          "T": {
+            "item": "thermal:tin_gear"
+          },
+          "C": {
+            "item": "kubejs:line_ceramic"
+          }
+        },
+        "result": {
+          "item": "thermal:machine_frame"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "thermal:rf_coil",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "  R",
+          " S ",
+          "R  "
+        ],
+        "key": {
+          "R": {
+            "item": "minecraft:redstone"
+          },
+          "S": {
+            "item": "kubejs:line_strip"
+          }
+        },
+        "result": {
+          "item": "thermal:rf_coil"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "ae2:network/blocks/controller",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "SFS",
+          "PEP",
+          "SFS"
+        ],
+        "key": {
+          "S": {
+            "item": "ae2:smooth_sky_stone_block"
+          },
+          "F": {
+            "item": "ae2:fluix_crystal"
+          },
+          "P": {
+            "item": "kubejs:line_processor"
+          },
+          "E": {
+            "item": "ae2:engineering_processor"
+          }
+        },
+        "result": {
+          "item": "ae2:controller"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "ae2:network/blocks/storage_drive",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "IEI",
+          "GSG",
+          "IEI"
+        ],
+        "key": {
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "E": {
+            "item": "ae2:engineering_processor"
+          },
+          "G": {
+            "item": "ae2:fluix_glass_cable"
+          },
+          "S": {
+            "item": "kubejs:line_seal"
+          }
+        },
+        "result": {
+          "item": "ae2:drive"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "ae2:network/crafting/cpu_crafting_unit",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "ICI",
+          "GPG",
+          "ICI"
+        ],
+        "key": {
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "C": {
+            "item": "ae2:calculation_processor"
+          },
+          "G": {
+            "item": "ae2:fluix_glass_cable"
+          },
+          "P": {
+            "item": "kubejs:line_processor"
+          }
+        },
+        "result": {
+          "item": "ae2:crafting_unit"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "ae2:network/crafting/molecular_assembler",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "IQI",
+          "ACF",
+          "IRI"
+        ],
+        "key": {
+          "I": {
+            "item": "minecraft:iron_ingot"
+          },
+          "Q": {
+            "item": "ae2:quartz_glass"
+          },
+          "A": {
+            "item": "ae2:annihilation_core"
+          },
+          "F": {
+            "item": "ae2:formation_core"
+          },
+          "C": {
+            "item": "minecraft:crafting_table"
+          },
+          "R": {
+            "item": "kubejs:line_resonator"
+          }
+        },
+        "result": {
+          "item": "ae2:molecular_assembler"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "ae2:network/blocks/quantum_link",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "GPG",
+          "PLP",
+          "GPG"
+        ],
+        "key": {
+          "G": {
+            "item": "ae2:quartz_glass"
+          },
+          "P": {
+            "item": "ae2:fluix_pearl"
+          },
+          "L": {
+            "item": "kubejs:line_prism"
+          }
+        },
+        "result": {
+          "item": "ae2:quantum_link"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "mekanism:steel_casing",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "SGS",
+          "CIC",
+          "SGS"
+        ],
+        "key": {
+          "S": {
+            "tag": "forge:ingots/steel"
+          },
+          "G": {
+            "tag": "forge:glass"
+          },
+          "C": {
+            "item": "kubejs:line_seal"
+          },
+          "I": {
+            "item": "mekanism:ingot_osmium"
+          }
+        },
+        "result": {
+          "item": "mekanism:steel_casing"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "mekanism:digital_miner",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "APA",
+          "SRS",
+          "TCT"
+        ],
+        "key": {
+          "A": {
+            "item": "mekanism:alloy_atomic"
+          },
+          "P": {
+            "item": "kubejs:line_prism"
+          },
+          "S": {
+            "item": "mekanism:logistical_sorter"
+          },
+          "R": {
+            "item": "mekanism:robit"
+          },
+          "T": {
+            "item": "mekanism:teleportation_core"
+          },
+          "C": {
+            "item": "mekanism:steel_casing"
+          }
+        },
+        "result": {
+          "item": "mekanism:digital_miner"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "fluxnetworks:fluxcore",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "FOF",
+          "PEP",
+          "FOF"
+        ],
+        "key": {
+          "F": {
+            "item": "fluxnetworks:flux_dust"
+          },
+          "O": {
+            "item": "minecraft:obsidian"
+          },
+          "E": {
+            "item": "minecraft:ender_eye"
+          },
+          "P": {
+            "item": "kubejs:line_processor"
+          }
+        },
+        "result": {
+          "item": "fluxnetworks:flux_core",
+          "count": 4
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "create:crafting/kinetics/mechanical_crafter",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          " E ",
+          "SBS",
+          " C "
+        ],
+        "key": {
+          "E": {
+            "item": "create:electron_tube"
+          },
+          "B": {
+            "item": "create:brass_casing"
+          },
+          "C": {
+            "item": "minecraft:crafting_table"
+          },
+          "S": {
+            "item": "kubejs:line_escapement"
+          }
+        },
+        "result": {
+          "item": "create:mechanical_crafter",
+          "count": 3
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/star_loom",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "ARA",
+          "MLM",
+          "AGA"
+        ],
+        "key": {
+          "A": {
+            "item": "underneathtime:space_alloy"
+          },
+          "R": {
+            "item": "underneathtime:resonant_wire"
+          },
+          "M": {
+            "item": "underneathtime:moon_lens"
+          },
+          "L": {
+            "item": "underneathtime:brass_casing"
+          },
+          "G": {
+            "item": "kubejs:line_escapement"
+          }
+        },
+        "result": {
+          "item": "underneathtime:star_loom"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/hour_producer",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "CDC",
+          "FLF",
+          "CPC"
+        ],
+        "key": {
+          "C": {
+            "item": "underneathtime:chrono_ingot"
+          },
+          "D": {
+            "item": "underneathtime:time_diamond"
+          },
+          "F": {
+            "item": "underneathtime:light_spool"
+          },
+          "L": {
+            "item": "underneathtime:minute_producer"
+          },
+          "P": {
+            "item": "kubejs:line_resonator"
+          }
+        },
+        "result": {
+          "item": "underneathtime:hour_producer"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/day_producer",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "HTH",
+          "VAV",
+          "HPH"
+        ],
+        "key": {
+          "H": {
+            "item": "underneathtime:horizon_plate"
+          },
+          "T": {
+            "item": "kubejs:mm_hourglass"
+          },
+          "V": {
+            "item": "underneathtime:void_crystal"
+          },
+          "A": {
+            "item": "underneathtime:hour_producer"
+          },
+          "P": {
+            "item": "kubejs:line_processor"
+          }
+        },
+        "result": {
+          "item": "underneathtime:day_producer"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/spindle",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "HVH",
+          "CGC",
+          "ASA"
+        ],
+        "key": {
+          "H": {
+            "item": "underneathtime:horizon_plate"
+          },
+          "V": {
+            "item": "underneathtime:void_crystal"
+          },
+          "C": {
+            "item": "underneathtime:chrono_ingot"
+          },
+          "G": {
+            "item": "kubejs:mm_phase_fiber"
+          },
+          "A": {
+            "item": "underneathtime:space_alloy"
+          },
+          "S": {
+            "item": "underneathtime:star_core"
+          }
+        },
+        "result": {
+          "item": "underneathtime:spindle"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/rift_miner",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "AHA",
+          "VPV",
+          "SCS"
+        ],
+        "key": {
+          "A": {
+            "item": "underneathtime:spacetime_alloy"
+          },
+          "H": {
+            "item": "underneathtime:horizon_plate"
+          },
+          "V": {
+            "item": "underneathtime:void_crystal"
+          },
+          "P": {
+            "item": "minecraft:diamond_pickaxe"
+          },
+          "S": {
+            "item": "kubejs:line_prism"
+          },
+          "C": {
+            "item": "underneathtime:star_core"
+          }
+        },
+        "result": {
+          "item": "underneathtime:rift_miner"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/month_producer",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "ASA",
+          "PDP",
+          "AIA"
+        ],
+        "key": {
+          "A": {
+            "item": "underneathtime:spacetime_alloy"
+          },
+          "S": {
+            "item": "underneathtime:star_core"
+          },
+          "P": {
+            "item": "underneathtime:zenith_prism"
+          },
+          "D": {
+            "item": "underneathtime:day_producer"
+          },
+          "I": {
+            "item": "kubejs:line_index"
+          }
+        },
+        "result": {
+          "item": "underneathtime:month_producer"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/distiller",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "AZA",
+          "HSH",
+          "BCB"
+        ],
+        "key": {
+          "A": {
+            "item": "underneathtime:spacetime_alloy"
+          },
+          "Z": {
+            "item": "underneathtime:zenith_prism"
+          },
+          "H": {
+            "item": "underneathtime:horizon_plate"
+          },
+          "S": {
+            "item": "underneathtime:star_core"
+          },
+          "B": {
+            "item": "kubejs:line_bearing"
+          },
+          "C": {
+            "item": "underneathtime:brass_casing"
+          }
+        },
+        "result": {
+          "item": "underneathtime:distiller"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/year_producer",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "VLV",
+          "MAM",
+          "VSV"
+        ],
+        "key": {
+          "V": {
+            "item": "underneathtime:void_frame"
+          },
+          "L": {
+            "item": "kubejs:mm_parallax_lens"
+          },
+          "M": {
+            "item": "underneathtime:midnight"
+          },
+          "A": {
+            "item": "underneathtime:month_producer"
+          },
+          "S": {
+            "item": "underneathtime:spacetime_alloy"
+          }
+        },
+        "result": {
+          "item": "underneathtime:year_producer"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/space_producer_3",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "HVH",
+          "CPC",
+          "HBH"
+        ],
+        "key": {
+          "H": {
+            "item": "underneathtime:horizon_plate"
+          },
+          "V": {
+            "item": "underneathtime:void_crystal"
+          },
+          "C": {
+            "item": "underneathtime:chrono_ingot"
+          },
+          "P": {
+            "item": "underneathtime:space_producer_2"
+          },
+          "B": {
+            "item": "kubejs:line_bearing"
+          }
+        },
+        "result": {
+          "item": "underneathtime:space_producer_3"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:chronicle/space_producer_5",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "VIV",
+          "APA",
+          "VCV"
+        ],
+        "key": {
+          "V": {
+            "item": "underneathtime:void_frame"
+          },
+          "I": {
+            "item": "kubejs:line_index"
+          },
+          "A": {
+            "item": "underneathtime:spacetime_alloy"
+          },
+          "P": {
+            "item": "underneathtime:space_producer_4"
+          },
+          "C": {
+            "item": "underneathtime:space_coil"
+          }
+        },
+        "result": {
+          "item": "underneathtime:space_producer_5"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/signal",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "BSB",
+          "TCT",
+          "FPF"
+        ],
+        "key": {
+          "B": {
+            "item": "underneathtime:station_clock"
+          },
+          "S": {
+            "item": "kubejs:line_index"
+          },
+          "T": {
+            "item": "kubejs:mm_tide_brass"
+          },
+          "C": {
+            "item": "kubejs:line_blackbox"
+          },
+          "F": {
+            "item": "underneathtime:void_frame"
+          },
+          "P": {
+            "item": "underneathtime:eternity"
+          }
+        },
+        "result": {
+          "item": "utline:signal"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/bogie",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "RBR",
+          "CEC",
+          "TAT"
+        ],
+        "key": {
+          "R": {
+            "item": "create:railway_casing"
+          },
+          "B": {
+            "item": "kubejs:line_bearing"
+          },
+          "C": {
+            "item": "immersiveengineering:component_steel"
+          },
+          "E": {
+            "item": "kubejs:line_engine"
+          },
+          "T": {
+            "item": "create:track"
+          },
+          "A": {
+            "item": "mekanism:alloy_atomic"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_bogie"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/tunnel",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "QHQ",
+          "AVA",
+          "MDM"
+        ],
+        "key": {
+          "Q": {
+            "item": "ae2:quantum_ring"
+          },
+          "H": {
+            "item": "kubejs:mm_horizon_core"
+          },
+          "A": {
+            "item": "kubejs:mm_anchor_ring"
+          },
+          "V": {
+            "item": "underneathtime:void_frame"
+          },
+          "M": {
+            "item": "kubejs:line_magnet"
+          },
+          "D": {
+            "item": "ae2:spatial_cell_component_16"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_tunnel"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/ephemeron",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "PLP",
+          "AWA",
+          "SCS"
+        ],
+        "key": {
+          "P": {
+            "item": "kubejs:mm_parallax_lens"
+          },
+          "L": {
+            "item": "underneathtime:zenith_prism"
+          },
+          "A": {
+            "item": "kubejs:line_almanac"
+          },
+          "W": {
+            "item": "kubejs:astral_orbit_weave"
+          },
+          "S": {
+            "item": "underneathtime:star_core"
+          },
+          "C": {
+            "item": "ae2:calculation_processor"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_ephemeron"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/conductor",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "FTF",
+          "GEG",
+          "AXA"
+        ],
+        "key": {
+          "F": {
+            "item": "kubejs:mm_phase_fiber"
+          },
+          "T": {
+            "item": "twilightforest:ironwood_ingot"
+          },
+          "G": {
+            "item": "kubejs:astral_verdant_core"
+          },
+          "E": {
+            "item": "kubejs:line_echo"
+          },
+          "A": {
+            "item": "underneathtime:spacetime_alloy"
+          },
+          "X": {
+            "item": "botania:terrasteel_ingot"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_conductor"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/singularity",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "UBU",
+          "KHK",
+          "SRS"
+        ],
+        "key": {
+          "U": {
+            "item": "mekanism:ultimate_control_circuit"
+          },
+          "B": {
+            "item": "kubejs:line_blackbox"
+          },
+          "K": {
+            "item": "ae2:cell_component_64k"
+          },
+          "H": {
+            "item": "kubejs:mm_meridian_heart"
+          },
+          "S": {
+            "item": "ae2:singularity"
+          },
+          "R": {
+            "item": "kubejs:line_relay"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_singularity"
+        }
+      },
+      "note": ""
+    },
+    {
+      "id": "underneathtime:line/midnight",
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "YMT",
+          "WEW",
+          "BRB"
+        ],
+        "key": {
+          "Y": {
+            "item": "underneathtime:yesterday"
+          },
+          "M": {
+            "item": "underneathtime:midnight"
+          },
+          "T": {
+            "item": "underneathtime:tomorrow"
+          },
+          "W": {
+            "item": "kubejs:astral_orbit_weave"
+          },
+          "E": {
+            "item": "underneathtime:eternity"
+          },
+          "B": {
+            "item": "kubejs:line_almanac"
+          },
+          "R": {
+            "item": "kubejs:line_relay"
+          }
+        },
+        "result": {
+          "item": "kubejs:line_midnight"
+        }
+      },
+      "note": ""
+    }
+  ]
+}

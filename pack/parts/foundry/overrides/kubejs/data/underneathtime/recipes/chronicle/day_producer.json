@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HTH",
+    "VAV",
+    "HPH"
+  ],
+  "key": {
+    "H": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "T": {
+      "item": "kubejs:mm_hourglass"
+    },
+    "V": {
+      "item": "underneathtime:void_crystal"
+    },
+    "A": {
+      "item": "underneathtime:hour_producer"
+    },
+    "P": {
+      "item": "kubejs:line_processor"
+    }
+  },
+  "result": {
+    "item": "underneathtime:day_producer"
+  }
+}

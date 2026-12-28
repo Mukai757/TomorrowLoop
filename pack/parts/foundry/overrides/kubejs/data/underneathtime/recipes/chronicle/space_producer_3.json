@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HVH",
+    "CPC",
+    "HBH"
+  ],
+  "key": {
+    "H": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "V": {
+      "item": "underneathtime:void_crystal"
+    },
+    "C": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "P": {
+      "item": "underneathtime:space_producer_2"
+    },
+    "B": {
+      "item": "kubejs:line_bearing"
+    }
+  },
+  "result": {
+    "item": "underneathtime:space_producer_3"
+  }
+}

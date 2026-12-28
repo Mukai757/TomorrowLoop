@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "PEP",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "item": "ae2:smooth_sky_stone_block"
+    },
+    "F": {
+      "item": "ae2:fluix_crystal"
+    },
+    "P": {
+      "item": "kubejs:line_processor"
+    },
+    "E": {
+      "item": "ae2:engineering_processor"
+    }
+  },
+  "result": {
+    "item": "ae2:controller"
+  }
+}

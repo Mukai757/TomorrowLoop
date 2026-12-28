@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "CBC",
+    "LAL"
+  ],
+  "key": {
+    "P": {
+      "item": "kubejs:mm_parallax_lens"
+    },
+    "C": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "B": {
+      "item": "minecraft:bell"
+    },
+    "L": {
+      "item": "underneathtime:light_spool"
+    },
+    "A": {
+      "item": "kubejs:line_resonator"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_echo"
+  }
+}

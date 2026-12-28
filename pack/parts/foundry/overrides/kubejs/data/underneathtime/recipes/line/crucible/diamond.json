@@ -1,0 +1,13 @@
+{
+  "type": "thermal:crucible",
+  "ingredient": {
+    "item": "underneathtime:time_diamond"
+  },
+  "result": [
+    {
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 3600
+    }
+  ],
+  "energy": 6000
+}

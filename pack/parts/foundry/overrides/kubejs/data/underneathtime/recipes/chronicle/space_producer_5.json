@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VIV",
+    "APA",
+    "VCV"
+  ],
+  "key": {
+    "V": {
+      "item": "underneathtime:void_frame"
+    },
+    "I": {
+      "item": "kubejs:line_index"
+    },
+    "A": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "P": {
+      "item": "underneathtime:space_producer_4"
+    },
+    "C": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "underneathtime:space_producer_5"
+  }
+}

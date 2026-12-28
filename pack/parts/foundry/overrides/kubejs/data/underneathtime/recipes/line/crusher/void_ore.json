@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 4600,
+  "input": {
+    "item": "underneathtime:void_ore"
+  },
+  "result": {
+    "item": "underneathtime:void_crystal",
+    "count": 3
+  },
+  "secondaries": []
+}

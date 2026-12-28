@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 500
+    },
+    {
+      "item": "ae2:fluix_crystal"
+    },
+    {
+      "item": "kubejs:line_strip"
+    },
+    {
+      "item": "kubejs:line_strip"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_pulse",
+      "count": 3
+    }
+  ]
+}

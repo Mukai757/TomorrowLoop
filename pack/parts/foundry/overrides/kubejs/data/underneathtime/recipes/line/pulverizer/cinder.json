@@ -1,0 +1,12 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "kubejs:line_mica"
+  },
+  "result": [
+    {
+      "item": "kubejs:line_cinder"
+    }
+  ],
+  "energy": 4200
+}

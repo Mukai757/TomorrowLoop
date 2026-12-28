@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "kubejs:line_filament"
+    },
+    {
+      "item": "ae2:fluix_crystal"
+    },
+    {
+      "item": "minecraft:redstone_block"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_resonator",
+      "count": 2
+    }
+  ],
+  "heatRequirement": "heated"
+}

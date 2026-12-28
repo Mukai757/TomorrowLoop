@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CDC",
+    "FLF",
+    "CPC"
+  ],
+  "key": {
+    "C": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "D": {
+      "item": "underneathtime:time_diamond"
+    },
+    "F": {
+      "item": "underneathtime:light_spool"
+    },
+    "L": {
+      "item": "underneathtime:minute_producer"
+    },
+    "P": {
+      "item": "kubejs:line_resonator"
+    }
+  },
+  "result": {
+    "item": "underneathtime:hour_producer"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "IMI",
+    "BDB"
+  ],
+  "key": {
+    "A": {
+      "item": "ae2:logic_processor"
+    },
+    "C": {
+      "item": "ae2:calculation_processor"
+    },
+    "I": {
+      "item": "kubejs:line_processor"
+    },
+    "M": {
+      "item": "kubejs:mm_memory_matrix"
+    },
+    "B": {
+      "item": "kubejs:line_band"
+    },
+    "D": {
+      "item": "ae2:cell_component_1k"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_index",
+    "count": 2
+  }
+}

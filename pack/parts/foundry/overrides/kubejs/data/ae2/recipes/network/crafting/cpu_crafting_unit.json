@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "GPG",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "ae2:calculation_processor"
+    },
+    "G": {
+      "item": "ae2:fluix_glass_cable"
+    },
+    "P": {
+      "item": "kubejs:line_processor"
+    }
+  },
+  "result": {
+    "item": "ae2:crafting_unit"
+  }
+}

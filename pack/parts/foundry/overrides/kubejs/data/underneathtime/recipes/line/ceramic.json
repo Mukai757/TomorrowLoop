@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "BMB",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:clay_ball"
+    },
+    "B": {
+      "item": "minecraft:brick"
+    },
+    "M": {
+      "item": "kubejs:line_mica"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_ceramic",
+    "count": 4
+  }
+}

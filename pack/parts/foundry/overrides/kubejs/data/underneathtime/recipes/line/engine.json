@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BMB",
+    "CRC",
+    "GIG"
+  ],
+  "key": {
+    "B": {
+      "item": "kubejs:line_bearing"
+    },
+    "M": {
+      "item": "kubejs:line_matrix"
+    },
+    "C": {
+      "item": "create:precision_mechanism"
+    },
+    "R": {
+      "item": "kubejs:line_resonator"
+    },
+    "G": {
+      "item": "underneathtime:orbital_gear"
+    },
+    "I": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_engine"
+  }
+}

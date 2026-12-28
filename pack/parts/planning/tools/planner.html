@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang=zh-CN>
+<meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<meta name=color-scheme content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:;">
+<title>第十三号始发站 · 备料核算</title>
+<style>
+/*__LUNAR_BOOK__*/
+/*SKY*/
+</style>
+<body>
+<header><div class=cover>
+<div class=hero><span class=lunar-seal aria-hidden="true"><i></i></span>
+<div><h1>始发站备料核算</h1><div class=desig>时空深渊　·　明日环线</div></div></div>
+<div class=tools><button id=save>保存进度</button><label class=upload tabindex=0 role=button id=upload>读入进度<input id=load type=file accept=".json,application/json" hidden></label>
+<button id=csv class=hot>导出清单</button></div>
+</div></header>
+<main>
+<section class=prologue><i class="folio train" aria-hidden="true"></i><div><h2>第十三号始发站</h2>
+<p class=lead>从六张装配单倒推库存。共用一座站台，每位旅客各交一轮部件。</p></div></section>
+<div id=status aria-live=polite></div>
+<nav><label>同进度旅客 <input id=crew type=number min=1 max=64 value=1></label>
+<label><input id=frame type=checkbox checked>新造始发站和外框</label>
+<button id=all>整条线路</button><button id=none>只算设施</button>
+<span class=hint>点下方站点，勾选要备料的阶段。实机按 1 至 6 的顺序装配。</span></nav>
+<section id=route class=route></section>
+<details class=config><summary><i class="folio forge" aria-hidden="true"></i>工坊与加工路线 <small id=configSummary></small></summary>
+<div class=panel><div class=grid>
+<div class=group><h3>补建观测站</h3>
+<div class=flex><button id=known class=small>已有七站</button><button id=late class=small>补六、七站</button><button id=every class=small>从零建七站</button></div>
+<div class=group id=towers></div><p class=hint>每座新站含一枚恒速摆轮，装在控制器正上方。已有可用摆轮时，在下方「装配材料」中填入库存。已建好的站不用勾选。</p></div>
+<div class=group><h3>配方取舍</h3>
+<label>AE 存储 <select id=press><option value=0>工作台合成</option><option value=1>四、六站批量加工</option><option value=2>四、六、七站批量加工</option></select></label>
+<label>永恒之心 <select id=void><option value=0>岁月蒸馏塔</option><option value=1>时轴耦合器</option></select></label>
+<label>晨光纱 <select id=fiber><option value=0>符文祭坛</option><option value=1>灌注室</option></select></label>
+<label>虚空珠失败预留 <input id=loss type=number min=0 max=999 value=0> 炉</label>
+<p class=hint>需要新炼虚空珠时才计失败预留。每次失败损失一份输入，产出铁粒。额外备料不保证成功。</p>
+</div>
+<div class=group><h3>核算边界</h3>
+<p class=hint>假设核心结局已完成，已有核心机器、第三方工作台与生产工具。只对勾选的观测站补建一套标准结构和推荐仓体。成熟作物、原版材料与部分第三方组件按整件备货，详见「外采与采集」。</p>
+<p class=hint>加工用电和时流仅统计核心与观测站的标称值。魔力含泰拉钢与祭坛，魔源含两种精华。水之符文在生存模式祭坛上可循环使用，按借一枚计。仪式按未调谐原价。货单收入另列。</p>
+</div></div></div></details>
+<details class=config><summary><i class="folio port" aria-hidden="true"></i>三城货单 <small id=orderSummary></small></summary>
+<div class=panel>
+<div class=flex><button id=ordersDefault>推荐的六单</button><button id=ordersNone>已经盖章</button><span class=hint>勾选还要交的单。每城完成两种取得站印，榜上加急另算。每位旅客按同一组备货。</span></div>
+<div id=orders class="grid orders"></div></div></details>
+<section class=counts id=counts aria-live=polite></section>
+<p id=note class=note></p>
+<section class=divider>
+<h2><i class="folio book" aria-hidden="true"></i>物资清单</h2>
+<div class=bar><div id=tabs class=tabs></div>
+<input id=query type=search placeholder="搜索中文名、物品 ID 或工序" aria-label="搜索材料">
+<label class=small><input type=checkbox id=gaps>只看缺料</label></div>
+<div class="line wide"><p id=report class=hint></p><button class="small soft" id=reset>清空库存</button></div>
+<div class=col-head><span>物资 · 点名称看配方和去向</span><span>工序</span><span>需用</span><span>在库</span><span>缺口</span><span>批数</span><span>余料</span></div>
+<div id=list></div>
+</section>
+<footer>时空深渊 · 1.20.1　 本页不读取游戏目录，离线使用。调整库存后离开输入框或按回车重算。中间件库存会自动抵扣上游需求。请在关闭页面前保存进度，可用同一文件接续。核算只涉及所选部件的材料，实际开车还需本人三城站印与时之书结局。</footer>
+</main>
+<script>
+'use strict';
+const DATA=/*MODEL*/;
+const ICONS=/*ICONS*/;
+ /*ENGINE*/
+ /*VIEW*/
+</script>
+</body>
+</html>

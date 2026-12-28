@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GPG",
+    "PLP",
+    "GPG"
+  ],
+  "key": {
+    "G": {
+      "item": "ae2:quartz_glass"
+    },
+    "P": {
+      "item": "ae2:fluix_pearl"
+    },
+    "L": {
+      "item": "kubejs:line_prism"
+    }
+  },
+  "result": {
+    "item": "ae2:quantum_link"
+  }
+}

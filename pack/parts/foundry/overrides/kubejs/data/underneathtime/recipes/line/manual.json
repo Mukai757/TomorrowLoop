@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SYS",
+    "FPF",
+    "SXS"
+  ],
+  "key": {
+    "S": {
+      "item": "kubejs:line_filament"
+    },
+    "Y": {
+      "item": "kubejs:astral_ephemeris"
+    },
+    "F": {
+      "item": "kubejs:line_snapshot"
+    },
+    "P": {
+      "item": "minecraft:book"
+    },
+    "X": {
+      "item": "kubejs:line_processor"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_almanac"
+  }
+}

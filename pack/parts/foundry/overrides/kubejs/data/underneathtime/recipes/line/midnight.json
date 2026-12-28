@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "YMT",
+    "WEW",
+    "BRB"
+  ],
+  "key": {
+    "Y": {
+      "item": "underneathtime:yesterday"
+    },
+    "M": {
+      "item": "underneathtime:midnight"
+    },
+    "T": {
+      "item": "underneathtime:tomorrow"
+    },
+    "W": {
+      "item": "kubejs:astral_orbit_weave"
+    },
+    "E": {
+      "item": "underneathtime:eternity"
+    },
+    "B": {
+      "item": "kubejs:line_almanac"
+    },
+    "R": {
+      "item": "kubejs:line_relay"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_midnight"
+  }
+}

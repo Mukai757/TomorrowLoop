@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "item": "kubejs:line_pulse"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "mekanism:alloy_infused"
+    }
+  },
+  "output": {
+    "item": "kubejs:line_resonator",
+    "count": 2
+  }
+}

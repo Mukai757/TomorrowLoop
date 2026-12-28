@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HVH",
+    "CGC",
+    "ASA"
+  ],
+  "key": {
+    "H": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "V": {
+      "item": "underneathtime:void_crystal"
+    },
+    "C": {
+      "item": "underneathtime:chrono_ingot"
+    },
+    "G": {
+      "item": "kubejs:mm_phase_fiber"
+    },
+    "A": {
+      "item": "underneathtime:space_alloy"
+    },
+    "S": {
+      "item": "underneathtime:star_core"
+    }
+  },
+  "result": {
+    "item": "underneathtime:spindle"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QHQ",
+    "AVA",
+    "MDM"
+  ],
+  "key": {
+    "Q": {
+      "item": "ae2:quantum_ring"
+    },
+    "H": {
+      "item": "kubejs:mm_horizon_core"
+    },
+    "A": {
+      "item": "kubejs:mm_anchor_ring"
+    },
+    "V": {
+      "item": "underneathtime:void_frame"
+    },
+    "M": {
+      "item": "kubejs:line_magnet"
+    },
+    "D": {
+      "item": "ae2:spatial_cell_component_16"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_tunnel"
+  }
+}

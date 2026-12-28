@@ -1,0 +1,40 @@
+{
+  "criteria": {
+    "obtain_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:brass_casing"
+            ]
+          }
+        ]
+      }
+    },
+    "obtain_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:rift_glass"
+            ]
+          }
+        ]
+      }
+    },
+    "obtain_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:station_clock"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "kubejs:line_ceramic"
+    },
+    {
+      "item": "kubejs:line_strip"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_seal",
+      "count": 3
+    }
+  ]
+}

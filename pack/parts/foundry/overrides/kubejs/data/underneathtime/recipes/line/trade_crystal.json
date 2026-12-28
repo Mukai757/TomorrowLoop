@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "QAQ",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "utline:punch"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    }
+  },
+  "result": {
+    "item": "ae2:certus_quartz_crystal",
+    "count": 6
+  }
+}

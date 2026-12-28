@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "first": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ars_nouveau:source_jar"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

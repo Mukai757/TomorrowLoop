@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PLP",
+    "AWA",
+    "SCS"
+  ],
+  "key": {
+    "P": {
+      "item": "kubejs:mm_parallax_lens"
+    },
+    "L": {
+      "item": "underneathtime:zenith_prism"
+    },
+    "A": {
+      "item": "kubejs:line_almanac"
+    },
+    "W": {
+      "item": "kubejs:astral_orbit_weave"
+    },
+    "S": {
+      "item": "underneathtime:star_core"
+    },
+    "C": {
+      "item": "ae2:calculation_processor"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_ephemeron"
+  }
+}

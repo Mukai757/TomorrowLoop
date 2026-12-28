@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "obtain_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modularrouters:sender_module_1"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

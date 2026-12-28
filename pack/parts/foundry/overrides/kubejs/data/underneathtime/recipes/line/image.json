@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    " S "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:packed_ice"
+    },
+    "B": {
+      "item": "kubejs:line_band"
+    },
+    "S": {
+      "item": "underneathtime:void_pearl"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_snapshot",
+    "count": 2
+  }
+}

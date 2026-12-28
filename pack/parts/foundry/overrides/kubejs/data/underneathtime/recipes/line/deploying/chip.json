@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "kubejs:line_processor"
+    },
+    {
+      "item": "kubejs:line_resonator"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_matrix"
+    }
+  ]
+}

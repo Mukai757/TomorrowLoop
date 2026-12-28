@@ -1,0 +1,19 @@
+{
+  "type": "thermal:press",
+  "ingredients": [
+    {
+      "item": "kubejs:line_magnet",
+      "count": 2
+    },
+    {
+      "item": "thermal:press_gear_die"
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_bearing",
+      "count": 2
+    }
+  ],
+  "energy": 8500
+}

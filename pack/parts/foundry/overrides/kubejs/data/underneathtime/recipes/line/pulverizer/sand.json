@@ -1,0 +1,13 @@
+{
+  "type": "thermal:pulverizer",
+  "ingredient": {
+    "item": "underneathtime:timesand_ore"
+  },
+  "result": [
+    {
+      "item": "underneathtime:time_sand",
+      "count": 5
+    }
+  ],
+  "energy": 4200
+}

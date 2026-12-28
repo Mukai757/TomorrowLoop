@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "kubejs:line_snapshot"
+    },
+    "middle": {
+      "item": "kubejs:mm_memory_matrix"
+    },
+    "bottom": {
+      "item": "kubejs:line_processor"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_index"
+  }
+}

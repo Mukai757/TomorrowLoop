@@ -1,0 +1,13 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "item": "thermal:invar_ingot"
+  },
+  "input1": {
+    "item": "kubejs:line_cinder"
+  },
+  "result": {
+    "item": "kubejs:line_magnet"
+  },
+  "time": 240
+}

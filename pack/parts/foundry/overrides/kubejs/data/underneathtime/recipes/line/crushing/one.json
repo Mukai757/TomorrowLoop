@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "underneathtime:timesand_ore"
+    }
+  ],
+  "results": [
+    {
+      "item": "underneathtime:time_sand",
+      "count": 4
+    }
+  ],
+  "processingTime": 250
+}

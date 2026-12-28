@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "kubejs:line_charged"
+    },
+    "middle": {
+      "item": "underneathtime:time_crystal"
+    },
+    "bottom": {
+      "item": "kubejs:line_filament"
+    }
+  },
+  "result": {
+    "item": "underneathtime:time_fragment"
+  }
+}

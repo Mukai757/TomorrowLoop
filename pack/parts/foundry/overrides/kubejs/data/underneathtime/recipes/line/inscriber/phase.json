@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "underneathtime:time_crystal"
+    },
+    "middle": {
+      "item": "kubejs:line_filament"
+    },
+    "bottom": {
+      "item": "underneathtime:time_sand"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_resonator"
+  }
+}

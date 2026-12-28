@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "CTC",
+    "IGI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "T": {
+      "item": "thermal:tin_gear"
+    },
+    "C": {
+      "item": "kubejs:line_ceramic"
+    }
+  },
+  "result": {
+    "item": "thermal:machine_frame"
+  }
+}

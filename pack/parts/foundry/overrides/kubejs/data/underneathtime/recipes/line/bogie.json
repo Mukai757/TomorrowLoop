@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RBR",
+    "CEC",
+    "TAT"
+  ],
+  "key": {
+    "R": {
+      "item": "create:railway_casing"
+    },
+    "B": {
+      "item": "kubejs:line_bearing"
+    },
+    "C": {
+      "item": "immersiveengineering:component_steel"
+    },
+    "E": {
+      "item": "kubejs:line_engine"
+    },
+    "T": {
+      "item": "create:track"
+    },
+    "A": {
+      "item": "mekanism:alloy_atomic"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_bogie"
+  }
+}

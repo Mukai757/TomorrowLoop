@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WLW"
+  ],
+  "key": {
+    "W": {
+      "item": "underneathtime:resonant_wire"
+    },
+    "L": {
+      "item": "thermal:lumium_ingot"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_filament",
+    "count": 6
+  }
+}

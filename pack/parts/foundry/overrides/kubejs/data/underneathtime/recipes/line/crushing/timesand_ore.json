@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "underneathtime:timesand_ore"
+    }
+  },
+  "output": {
+    "item": "underneathtime:time_sand",
+    "count": 4
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FOF",
+    "PEP",
+    "FOF"
+  ],
+  "key": {
+    "F": {
+      "item": "fluxnetworks:flux_dust"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "P": {
+      "item": "kubejs:line_processor"
+    }
+  },
+  "result": {
+    "item": "fluxnetworks:flux_core",
+    "count": 4
+  }
+}

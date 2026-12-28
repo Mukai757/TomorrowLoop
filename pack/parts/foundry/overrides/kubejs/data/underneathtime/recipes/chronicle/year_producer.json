@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VLV",
+    "MAM",
+    "VSV"
+  ],
+  "key": {
+    "V": {
+      "item": "underneathtime:void_frame"
+    },
+    "L": {
+      "item": "kubejs:mm_parallax_lens"
+    },
+    "M": {
+      "item": "underneathtime:midnight"
+    },
+    "A": {
+      "item": "underneathtime:month_producer"
+    },
+    "S": {
+      "item": "underneathtime:spacetime_alloy"
+    }
+  },
+  "result": {
+    "item": "underneathtime:year_producer"
+  }
+}

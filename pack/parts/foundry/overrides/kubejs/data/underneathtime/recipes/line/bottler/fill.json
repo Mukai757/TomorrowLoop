@@ -1,0 +1,18 @@
+{
+  "type": "thermal:bottler",
+  "ingredients": [
+    {
+      "item": "kubejs:line_pulse"
+    },
+    {
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 900
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_charged"
+    }
+  ],
+  "energy": 8100
+}

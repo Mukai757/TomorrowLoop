@@ -1,0 +1,14 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "underneathtime:deep_time_ore"
+    }
+  ],
+  "results": [
+    {
+      "item": "underneathtime:time_diamond"
+    }
+  ],
+  "processingTime": 380
+}

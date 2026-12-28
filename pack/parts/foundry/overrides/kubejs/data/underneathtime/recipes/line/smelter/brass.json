@@ -1,0 +1,22 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 2
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    },
+    {
+      "item": "underneathtime:time_sand"
+    }
+  ],
+  "result": [
+    {
+      "item": "underneathtime:brass_plate",
+      "count": 6
+    }
+  ],
+  "energy": 3200
+}

@@ -1,0 +1,17 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "underneathtime:resonant_wire"
+    },
+    {
+      "item": "thermal:lumium_nugget"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_filament",
+      "count": 2
+    }
+  ]
+}

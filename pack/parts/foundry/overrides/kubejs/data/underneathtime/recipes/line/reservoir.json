@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GRG",
+    "SPS",
+    "GRG"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "kubejs:line_seal"
+    },
+    "P": {
+      "item": "underneathtime:brass_plate"
+    }
+  },
+  "result": {
+    "item": "underneathtime:conduit",
+    "count": 12
+  }
+}

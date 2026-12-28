@@ -1,0 +1,23 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "underneathtime:space_dust",
+      "count": 2
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 2
+    },
+    {
+      "item": "thermal:invar_ingot"
+    }
+  ],
+  "result": [
+    {
+      "item": "underneathtime:space_alloy",
+      "count": 3
+    }
+  ],
+  "energy": 4600
+}

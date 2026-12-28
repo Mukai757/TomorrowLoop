@@ -1,0 +1,14 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "item": "kubejs:line_strip"
+  },
+  "input1": {
+    "item": "kubejs:line_ceramic"
+  },
+  "result": {
+    "item": "kubejs:line_seal",
+    "count": 2
+  },
+  "time": 240
+}

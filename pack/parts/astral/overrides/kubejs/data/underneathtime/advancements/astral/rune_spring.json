@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "first": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "botania:rune_spring"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

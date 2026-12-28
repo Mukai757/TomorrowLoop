@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "ae2:engineering_processor"
+    },
+    "middle": {
+      "item": "kubejs:line_filament"
+    },
+    "bottom": {
+      "item": "kubejs:line_processor"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_matrix"
+  }
+}

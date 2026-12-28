@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:crusher",
+  "energy": 4600,
+  "input": {
+    "item": "underneathtime:deep_time_ore"
+  },
+  "result": {
+    "item": "underneathtime:time_diamond"
+  },
+  "secondaries": []
+}

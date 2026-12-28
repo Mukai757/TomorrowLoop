@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FTF",
+    "GEG",
+    "AXA"
+  ],
+  "key": {
+    "F": {
+      "item": "kubejs:mm_phase_fiber"
+    },
+    "T": {
+      "item": "twilightforest:ironwood_ingot"
+    },
+    "G": {
+      "item": "kubejs:astral_verdant_core"
+    },
+    "E": {
+      "item": "kubejs:line_echo"
+    },
+    "A": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "X": {
+      "item": "botania:terrasteel_ingot"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_conductor"
+  }
+}

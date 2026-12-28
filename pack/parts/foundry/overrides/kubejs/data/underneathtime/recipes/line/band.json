@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PQP",
+    "TTT"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "Q": {
+      "item": "underneathtime:time_crystal"
+    },
+    "T": {
+      "item": "thermal:tin_ingot"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_band",
+    "count": 4
+  }
+}

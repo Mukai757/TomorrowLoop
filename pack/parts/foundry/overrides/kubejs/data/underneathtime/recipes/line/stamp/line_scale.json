@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 2600,
+  "input": {
+    "item": "kubejs:line_mica"
+  },
+  "mold": "immersiveengineering:mold_plate",
+  "result": {
+    "item": "kubejs:line_scale",
+    "count": 3
+  }
+}

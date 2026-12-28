@@ -1,0 +1,14 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "underneathtime:brass_plate"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_strip",
+      "count": 3
+    }
+  ]
+}

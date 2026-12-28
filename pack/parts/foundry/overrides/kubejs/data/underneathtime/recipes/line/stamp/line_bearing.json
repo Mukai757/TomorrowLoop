@@ -1,0 +1,11 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 2600,
+  "input": {
+    "item": "kubejs:line_magnet"
+  },
+  "mold": "immersiveengineering:mold_gear",
+  "result": {
+    "item": "kubejs:line_bearing"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RFR",
+    " I "
+  ],
+  "key": {
+    "R": {
+      "item": "mekanism:alloy_infused"
+    },
+    "F": {
+      "item": "underneathtime:paradox_dust"
+    },
+    "I": {
+      "item": "thermal:invar_ingot"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_magnet",
+    "count": 2
+  }
+}

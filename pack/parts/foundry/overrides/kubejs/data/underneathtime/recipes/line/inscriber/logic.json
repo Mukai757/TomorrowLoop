@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "kubejs:line_band"
+    },
+    "middle": {
+      "item": "kubejs:line_charged"
+    },
+    "bottom": {
+      "item": "ae2:printed_silicon"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_processor"
+  }
+}

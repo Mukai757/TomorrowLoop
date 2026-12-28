@@ -1,0 +1,22 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "kubejs:line_mica"
+    },
+    {
+      "item": "minecraft:brick",
+      "count": 2
+    },
+    {
+      "item": "minecraft:clay_ball"
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_ceramic",
+      "count": 8
+    }
+  ],
+  "energy": 4800
+}

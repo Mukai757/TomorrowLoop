@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "kubejs:line_strip"
+    },
+    "middle": {
+      "item": "kubejs:line_charged"
+    },
+    "bottom": {
+      "item": "kubejs:line_strip"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_bearing"
+  }
+}

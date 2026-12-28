@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "kubejs:line_ceramic"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_cinder"
+    }
+  ],
+  "processingTime": 180
+}

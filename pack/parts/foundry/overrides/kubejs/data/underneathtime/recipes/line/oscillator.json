@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "ACA",
+    " R "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "A": {
+      "item": "underneathtime:resonant_wire"
+    },
+    "C": {
+      "item": "kubejs:line_charged"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_resonator"
+  }
+}

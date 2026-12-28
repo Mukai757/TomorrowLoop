@@ -1,0 +1,13 @@
+{
+  "type": "thermal:crucible",
+  "ingredient": {
+    "item": "underneathtime:time_crystal"
+  },
+  "result": [
+    {
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 180
+    }
+  ],
+  "energy": 1500
+}

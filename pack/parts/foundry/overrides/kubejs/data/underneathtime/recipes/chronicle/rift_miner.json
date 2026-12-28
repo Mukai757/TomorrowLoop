@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AHA",
+    "VPV",
+    "SCS"
+  ],
+  "key": {
+    "A": {
+      "item": "underneathtime:spacetime_alloy"
+    },
+    "H": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "V": {
+      "item": "underneathtime:void_crystal"
+    },
+    "P": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "S": {
+      "item": "kubejs:line_prism"
+    },
+    "C": {
+      "item": "underneathtime:star_core"
+    }
+  },
+  "result": {
+    "item": "underneathtime:rift_miner"
+  }
+}

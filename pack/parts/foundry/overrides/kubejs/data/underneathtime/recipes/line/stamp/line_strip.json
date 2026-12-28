@@ -1,0 +1,12 @@
+{
+  "type": "immersiveengineering:metal_press",
+  "energy": 2600,
+  "input": {
+    "item": "underneathtime:brass_plate"
+  },
+  "mold": "immersiveengineering:mold_wire",
+  "result": {
+    "item": "kubejs:line_strip",
+    "count": 4
+  }
+}

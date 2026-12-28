@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "mode": "press",
+  "ingredients": {
+    "top": {
+      "item": "kubejs:line_scale"
+    },
+    "middle": {
+      "item": "kubejs:line_band"
+    },
+    "bottom": {
+      "item": "ae2:calculation_processor"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_snapshot"
+  }
+}

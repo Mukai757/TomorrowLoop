@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "item": "kubejs:line_magnet"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "immersiveengineering:component_steel"
+    }
+  },
+  "output": {
+    "item": "kubejs:line_bearing",
+    "count": 2
+  }
+}

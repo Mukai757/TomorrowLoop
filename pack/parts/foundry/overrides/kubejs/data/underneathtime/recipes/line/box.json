@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EHE",
+    "CMC",
+    "SBS"
+  ],
+  "key": {
+    "E": {
+      "item": "thermal:enderium_ingot"
+    },
+    "H": {
+      "item": "ae2:engineering_processor"
+    },
+    "C": {
+      "item": "kubejs:line_matrix"
+    },
+    "M": {
+      "item": "kubejs:line_index"
+    },
+    "S": {
+      "item": "underneathtime:space_alloy"
+    },
+    "B": {
+      "item": "ae2:cell_component_16k"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_blackbox"
+  }
+}

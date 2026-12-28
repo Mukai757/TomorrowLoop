@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "FQF",
+    " V "
+  ],
+  "key": {
+    "L": {
+      "item": "underneathtime:moon_lens"
+    },
+    "F": {
+      "item": "kubejs:line_snapshot"
+    },
+    "Q": {
+      "item": "underneathtime:rift_glass"
+    },
+    "V": {
+      "item": "underneathtime:void_crystal"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_prism",
+    "count": 2
+  }
+}

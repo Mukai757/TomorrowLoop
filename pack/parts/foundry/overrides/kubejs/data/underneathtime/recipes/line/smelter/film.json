@@ -1,0 +1,21 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "kubejs:line_band"
+    },
+    {
+      "item": "kubejs:line_dark_ice"
+    },
+    {
+      "item": "underneathtime:void_pearl"
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_snapshot",
+      "count": 4
+    }
+  ],
+  "energy": 16800
+}

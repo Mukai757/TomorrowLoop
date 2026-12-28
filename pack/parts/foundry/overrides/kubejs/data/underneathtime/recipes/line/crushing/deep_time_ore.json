@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "underneathtime:deep_time_ore"
+    }
+  },
+  "output": {
+    "item": "underneathtime:time_diamond"
+  }
+}

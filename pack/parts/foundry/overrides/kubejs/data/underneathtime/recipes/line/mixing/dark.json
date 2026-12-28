@@ -1,0 +1,21 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 750
+    },
+    {
+      "item": "minecraft:blue_ice"
+    },
+    {
+      "item": "underneathtime:void_crystal"
+    }
+  ],
+  "results": [
+    {
+      "item": "kubejs:line_dark_ice",
+      "count": 3
+    }
+  ]
+}

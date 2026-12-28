@@ -1,0 +1,13 @@
+{
+  "type": "thermal:chiller",
+  "ingredient": {
+    "fluid": "underneathtime:chronoplasm",
+    "amount": 3600
+  },
+  "result": [
+    {
+      "item": "kubejs:line_dark_ice"
+    }
+  ],
+  "energy": 14400
+}

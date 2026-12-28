@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "BAB",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "kubejs:line_ceramic"
+    },
+    "B": {
+      "item": "minecraft:slime_ball"
+    },
+    "A": {
+      "item": "kubejs:line_strip"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_seal",
+    "count": 3
+  }
+}

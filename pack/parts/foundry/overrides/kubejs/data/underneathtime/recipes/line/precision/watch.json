@@ -1,0 +1,30 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": [
+    "  A  ",
+    " BAB ",
+    "ACDCA",
+    " BAB ",
+    "  A  "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:line_filament"
+    },
+    "B": {
+      "item": "thermal:invar_ingot"
+    },
+    "C": {
+      "item": "kubejs:line_charged"
+    },
+    "D": {
+      "type": "underneathtime:empty_vessel",
+      "item": "underneathtime:wristwatch"
+    }
+  },
+  "result": {
+    "type": "underneathtime:empty_vessel",
+    "item": "underneathtime:grand_watch"
+  },
+  "acceptMirrored": true
+}

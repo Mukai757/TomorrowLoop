@@ -1,0 +1,19 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "kubejs:line_cinder",
+      "count": 2
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_mica",
+      "count": 3
+    }
+  ],
+  "energy": 3900
+}

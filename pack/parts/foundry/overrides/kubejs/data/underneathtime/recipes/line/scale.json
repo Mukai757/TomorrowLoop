@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QGQ",
+    "BBB"
+  ],
+  "key": {
+    "Q": {
+      "item": "minecraft:quartz"
+    },
+    "G": {
+      "item": "minecraft:gold_nugget"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_scale",
+    "count": 3
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "INI",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "utline:punch"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "item": "thermal:nickel_ingot"
+    }
+  },
+  "result": {
+    "item": "thermal:invar_ingot",
+    "count": 8
+  }
+}

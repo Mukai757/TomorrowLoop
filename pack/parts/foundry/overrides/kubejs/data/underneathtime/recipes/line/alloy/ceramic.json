@@ -1,0 +1,14 @@
+{
+  "type": "immersiveengineering:alloy",
+  "input0": {
+    "item": "minecraft:brick"
+  },
+  "input1": {
+    "item": "kubejs:line_mica"
+  },
+  "result": {
+    "item": "kubejs:line_ceramic",
+    "count": 5
+  },
+  "time": 240
+}

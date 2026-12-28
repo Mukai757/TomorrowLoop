@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BSB",
+    "TCT",
+    "FPF"
+  ],
+  "key": {
+    "B": {
+      "item": "underneathtime:station_clock"
+    },
+    "S": {
+      "item": "kubejs:line_index"
+    },
+    "T": {
+      "item": "kubejs:mm_tide_brass"
+    },
+    "C": {
+      "item": "kubejs:line_blackbox"
+    },
+    "F": {
+      "item": "underneathtime:void_frame"
+    },
+    "P": {
+      "item": "underneathtime:eternity"
+    }
+  },
+  "result": {
+    "item": "utline:signal"
+  }
+}

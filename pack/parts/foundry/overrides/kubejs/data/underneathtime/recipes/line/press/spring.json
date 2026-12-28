@@ -1,0 +1,13 @@
+{
+  "type": "thermal:press",
+  "ingredient": {
+    "item": "underneathtime:brass_plate"
+  },
+  "result": [
+    {
+      "item": "kubejs:line_strip",
+      "count": 3
+    }
+  ],
+  "energy": 2200
+}

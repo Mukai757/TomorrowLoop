@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "item": "kubejs:line_snapshot"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "underneathtime:void_crystal"
+    }
+  },
+  "output": {
+    "item": "kubejs:line_prism"
+  }
+}

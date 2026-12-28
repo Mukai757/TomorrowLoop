@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "utline:punch"
+    },
+    {
+      "item": "utline:punch"
+    },
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "item": "minecraft:end_stone"
+    },
+    {
+      "item": "underneathtime:void_crystal"
+    }
+  ],
+  "result": {
+    "item": "minecraft:shulker_shell"
+  }
+}

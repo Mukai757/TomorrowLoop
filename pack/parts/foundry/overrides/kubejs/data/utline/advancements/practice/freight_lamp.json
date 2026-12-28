@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "obtain_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "thermal:tin_ingot"
+            ],
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    },
+    "obtain_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:glowstone_dust"
+            ],
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  }
+}

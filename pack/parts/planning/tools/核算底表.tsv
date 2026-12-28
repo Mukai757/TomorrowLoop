@@ -1,0 +1,821 @@
+情景	键	名称	需用	批数	余料	配方或来源
+七站就绪	minecraft:obsidian	黑曜石	21			外采
+七站就绪	minecraft:stone_bricks	石砖	3			外采
+七站就绪	minecraft:glowstone_dust	荧石粉	74			外采
+七站就绪	minecraft:iron_ingot	铁锭	94			外采
+七站就绪	minecraft:clock	时钟	11			外采
+七站就绪	minecraft:gold_nugget	金粒	78			外采
+七站就绪	minecraft:redstone	红石粉	575			外采
+七站就绪	minecraft:diamond	钻石	24			外采
+七站就绪	minecraft:copper_ingot	铜锭	28			外采
+七站就绪	create:railway_casing	列车机壳	2			外采
+七站就绪	immersiveengineering:component_steel	钢机械零件	5			外采
+七站就绪	mekanism:alloy_atomic	原子合金	1			外采
+七站就绪	ae2:calculation_processor	运算处理器	46			外采
+七站就绪	ae2:singularity	奇点	2			外采
+七站就绪	mekanism:ultimate_control_circuit	终极控制电路	2			外采
+七站就绪	create:precision_mechanism	精密构件	6			外采
+七站就绪	thermal:invar_gear	殷钢齿轮	8			外采
+七站就绪	minecraft:bell	钟	1			外采
+七站就绪	ae2:engineering_processor	工程处理器	19			外采
+七站就绪	thermal:enderium_ingot	末影锭	8			外采
+七站就绪	mekanism:teleportation_core	传送核心	2			外采
+七站就绪	minecraft:book	书	4			外采
+七站就绪	ae2:logic_processor	逻辑处理器	98			外采
+七站就绪	minecraft:packed_ice	浮冰	12			外采
+七站就绪	minecraft:paper	纸	32			外采
+七站就绪	thermal:tin_ingot	锡锭	36			外采
+七站就绪	thermal:lumium_ingot	流明锭	8			外采
+七站就绪	minecraft:brick	红砖	3			外采
+七站就绪	minecraft:charcoal	木炭	3			外采
+七站就绪	ae2:printed_silicon	硅板	15			外采
+七站就绪	thermal:invar_ingot	殷钢锭	14			外采
+七站就绪	ae2:certus_quartz_crystal	赛特斯石英水晶	356			外采
+七站就绪	ae2:quartz_glass	石英玻璃	46			外采
+七站就绪	thermal:signalum_plate	信素板	4			外采
+七站就绪	thermal:enderium_plate	末影板	4			外采
+七站就绪	ae2:fluix_pearl	福鲁伊克斯珍珠	16			外采
+七站就绪	ae2:energy_cell	能源元件	2			外采
+七站就绪	ae2:white_smart_dense_cable	白色ME致密线缆	2			外采
+七站就绪	twilightforest:torchberries	火炬浆果	1			外采
+七站就绪	utline:punch	联运戳	2			外采
+七站就绪	minecraft:amethyst_shard	紫水晶碎片	119			外采
+七站就绪	minecraft:gold_ingot	金锭	4			外采
+七站就绪	minecraft:sand	沙子	4			外采
+七站就绪	minecraft:ender_pearl	末影珍珠	13			外采
+七站就绪	minecraft:chorus_fruit	紫颂果	6			外采
+七站就绪	minecraft:end_crystal	末地水晶	5			外采
+七站就绪	minecraft:quartz	下界石英	52			外采
+七站就绪	minecraft:glass	玻璃	38			外采
+七站就绪	minecraft:amethyst_block	紫水晶块	3			外采
+七站就绪	thermal:bronze_ingot	青铜锭	8			外采
+七站就绪	thermal:electrum_ingot	琥珀金锭	4			外采
+七站就绪	ae2:quartz_fiber	石英纤维	4			外采
+七站就绪	ae2:fluix_crystal	福鲁伊克斯水晶	2			外采
+七站就绪	minecraft:string	线	20			外采
+七站就绪	ae2:quartz_vibrant_glass	聚能石英玻璃	2			外采
+七站就绪	minecraft:iron_nugget	铁粒	2			外采
+七站就绪	botania:livingrock	活石	18			外采
+七站就绪	minecraft:prismarine_crystals	海晶砂粒	6			外采
+七站就绪	ars_nouveau:magebloom_fiber	法师之花纤维	8			外采
+七站就绪	ars_nouveau:source_gem	魔源宝石	12			外采
+七站就绪	ars_nouveau:magebloom	法师之花	5			外采
+七站就绪	farmersdelight:rich_soil	沃土	5			外采
+七站就绪	kubejs:astral_dew_blossom	晨露花	10			外采
+七站就绪	kubejs:astral_moonrice_head	月晷稻穗	6			外采
+七站就绪	minecraft:gunpowder	火药	10			外采
+七站就绪	minecraft:brown_mushroom	棕色蘑菇	3			外采
+七站就绪	minecraft:coal_block	煤炭块	3			外采
+七站就绪	minecraft:stone	石头	3			外采
+七站就绪	minecraft:bone_meal	骨粉	1			外采
+七站就绪	minecraft:fishing_rod	钓鱼竿	1			外采
+七站就绪	minecraft:sugar_cane	甘蔗	1			外采
+七站就绪	minecraft:dirt	泥土	5			外采
+七站就绪	minecraft:wheat_seeds	小麦种子	5			外采
+七站就绪	minecraft:stone_button	石头按钮	3			外采
+七站就绪	underneathtime:paradox_dust	悖论尘	24	12		核心 · TIME_PULVERIZER
+七站就绪	underneathtime:obsidian_bricks	黑曜砖	20	3	4	underneathtime:chronicle/obsidian_bricks
+七站就绪	underneathtime:prismatic_dust	棱光尘	18	9		核心 · TIME_PULVERIZER
+七站就绪	botania:manasteel_ingot	魔力钢锭	5	5		botania:mana_infusion/manasteel
+七站就绪	botania:mana_diamond	魔力钻石	8	8		botania:mana_infusion/mana_diamond
+七站就绪	underneathtime:space_coil	空间线圈	2	1		underneathtime:chronicle/space_coil
+七站就绪	underneathtime:brass_plate	黄铜压板	40	10		核心 · ALLOY_PRESS
+七站就绪	ae2:cell_component_1k	1k ME存储组件	89	89		ae2:network/cells/item_storage_components_cell_1k_part
+七站就绪	ae2:spatial_cell_component_2	2³空间组件	4	4		ae2:network/cells/spatial_components
+七站就绪	ae2:quantum_ring	ME量子环	2	2		ae2:network/blocks/quantum_ring
+七站就绪	twilightforest:ironwood_ingot	铁木锭	1	1	3	underneathtime:line/trade_ore
+七站就绪	underneathtime:time_sand	时之砂	209	70	1	核心 · TIME_PULVERIZER
+七站就绪	botania:mana_pearl	魔力珍珠	1	1		botania:mana_infusion/mana_pearl
+七站就绪	underneathtime:space_dust	空之尘	103	52	1	核心 · TIME_PULVERIZER
+七站就绪	botania:mana_glass	魔力玻璃	4	4		botania:mana_infusion/mana_glass
+七站就绪	botania:mana_string	蕴魔丝线	8	8		botania:mana_infusion/mana_string
+七站就绪	kubejs:astral_pollen	星露粉	10	5		kubejs:astral/board/dawnflower
+七站就绪	kubejs:astral_pearl_rice	月珠米	11	6	1	kubejs:astral/board/moonrice
+七站就绪	botania:mana_powder	魔力尘	10	10		botania:mana_infusion/mana_powder_dust
+七站就绪	ars_nouveau:earth_essence	土之精华	5	5		ars_nouveau:imbuement_earth_essence
+七站就绪	ars_nouveau:manipulation_essence	操纵之精华	3	3		ars_nouveau:imbuement_manipulation_essence
+七站就绪	underneathtime:void_pearl	虚空珠	12	12		核心 · PARADOX_FURNACE
+七站就绪	underneathtime:memory_foil	记忆箔	10	4	2	核心 · ALLOY_PRESS
+七站就绪	underneathtime:star_inlay	星砂嵌板	4	1		underneathtime:chronicle/star_inlay
+七站就绪	underneathtime:brass_casing	黄铜机壳	4	2		underneathtime:chronicle/brass_casing
+七站就绪	underneathtime:resonant_wire	共振线	47	8	1	核心 · ALLOY_PRESS
+七站就绪	kubejs:mm_conductor	叠片铜柱	1	1	15	underneathtime:mm/conductor
+七站就绪	ae2:spatial_cell_component_16	16³空间组件	1	1		ae2:network/cells/spatial_components_0
+七站就绪	kubejs:line_cinder	余烬砂	10	3	2	underneathtime:line/cinder
+七站就绪	underneathtime:time_crystal	时之晶体	93	47	1	核心 · ALLOY_PRESS
+七站就绪	underneathtime:moon_lens	月相透镜	10	5		核心 · 第一束光
+七站就绪	kubejs:mm_dew_salt	晨露盐	6	1	2	ut_rain_dew_salt
+七站就绪	botania:terrasteel_ingot	泰拉钢锭	1	1		botania:terra_plate/terrasteel_ingot
+七站就绪	underneathtime:space_alloy	空间合金	71	36	1	核心 · ALLOY_PRESS
+七站就绪	underneathtime:rift_glass	裂隙玻璃	6	1		核心 · ALLOY_PRESS
+七站就绪	underneathtime:void_crystal	虚空晶	11	6	1	核心 · STAR_LOOM
+七站就绪	kubejs:astral_dewdrop	星露晶滴	10	10		kubejs:astral/pool/distill
+七站就绪	botania:rune_earth	地之符文	5	3	1	botania:runic_altar/earth
+七站就绪	botania:rune_water	水之符文	1	1	1	botania:runic_altar/water
+七站就绪	kubejs:line_filament	流明导丝	23	4	1	underneathtime:line/filament
+七站就绪	underneathtime:light_spool	光线轴	13	7	1	核心 · STAR_LOOM
+七站就绪	create:track	列车轨道	2	1	4	underneathtime:line/cutting/tracker
+七站就绪	kubejs:line_magnet	无影磁极	10	10		underneathtime:line/alloy/invar
+七站就绪	underneathtime:time_fragment	时间碎片	136	68		underneathtime:chronicle/time_fragment
+七站就绪	kubejs:line_band	方位载带	48	12		underneathtime:line/band
+七站就绪	underneathtime:yesterday	昨日	4	4		核心 · DISTILLER
+七站就绪	underneathtime:station_clock	报时钟	6	3		underneathtime:chronicle/station_clock
+七站就绪	underneathtime:orbital_gear	轨道齿轮	10	5		核心 · ALLOY_PRESS
+七站就绪	underneathtime:horizon_plate	视界板	11	6	1	核心 · ALLOY_PRESS
+七站就绪	kubejs:astral_dawn_thread	晨光纱	11	4	1	kubejs:astral/altar/dawn_thread
+七站就绪	kubejs:astral_tide_rune	潮汐符印	12	6		kubejs:astral/altar/coastal_tide
+七站就绪	underneathtime:zenith_prism	天顶棱镜	5	3	1	核心 · 星光六面
+七站就绪	underneathtime:time_diamond	时间钻石	16	16		underneathtime:chronicle/time_diamond
+七站就绪	kubejs:mm_hourglass	时间玻片	10	3	2	ut_rain_hourglass
+七站就绪	kubejs:line_snapshot	冻结底片	12	6		underneathtime:line/image
+七站就绪	kubejs:line_pulse	脉冲簧	23	23		underneathtime:line/enriching/line_band
+七站就绪	kubejs:line_bearing	双相轴承	7	4	1	underneathtime:line/bearing
+七站就绪	kubejs:astral_verdant_core	四季种核	5	5		kubejs:astral/apparatus/verdant_core
+七站就绪	underneathtime:tomorrow	明日	4	4		核心 · DISTILLER
+七站就绪	underneathtime:chrono_ingot	时锭	32	16		核心 · STAR_LOOM
+七站就绪	kubejs:mm_tide_brass	潮生铜锭	10	2	6	ut_tide_tide_brass
+七站就绪	kubejs:line_prism	远星折光镜	4	2		underneathtime:line/prism
+七站就绪	kubejs:line_charged	蓄相簧	23	23		underneathtime:line/enriching/line_pulse
+七站就绪	underneathtime:midnight	午夜	3	3		核心 · SPINDLE
+七站就绪	underneathtime:spacetime_alloy	时空合金	17	9	1	核心 · SPINDLE
+七站就绪	kubejs:astral_ephemeris	星历算片	7	4	1	kubejs:astral/altar/ephemeris
+七站就绪	kubejs:mm_anchor_ring	锚定环	8	2		ut_tide_anchor_ring
+七站就绪	kubejs:line_processor	时序处理器	15	15		underneathtime:line/inscriber/logic
+七站就绪	kubejs:line_resonator	定相振子	4	4		underneathtime:line/enriching/line_charged
+七站就绪	underneathtime:star_core	星核	9	5	1	核心 · SPINDLE
+七站就绪	kubejs:mm_phase_shuttle	折跃梭	6	2	2	ut_loom_phase_shuttle
+七站就绪	kubejs:line_almanac	白昼底本	4	4		underneathtime:line/manual
+七站就绪	kubejs:line_matrix	换线背板	7	7		underneathtime:line/inscriber/matrix
+七站就绪	underneathtime:void_frame	虚空框架	3	3		核心 · SPINDLE
+七站就绪	kubejs:astral_orbit_weave	天幕织网	3	3		kubejs:astral/apparatus/orbit_weave
+七站就绪	kubejs:mm_phase_fiber	相位丝	16	2		ut_loom_phase_fiber
+七站就绪	kubejs:line_engine	时差引擎	3	3		underneathtime:line/engine
+七站就绪	underneathtime:eternity	永恒之心	2	2		核心 · DISTILLER
+七站就绪	kubejs:mm_punched_tape	定址纸带	6	1		ut_archive_punched_tape
+七站就绪	kubejs:line_bogie	一号部件·浮轨转向架	1	1		underneathtime:line/bogie
+七站就绪	kubejs:mm_memory_matrix	记忆矩阵	7	3	2	ut_archive_memory_matrix
+七站就绪	kubejs:line_index	站点索引	3	2	1	underneathtime:line/directory
+七站就绪	ae2:cell_component_4k	4k ME存储组件	29	29		ae2:network/cells/item_storage_components_cell_4k_part
+七站就绪	kubejs:mm_splitter	分光棱镜	4	1		ut_binary_splitter
+七站就绪	kubejs:mm_parallax_lens	视差透镜	6	2		ut_binary_parallax_lens
+七站就绪	kubejs:line_ephemeron	三号部件·全天星历盘	1	1		underneathtime:line/ephemeron
+七站就绪	kubejs:line_echo	渡口钟鸣	1	1		underneathtime:line/ringing
+七站就绪	kubejs:mm_event_ingot	引力致密锭	4	1	2	ut_horizon_event_ingot
+七站就绪	kubejs:line_conductor	四号部件·列车长的胸针	1	1		underneathtime:line/conductor
+七站就绪	ae2:cell_component_16k	16k ME存储组件	9	9		ae2:network/cells/item_storage_components_cell_16k_part
+七站就绪	kubejs:mm_horizon_core	视界核	6	2		ut_horizon_horizon_core
+七站就绪	kubejs:line_blackbox	旧车黑匣	2	2		underneathtime:line/box
+七站就绪	kubejs:line_tunnel	二号部件·折叠隧道锚	1	1		underneathtime:line/tunnel
+七站就绪	kubejs:line_relay	子午换向器	2	2		underneathtime:line/relay
+七站就绪	kubejs:mm_solstice	至点时标	2	1		ut_meridian_solstice
+七站就绪	utline:signal	第十三号始发站	1	1		underneathtime:line/signal
+七站就绪	kubejs:line_midnight	六号部件·零点发车令	1	1		underneathtime:line/midnight
+七站就绪	ae2:cell_component_64k	64k ME存储组件	2	2		ae2:network/cells/item_storage_components_cell_64k_part
+七站就绪	kubejs:mm_meridian_heart	子午天枢	1	1		ut_meridian_meridian_heart
+七站就绪	kubejs:line_singularity	五号部件·子午线阵列	1	1		underneathtime:line/singularity
+省料线路	minecraft:obsidian	黑曜石	21			外采
+省料线路	minecraft:stone_bricks	石砖	3			外采
+省料线路	minecraft:glowstone_dust	荧石粉	39			外采
+省料线路	minecraft:iron_ingot	铁锭	100			外采
+省料线路	minecraft:clock	时钟	12			外采
+省料线路	minecraft:gold_nugget	金粒	83			外采
+省料线路	minecraft:redstone	红石粉	285			外采
+省料线路	minecraft:diamond	钻石	25			外采
+省料线路	minecraft:copper_ingot	铜锭	30			外采
+省料线路	create:railway_casing	列车机壳	2			外采
+省料线路	immersiveengineering:component_steel	钢机械零件	5			外采
+省料线路	mekanism:alloy_atomic	原子合金	1			外采
+省料线路	ae2:calculation_processor	运算处理器	30			外采
+省料线路	ae2:singularity	奇点	2			外采
+省料线路	mekanism:ultimate_control_circuit	终极控制电路	2			外采
+省料线路	create:precision_mechanism	精密构件	6			外采
+省料线路	thermal:invar_gear	殷钢齿轮	8			外采
+省料线路	minecraft:bell	钟	1			外采
+省料线路	ae2:engineering_processor	工程处理器	21			外采
+省料线路	thermal:enderium_ingot	末影锭	12			外采
+省料线路	mekanism:teleportation_core	传送核心	2			外采
+省料线路	minecraft:book	书	4			外采
+省料线路	ae2:logic_processor	逻辑处理器	54			外采
+省料线路	minecraft:packed_ice	浮冰	12			外采
+省料线路	minecraft:paper	纸	40			外采
+省料线路	thermal:tin_ingot	锡锭	36			外采
+省料线路	thermal:lumium_ingot	流明锭	12			外采
+省料线路	minecraft:brick	红砖	3			外采
+省料线路	minecraft:charcoal	木炭	3			外采
+省料线路	ae2:printed_silicon	硅板	15			外采
+省料线路	thermal:invar_ingot	殷钢锭	14			外采
+省料线路	ae2:certus_quartz_crystal	赛特斯石英水晶	176			外采
+省料线路	ae2:quartz_glass	石英玻璃	12			外采
+省料线路	thermal:signalum_plate	信素板	20			外采
+省料线路	thermal:enderium_plate	末影板	10			外采
+省料线路	ae2:fluix_pearl	福鲁伊克斯珍珠	16			外采
+省料线路	ae2:energy_cell	能源元件	2			外采
+省料线路	ae2:white_smart_dense_cable	白色ME致密线缆	2			外采
+省料线路	twilightforest:torchberries	火炬浆果	1			外采
+省料线路	utline:punch	联运戳	2			外采
+省料线路	minecraft:amethyst_shard	紫水晶碎片	124			外采
+省料线路	minecraft:gold_ingot	金锭	4			外采
+省料线路	minecraft:sand	沙子	4			外采
+省料线路	minecraft:ender_pearl	末影珍珠	13			外采
+省料线路	minecraft:chorus_fruit	紫颂果	6			外采
+省料线路	minecraft:end_crystal	末地水晶	5			外采
+省料线路	minecraft:quartz	下界石英	55			外采
+省料线路	minecraft:glass	玻璃	40			外采
+省料线路	minecraft:amethyst_block	紫水晶块	3			外采
+省料线路	thermal:bronze_ingot	青铜锭	8			外采
+省料线路	thermal:electrum_ingot	琥珀金锭	4			外采
+省料线路	ae2:quartz_fiber	石英纤维	4			外采
+省料线路	ae2:fluix_crystal	福鲁伊克斯水晶	3			外采
+省料线路	minecraft:string	线	26			外采
+省料线路	ae2:quartz_vibrant_glass	聚能石英玻璃	4			外采
+省料线路	minecraft:iron_nugget	铁粒	2			外采
+省料线路	botania:livingrock	活石	18			外采
+省料线路	minecraft:prismarine_crystals	海晶砂粒	6			外采
+省料线路	ars_nouveau:magebloom_fiber	法师之花纤维	8			外采
+省料线路	ars_nouveau:source_gem	魔源宝石	12			外采
+省料线路	ars_nouveau:magebloom	法师之花	5			外采
+省料线路	farmersdelight:rich_soil	沃土	5			外采
+省料线路	kubejs:astral_dew_blossom	晨露花	10			外采
+省料线路	kubejs:astral_moonrice_head	月晷稻穗	6			外采
+省料线路	minecraft:gunpowder	火药	10			外采
+省料线路	minecraft:brown_mushroom	棕色蘑菇	3			外采
+省料线路	minecraft:coal_block	煤炭块	3			外采
+省料线路	minecraft:stone	石头	3			外采
+省料线路	minecraft:bone_meal	骨粉	1			外采
+省料线路	minecraft:fishing_rod	钓鱼竿	1			外采
+省料线路	minecraft:sugar_cane	甘蔗	1			外采
+省料线路	minecraft:dirt	泥土	5			外采
+省料线路	minecraft:wheat_seeds	小麦种子	5			外采
+省料线路	minecraft:stone_button	石头按钮	3			外采
+省料线路	underneathtime:paradox_dust	悖论尘	24	12		核心 · TIME_PULVERIZER
+省料线路	underneathtime:obsidian_bricks	黑曜砖	20	3	4	underneathtime:chronicle/obsidian_bricks
+省料线路	underneathtime:prismatic_dust	棱光尘	19	10	1	核心 · TIME_PULVERIZER
+省料线路	botania:manasteel_ingot	魔力钢锭	5	5		botania:mana_infusion/manasteel
+省料线路	botania:mana_diamond	魔力钻石	8	8		botania:mana_infusion/mana_diamond
+省料线路	underneathtime:space_coil	空间线圈	2	1		underneathtime:chronicle/space_coil
+省料线路	underneathtime:brass_plate	黄铜压板	41	11	3	核心 · ALLOY_PRESS
+省料线路	ae2:cell_component_1k	1k ME存储组件	44	44		ae2:network/cells/item_storage_components_cell_1k_part
+省料线路	ae2:spatial_cell_component_2	2³空间组件	4	4		ae2:network/cells/spatial_components
+省料线路	ae2:quantum_ring	ME量子环	2	2		ae2:network/blocks/quantum_ring
+省料线路	twilightforest:ironwood_ingot	铁木锭	1	1	3	underneathtime:line/trade_ore
+省料线路	underneathtime:time_sand	时之砂	219	73		核心 · TIME_PULVERIZER
+省料线路	botania:mana_pearl	魔力珍珠	1	1		botania:mana_infusion/mana_pearl
+省料线路	underneathtime:space_dust	空之尘	109	55	1	核心 · TIME_PULVERIZER
+省料线路	botania:mana_glass	魔力玻璃	4	4		botania:mana_infusion/mana_glass
+省料线路	botania:mana_string	蕴魔丝线	8	8		botania:mana_infusion/mana_string
+省料线路	kubejs:astral_pollen	星露粉	10	5		kubejs:astral/board/dawnflower
+省料线路	kubejs:astral_pearl_rice	月珠米	11	6	1	kubejs:astral/board/moonrice
+省料线路	botania:mana_powder	魔力尘	10	10		botania:mana_infusion/mana_powder_dust
+省料线路	ars_nouveau:earth_essence	土之精华	5	5		ars_nouveau:imbuement_earth_essence
+省料线路	ars_nouveau:manipulation_essence	操纵之精华	3	3		ars_nouveau:imbuement_manipulation_essence
+省料线路	underneathtime:void_pearl	虚空珠	12	12		核心 · PARADOX_FURNACE
+省料线路	underneathtime:memory_foil	记忆箔	12	4		核心 · ALLOY_PRESS
+省料线路	underneathtime:star_inlay	星砂嵌板	4	1		underneathtime:chronicle/star_inlay
+省料线路	underneathtime:brass_casing	黄铜机壳	4	2		underneathtime:chronicle/brass_casing
+省料线路	underneathtime:resonant_wire	共振线	53	9	1	核心 · ALLOY_PRESS
+省料线路	kubejs:mm_conductor	叠片铜柱	1	1	15	underneathtime:mm/conductor
+省料线路	ae2:spatial_cell_component_16	16³空间组件	1	1		ae2:network/cells/spatial_components_0
+省料线路	kubejs:line_cinder	余烬砂	10	3	2	underneathtime:line/cinder
+省料线路	underneathtime:time_crystal	时之晶体	97	49	1	核心 · ALLOY_PRESS
+省料线路	underneathtime:moon_lens	月相透镜	11	6	1	核心 · 第一束光
+省料线路	kubejs:mm_dew_salt	晨露盐	6	1	2	ut_rain_dew_salt
+省料线路	botania:terrasteel_ingot	泰拉钢锭	1	1		botania:terra_plate/terrasteel_ingot
+省料线路	underneathtime:space_alloy	空间合金	77	39	1	核心 · ALLOY_PRESS
+省料线路	underneathtime:rift_glass	裂隙玻璃	6	1		核心 · ALLOY_PRESS
+省料线路	underneathtime:void_crystal	虚空晶	12	6		核心 · STAR_LOOM
+省料线路	kubejs:astral_dewdrop	星露晶滴	10	10		kubejs:astral/pool/distill
+省料线路	botania:rune_earth	地之符文	5	3	1	botania:runic_altar/earth
+省料线路	botania:rune_water	水之符文	1	1	1	botania:runic_altar/water
+省料线路	kubejs:line_filament	流明导丝	23	4	1	underneathtime:line/filament
+省料线路	underneathtime:light_spool	光线轴	15	8	1	核心 · STAR_LOOM
+省料线路	create:track	列车轨道	2	1	4	underneathtime:line/cutting/tracker
+省料线路	kubejs:line_magnet	无影磁极	10	10		underneathtime:line/alloy/invar
+省料线路	underneathtime:time_fragment	时间碎片	144	72		underneathtime:chronicle/time_fragment
+省料线路	kubejs:line_band	方位载带	48	12		underneathtime:line/band
+省料线路	underneathtime:yesterday	昨日	4	4		核心 · DISTILLER
+省料线路	underneathtime:station_clock	报时钟	6	3		underneathtime:chronicle/station_clock
+省料线路	underneathtime:orbital_gear	轨道齿轮	10	5		核心 · ALLOY_PRESS
+省料线路	underneathtime:horizon_plate	视界板	13	7	1	核心 · ALLOY_PRESS
+省料线路	kubejs:astral_dawn_thread	晨光纱	11	4	1	kubejs:astral/altar/dawn_thread
+省料线路	kubejs:astral_tide_rune	潮汐符印	12	6		kubejs:astral/altar/coastal_tide
+省料线路	underneathtime:zenith_prism	天顶棱镜	5	3	1	核心 · 星光六面
+省料线路	underneathtime:time_diamond	时间钻石	17	17		underneathtime:chronicle/time_diamond
+省料线路	kubejs:mm_hourglass	时间玻片	10	3	2	ut_rain_hourglass
+省料线路	kubejs:line_snapshot	冻结底片	12	6		underneathtime:line/image
+省料线路	kubejs:line_pulse	脉冲簧	23	23		underneathtime:line/enriching/line_band
+省料线路	kubejs:line_bearing	双相轴承	7	4	1	underneathtime:line/bearing
+省料线路	kubejs:astral_verdant_core	四季种核	5	5		kubejs:astral/apparatus/verdant_core
+省料线路	underneathtime:tomorrow	明日	4	4		核心 · DISTILLER
+省料线路	underneathtime:chrono_ingot	时锭	34	17		核心 · STAR_LOOM
+省料线路	kubejs:mm_tide_brass	潮生铜锭	10	2	6	ut_tide_tide_brass
+省料线路	kubejs:line_prism	远星折光镜	4	2		underneathtime:line/prism
+省料线路	kubejs:line_charged	蓄相簧	23	23		underneathtime:line/enriching/line_pulse
+省料线路	underneathtime:midnight	午夜	3	3		核心 · SPINDLE
+省料线路	underneathtime:spacetime_alloy	时空合金	17	9	1	核心 · SPINDLE
+省料线路	kubejs:astral_ephemeris	星历算片	7	4	1	kubejs:astral/altar/ephemeris
+省料线路	kubejs:mm_anchor_ring	锚定环	8	2		ut_tide_anchor_ring
+省料线路	kubejs:line_processor	时序处理器	15	15		underneathtime:line/inscriber/logic
+省料线路	kubejs:line_resonator	定相振子	4	4		underneathtime:line/enriching/line_charged
+省料线路	underneathtime:star_core	星核	10	5		核心 · SPINDLE
+省料线路	kubejs:mm_phase_shuttle	折跃梭	7	2	1	ut_loom_phase_shuttle
+省料线路	kubejs:line_almanac	白昼底本	4	4		underneathtime:line/manual
+省料线路	kubejs:line_matrix	换线背板	7	7		underneathtime:line/inscriber/matrix
+省料线路	underneathtime:void_frame	虚空框架	3	3		核心 · SPINDLE
+省料线路	kubejs:astral_orbit_weave	天幕织网	3	3		kubejs:astral/apparatus/orbit_weave
+省料线路	kubejs:mm_phase_fiber	相位丝	20	3	4	ut_loom_phase_fiber
+省料线路	kubejs:line_engine	时差引擎	3	3		underneathtime:line/engine
+省料线路	underneathtime:eternity	永恒之心	2	2		核心 · DISTILLER
+省料线路	kubejs:mm_punched_tape	定址纸带	10	2	2	ut_archive_punched_tape
+省料线路	kubejs:line_bogie	一号部件·浮轨转向架	1	1		underneathtime:line/bogie
+省料线路	kubejs:mm_memory_matrix	记忆矩阵	15	5		ut_archive_memory_matrix
+省料线路	kubejs:line_index	站点索引	3	2	1	underneathtime:line/directory
+省料线路	ae2:cell_component_4k	4k ME存储组件	20	7	1	ut_archive_component
+省料线路	kubejs:mm_splitter	分光棱镜	6	2	2	ut_binary_splitter
+省料线路	kubejs:mm_parallax_lens	视差透镜	7	3	2	ut_binary_parallax_lens
+省料线路	kubejs:line_ephemeron	三号部件·全天星历盘	1	1		underneathtime:line/ephemeron
+省料线路	kubejs:line_echo	渡口钟鸣	1	1		underneathtime:line/ringing
+省料线路	kubejs:mm_event_ingot	引力致密锭	7	2	5	ut_horizon_event_ingot
+省料线路	kubejs:line_conductor	四号部件·列车长的胸针	1	1		underneathtime:line/conductor
+省料线路	ae2:cell_component_16k	16k ME存储组件	9	3		ut_horizon_component
+省料线路	kubejs:mm_horizon_core	视界核	6	2		ut_horizon_horizon_core
+省料线路	kubejs:line_blackbox	旧车黑匣	2	2		underneathtime:line/box
+省料线路	kubejs:line_tunnel	二号部件·折叠隧道锚	1	1		underneathtime:line/tunnel
+省料线路	kubejs:line_relay	子午换向器	2	2		underneathtime:line/relay
+省料线路	kubejs:mm_solstice	至点时标	2	1		ut_meridian_solstice
+省料线路	utline:signal	第十三号始发站	1	1		underneathtime:line/signal
+省料线路	kubejs:line_midnight	六号部件·零点发车令	1	1		underneathtime:line/midnight
+省料线路	ae2:cell_component_64k	64k ME存储组件	2	2		ae2:network/cells/item_storage_components_cell_64k_part
+省料线路	kubejs:mm_meridian_heart	子午天枢	1	1		ut_meridian_meridian_heart
+省料线路	kubejs:line_singularity	五号部件·子午线阵列	1	1		underneathtime:line/singularity
+补建末两站	minecraft:red_stained_glass	红色染色玻璃	24			外采
+补建末两站	minecraft:purple_stained_glass	紫色染色玻璃	12			外采
+补建末两站	minecraft:magma_block	岩浆块	6			外采
+补建末两站	minecraft:obsidian	黑曜石	88			外采
+补建末两站	minecraft:stone_bricks	石砖	25			外采
+补建末两站	minecraft:glowstone_dust	荧石粉	102			外采
+补建末两站	minecraft:iron_ingot	铁锭	154			外采
+补建末两站	minecraft:clock	时钟	14			外采
+补建末两站	minecraft:gold_nugget	金粒	111			外采
+补建末两站	minecraft:redstone	红石粉	720			外采
+补建末两站	minecraft:diamond	钻石	28			外采
+补建末两站	minecraft:copper_ingot	铜锭	144			外采
+补建末两站	create:railway_casing	列车机壳	2			外采
+补建末两站	immersiveengineering:component_steel	钢机械零件	5			外采
+补建末两站	mekanism:alloy_atomic	原子合金	1			外采
+补建末两站	ae2:calculation_processor	运算处理器	52			外采
+补建末两站	ae2:singularity	奇点	2			外采
+补建末两站	mekanism:ultimate_control_circuit	终极控制电路	2			外采
+补建末两站	create:precision_mechanism	精密构件	6			外采
+补建末两站	thermal:invar_gear	殷钢齿轮	8			外采
+补建末两站	minecraft:bell	钟	1			外采
+补建末两站	ae2:engineering_processor	工程处理器	22			外采
+补建末两站	thermal:enderium_ingot	末影锭	14			外采
+补建末两站	mekanism:teleportation_core	传送核心	2			外采
+补建末两站	minecraft:book	书	4			外采
+补建末两站	ae2:logic_processor	逻辑处理器	111			外采
+补建末两站	minecraft:packed_ice	浮冰	12			外采
+补建末两站	minecraft:paper	纸	40			外采
+补建末两站	thermal:tin_ingot	锡锭	36			外采
+补建末两站	thermal:lumium_ingot	流明锭	20			外采
+补建末两站	minecraft:brick	红砖	3			外采
+补建末两站	minecraft:charcoal	木炭	3			外采
+补建末两站	ae2:printed_silicon	硅板	15			外采
+补建末两站	thermal:invar_ingot	殷钢锭	24			外采
+补建末两站	ae2:certus_quartz_crystal	赛特斯石英水晶	404			外采
+补建末两站	ae2:quartz_glass	石英玻璃	53			外采
+补建末两站	thermal:signalum_plate	信素板	6			外采
+补建末两站	thermal:enderium_plate	末影板	6			外采
+补建末两站	ae2:fluix_pearl	福鲁伊克斯珍珠	16			外采
+补建末两站	ae2:energy_cell	能源元件	2			外采
+补建末两站	ae2:white_smart_dense_cable	白色ME致密线缆	2			外采
+补建末两站	twilightforest:torchberries	火炬浆果	1			外采
+补建末两站	utline:punch	联运戳	2			外采
+补建末两站	minecraft:amethyst_shard	紫水晶碎片	129			外采
+补建末两站	minecraft:gold_ingot	金锭	38			外采
+补建末两站	minecraft:sand	沙子	36			外采
+补建末两站	minecraft:ender_pearl	末影珍珠	14			外采
+补建末两站	minecraft:chorus_fruit	紫颂果	7			外采
+补建末两站	minecraft:end_crystal	末地水晶	5			外采
+补建末两站	minecraft:quartz	下界石英	77			外采
+补建末两站	minecraft:glass	玻璃	48			外采
+补建末两站	minecraft:amethyst_block	紫水晶块	6			外采
+补建末两站	thermal:bronze_ingot	青铜锭	20			外采
+补建末两站	thermal:electrum_ingot	琥珀金锭	8			外采
+补建末两站	ae2:quartz_fiber	石英纤维	6			外采
+补建末两站	ae2:fluix_crystal	福鲁伊克斯水晶	7			外采
+补建末两站	minecraft:string	线	50			外采
+补建末两站	ae2:quartz_vibrant_glass	聚能石英玻璃	6			外采
+补建末两站	minecraft:yellow_dye	黄色染料	1			外采
+补建末两站	thermal:lumium_glass	流明玻璃	8			外采
+补建末两站	minecraft:magenta_dye	品红色染料	1			外采
+补建末两站	thermal:enderium_glass	末影玻璃	66			外采
+补建末两站	minecraft:white_dye	白色染料	4			外采
+补建末两站	minecraft:cyan_dye	青色染料	14			外采
+补建末两站	minecraft:smooth_stone	平滑石头	32			外采
+补建末两站	minecraft:calcite	方解石	2			外采
+补建末两站	minecraft:clay_ball	黏土球	8			外采
+补建末两站	minecraft:iron_nugget	铁粒	24			外采
+补建末两站	minecraft:redstone_block	红石块	19			外采
+补建末两站	minecraft:chest	箱子	11			外采
+补建末两站	minecraft:hopper	漏斗	10			外采
+补建末两站	minecraft:bucket	铁桶	13			外采
+补建末两站	thermal:signalum_ingot	信素锭	6			外采
+补建末两站	minecraft:repeater	红石中继器	6			外采
+补建末两站	botania:livingrock	活石	18			外采
+补建末两站	minecraft:prismarine_crystals	海晶砂粒	6			外采
+补建末两站	ars_nouveau:magebloom_fiber	法师之花纤维	8			外采
+补建末两站	ars_nouveau:source_gem	魔源宝石	12			外采
+补建末两站	ars_nouveau:magebloom	法师之花	5			外采
+补建末两站	farmersdelight:rich_soil	沃土	5			外采
+补建末两站	kubejs:astral_dew_blossom	晨露花	10			外采
+补建末两站	kubejs:astral_moonrice_head	月晷稻穗	6			外采
+补建末两站	minecraft:gunpowder	火药	10			外采
+补建末两站	minecraft:brown_mushroom	棕色蘑菇	3			外采
+补建末两站	minecraft:coal_block	煤炭块	3			外采
+补建末两站	minecraft:stone	石头	3			外采
+补建末两站	minecraft:bone_meal	骨粉	1			外采
+补建末两站	minecraft:fishing_rod	钓鱼竿	1			外采
+补建末两站	minecraft:sugar_cane	甘蔗	1			外采
+补建末两站	minecraft:dirt	泥土	5			外采
+补建末两站	minecraft:wheat_seeds	小麦种子	5			外采
+补建末两站	minecraft:stone_button	石头按钮	3			外采
+补建末两站	underneathtime:paradox_dust	悖论尘	26	13		核心 · TIME_PULVERIZER
+补建末两站	underneathtime:obsidian_bricks	黑曜砖	194	25	6	underneathtime:chronicle/obsidian_bricks
+补建末两站	underneathtime:prismatic_dust	棱光尘	19	10	1	核心 · TIME_PULVERIZER
+补建末两站	botania:manasteel_ingot	魔力钢锭	5	5		botania:mana_infusion/manasteel
+补建末两站	botania:mana_diamond	魔力钻石	8	8		botania:mana_infusion/mana_diamond
+补建末两站	underneathtime:space_coil	空间线圈	4	2		underneathtime:chronicle/space_coil
+补建末两站	underneathtime:brass_plate	黄铜压板	134	34	2	核心 · ALLOY_PRESS
+补建末两站	ae2:cell_component_1k	1k ME存储组件	101	101		ae2:network/cells/item_storage_components_cell_1k_part
+补建末两站	ae2:spatial_cell_component_2	2³空间组件	4	4		ae2:network/cells/spatial_components
+补建末两站	ae2:quantum_ring	ME量子环	2	2		ae2:network/blocks/quantum_ring
+补建末两站	twilightforest:ironwood_ingot	铁木锭	1	1	3	underneathtime:line/trade_ore
+补建末两站	underneathtime:time_sand	时之砂	227	76	1	核心 · TIME_PULVERIZER
+补建末两站	modularmachinery:itemmodularium	模块化合金锭	32	7	3	modularmachinery:modularium_ingot
+补建末两站	botania:mana_pearl	魔力珍珠	1	1		botania:mana_infusion/mana_pearl
+补建末两站	underneathtime:space_dust	空之尘	153	77	1	核心 · TIME_PULVERIZER
+补建末两站	botania:mana_glass	魔力玻璃	4	4		botania:mana_infusion/mana_glass
+补建末两站	botania:mana_string	蕴魔丝线	8	8		botania:mana_infusion/mana_string
+补建末两站	kubejs:mm_porcelain	云瓷隔热瓦	32	2		underneathtime:mm/porcelain
+补建末两站	kubejs:astral_pollen	星露粉	10	5		kubejs:astral/board/dawnflower
+补建末两站	kubejs:astral_pearl_rice	月珠米	11	6	1	kubejs:astral/board/moonrice
+补建末两站	botania:mana_powder	魔力尘	10	10		botania:mana_infusion/mana_powder_dust
+补建末两站	ars_nouveau:earth_essence	土之精华	5	5		ars_nouveau:imbuement_earth_essence
+补建末两站	ars_nouveau:manipulation_essence	操纵之精华	3	3		ars_nouveau:imbuement_manipulation_essence
+补建末两站	underneathtime:void_pearl	虚空珠	13	13		核心 · PARADOX_FURNACE
+补建末两站	underneathtime:memory_foil	记忆箔	12	4		核心 · ALLOY_PRESS
+补建末两站	underneathtime:star_inlay	星砂嵌板	52	13		underneathtime:chronicle/star_inlay
+补建末两站	underneathtime:brass_casing	黄铜机壳	4	2		underneathtime:chronicle/brass_casing
+补建末两站	underneathtime:resonant_wire	共振线	73	13	5	核心 · ALLOY_PRESS
+补建末两站	kubejs:mm_casing	雨青机匣	99	7	13	underneathtime:mm/casing
+补建末两站	kubejs:mm_conductor	叠片铜柱	184	12	8	underneathtime:mm/conductor
+补建末两站	kubejs:line_strip	黄铜游丝	5	2	3	underneathtime:line/strip
+补建末两站	ae2:spatial_cell_component_16	16³空间组件	1	1		ae2:network/cells/spatial_components_0
+补建末两站	kubejs:line_cinder	余烬砂	10	3	2	underneathtime:line/cinder
+补建末两站	underneathtime:time_crystal	时之晶体	102	51		核心 · ALLOY_PRESS
+补建末两站	underneathtime:moon_lens	月相透镜	11	6	1	核心 · 第一束光
+补建末两站	kubejs:mm_dew_salt	晨露盐	8	1		ut_rain_dew_salt
+补建末两站	modularmachinery:blockcasing	机器外壳	10	5		modularmachinery:casing_plain
+补建末两站	botania:terrasteel_ingot	泰拉钢锭	1	1		botania:terra_plate/terrasteel_ingot
+补建末两站	underneathtime:space_alloy	空间合金	110	55		核心 · ALLOY_PRESS
+补建末两站	underneathtime:rift_glass	裂隙玻璃	52	9	2	核心 · ALLOY_PRESS
+补建末两站	underneathtime:void_crystal	虚空晶	13	7	1	核心 · STAR_LOOM
+补建末两站	kubejs:astral_dewdrop	星露晶滴	10	10		kubejs:astral/pool/distill
+补建末两站	botania:rune_earth	地之符文	5	3	1	botania:runic_altar/earth
+补建末两站	botania:rune_water	水之符文	1	1	1	botania:runic_altar/water
+补建末两站	kubejs:line_filament	流明导丝	23	4	1	underneathtime:line/filament
+补建末两站	underneathtime:light_spool	光线轴	15	8	1	核心 · STAR_LOOM
+补建末两站	create:track	列车轨道	2	1	4	underneathtime:line/cutting/tracker
+补建末两站	kubejs:mm_regulator	恒速摆轮	2	2		underneathtime:mm/regulator
+补建末两站	thermal:rf_coil	红石通量线圈	5	5		thermal:rf_coil
+补建末两站	kubejs:line_magnet	无影磁极	10	10		underneathtime:line/alloy/invar
+补建末两站	underneathtime:time_fragment	时间碎片	153	77	1	underneathtime:chronicle/time_fragment
+补建末两站	kubejs:line_band	方位载带	48	12		underneathtime:line/band
+补建末两站	underneathtime:yesterday	昨日	4	4		核心 · DISTILLER
+补建末两站	modularmachinery:blockcontroller	机械控制器	2	2		modularmachinery:controller
+补建末两站	port:item_input_tiny	微型物品输入总线	2	2		modularmachinery:item_input_tiny
+补建末两站	port:fluid_input_tiny	微型流体输入仓	2	2		modularmachinery:fluid_input_tiny
+补建末两站	port:energy_input_tiny	微型能量输入仓	2	2		modularmachinery:energy_input_tiny
+补建末两站	port:item_output_tiny	微型物品输出总线	2	2		modularmachinery:item_output_tiny
+补建末两站	underneathtime:station_clock	报时钟	6	3		underneathtime:chronicle/station_clock
+补建末两站	underneathtime:orbital_gear	轨道齿轮	10	5		核心 · ALLOY_PRESS
+补建末两站	underneathtime:horizon_plate	视界板	15	8	1	核心 · ALLOY_PRESS
+补建末两站	kubejs:astral_dawn_thread	晨光纱	11	4	1	kubejs:astral/altar/dawn_thread
+补建末两站	kubejs:astral_tide_rune	潮汐符印	12	6		kubejs:astral/altar/coastal_tide
+补建末两站	underneathtime:zenith_prism	天顶棱镜	5	3	1	核心 · 星光六面
+补建末两站	underneathtime:time_diamond	时间钻石	18	18		underneathtime:chronicle/time_diamond
+补建末两站	kubejs:mm_hourglass	时间玻片	16	4		ut_rain_hourglass
+补建末两站	kubejs:line_snapshot	冻结底片	12	6		underneathtime:line/image
+补建末两站	kubejs:line_pulse	脉冲簧	23	23		underneathtime:line/enriching/line_band
+补建末两站	port:item_input_small	小型物品输入总线	2	2		modularmachinery:item_input_small
+补建末两站	port:fluid_input_small	小型流体输入仓	2	2		modularmachinery:fluid_input_small
+补建末两站	port:energy_input_small	小型能量输入仓	2	2		modularmachinery:energy_input_small
+补建末两站	kubejs:line_bearing	双相轴承	7	4	1	underneathtime:line/bearing
+补建末两站	kubejs:astral_verdant_core	四季种核	5	5		kubejs:astral/apparatus/verdant_core
+补建末两站	underneathtime:tomorrow	明日	4	4		核心 · DISTILLER
+补建末两站	underneathtime:chrono_ingot	时锭	36	18		核心 · STAR_LOOM
+补建末两站	kubejs:mm_tide_brass	潮生铜锭	14	2	2	ut_tide_tide_brass
+补建末两站	kubejs:line_prism	远星折光镜	4	2		underneathtime:line/prism
+补建末两站	kubejs:line_charged	蓄相簧	23	23		underneathtime:line/enriching/line_pulse
+补建末两站	port:item_input_normal	中型物品输入总线	2	2		underneathtime:mm/item_input_normal
+补建末两站	port:fluid_input_normal	中型流体输入仓	2	2		underneathtime:mm/fluid_input_normal
+补建末两站	port:energy_input_normal	中型能量输入仓	2	2		underneathtime:mm/energy_input_normal
+补建末两站	underneathtime:midnight	午夜	3	3		核心 · SPINDLE
+补建末两站	underneathtime:spacetime_alloy	时空合金	19	10	1	核心 · SPINDLE
+补建末两站	kubejs:astral_ephemeris	星历算片	7	4	1	kubejs:astral/altar/ephemeris
+补建末两站	kubejs:mm_anchor_ring	锚定环	14	4	2	ut_tide_anchor_ring
+补建末两站	kubejs:line_processor	时序处理器	15	15		underneathtime:line/inscriber/logic
+补建末两站	kubejs:line_resonator	定相振子	4	4		underneathtime:line/enriching/line_charged
+补建末两站	underneathtime:star_core	星核	10	5		核心 · SPINDLE
+补建末两站	kubejs:mm_phase_shuttle	折跃梭	11	3	1	ut_loom_phase_shuttle
+补建末两站	port:item_input_reinforced	强化物品输入总线	1	1		underneathtime:mm/item_input_reinforced
+补建末两站	port:fluid_input_reinforced	强化流体输入仓	2	2		underneathtime:mm/fluid_input_reinforced
+补建末两站	port:energy_input_reinforced	强化能量输入仓	2	2		underneathtime:mm/energy_input_reinforced
+补建末两站	kubejs:line_almanac	白昼底本	4	4		underneathtime:line/manual
+补建末两站	kubejs:line_matrix	换线背板	7	7		underneathtime:line/inscriber/matrix
+补建末两站	underneathtime:void_frame	虚空框架	3	3		核心 · SPINDLE
+补建末两站	kubejs:astral_orbit_weave	天幕织网	3	3		kubejs:astral/apparatus/orbit_weave
+补建末两站	kubejs:mm_phase_fiber	相位丝	49	7	7	ut_loom_phase_fiber
+补建末两站	kubejs:line_engine	时差引擎	3	3		underneathtime:line/engine
+补建末两站	underneathtime:eternity	永恒之心	2	2		核心 · DISTILLER
+补建末两站	kubejs:mm_punched_tape	定址纸带	8	2	4	ut_archive_punched_tape
+补建末两站	kubejs:mm_eclipse	蚀相框架	199	13	9	underneathtime:mm/eclipse
+补建末两站	port:fluid_input_big	大型流体输入仓	2	2		underneathtime:mm/fluid_input_big
+补建末两站	port:energy_input_big	大型能量输入仓	1	1		underneathtime:mm/energy_input_big
+补建末两站	kubejs:line_bogie	一号部件·浮轨转向架	1	1		underneathtime:line/bogie
+补建末两站	kubejs:mm_memory_matrix	记忆矩阵	10	4	2	ut_archive_memory_matrix
+补建末两站	kubejs:line_index	站点索引	3	2	1	underneathtime:line/directory
+补建末两站	ae2:cell_component_4k	4k ME存储组件	33	33		ae2:network/cells/item_storage_components_cell_4k_part
+补建末两站	kubejs:mm_splitter	分光棱镜	6	2	2	ut_binary_splitter
+补建末两站	port:fluid_input_huge	巨型流体输入仓	1	1		underneathtime:mm/fluid_input_huge
+补建末两站	kubejs:mm_parallax_lens	视差透镜	9	3		ut_binary_parallax_lens
+补建末两站	kubejs:line_ephemeron	三号部件·全天星历盘	1	1		underneathtime:line/ephemeron
+补建末两站	kubejs:line_echo	渡口钟鸣	1	1		underneathtime:line/ringing
+补建末两站	kubejs:mm_binary_lamp	交食灯	2	1	2	ut_binary_lamp
+补建末两站	kubejs:mm_event_ingot	引力致密锭	10	2	2	ut_horizon_event_ingot
+补建末两站	modularmachinery:ut_horizon_controller	视界锻台控制器	1	1		underneathtime:mm/horizon_controller
+补建末两站	kubejs:line_conductor	四号部件·列车长的胸针	1	1		underneathtime:line/conductor
+补建末两站	ae2:cell_component_16k	16k ME存储组件	10	10		ae2:network/cells/item_storage_components_cell_16k_part
+补建末两站	kubejs:mm_horizon_core	视界核	8	3	1	ut_horizon_horizon_core
+补建末两站	kubejs:mm_gilt	日珥导轨	93	4	3	underneathtime:mm/gilt
+补建末两站	kubejs:line_blackbox	旧车黑匣	2	2		underneathtime:line/box
+补建末两站	kubejs:line_tunnel	二号部件·折叠隧道锚	1	1		underneathtime:line/tunnel
+补建末两站	kubejs:line_relay	子午换向器	2	2		underneathtime:line/relay
+补建末两站	kubejs:mm_horizon_lamp	界外灯	2	1	2	ut_horizon_lamp
+补建末两站	kubejs:mm_solstice	至点时标	2	1		ut_meridian_solstice
+补建末两站	modularmachinery:ut_meridian_controller	子午线天仪控制器	1	1		underneathtime:mm/meridian_controller
+补建末两站	utline:signal	第十三号始发站	1	1		underneathtime:line/signal
+补建末两站	kubejs:line_midnight	六号部件·零点发车令	1	1		underneathtime:line/midnight
+补建末两站	ae2:cell_component_64k	64k ME存储组件	2	2		ae2:network/cells/item_storage_components_cell_64k_part
+补建末两站	kubejs:mm_meridian_heart	子午天枢	1	1		ut_meridian_meridian_heart
+补建末两站	kubejs:line_singularity	五号部件·子午线阵列	1	1		underneathtime:line/singularity
+全工程含推荐单	minecraft:white_stained_glass	白色染色玻璃	4			外采
+全工程含推荐单	minecraft:torch	火把	32			外采
+全工程含推荐单	minecraft:redstone_torch	红石火把	8			外采
+全工程含推荐单	minecraft:red_stained_glass	红色染色玻璃	24			外采
+全工程含推荐单	minecraft:rail	铁轨	48			外采
+全工程含推荐单	minecraft:purple_stained_glass	紫色染色玻璃	28			外采
+全工程含推荐单	minecraft:polished_deepslate	磨制深板岩	23			外采
+全工程含推荐单	minecraft:orange_stained_glass	橙色染色玻璃	17			外采
+全工程含推荐单	minecraft:magma_block	岩浆块	13			外采
+全工程含推荐单	minecraft:lime_stained_glass	黄绿色染色玻璃	10			外采
+全工程含推荐单	minecraft:light_blue_stained_glass	淡蓝色染色玻璃	6			外采
+全工程含推荐单	minecraft:cyan_stained_glass	青色染色玻璃	13			外采
+全工程含推荐单	minecraft:bread	面包	12			外采
+全工程含推荐单	create:brass_ingot	黄铜锭	20			外采
+全工程含推荐单	minecraft:obsidian	黑曜石	97			外采
+全工程含推荐单	minecraft:stone_bricks	石砖	28			外采
+全工程含推荐单	minecraft:glowstone_dust	荧石粉	135			外采
+全工程含推荐单	minecraft:iron_ingot	铁锭	243			外采
+全工程含推荐单	minecraft:clock	时钟	19			外采
+全工程含推荐单	minecraft:gold_nugget	金粒	144			外采
+全工程含推荐单	minecraft:redstone	红石粉	843			外采
+全工程含推荐单	minecraft:diamond	钻石	34			外采
+全工程含推荐单	minecraft:copper_ingot	铜锭	291			外采
+全工程含推荐单	create:railway_casing	列车机壳	8			外采
+全工程含推荐单	immersiveengineering:component_steel	钢机械零件	5			外采
+全工程含推荐单	mekanism:alloy_atomic	原子合金	1			外采
+全工程含推荐单	ae2:calculation_processor	运算处理器	52			外采
+全工程含推荐单	ae2:singularity	奇点	2			外采
+全工程含推荐单	mekanism:ultimate_control_circuit	终极控制电路	2			外采
+全工程含推荐单	create:precision_mechanism	精密构件	6			外采
+全工程含推荐单	thermal:invar_gear	殷钢齿轮	9			外采
+全工程含推荐单	minecraft:bell	钟	1			外采
+全工程含推荐单	ae2:engineering_processor	工程处理器	22			外采
+全工程含推荐单	thermal:enderium_ingot	末影锭	14			外采
+全工程含推荐单	mekanism:teleportation_core	传送核心	2			外采
+全工程含推荐单	minecraft:book	书	4			外采
+全工程含推荐单	ae2:logic_processor	逻辑处理器	119			外采
+全工程含推荐单	minecraft:packed_ice	浮冰	12			外采
+全工程含推荐单	minecraft:paper	纸	40			外采
+全工程含推荐单	thermal:tin_ingot	锡锭	36			外采
+全工程含推荐单	thermal:lumium_ingot	流明锭	22			外采
+全工程含推荐单	minecraft:brick	红砖	5			外采
+全工程含推荐单	minecraft:charcoal	木炭	3			外采
+全工程含推荐单	ae2:printed_silicon	硅板	15			外采
+全工程含推荐单	thermal:invar_ingot	殷钢锭	28			外采
+全工程含推荐单	ae2:certus_quartz_crystal	赛特斯石英水晶	404			外采
+全工程含推荐单	ae2:quartz_glass	石英玻璃	124			外采
+全工程含推荐单	thermal:signalum_plate	信素板	6			外采
+全工程含推荐单	thermal:enderium_plate	末影板	6			外采
+全工程含推荐单	ae2:fluix_pearl	福鲁伊克斯珍珠	16			外采
+全工程含推荐单	ae2:energy_cell	能源元件	2			外采
+全工程含推荐单	ae2:white_smart_dense_cable	白色ME致密线缆	2			外采
+全工程含推荐单	twilightforest:torchberries	火炬浆果	1			外采
+全工程含推荐单	utline:punch	联运戳	2			外采
+全工程含推荐单	minecraft:amethyst_shard	紫水晶碎片	139			外采
+全工程含推荐单	minecraft:gold_ingot	金锭	81			外采
+全工程含推荐单	minecraft:sand	沙子	60			外采
+全工程含推荐单	minecraft:ender_pearl	末影珍珠	14			外采
+全工程含推荐单	minecraft:chorus_fruit	紫颂果	14			外采
+全工程含推荐单	minecraft:end_crystal	末地水晶	5			外采
+全工程含推荐单	minecraft:quartz	下界石英	107			外采
+全工程含推荐单	minecraft:glass	玻璃	85			外采
+全工程含推荐单	minecraft:amethyst_block	紫水晶块	10			外采
+全工程含推荐单	minecraft:blue_dye	蓝色染料	1			外采
+全工程含推荐单	thermal:bronze_ingot	青铜锭	36			外采
+全工程含推荐单	thermal:electrum_ingot	琥珀金锭	10			外采
+全工程含推荐单	minecraft:orange_dye	橙色染料	1			外采
+全工程含推荐单	ae2:quartz_fiber	石英纤维	8			外采
+全工程含推荐单	ae2:fluix_crystal	福鲁伊克斯水晶	21			外采
+全工程含推荐单	minecraft:string	线	56			外采
+全工程含推荐单	minecraft:lime_dye	黄绿色染料	1			外采
+全工程含推荐单	minecraft:purple_dye	紫色染料	1			外采
+全工程含推荐单	ae2:quartz_vibrant_glass	聚能石英玻璃	20			外采
+全工程含推荐单	minecraft:yellow_dye	黄色染料	1			外采
+全工程含推荐单	thermal:lumium_glass	流明玻璃	22			外采
+全工程含推荐单	minecraft:magenta_dye	品红色染料	1			外采
+全工程含推荐单	thermal:enderium_glass	末影玻璃	66			外采
+全工程含推荐单	minecraft:white_dye	白色染料	26			外采
+全工程含推荐单	minecraft:cyan_dye	青色染料	44			外采
+全工程含推荐单	minecraft:smooth_stone	平滑石头	135			外采
+全工程含推荐单	minecraft:calcite	方解石	13			外采
+全工程含推荐单	minecraft:clay_ball	黏土球	54			外采
+全工程含推荐单	minecraft:iron_nugget	铁粒	50			外采
+全工程含推荐单	minecraft:redstone_block	红石块	64			外采
+全工程含推荐单	minecraft:chest	箱子	33			外采
+全工程含推荐单	minecraft:hopper	漏斗	35			外采
+全工程含推荐单	minecraft:bucket	铁桶	31			外采
+全工程含推荐单	thermal:signalum_ingot	信素锭	6			外采
+全工程含推荐单	minecraft:repeater	红石中继器	20			外采
+全工程含推荐单	thermal:tin_gear	锡齿轮	2			外采
+全工程含推荐单	botania:livingrock	活石	18			外采
+全工程含推荐单	minecraft:prismarine_crystals	海晶砂粒	6			外采
+全工程含推荐单	ars_nouveau:magebloom_fiber	法师之花纤维	8			外采
+全工程含推荐单	ars_nouveau:source_gem	魔源宝石	12			外采
+全工程含推荐单	ars_nouveau:magebloom	法师之花	5			外采
+全工程含推荐单	farmersdelight:rich_soil	沃土	5			外采
+全工程含推荐单	kubejs:astral_dew_blossom	晨露花	10			外采
+全工程含推荐单	kubejs:astral_moonrice_head	月晷稻穗	6			外采
+全工程含推荐单	minecraft:gunpowder	火药	10			外采
+全工程含推荐单	minecraft:brown_mushroom	棕色蘑菇	3			外采
+全工程含推荐单	minecraft:coal_block	煤炭块	3			外采
+全工程含推荐单	minecraft:stone	石头	3			外采
+全工程含推荐单	minecraft:bone_meal	骨粉	1			外采
+全工程含推荐单	minecraft:fishing_rod	钓鱼竿	1			外采
+全工程含推荐单	minecraft:sugar_cane	甘蔗	1			外采
+全工程含推荐单	minecraft:dirt	泥土	5			外采
+全工程含推荐单	minecraft:wheat_seeds	小麦种子	5			外采
+全工程含推荐单	minecraft:stone_button	石头按钮	3			外采
+全工程含推荐单	underneathtime:paradox_dust	悖论尘	26	13		核心 · TIME_PULVERIZER
+全工程含推荐单	underneathtime:obsidian_bricks	黑曜砖	218	28	6	underneathtime:chronicle/obsidian_bricks
+全工程含推荐单	underneathtime:prismatic_dust	棱光尘	21	11	1	核心 · TIME_PULVERIZER
+全工程含推荐单	botania:manasteel_ingot	魔力钢锭	5	5		botania:mana_infusion/manasteel
+全工程含推荐单	botania:mana_diamond	魔力钻石	8	8		botania:mana_infusion/mana_diamond
+全工程含推荐单	underneathtime:space_coil	空间线圈	7	4	1	underneathtime:chronicle/space_coil
+全工程含推荐单	underneathtime:brass_plate	黄铜压板	244	61		核心 · ALLOY_PRESS
+全工程含推荐单	ae2:cell_component_1k	1k ME存储组件	101	101		ae2:network/cells/item_storage_components_cell_1k_part
+全工程含推荐单	ae2:spatial_cell_component_2	2³空间组件	4	4		ae2:network/cells/spatial_components
+全工程含推荐单	ae2:quantum_ring	ME量子环	2	2		ae2:network/blocks/quantum_ring
+全工程含推荐单	twilightforest:ironwood_ingot	铁木锭	1	1	3	underneathtime:line/trade_ore
+全工程含推荐单	underneathtime:time_sand	时之砂	243	81		核心 · TIME_PULVERIZER
+全工程含推荐单	modularmachinery:itemmodularium	模块化合金锭	114	23	1	modularmachinery:modularium_ingot
+全工程含推荐单	botania:mana_pearl	魔力珍珠	1	1		botania:mana_infusion/mana_pearl
+全工程含推荐单	underneathtime:space_dust	空之尘	213	107	1	核心 · TIME_PULVERIZER
+全工程含推荐单	botania:mana_glass	魔力玻璃	4	4		botania:mana_infusion/mana_glass
+全工程含推荐单	botania:mana_string	蕴魔丝线	8	8		botania:mana_infusion/mana_string
+全工程含推荐单	kubejs:mm_porcelain	云瓷隔热瓦	194	13	14	underneathtime:mm/porcelain
+全工程含推荐单	kubejs:astral_pollen	星露粉	10	5		kubejs:astral/board/dawnflower
+全工程含推荐单	kubejs:astral_pearl_rice	月珠米	11	6	1	kubejs:astral/board/moonrice
+全工程含推荐单	botania:mana_powder	魔力尘	10	10		botania:mana_infusion/mana_powder_dust
+全工程含推荐单	ars_nouveau:earth_essence	土之精华	5	5		ars_nouveau:imbuement_earth_essence
+全工程含推荐单	ars_nouveau:manipulation_essence	操纵之精华	3	3		ars_nouveau:imbuement_manipulation_essence
+全工程含推荐单	underneathtime:void_pearl	虚空珠	13	13		核心 · PARADOX_FURNACE
+全工程含推荐单	underneathtime:memory_foil	记忆箔	13	5	2	核心 · ALLOY_PRESS
+全工程含推荐单	underneathtime:star_inlay	星砂嵌板	84	21		underneathtime:chronicle/star_inlay
+全工程含推荐单	underneathtime:brass_casing	黄铜机壳	13	7	1	underneathtime:chronicle/brass_casing
+全工程含推荐单	underneathtime:resonant_wire	共振线	77	13	1	核心 · ALLOY_PRESS
+全工程含推荐单	kubejs:mm_casing	雨青机匣	338	22	14	underneathtime:mm/casing
+全工程含推荐单	kubejs:mm_conductor	叠片铜柱	395	25	5	underneathtime:mm/conductor
+全工程含推荐单	kubejs:line_strip	黄铜游丝	11	3	1	underneathtime:line/strip
+全工程含推荐单	ae2:spatial_cell_component_16	16³空间组件	1	1		ae2:network/cells/spatial_components_0
+全工程含推荐单	kubejs:line_cinder	余烬砂	11	3	1	underneathtime:line/cinder
+全工程含推荐单	underneathtime:time_crystal	时之晶体	108	54		核心 · ALLOY_PRESS
+全工程含推荐单	underneathtime:moon_lens	月相透镜	12	6		核心 · 第一束光
+全工程含推荐单	kubejs:mm_dew_salt	晨露盐	14	2	2	ut_rain_dew_salt
+全工程含推荐单	modularmachinery:blockcasing	机器外壳	35	18	1	modularmachinery:casing_plain
+全工程含推荐单	botania:terrasteel_ingot	泰拉钢锭	1	1		botania:terra_plate/terrasteel_ingot
+全工程含推荐单	underneathtime:space_alloy	空间合金	136	68		核心 · ALLOY_PRESS
+全工程含推荐单	underneathtime:rift_glass	裂隙玻璃	88	15	2	核心 · ALLOY_PRESS
+全工程含推荐单	underneathtime:void_crystal	虚空晶	28	14		核心 · STAR_LOOM
+全工程含推荐单	kubejs:astral_dewdrop	星露晶滴	10	10		kubejs:astral/pool/distill
+全工程含推荐单	botania:rune_earth	地之符文	5	3	1	botania:runic_altar/earth
+全工程含推荐单	botania:rune_water	水之符文	1	1	1	botania:runic_altar/water
+全工程含推荐单	kubejs:line_filament	流明导丝	23	4	1	underneathtime:line/filament
+全工程含推荐单	underneathtime:light_spool	光线轴	15	8	1	核心 · STAR_LOOM
+全工程含推荐单	create:track	列车轨道	130	22	2	underneathtime:line/cutting/tracker
+全工程含推荐单	kubejs:mm_regulator	恒速摆轮	7	7		underneathtime:mm/regulator
+全工程含推荐单	thermal:rf_coil	红石通量线圈	11	11		thermal:rf_coil
+全工程含推荐单	kubejs:line_magnet	无影磁极	10	10		underneathtime:line/alloy/invar
+全工程含推荐单	kubejs:line_mica	云母时晶	1	1		underneathtime:line/smelting/mica
+全工程含推荐单	underneathtime:time_fragment	时间碎片	165	83	1	underneathtime:chronicle/time_fragment
+全工程含推荐单	kubejs:line_band	方位载带	48	12		underneathtime:line/band
+全工程含推荐单	underneathtime:yesterday	昨日	4	4		核心 · DISTILLER
+全工程含推荐单	modularmachinery:blockcontroller	机械控制器	7	7		modularmachinery:controller
+全工程含推荐单	port:item_input_tiny	微型物品输入总线	7	7		modularmachinery:item_input_tiny
+全工程含推荐单	port:fluid_input_tiny	微型流体输入仓	7	7		modularmachinery:fluid_input_tiny
+全工程含推荐单	port:energy_input_tiny	微型能量输入仓	7	7		modularmachinery:energy_input_tiny
+全工程含推荐单	port:item_output_tiny	微型物品输出总线	7	7		modularmachinery:item_output_tiny
+全工程含推荐单	underneathtime:station_clock	报时钟	6	3		underneathtime:chronicle/station_clock
+全工程含推荐单	underneathtime:orbital_gear	轨道齿轮	10	5		核心 · ALLOY_PRESS
+全工程含推荐单	underneathtime:horizon_plate	视界板	21	11	1	核心 · ALLOY_PRESS
+全工程含推荐单	kubejs:astral_dawn_thread	晨光纱	11	4	1	kubejs:astral/altar/dawn_thread
+全工程含推荐单	kubejs:astral_tide_rune	潮汐符印	12	6		kubejs:astral/altar/coastal_tide
+全工程含推荐单	underneathtime:zenith_prism	天顶棱镜	5	3	1	核心 · 星光六面
+全工程含推荐单	kubejs:line_ceramic	炉心陶片	4	1		underneathtime:line/ceramic
+全工程含推荐单	underneathtime:time_diamond	时间钻石	19	19		underneathtime:chronicle/time_diamond
+全工程含推荐单	kubejs:mm_hourglass	时间玻片	25	7	3	ut_rain_hourglass
+全工程含推荐单	kubejs:line_snapshot	冻结底片	12	6		underneathtime:line/image
+全工程含推荐单	kubejs:line_pulse	脉冲簧	23	23		underneathtime:line/enriching/line_band
+全工程含推荐单	modularmachinery:ut_rain_controller	雨滴蒸馏塔控制器	1	1		underneathtime:mm/rain_controller
+全工程含推荐单	port:item_input_small	小型物品输入总线	7	7		modularmachinery:item_input_small
+全工程含推荐单	port:fluid_input_small	小型流体输入仓	7	7		modularmachinery:fluid_input_small
+全工程含推荐单	port:energy_input_small	小型能量输入仓	6	6		modularmachinery:energy_input_small
+全工程含推荐单	kubejs:line_bearing	双相轴承	7	4	1	underneathtime:line/bearing
+全工程含推荐单	kubejs:astral_verdant_core	四季种核	5	5		kubejs:astral/apparatus/verdant_core
+全工程含推荐单	underneathtime:tomorrow	明日	4	4		核心 · DISTILLER
+全工程含推荐单	thermal:machine_frame	机器框架	2	2		thermal:machine_frame
+全工程含推荐单	underneathtime:chrono_ingot	时锭	38	19		核心 · STAR_LOOM
+全工程含推荐单	kubejs:mm_rain_lamp	初雨灯	2	1	2	ut_rain_lamp
+全工程含推荐单	kubejs:mm_tide_brass	潮生铜锭	16	2		ut_tide_tide_brass
+全工程含推荐单	modularmachinery:ut_tide_controller	潮汐铸炉控制器	1	1		underneathtime:mm/tide_controller
+全工程含推荐单	kubejs:line_prism	远星折光镜	4	2		underneathtime:line/prism
+全工程含推荐单	kubejs:line_charged	蓄相簧	23	23		underneathtime:line/enriching/line_pulse
+全工程含推荐单	port:item_input_normal	中型物品输入总线	4	4		underneathtime:mm/item_input_normal
+全工程含推荐单	port:fluid_input_normal	中型流体输入仓	4	4		underneathtime:mm/fluid_input_normal
+全工程含推荐单	port:energy_input_normal	中型能量输入仓	5	5		underneathtime:mm/energy_input_normal
+全工程含推荐单	underneathtime:midnight	午夜	3	3		核心 · SPINDLE
+全工程含推荐单	underneathtime:spacetime_alloy	时空合金	19	10	1	核心 · SPINDLE
+全工程含推荐单	kubejs:astral_ephemeris	星历算片	7	4	1	kubejs:astral/altar/ephemeris
+全工程含推荐单	kubejs:mm_anchor_ring	锚定环	18	5	2	ut_tide_anchor_ring
+全工程含推荐单	kubejs:line_processor	时序处理器	15	15		underneathtime:line/inscriber/logic
+全工程含推荐单	kubejs:line_resonator	定相振子	4	4		underneathtime:line/enriching/line_charged
+全工程含推荐单	underneathtime:star_core	星核	10	5		核心 · SPINDLE
+全工程含推荐单	kubejs:mm_tide_lamp	归潮灯	2	1	2	ut_tide_lamp
+全工程含推荐单	kubejs:mm_phase_shuttle	折跃梭	12	3		ut_loom_phase_shuttle
+全工程含推荐单	modularmachinery:ut_loom_controller	相位织机控制器	1	1		underneathtime:mm/loom_controller
+全工程含推荐单	port:item_input_reinforced	强化物品输入总线	1	1		underneathtime:mm/item_input_reinforced
+全工程含推荐单	port:fluid_input_reinforced	强化流体输入仓	3	3		underneathtime:mm/fluid_input_reinforced
+全工程含推荐单	port:energy_input_reinforced	强化能量输入仓	3	3		underneathtime:mm/energy_input_reinforced
+全工程含推荐单	kubejs:line_almanac	白昼底本	4	4		underneathtime:line/manual
+全工程含推荐单	kubejs:line_matrix	换线背板	7	7		underneathtime:line/inscriber/matrix
+全工程含推荐单	underneathtime:void_frame	虚空框架	3	3		核心 · SPINDLE
+全工程含推荐单	kubejs:astral_orbit_weave	天幕织网	3	3		kubejs:astral/apparatus/orbit_weave
+全工程含推荐单	kubejs:mm_phase_fiber	相位丝	60	8	4	ut_loom_phase_fiber
+全工程含推荐单	kubejs:line_engine	时差引擎	3	3		underneathtime:line/engine
+全工程含推荐单	underneathtime:eternity	永恒之心	2	2		核心 · DISTILLER
+全工程含推荐单	kubejs:mm_loom_lamp	经纬灯	2	1	2	ut_loom_lamp
+全工程含推荐单	kubejs:mm_punched_tape	定址纸带	8	2	4	ut_archive_punched_tape
+全工程含推荐单	modularmachinery:ut_archive_controller	记忆蚀刻室控制器	1	1		underneathtime:mm/archive_controller
+全工程含推荐单	kubejs:mm_eclipse	蚀相框架	261	17	11	underneathtime:mm/eclipse
+全工程含推荐单	port:fluid_input_big	大型流体输入仓	2	2		underneathtime:mm/fluid_input_big
+全工程含推荐单	port:energy_input_big	大型能量输入仓	1	1		underneathtime:mm/energy_input_big
+全工程含推荐单	kubejs:line_bogie	一号部件·浮轨转向架	1	1		underneathtime:line/bogie
+全工程含推荐单	kubejs:mm_memory_matrix	记忆矩阵	12	4		ut_archive_memory_matrix
+全工程含推荐单	kubejs:line_index	站点索引	3	2	1	underneathtime:line/directory
+全工程含推荐单	ae2:cell_component_4k	4k ME存储组件	33	33		ae2:network/cells/item_storage_components_cell_4k_part
+全工程含推荐单	kubejs:mm_archive_lamp	底片灯	2	1	2	ut_archive_lamp
+全工程含推荐单	kubejs:mm_splitter	分光棱镜	6	2	2	ut_binary_splitter
+全工程含推荐单	modularmachinery:ut_binary_controller	双星干涉仪控制器	1	1		underneathtime:mm/binary_controller
+全工程含推荐单	port:fluid_input_huge	巨型流体输入仓	1	1		underneathtime:mm/fluid_input_huge
+全工程含推荐单	kubejs:mm_parallax_lens	视差透镜	9	3		ut_binary_parallax_lens
+全工程含推荐单	kubejs:line_ephemeron	三号部件·全天星历盘	1	1		underneathtime:line/ephemeron
+全工程含推荐单	kubejs:line_echo	渡口钟鸣	1	1		underneathtime:line/ringing
+全工程含推荐单	kubejs:mm_binary_lamp	交食灯	2	1	2	ut_binary_lamp
+全工程含推荐单	kubejs:mm_event_ingot	引力致密锭	10	2	2	ut_horizon_event_ingot
+全工程含推荐单	modularmachinery:ut_horizon_controller	视界锻台控制器	1	1		underneathtime:mm/horizon_controller
+全工程含推荐单	kubejs:line_conductor	四号部件·列车长的胸针	1	1		underneathtime:line/conductor
+全工程含推荐单	ae2:cell_component_16k	16k ME存储组件	10	10		ae2:network/cells/item_storage_components_cell_16k_part
+全工程含推荐单	kubejs:mm_horizon_core	视界核	8	3	1	ut_horizon_horizon_core
+全工程含推荐单	kubejs:mm_gilt	日珥导轨	93	4	3	underneathtime:mm/gilt
+全工程含推荐单	kubejs:line_blackbox	旧车黑匣	2	2		underneathtime:line/box
+全工程含推荐单	kubejs:line_tunnel	二号部件·折叠隧道锚	1	1		underneathtime:line/tunnel
+全工程含推荐单	kubejs:line_relay	子午换向器	2	2		underneathtime:line/relay
+全工程含推荐单	kubejs:mm_horizon_lamp	界外灯	2	1	2	ut_horizon_lamp
+全工程含推荐单	kubejs:mm_solstice	至点时标	2	1		ut_meridian_solstice
+全工程含推荐单	modularmachinery:ut_meridian_controller	子午线天仪控制器	1	1		underneathtime:mm/meridian_controller
+全工程含推荐单	utline:signal	第十三号始发站	1	1		underneathtime:line/signal
+全工程含推荐单	kubejs:line_midnight	六号部件·零点发车令	1	1		underneathtime:line/midnight
+全工程含推荐单	ae2:cell_component_64k	64k ME存储组件	2	2		ae2:network/cells/item_storage_components_cell_64k_part
+全工程含推荐单	kubejs:mm_meridian_heart	子午天枢	1	1		ut_meridian_meridian_heart
+全工程含推荐单	kubejs:line_singularity	五号部件·子午线阵列	1	1		underneathtime:line/singularity

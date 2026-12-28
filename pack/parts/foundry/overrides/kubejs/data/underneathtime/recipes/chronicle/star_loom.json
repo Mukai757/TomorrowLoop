@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "MLM",
+    "AGA"
+  ],
+  "key": {
+    "A": {
+      "item": "underneathtime:space_alloy"
+    },
+    "R": {
+      "item": "underneathtime:resonant_wire"
+    },
+    "M": {
+      "item": "underneathtime:moon_lens"
+    },
+    "L": {
+      "item": "underneathtime:brass_casing"
+    },
+    "G": {
+      "item": "kubejs:line_escapement"
+    }
+  },
+  "result": {
+    "item": "underneathtime:star_loom"
+  }
+}

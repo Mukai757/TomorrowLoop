@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "SCS",
+    " R "
+  ],
+  "key": {
+    "S": {
+      "item": "kubejs:line_strip"
+    },
+    "C": {
+      "item": "ae2:fluix_crystal"
+    },
+    "R": {
+      "item": "underneathtime:space_dust"
+    }
+  },
+  "result": {
+    "item": "kubejs:line_pulse",
+    "count": 2
+  }
+}

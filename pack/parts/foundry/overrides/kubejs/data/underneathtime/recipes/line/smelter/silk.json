@@ -1,0 +1,22 @@
+{
+  "type": "thermal:smelter",
+  "ingredients": [
+    {
+      "item": "underneathtime:resonant_wire",
+      "count": 2
+    },
+    {
+      "item": "thermal:lumium_ingot"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "result": [
+    {
+      "item": "kubejs:line_filament",
+      "count": 12
+    }
+  ],
+  "energy": 5200
+}

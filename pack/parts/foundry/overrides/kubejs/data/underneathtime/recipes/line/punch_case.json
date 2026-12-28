@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "PTP",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "T": {
+      "type": "underneathtime:empty_vessel",
+      "item": "underneathtime:hourglass_1"
+    },
+    "P": {
+      "item": "utline:punch"
+    }
+  },
+  "result": {
+    "type": "underneathtime:empty_vessel",
+    "item": "underneathtime:hourglass_2"
+  }
+}
