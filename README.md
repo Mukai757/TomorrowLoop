@@ -33,6 +33,6 @@ python tools/check.py
 python tools/build.py --fetch --multi --server
 ~~~
 
-依赖取决于上游访问和使用条件。默认输出在 dist，包含本地 mrpack、可选 MultiMC 压缩包与本机专服配置包。需要自己的游戏账号与相应版本的 Forge。源码仓库不包含启动器、预置账号、Minecraft 文件或第三方模组 JAR。原 PCL 交付包与本仓库分别维护。
+依赖取决于上游访问和使用条件。默认输出在 dist，包含本地 mrpack、可选 MultiMC 压缩包与本机专服配置包。需要自己的游戏账号与相应版本的 Forge。源码仓库不包含启动器、预置账号、Minecraft 文件或第三方模组 JAR。Windows 三合一的[制作脚本与复验步骤](delivery/README.md)已随源码保留。制作 PCL 玩家包还需另备官方运行时缓存和 EchoIsles 检出目录。
 
 只构建两个自研 JAR 用 `python tools/build.py --jars-only`。修改源码前阅读 [协作约定](CONTRIBUTING.md)，分发范围见 [NOTICE](NOTICE.md) 和 [第三方清单](pack/libraries.lock.json)。

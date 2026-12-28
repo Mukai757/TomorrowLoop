@@ -30,7 +30,7 @@ P0 用于阻塞使用、损坏存档或明显回归，当前没有已确认的 P
 ## TL-004 · 空缓存重建与首次启动
 
 - [ ] **P1**　需可访问锁定来源的新环境，账号由测试者本人登录
-- **改动入口**　`tools/build.py`、`pack/tools/bundle.py`、`pack/libraries.lock.json`
+- **改动入口**　`tools/build.py`、`pack/tools/bundle.py`、`pack/libraries.lock.json`，可选的 [PCL 首装与复验](delivery/README.md)
 - **任务**　在不引用旧缓存的环境拉取依赖，记录原站限流和失败恢复，验证本地导入与首次开局。
 - **验收**　130 个依赖均核对双哈希，132 个顶层模组、23 章任务加载。失败必须指向可恢复的来源，不能上传账号、第三方整包或私人日志。
 

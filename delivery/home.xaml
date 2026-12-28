@@ -1,0 +1,29 @@
+<Border Background="#0F1C32" CornerRadius="8" Margin="0,0,0,14" SnapsToDevicePixels="True">
+  <StackPanel>
+    <Grid Height="154" ClipToBounds="True">
+      <Image Source="{path}PCL\sky.png" Stretch="UniformToFill" RenderOptions.BitmapScalingMode="HighQuality" />
+      <Border>
+        <Border.Background>
+          <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+            <GradientStop Color="#1510223F" Offset="0" />
+            <GradientStop Color="#2C10223F" Offset="0.34" />
+            <GradientStop Color="#FC0F1C32" Offset="1" />
+          </LinearGradientBrush>
+        </Border.Background>
+      </Border>
+      <StackPanel VerticalAlignment="Bottom" Margin="18,0,14,7">
+        <TextBlock Foreground="#FFDDA1" FontWeight="SemiBold" FontSize="12" Text="时 空 深 渊      /      @@KIND@@" />
+        <TextBlock Foreground="#FFFBEE" FontSize="27" Margin="0,3,0,2" FontWeight="Bold" Text="@@TITLE@@" />
+        <TextBlock Foreground="#D7E9FF" FontSize="12" TextWrapping="Wrap" Text="@@SUB@@" />
+      </StackPanel>
+    </Grid>
+    <StackPanel Margin="18,7,18,16">
+      <Border Background="#243B5B" Height="1" Margin="0,1,0,11" />
+      <TextBlock TextWrapping="Wrap" Foreground="#F6D190" FontSize="13" FontWeight="SemiBold" Text="01    登录微软账号 · 启动游戏" />
+      <TextBlock TextWrapping="Wrap" Foreground="#D7E9FF" Margin="0,4,0,11" FontSize="12" Text="左侧选中 @@ID@@ 即可。模组和 Java 已就位。" />
+      <TextBlock TextWrapping="Wrap" Foreground="#F6D190" FontSize="13" FontWeight="SemiBold" Text="02    新建生存世界 · 选择生存者" />
+      <TextBlock TextWrapping="Wrap" Foreground="#D7E9FF" Margin="0,4,0,10" LineHeight="20" FontSize="12" Text="右击时之书或输入 /ut。@@NOTES@@" />
+      <TextBlock Foreground="#91ACCD" FontSize="11" TextWrapping="Wrap" Text="Minecraft 1.20.1     ·     Forge 47.4.10     ·     Java 17" />
+    </StackPanel>
+  </StackPanel>
+</Border>

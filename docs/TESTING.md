@@ -1,5 +1,7 @@
 # 检出、验证与打包
 
+Windows 三合一的制作和测试请见 [PCL 打包手册](../delivery/README.md)。以下流程仅构建模组和整合包，不需要 PCL 或挂机游戏。
+
 使用 Git、Node.js 24、Python 3.12。建议独立虚拟环境。构建自研 JAR 还需 64 位 JDK 17。以下命令从 TomorrowLoop 根目录执行。PowerShell 的 Gradle 命令将 ./mod/gradlew 替换为 .\mod\gradlew.bat。
 
 ## 第一次验证

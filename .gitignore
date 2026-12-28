@@ -68,4 +68,10 @@ accounts.json
 eula.txt
 mods/
 .library-cache/
+.player-input/
+/成品/
+*.zip.pending
+*.sha256.local
+*.pfx
+*.ico.local
 dist/

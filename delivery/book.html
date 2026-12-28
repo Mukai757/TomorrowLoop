@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@TITLE@@ · 时空深渊</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:26px;color-scheme:dark}
+body{background:radial-gradient(ellipse 75% 90vh at 65% -16%,#243f64,transparent),#0a1323;color:#d2e2f2;margin:0;font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;font-size:16px;line-height:1.82}
+main{width:min(1060px,calc(100% - 48px));margin:auto}a,button{font:inherit;color:#9bdcf9;text-decoration:none;cursor:pointer}a:hover,a:focus-visible{color:#ffdfa0;text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:2px solid #fde3bb;outline-offset:3px}b,strong{font-weight:650;color:#ffe2ac}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:14px;letter-spacing:.07em;min-height:78px;color:#a5c0db}.brand b{font-size:16px;letter-spacing:.2em;white-space:nowrap}.brand b:before{content:"✦";font-size:21px;margin-right:12px}
+.mast{position:relative;border:1px solid #405571;border-radius:16px;background-color:#12243b;isolation:isolate;overflow:hidden;padding:36px 38px;min-height:245px;display:flex;flex-direction:column;justify-content:center}
+.mast:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#09152bef,rgba(9,22,47,.73) 34%,#09152b10 95%),linear-gradient(0deg,#0e1c34ae,transparent),url("@@ART@@") center/cover no-repeat}
+.mast h1{color:#fff5dc;letter-spacing:.075em;font-size:clamp(28px,4vw,44px);line-height:1.25;margin:10px 0}.mast p{margin:0;max-width:33em;font-size:16px;color:#e1ebff}
+.k{color:#ffd997;font-size:14px;letter-spacing:.11em}.launcher{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0 0}.path,.go{display:inline-block;line-height:1.5;border:1px solid #62728e;border-radius:7px;background:#132444d6;color:#ebf5fe;font-size:15px;padding:9px 15px;overflow-wrap:anywhere}.go,.go:hover{background:#ffdfaa;color:#251d15;border:1px solid #fff0c9;font-weight:700;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 23px}.card{border:1px solid #2c435e;background:#11213a;padding:18px 20px;border-radius:12px;line-height:1.7}.card span{background:none;display:block;margin-bottom:8px;color:#a7bce3;letter-spacing:.12em;font:13px Consolas,monospace}.card b{font-size:17px;letter-spacing:.02em}.card p{margin:7px 0 0;font-size:14px;color:#b8cfe5}
+.find{display:flex;flex-wrap:wrap;margin:0 0 18px;gap:8px}.find a{padding:6px 13px;color:#afd8f5;font-size:14px;border-radius:18px;background:#10233a;border:1px solid #2c4766}.find a:hover{border-color:#e1be7c;color:#fddb9f;text-decoration:none}
+article{border:1px solid #263e5b;padding:28px 38px;background:#0e1b31;border-radius:14px;overflow-wrap:anywhere}
+article h1,article h2,article h3{line-height:1.4;color:#f8efdc;margin:26px 0 12px}article h1:first-child,article h2:first-child{margin-top:0}article h1{font-size:26px}article h2{font-size:22px;border-top:1px solid #244263;padding-top:24px;margin-top:31px}article h3{font-size:18px}article p,article li{margin:10px 0}article code,pre{font:14px/1.7 Consolas,"Microsoft YaHei",monospace;color:#ffe3ab;background:#1d3350;padding:2px 5px;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}article pre{padding:12px}article a{text-decoration:underline;text-decoration-color:#638db5;text-underline-offset:4px}article img{max-width:100%;border-radius:8px;display:block;margin:16px auto}article ul,article ol{padding-left:24px}blockquote{margin:16px 0;border-left:3px solid #ecc986;padding:6px 14px;background:#1a2d46;color:#fae0ac}
+.scroll{overflow:auto;border:1px solid #29405a;border-radius:7px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;border-bottom:1px solid #29405a;min-width:95px;padding:10px 13px}tr:last-child td{border:0}th{font-weight:600;background:#182f4d;color:#ffd998}footer{font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:15px;color:#91aaca;min-height:86px}footer a{flex-shrink:0}
+@media(max-width:760px){main{width:calc(100% - 24px)}.brand{min-height:61px;letter-spacing:0}.brand b{font-size:14px}.brand div{font-size:12px}.mast{padding:25px 18px;min-height:213px}.mast p{font-size:14px}.cards{grid-template-columns:1fr;gap:8px;margin:10px 0 16px}.card{padding:11px 16px}.card span{display:inline-block;margin:0 9px 0 0}.card p{margin:4px 0}.card b{font-size:15px}.path,.go{padding:7px 10px;font-size:14px}.find a{font-size:13px}article{padding:16px;font-size:15px}article h1{font-size:22px}article h2{font-size:19px}.k{font-size:13px}footer{font-size:12px}.mast:before{background-position:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body id="start"><main>
+<header class="brand"><b>时空深渊</b><div>@@HEAD@@</div></header>
+<section class="mast"><div class="k">@@KICK@@</div><h1>@@TITLE@@</h1><p>@@LEAD@@</p>@@CALL@@</section>
+@@CARDS@@
+<nav aria-label="本地手册" class="find">@@LINKS@@</nav>
+<article id="details">@@BODY@@</article>
+<footer><span>你寻求力量，而我会赠予你知识。</span><a href="#start">回到页首 ↑</a></footer>
+</main></body></html>

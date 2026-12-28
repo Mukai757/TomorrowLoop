@@ -1,6 +1,6 @@
 # 明日环线 · 开发入口
 
-这是整合包源码和 utline 附属项目。先看 [上次交接](docs/HANDOFF.md) 和 [任务清单](TODO.md)。核心是 [UnderneathTime](https://github.com/Mukai757/UnderneathTime) 的固定版本，在 mod 子模块中。独立挂机游戏没有构建依赖。
+这是整合包源码和 utline 附属项目。先看 [上次交接](docs/HANDOFF.md) 和 [任务清单](TODO.md)。核心是 [UnderneathTime](https://github.com/Mukai757/UnderneathTime) 的固定版本，在 mod 子模块中。日常构建不依赖挂机游戏。仅在维护 [Windows 三合一打包工具](delivery/README.md) 时另外检出 EchoIsles。
 
 ## 开始工作
 

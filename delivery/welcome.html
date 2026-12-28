@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>时空深渊 · 第十三号始发站</title>
+<link rel="icon" href="@P@/随行资料/utline.png">
+<style>
+:root{color-scheme:dark;--text:#f5ecd5;--soft:#adc2cb;--ink:#07131f;--card:#102332;--line:#2b4554;--mint:#79e8d4;--sun:#ffca7b;--sand:#ffe3b2;--shadow:0 22px 60px #03071140}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{background:radial-gradient(ellipse at 50% 0,#183549 0,transparent 62rem),#081520;color:var(--text);font:15px/1.8 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;margin:0}
+body:has(dialog[open]){overflow:hidden}img{display:block;max-width:100%}
+a,button{color:inherit;cursor:pointer;text-decoration:none;transition:color .17s,background .17s,border-color .17s}
+a:hover,button:hover{color:var(--sun)}button{font:inherit;background:none;padding:0;border:0;text-align:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2,h3{line-height:1.32;letter-spacing:.025em}
+strong,b{font-weight:650}
+.wrap{max-width:1296px;padding:0 32px;margin:auto}
+#head,.flex,.title,.brand,.nav,.pills,.foot,.tool,.sbar{display:flex;align-items:center}
+#head,.title,.foot,.sbar{justify-content:space-between}
+#head{min-height:84px;gap:20px}#head img{width:43px;image-rendering:pixelated}
+.brand{gap:15px;font-size:19px;font-weight:700;letter-spacing:.08em}.brand span{font-size:14px;letter-spacing:.06em;color:var(--soft);font-weight:400;margin-left:9px;border-left:1px solid #627a84;padding-left:16px}
+.nav{gap:28px;font-size:14px;color:#d4e3e8}
+.nav>a:first-child{color:var(--mint)}
+.caption,.micro,.num,.flag,.mini,.overline{font-family:"Consolas","Microsoft Yahei",monospace;font-weight:normal}
+.caption,.micro{color:var(--soft);font-size:13px}
+.caption{letter-spacing:.05em}
+.rail{position:relative;display:grid;grid-template-columns:1.8fr 1fr;background:#0e1c2b;border:1px solid #39586a;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.scene{position:relative;overflow:hidden;background:#101927;min-height:372px;display:grid;place-items:center;isolation:isolate}
+.scene::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,#243d5d,#0a1724)}
+#art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#art[data-product="pack"]{image-rendering:pixelated}
+.scene:hover #art{filter:brightness(1.07)}
+#enlarge{position:absolute;right:16px;bottom:16px;display:flex;align-items:center;gap:8px;font-size:12px;border-radius:6px;border:1px solid #ffffff3b;padding:5px 10px;background:#06101fc7;color:#fff}
+#enlarge svg{width:16px}
+.ticket{position:relative;padding:32px 32px 27px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(farthest-corner at 95% 0,#224152,transparent 90%),#10202e;box-shadow:-12px 0 32px #02142422;border-left:2px dashed #6b838861}
+.ticket::before,.ticket::after{content:"";position:absolute;left:-15px;width:28px;height:28px;background:#0d1c28;border-radius:50%;box-shadow:inset 0 0 0 1px #3d5761}
+.ticket::before{top:-14px}.ticket::after{bottom:-14px}
+.overline{display:flex;justify-content:space-between;align-items:center;gap:10px;letter-spacing:.075em;font-size:13px;color:var(--mint)}
+.mini{color:#a8bace;letter-spacing:.08em;font-size:12px}
+.ticket h1{font-size:clamp(34px,3.4vw,49px);margin:16px 0 8px;color:var(--sand);font-family:"STZhongsong","Source Han Serif SC","Microsoft YaHei",serif;letter-spacing:.1em}
+#synopsis{color:#ccdae0;line-height:1.8;min-height:5.4em}
+.pills{flex-wrap:wrap;gap:8px;margin:17px 0 23px}
+.pills b{font-weight:400;color:#dceff2;font-size:13px;background:#112d3b;border:1px solid #406271;border-radius:4px;padding:2px 8px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:10px 18px;border-radius:8px;font-weight:650;line-height:1.6;color:var(--mint);border:1px solid #426979}
+.btn:hover{background:#122f42;border-color:var(--mint);color:#dbfffa}
+.btn.gold{background:var(--sun);border:1px solid #ffe7bf;color:#302216}
+.btn.gold:hover{background:#ffe0ae}
+.actions a{flex:1;white-space:nowrap}
+#format{margin-top:14px;color:#9fb6c5;font-size:12px}
+.tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.pass{border:1px solid var(--line);border-radius:11px;background:#102332;position:relative;display:flex;align-items:center;padding:17px 19px;gap:16px;text-align:left;line-height:1.55}
+.pass:hover{border-color:#5b8e97;background:#142d3d}
+.pass .num{color:var(--soft);font-size:20px}
+.pass[aria-pressed=true]{background:linear-gradient(115deg,#213842,#203644);border-color:#e5b977;color:#ffdb99}
+.pass[aria-pressed=true] .num{color:var(--sun)}
+.pass strong{font-size:17px;display:block}
+.pass>span:nth-child(2){padding-left:14px;border-left:1px solid #465e67}
+.play{margin-left:auto;color:var(--mint);font-size:14px}
+.pass .play{font-size:20px}
+.band{margin-top:40px}
+.title{gap:18px;margin:0 0 19px}.title h2{font-size:23px}
+.title .path{height:5px;border-block:1px solid var(--line);flex:1;position:relative}
+.title .path::after,.title .path::before{content:"";height:9px;width:9px;border:1px solid #477487;background:#0a1724;position:absolute;top:-4px;transform:rotate(45deg)}
+.title .path::after{right:0}.title .path::before{left:0}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tool{gap:18px;padding:19px;border:1px solid var(--line);border-radius:11px;background:#0f2231;min-width:0}
+.tool strong{display:block;font-size:17px}
+.tool img{width:44px;height:44px;image-rendering:pixelated;flex-shrink:0}
+.tool .caption{letter-spacing:0}
+.tool:hover{border-color:#588996;background:#173245}
+.tool:hover .play{color:var(--sun)}
+.tool .play{font-size:18px}
+.note{background:#0c1e2c;border:1px solid var(--line);padding:16px 22px;border-radius:11px;margin-top:14px;display:flex;align-items:center;gap:20px;line-height:1.8}
+.note>div{flex:1;color:#c4d4de;font-size:14px}
+.note em{color:#ffe0b4;font-style:normal}
+.note a{color:var(--mint);white-space:nowrap}
+.note a:hover{color:var(--sun)}.note .num{color:var(--sun)}
+.strip{display:flex;gap:6px}.strip button{font-size:14px;color:var(--soft);padding:4px 12px;border-radius:6px;border:1px solid transparent}
+.strip button[aria-pressed=true]{color:var(--mint);background:#11313a;border-color:#30615e}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.shot{text-align:left}.shot img{aspect-ratio:16/9;object-fit:cover;object-position:center;border:1px solid #334d5f;border-radius:8px;width:100%}
+.shot div{display:flex;align-items:center;gap:12px;font-size:15px;padding:9px 0 3px}
+.shot .mini{color:var(--mint)}.shot:hover img{border-color:#aed5cb;filter:brightness(1.12)}
+.archive{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:28px}
+.archive section{background:#0e2130;border-radius:10px;border:1px solid var(--line);padding:18px 23px}
+.archive h3{display:flex;align-items:center;color:#ffdcac;font-size:16px;letter-spacing:.04em;margin:3px 0 10px}
+.archive a{display:flex;align-items:center;justify-content:space-between;gap:7px;color:#bfceda;font-size:14px;padding:8px 0;border-bottom:1px dashed #304759}
+.archive a:hover{color:var(--mint)}.archive a:last-child{border-bottom:0}.archive a::after{content:"↗";color:#83a5af}
+.foot{padding:20px 0 28px;border-top:1px solid var(--line);gap:20px;font-size:13px;color:var(--soft)}
+
+dialog{max-width:calc(100% - 36px);max-height:calc(100dvh - 48px);background:#0c1e2b;padding:0;border:1px solid #49616c;border-radius:12px;color:var(--text);box-shadow:0 12px 110px #0009}
+dialog::backdrop{background:#010813dc;backdrop-filter:blur(5px)}
+#reader{width:935px}
+#light{width:max-content;background:#020a10}
+.sbar{position:sticky;top:0;gap:14px;padding:14px 24px;background:#122937ed;backdrop-filter:blur(6px);border-bottom:1px solid #335367;z-index:2}
+.sbar b{color:var(--mint);font-size:15px}
+.sbar button,.sbar a{color:var(--text);padding:5px 12px;line-height:1.5;border-radius:6px;text-align:center;font-size:14px;border:1px solid #56717c}
+.sbar button:hover,.sbar a:hover{color:var(--sun);border-color:var(--sun)}
+.sbar .flex{gap:8px;flex-shrink:0}.sbar .x{font-size:18px;line-height:1.2;color:#ffe1ba}
+#big{max-height:calc(100dvh - 139px);width:auto;max-width:min(1536px, 95vw);margin:auto;object-fit:contain}
+article{padding:24px 38px 42px;font-size:16px;overflow-wrap:anywhere;color:#c6d7df}
+article>:first-child{margin-top:0}
+article p,article li{margin:10px 0}
+article h1,article h2,article h3,article h4{margin:1.45em 0 .65em;color:var(--text)}
+article h1{font-size:28px;color:var(--sand)}
+article h2{font-size:22px;border-top:1px solid #304758;padding-top:1.2em}
+article ol,article ul{padding-left:1.3em}
+article li::marker{color:var(--sun)}
+article a{color:var(--mint);border-bottom:1px solid #3f847f}
+article a:hover{color:var(--sun);border-color:currentColor}
+article code,#path{color:#fdd39a;background:#182e3d;border-radius:5px;padding:3px 6px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 "Cascadia Mono","Consolas","Microsoft YaHei",monospace}
+article strong{color:#fce2bc}
+article blockquote{margin:1em auto;padding:.6em 1em;color:#b8e5e2;border-left:3px solid var(--mint);background:#0f2b39}
+article .scroll{overflow:auto}
+article table{border-collapse:collapse;font-size:14px;min-width:min(510px,160%);width:100%;line-height:1.75}
+article td,article th{border:1px solid #334e5f;padding:8px 11px;vertical-align:top;text-align:left}
+article th{background:#213849;color:var(--sand)}
+article td:first-child{min-width:96px}
+article pre{padding:15px;background:#182e3d;white-space:pre-wrap}
+article img{max-height:490px;margin:15px auto;border-radius:9px}
+.loc{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:20px 38px 6px}
+.loc a{color:var(--mint)}.loc .btn{font-size:14px;min-width:145px}
+#path{display:block;flex:1 0 100%;user-select:all}
+.hidden,[hidden]{display:none!important}
+@media(max-width:1120px){
+ .rail{grid-template-columns:1.35fr 1fr}.ticket{padding:23px 25px}
+ .tool{gap:13px;padding:16px}.tool img{width:38px;height:38px}
+ .tool .caption{font-size:12px}.pass{gap:12px;padding:14px}
+ .scene #art{object-position:48% 50%}
+ .scene #art[data-product="game"]{object-position:30% 50%}
+}
+@media(max-width:920px){
+ .wrap{padding-inline:24px}
+ .brand span{display:none}
+ .rail{grid-template-columns:1fr}
+ .scene{min-height:0;aspect-ratio:1280/588}
+ .ticket{display:block;border:0;border-top:2px dashed #6b838861;padding:22px 28px}
+ .ticket::before,.ticket::after{top:-15px;bottom:auto;left:-15px}.ticket::after{left:auto;right:-15px}
+ .ticket h1{margin:9px 0;font-size:34px}
+ #synopsis{min-height:0}
+ .pills{margin:14px 0 18px}
+ .actions a{flex:0 0 auto}
+ .pass .play{display:none}
+ .pass .num{font-size:16px}
+ .pass strong{font-size:16px}.pass .caption{font-size:12px;letter-spacing:0}
+ .pass>span:nth-child(2){padding-left:10px}
+ .tiles,.routes{grid-template-columns:1fr 1fr}.archive{grid-template-columns:1fr 1fr}
+ .archive section:last-child{grid-column:span 2}
+ .note .num{display:none}
+ .nav{gap:20px}
+}
+@media(max-width:650px){
+ body{font-size:14px}
+ .wrap{padding-inline:15px}
+ #head{min-height:65px;gap:10px}
+ .brand{font-size:16px;letter-spacing:.025em;gap:9px}
+ #head img{width:32px}.nav{font-size:13px;gap:12px}
+ .nav a:nth-child(3){display:none}
+ .ticket{padding:20px 17px}
+ .ticket h1{font-size:31px}
+ .overline,.mini{font-size:12px}
+ .ticket .mini{letter-spacing:0}
+ .pills{gap:6px}
+ .pills b{font-size:12px;padding:2px 6px}
+ .actions{gap:8px}.actions a{padding:10px;flex:auto;font-size:14px}
+ #format{margin:11px 0 0}
+ .rail{border-radius:12px}
+ .pass{border-radius:8px;gap:4px;padding:10px 4px;display:block;text-align:center;line-height:1.7}
+ .pass .num{display:none}
+ .pass .caption{display:block;font-size:11px;letter-spacing:0}
+ .pass>span:nth-child(2){border:0;padding:0}
+ .pass strong{font-size:15px}
+ .tickets{gap:7px;margin-top:9px}
+ #enlarge{right:9px;bottom:9px;padding:6px;display:block;font-size:0}
+ .band{margin-top:28px}.title{gap:12px;margin-bottom:14px}.title h2{font-size:19px}.title>.caption{font-size:12px}
+ .routes,.archive{grid-template-columns:1fr;gap:10px}.tool{padding:14px 18px}
+ .note{display:block;padding:14px 18px;margin-top:10px}.note div{font-size:13px}
+ .note a{display:block;margin-top:5px}
+ .archive section:last-child{grid-column:span 1}
+ #views .title .path{display:none}
+ .strip button{font-size:13px;padding:4px 7px}
+ .tiles{gap:10px}.shot div{font-size:13px;gap:7px;padding-block:6px}.shot span{font-size:11px}
+ .sbar{padding:12px 14px;gap:10px}.sbar button,.sbar a{padding:5px 8px}.sbar b{font-size:13px}
+ .sbar .flex{gap:5px}.sbar .x{font-size:16px}
+ article{font-size:15px;padding:18px 19px 30px}
+ article h1{font-size:23px}article h2{font-size:19px}
+ .loc{padding:17px 19px 6px;gap:10px}
+ .loc .btn{padding:8px 12px;min-width:0}
+ dialog{max-width:calc(100% - 18px);max-height:calc(100dvh - 26px)}
+ #big{max-height:calc(100dvh - 128px);max-width:calc(100vw - 20px)}
+ .foot{font-size:12px}.foot a{white-space:nowrap}
+}
+@media(max-width:385px){.nav a:last-child{display:none}.title>.caption{display:none}.strip button{padding:4px}.pills b{font-size:11px}.actions a{font-size:13px;padding:9px 8px}.pass .caption{font-size:10px}.pass strong{font-size:14px}.shot .mini{display:none}.sbar b{font-size:12px}.mini{letter-spacing:0}.sbar a{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@starcss@
+</style></head>
+
+<body>
+<div class="wrap">
+<header id="head"><a class="brand" href="#head"><img alt="" src="@P@/随行资料/utline.png">时空深渊 <span>第十三号始发站</span></a>
+<nav class="nav" aria-label="站内导航"><a id="jumpGame" href="@G@/时空编织者·回声群岛.html">玩回声群岛 ↗</a><a id="jumpGallery" href="@C@/guide/时空深渊星图画册.html">星图画册</a><a href="#guides">手册</a><a href="#views">实机</a><a href="#archive">档案</a></nav>
+</header>
+<main>
+<section class="rail" data-plate="pack" aria-label="发车信息">
+<button class="scene" title="放大画面" aria-label="放大当前封面"><img id="art" src="@P@/随行资料/utline-cover.png" data-product="pack" alt="明日环线封面，列车正驶向云上观测台"><span class="stardust" aria-hidden="true"></span><span id="enlarge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg>放大</span></button>
+<div class="ticket" aria-live="polite">
+<div class="overline"><span id="kicker">02 ｜ 完整整合包</span><span class="mini">星图美术版</span></div>
+<img class="lockup" alt="时空深渊 · 明日环线" src="@P@/随行资料/utline-mark.png"><h1 id="name">明日环线</h1>
+<p id="synopsis">三座城的钟，停在午夜前一秒。用星光唤醒工厂，为一列从未发车的列车签字。</p>
+<div id="labels" class="pills"><b>132 个模组文件</b><b>8 章主线</b><b>537 个任务</b></div>
+<div class="actions"><a id="primary" class="btn gold" data-doc="pack" href="@P@/README.md">安装整合包 →</a><a id="secondary" class="btn" href="@P@/随行资料/环线随身任务书.html">翻开任务书</a></div>
+<div id="format">含独立模组　·　Forge 1.20.1　·　Java 17</div>
+</div></section>
+<div class="tickets" role="group" aria-label="切换作品">
+<button class="pass" data-product="core" aria-pressed="false"><span class="num">01</span><span><strong>第十三刻</strong><span class="caption">独立模组</span></span><span class="play">↗</span></button>
+<button class="pass" data-product="pack" aria-pressed="true"><span class="num">02</span><span><strong>明日环线</strong><span class="caption">整合包 · 推荐</span></span><span class="play">↗</span></button>
+<button class="pass" data-product="game" aria-pressed="false"><span class="num">03</span><span><strong>回声群岛</strong><span class="caption">挂机 · 即点即玩</span></span><span class="play">↗</span></button>
+</div>
+<section class="band" id="guides">
+<div class="title"><h2>随行手册</h2><span class="path"></span><span class="caption">本地可用　/　无需登录</span></div>
+<div class="routes features">
+<a class="tool turntable" href="@C@/guide/时空深渊星图画册.html"><img alt="" src="@I:astrolabe@"><span><strong>星图画册</strong><span class="caption">旋转 84 种外观，展开物品图鉴</span></span><span class="play">→</span></a>
+<a class="tool turntable" href="@C@/guide/星穹观测台搭建图.html"><img alt="" src="@I:star_core@"><span><strong>星穹观测台</strong><span class="caption">逐层搭建、查看九个关键落点</span></span><span class="play">→</span></a>
+<a class="tool turntable" href="@C@/可选资源包/星图工坊.md" data-doc="folio"><img alt="" src="@I:liber@"><span><strong>星图工坊</strong><span class="caption">背包与工作台的可选资源包</span></span><span class="play">→</span></a>
+</div>
+<div class="routes">
+<a class="tool" href="@P@/随行资料/环线随身任务书.html"><img alt="" src="@I:timetable@"><span><strong>环线随身任务书</strong><span class="caption">搜任务、追前置、收藏与打勾</span></span><span class="play">→</span></a>
+<a class="tool" href="@C@/guide/三城导览.html"><img alt="" src="@I:backtrack_compass@"><span><strong>三城地图与商店</strong><span class="caption">查旧地标、传送牌和原价</span></span><span class="play">→</span></a>
+<a class="tool" href="@C@/guide/时之书工艺图录.html"><img alt="" src="@I:moon_lens@"><span><strong>时之书工艺图录</strong><span class="caption">核心合成、仪式与机器搭建</span></span><span class="play">→</span></a>
+<a class="tool" href="@C@/guide/时序刻盘配装台.html"><img alt="" src="@I:gear_sword_active@"><span><strong>时序刻盘配装台</strong><span class="caption">排布模块，试算工具的热量</span></span><span class="play">→</span></a>
+<a class="tool" href="@P@/随行资料/七座观测站.html"><img alt="" src="@I:mm_parallax_lens@"><span><strong>七座观测站</strong><span class="caption">逐层看结构，选材料与摆轮</span></span><span class="play">→</span></a>
+<a class="tool" href="@P@/随行资料/始发站备料核算.html"><img alt="" src="@I:punch@"><span><strong>始发站备料核算</strong><span class="caption">填库存，算批次，按工坊分工</span></span><span class="play">→</span></a>
+</div>
+<div class="note"><span class="num">✦　启程</span><div>初次游玩建议导入<em>明日环线</em>，新建普通生存世界，选「生存者」。输入 <em>/ut</em> 签约，按 <em>M</em> 打开任务书，到主城落点旁找「出城」木牌。<em>/ring</em> 可以查三城货单。</div><a href="@P@/README.md" data-doc="pack">第一晚怎么玩 →</a></div>
+</section>
+<section class="band" id="views">
+<div class="title"><h2>旅途实景</h2><span class="path"></span>
+<div class="strip" id="tabs" role="group" aria-label="选择实机截图"><button data-target="core" aria-pressed="false">第十三刻</button><button data-target="pack" aria-pressed="true">明日环线</button><button data-target="game" aria-pressed="false">回声群岛</button></div></div>
+<div class="tiles" id="gallery"></div>
+</section>
+<section class="band" id="archive">
+<div class="title"><h2>站长档案</h2><span class="path"></span><span class="caption">用时间付费的那座城　/　2017</span></div>
+<div class="archive">
+<section><h3>游玩说明</h3>
+<a href="@C@/README.md" data-doc="core">独立模组安装与主线</a>
+<a href="@P@/README.md" data-doc="pack">整合包安装与按键</a>
+<a href="@P@/专用服务端/本机联机说明.md" data-doc="server">本机专服安装与限制</a>
+<a href="@G@/README.md" data-doc="game">回声群岛入门与存档</a>
+</section>
+<section><h3>旧日底片</h3>
+<a href="设计取舍与旧服对照.md" data-doc="design">三次讨论与玩法取舍</a>
+<a href="@C@/guide/旧服取证与复建说明.md" data-doc="old">插件版本、木牌和旧城取证</a>
+<a href="@C@/guide/三城随行册.md" data-doc="cities">一趟穿过三座城的旅行</a>
+<a href="@G@/DESIGN.md" data-doc="idle">群岛经济与多周目设计</a>
+</section>
+<section><h3>工程与测试</h3>
+<a href="验证记录.md" data-doc="qa">实测范围与已知限制</a>
+<a href="@S@/如何构建.md" data-doc="build">源码与构建说明</a>
+<a href="@P@/模组与来源.csv">模组版本与来源 · CSV</a>
+<a href="全部文件.sha256">交付文件校验清单</a>
+</section>
+</div>
+</section>
+</main>
+<footer class="foot"><span>你寻求力量，而我会赠予你知识。</span><a href="#head">回到始发站 ↑</a></footer>
+</div>
+<dialog id="reader" aria-labelledby="readTitle"><div class="sbar"><b id="readTitle"></b><div class="flex"><button id="before" hidden>返回</button><a id="source" target="_blank" rel="noopener">原文</a><button class="x" data-close aria-label="关闭文档">×</button></div></div>
+<div id="locationBar" class="loc" hidden><button id="copyFile" class="btn gold">复制文件路径</button><a id="folder">打开文件夹 ↗</a><a id="other" hidden>其他启动器 ↗</a><span id="path"></span></div>
+<article id="body"></article></dialog>
+<dialog id="light" aria-labelledby="photoTitle"><div class="sbar"><b id="photoTitle"></b><div class="flex"><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button><a id="original" target="_blank" rel="noopener">原图</a><button class="x" data-close aria-label="关闭大图">×</button></div></div><img alt="" id="big"></dialog>
+<noscript>请在浏览器里打开本地文件并启用脚本以切换作品与阅读手册。页面上方的游戏、安装说明和手册均可直接访问。</noscript>
+@sheets@
+
+<script>
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const cs='@C@/docs/screens/',ps='@P@/随行资料/实机/',gs='@G@/qa/';
+const file={folio:'@C@/可选资源包/UT-Folio-1.20.1.zip',pack:'@P@/UT-Loop-1.20.1-1.0.0.mrpack',core:'@C@/underneathtime-1.20.1-1.0.0.jar',server:'@P@/专用服务端/UT-Loop-Server-1.20.1-1.0.0.zip',build:'@S@/UT-Source-1.0.0.zip',game:'@G@/时空编织者·回声群岛.html'};
+const products={
+ pack:{n:'明日环线',k:'02 ｜ 完整整合包',s:$('#synopsis').textContent,b:['132 个模组文件','8 章主线','537 个任务'],a:['安装整合包 →','@P@/README.md','pack'],z:['翻开任务书','@P@/随行资料/环线随身任务书.html'],f:$('#format').textContent,p:'@P@/随行资料/utline-cover.png',title:'明日环线 · 原创封面'},
+ core:{n:'第十三刻',k:'01 ｜ 独立模组',s:'一条命，一只正在倒数的钟。用矿石换回明天，在星空下织出机器的第一枚透镜。第十三声响起时，决定把它留给谁。',b:['7 章故事','26 种机器','3 种结局'],a:['安装独立模组 →','@C@/README.md','core'],z:['看立体画册','@C@/guide/时空深渊星图画册.html'],f:'仅需一个 JAR　·　Forge 1.20.1　·　Java 17',p:cs+'72_orbit.png',title:'第十三刻 · 星穹观测台'},
+ game:{n:'回声群岛',k:'03 ｜ 时空编织者',s:'二十三点五十九分，港口收到一艘退役四十年的船发来的靠岸请求。长按怀表织出时间，让岛上的灯一盏盏亮起来。',b:['16 款计时器','55 枚成就','5 航与多周目'],a:['立即开玩 →',file.game],z:['玩法与存档','@G@/README.md','game'],f:'单文件离线游戏　·　移动前请先导出存档',p:gs+'stage.png',title:'回声群岛 · 雾灯港与十六款计时器'}
+};
+const gallery={
+ pack:[["00_title", "观测台 · 启程"], ["07_quests", "任务书"], ["boss33", "断轨 · 避开金线"], ["24_main8", "第八章"], ["27_transit", "踏过白昼"], ["65_observatory", "双星干涉仪"], ["67_observatory", "子午线天仪"], ["26_freight_book", "三城货单"]],
+ core:[["72_orbit", "星穹观测台"], ["71_observatory", "月下拱廊"], ["78_survey", "手持嵌板定位"], ["83_2_prize", "静夜定盘"], ["54_folio", "时之书 · 第一卷"], ["50_constellation", "星夜仪式"], ["40_cabinet", "装备与工坊陈列"], ["59_meridian", "矿港子午环"], ["58_gate", "白陶城星门"], ["13_port", "时砂矿港"], ["14_terrace", "白陶城"], ["15_ring", "四相环城"], ["28_plate", "要不要踩呢"], ["17_lab", "仪式与工坊"], ["19_socket", "模块刻盘"]],
+ game:[['view1440','怀表与雾灯港'],['harbor','雾灯港夜色'],['loom','蓝潮礁 · 编织盘'],['market-mid','星砂洲 · 星市'],['sky-sails','暮影湾 · 星帆'],['dawn','晨钟屿 · 第五航'],['letter','海上来信'],['relics-album','星钟图鉴']]
+};
+function set(a,k){
+ a.textContent=k[0];a.href=k[1];if(k[2])a.dataset.doc=k[2];else delete a.dataset.doc;
+}
+let product='pack',roll=[],active=0;
+function choose(name){
+ product=name;let d=products[name];$('.rail').dataset.plate=name;
+ $('#name').textContent=d.n;$('#kicker').textContent=d.k;$('#synopsis').textContent=d.s;$('#format').textContent=d.f;
+ $('#labels').replaceChildren(...d.b.map(s=>Object.assign(document.createElement('b'),{textContent:s})));
+ $('#art').src=d.p;$('#art').dataset.product=name;$('#art').alt=d.title;
+ set($('#primary'),d.a);set($('#secondary'),d.z);
+ $$('.pass').forEach(o=>o.setAttribute('aria-pressed',o.dataset.product===name));
+ views(name);
+}
+function views(name){
+ $$('#tabs button').forEach(o=>o.setAttribute('aria-pressed',o.dataset.target===name));
+ const dir=({core:cs,pack:ps,game:gs})[name];
+ const rows=gallery[name].map(([pic,t])=>[dir+pic+'.png',t]);
+ const prefix=products[name].n;
+ $('#gallery').replaceChildren(...rows.map(([src,t],i)=>{
+  const b=document.createElement('button');b.className='shot';
+  b.innerHTML='<img loading="lazy" alt=""><div><span class="mini">'+String(i+1).padStart(2,'0')+'</span>'+t+'</div>';
+  b.querySelector('img').src=src;b.setAttribute('aria-label',prefix+' · '+t);
+  b.onclick=()=>openImg(rows,i);return b;
+ }));
+}
+const light=$('#light'),reader=$('#reader'),prev=$('#prev'),next=$('#next');
+function openImg(collection,n){
+ roll=collection;active=(n+roll.length)%roll.length;
+ let [src,t]=roll[active];$('#photoTitle').textContent=(roll.length>1?(active+1)+' / '+roll.length+'　':'')+t;
+ $('#original').href=src;$('#big').src=src;$('#big').alt=t;
+ prev.hidden=next.hidden=roll.length<=1;
+ if(!light.open)light.showModal();
+}
+prev.onclick=()=>openImg(roll,active-1);next.onclick=()=>openImg(roll,active+1);
+light.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()});
+let point=0;
+$('#big').addEventListener('touchstart',e=>point=e.changedTouches[0].screenX,{passive:true});
+$('#big').addEventListener('touchend',e=>{let d=e.changedTouches[0].screenX-point;if(Math.abs(d)>55)openImg(roll,active-Math.sign(d))},{passive:true});
+$('.scene').onclick=()=>openImg([[products[product].p,products[product].title]],0);
+$$('.pass').forEach(btn=>btn.onclick=()=>{choose(btn.dataset.product);if($('#head').getBoundingClientRect().top< -110)window.scrollTo(0,0)});
+$$('[data-target]').forEach(btn=>btn.onclick=()=>views(btn.dataset.target));
+$$('[data-close]').forEach(btn=>btn.onclick=()=>btn.closest('dialog').close());
+for(let dlg of [light,reader])dlg.addEventListener('click',ev=>{
+ if(ev.target!==dlg)return;
+ const b=dlg.getBoundingClientRect(),x=ev.clientX,y=ev.clientY;
+ if(x<b.left||x>b.right||y<b.top||y>b.bottom)dlg.close();
+});
+
+const sheets=new Map($$('template[data-text]').map(t=>[t.dataset.text,t]));
+const documents=new Map(Array.from(sheets,([key,t])=>[new URL(t.dataset.src,location.href).href,key]));
+let trail=[],here='';
+function read(id,y=0){
+ let t=sheets.get(id);if(!t)return;
+ here=id;$('#readTitle').textContent=t.dataset.title;
+ $('#source').href=t.dataset.src;
+ $('#body').replaceChildren(t.content.cloneNode(true));
+ $('#before').hidden=!trail.length;
+ $('#locationBar').hidden=!file[id];
+ if(file[id]){
+   let full=new URL(file[id],location.href),win=/^\/[A-Za-z]:\//.test(full.pathname),name=decodeURIComponent(full.pathname);
+   $('#path').textContent=full.protocol==='file:'?(win?name.slice(1).replaceAll('/','\\'):name):file[id];
+   $('#folder').href=new URL('.',full).href;
+   $('#folder').target='_blank';$('#folder').rel='noopener';
+   $('#other').href='@P@/其他启动器/UT-Loop-1.20.1-1.0.0-MultiMC.zip';
+   $('#other').hidden=id!=='pack';$('#copyFile').textContent='复制文件路径';
+ }
+ if(!reader.open)reader.showModal();
+ reader.scrollTop=y;
+}
+$('#before').onclick=()=>{if(trail.length)read(...trail.pop())};
+$('#copyFile').onclick=async ev=>{
+ const b=ev.currentTarget;
+ try{await navigator.clipboard.writeText($('#path').textContent);b.textContent='已复制'}
+ catch{const r=document.createRange();r.selectNodeContents($('#path'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='已选中，请手动复制'}
+};
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(!a||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||a.id==='source'||a.id==='original')return;
+ const doc=a.dataset.doc||documents.get(a.href);
+ if(sheets.has(doc)){
+  e.preventDefault();
+  if(!reader.open)trail=[];else if(here!==doc)trail.push([here,reader.scrollTop]);
+  read(doc);
+ }else if(a.closest('#body')&&/\.png$/i.test(a.href)){e.preventDefault();openImg([[a.href,a.textContent||a.querySelector('img')?.alt||'原图']],0)}
+});
+$('#body').addEventListener('click',e=>{if(e.target.matches('img')&&!e.target.closest('a'))openImg([[e.target.src,e.target.alt]],0)});
+for(let i=1;i<=34;i++){
+ const e=document.createElement('i');
+ e.style.cssText='--x:'+(2+95*(i*.61803%1))+'%;--y:'+(2+56*(i*.31764%1))+'%;--r:'+(6+i%4*4)+'px;--rate:'+(2+i%5*.55)+'s;--delay:-'+(i*.48)+'s';
+ $('.stardust').appendChild(e)
+}
+views('pack');
+const hash=location.hash.slice(1);
+if(Object.hasOwn(products,hash))choose(hash);else if(sheets.has(hash))read(hash);
+</script>
+</body></html>
