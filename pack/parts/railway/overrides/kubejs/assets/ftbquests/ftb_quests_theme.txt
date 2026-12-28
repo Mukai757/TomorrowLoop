@@ -1,0 +1,28 @@
+[*]
+background: utline:textures/gui/chart.png
+text_color: #F3F7FF
+hover_text_color: #FFE29E
+disabled_text_color: #ABBAD9
+widget_border: #93A9CF
+widget_background: #D20E2043
+symbol_in: #8CE7F7
+symbol_out: #DAAA64
+context_menu: utline:textures/gui/chapter.png + hollow_rectangle:#E8D1A3
+quest_view_background: utline:textures/gui/chapter.png + hollow_rectangle:#F4D99B
+quest_view_border: #BBA571
+quest_view_title: #FFF1CE
+tasks_text_color: #93E4FF
+rewards_text_color: #FFDE9D
+quest_completed_color: #FF73FFCC
+quest_started_color: #FF51D8FF
+quest_not_started_color: #FFEFC785
+quest_locked_color: #FFAFBDE2
+dependency_line_texture: utline:textures/gui/path.png
+dependency_line_completed_color: #79EFD2
+dependency_line_uncompleted_color: #FFB6CEF7
+dependency_line_requires_color: #7DF7FF
+dependency_line_required_for_color: #FFDF84
+dependency_line_thickness: 0.2
+alert_icon: utline:textures/gui/alert.png
+lock_icon: utline:textures/gui/lock.png
+modpack_icon: utline:textures/item/timetable.png

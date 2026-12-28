@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "utline:debris/blue_steel",
+      "sprite": "create:block/chute_block"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "utline:debris/amethyst",
+      "sprite": "ars_nouveau:blocks/agronomic_sourcelink"
+    }
+  ]
+}
