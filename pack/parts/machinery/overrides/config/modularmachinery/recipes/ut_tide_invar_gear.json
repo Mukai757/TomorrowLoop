@@ -1,0 +1,50 @@
+{
+  "registryName": "ut_tide_invar_gear",
+  "machine": "ut_tide",
+  "displayName": "失蜡浇轮",
+  "recipeTime": 240,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "批量浇成一对齿轮，无需给冲压机换模具。",
+    "基准耗能 48 FE/t · 12 秒 · 每批 11,520 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 48
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:invar_ingot",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_tide_brass",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_hourglass",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 360
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "thermal:invar_gear",
+      "amount": 2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_parallax_lens"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockenergyoutputhatch",
+      "nbt": "{BlockStateTag:{size:\"huge\"}}"
+    },
+    "C": {
+      "item": "thermal:rf_coil"
+    },
+    "T": {
+      "item": "thermal:enderium_ingot"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockenergyoutputhatch",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"ludicrous\"}}"
+  }
+}

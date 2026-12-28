@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_archive_component",
+  "machine": "ut_archive",
+  "displayName": "叠层磁带",
+  "recipeTime": 480,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "把六个小型存储组件合为三片 4k 组件，后面锻台也会用到。",
+    "基准耗能 880 FE/t · 24 秒 · 每批 422,400 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 880
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:cell_component_1k",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_memory_matrix",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:calculation_processor",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:signalum_plate",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 48000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "ae2:cell_component_4k",
+      "amount": 3
+    }
+  ]
+}

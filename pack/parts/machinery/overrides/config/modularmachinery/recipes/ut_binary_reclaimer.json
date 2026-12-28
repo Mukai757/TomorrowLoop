@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_binary_reclaimer",
+  "machine": "ut_binary",
+  "displayName": "以慢换省",
+  "recipeTime": 480,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "停机后替换控制器头顶摆轮。每刻功率减半，用时增加四分之一。",
+    "基准耗能 2,400 FE/t · 24 秒 · 每批 1,152,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 2400
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_regulator",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_splitter",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:lumium_gear",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:energy_card",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 172800
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_reclaimer",
+      "amount": 1
+    }
+  ]
+}

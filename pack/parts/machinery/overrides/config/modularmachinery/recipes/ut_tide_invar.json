@@ -1,0 +1,50 @@
+{
+  "registryName": "ut_tide_invar",
+  "machine": "ut_tide",
+  "displayName": "恒温共熔",
+  "recipeTime": 240,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "同一炉次提纯一份炉渣，六锭入炉可收回七锭殷钢。",
+    "基准耗能 32 FE/t · 12 秒 · 每批 7,680 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 32
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:iron_ingot",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:nickel_ingot",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_dew_salt",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 240
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "thermal:invar_ingot",
+      "amount": 7
+    }
+  ]
+}

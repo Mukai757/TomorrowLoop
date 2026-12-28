@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_tide_obsidian_glass",
+  "machine": "ut_tide",
+  "displayName": "驯服火山玻璃",
+  "recipeTime": 360,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "含铅玻璃层耐热，适合包覆高温管路。",
+    "基准耗能 64 FE/t · 18 秒 · 每批 23,040 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 64
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:obsidian",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:quartz",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_tide_brass",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:lead_ingot",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 660
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "thermal:obsidian_glass",
+      "amount": 8
+    }
+  ]
+}

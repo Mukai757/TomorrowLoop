@@ -1,0 +1,80 @@
+{
+  "registryName": "ut_meridian_observatory",
+  "machine": "ut_meridian",
+  "displayName": "没有影子的午后",
+  "recipeTime": 1800,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "特藏线路。每种灯消耗一盏，纪念碑只用于展示，不会消耗子午天枢。",
+    "基准耗能 64,000 FE/t · 90 秒 · 每批 115,200,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 64000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_rain_lamp",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_tide_lamp",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_loom_lamp",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_archive_lamp",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_binary_lamp",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_horizon_lamp",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_meridian_lamp",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:station_clock",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 31104000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_observatory",
+      "amount": 1
+    }
+  ]
+}

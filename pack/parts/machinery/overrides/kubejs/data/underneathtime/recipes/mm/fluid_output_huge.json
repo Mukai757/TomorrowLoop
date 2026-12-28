@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_memory_matrix"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockfluidoutputhatch",
+      "nbt": "{BlockStateTag:{size:\"big\"}}"
+    },
+    "C": {
+      "item": "minecraft:bucket"
+    },
+    "T": {
+      "item": "underneathtime:space_alloy"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockfluidoutputhatch",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"huge\"}}"
+  }
+}

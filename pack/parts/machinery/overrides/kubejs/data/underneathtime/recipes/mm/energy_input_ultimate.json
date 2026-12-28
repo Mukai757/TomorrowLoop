@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_horizon_core"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockenergyinputhatch",
+      "nbt": "{BlockStateTag:{size:\"ludicrous\"}}"
+    },
+    "C": {
+      "item": "thermal:rf_coil"
+    },
+    "T": {
+      "item": "underneathtime:horizon_plate"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockenergyinputhatch",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"ultimate\"}}"
+  }
+}

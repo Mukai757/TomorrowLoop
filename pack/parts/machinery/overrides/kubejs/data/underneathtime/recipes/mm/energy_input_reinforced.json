@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_anchor_ring"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockenergyinputhatch",
+      "nbt": "{BlockStateTag:{size:\"normal\"}}"
+    },
+    "C": {
+      "item": "thermal:rf_coil"
+    },
+    "T": {
+      "item": "thermal:invar_ingot"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockenergyinputhatch",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"reinforced\"}}"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "E": {
+      "item": "kubejs:mm_eclipse"
+    },
+    "F": {
+      "item": "kubejs:mm_parallax_lens"
+    },
+    "B": {
+      "item": "thermal:enderium_ingot"
+    },
+    "C": {
+      "item": "modularmachinery:blockcontroller"
+    },
+    "D": {
+      "item": "underneathtime:horizon_plate"
+    },
+    "A": {
+      "item": "ae2:engineering_processor"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:ut_horizon_controller",
+    "count": 1
+  }
+}

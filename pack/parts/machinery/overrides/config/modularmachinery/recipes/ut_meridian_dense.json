@@ -1,0 +1,62 @@
+{
+  "registryName": "ut_meridian_dense",
+  "machine": "ut_meridian",
+  "displayName": "恒星阵列",
+  "recipeTime": 1280,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "先备两批 64k 组件，再开动末级压片。",
+    "基准耗能 56,000 FE/t · 64 秒 · 每批 71,680,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 56000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:cell_component_64k",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_horizon_core",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_solstice",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:calculation_processor",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:spacetime_alloy",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 23328000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "ae2:cell_component_256k",
+      "amount": 3
+    }
+  ]
+}

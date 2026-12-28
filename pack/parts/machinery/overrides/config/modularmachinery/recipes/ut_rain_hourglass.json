@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_rain_hourglass",
+  "machine": "ut_rain",
+  "displayName": "封存水纹",
+  "recipeTime": 240,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "两批共用一桶水。记得为下一座铸炉留一沓玻片。",
+    "基准耗能 8 FE/t · 12 秒 · 每批 1,920 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 8
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_dew_salt",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:glass",
+      "amount": 8
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:time_fragment",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:brass_plate",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "minecraft:water",
+      "amount": 500
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_hourglass",
+      "amount": 4
+    }
+  ]
+}

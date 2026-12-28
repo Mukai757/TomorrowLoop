@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_horizon_component",
+  "machine": "ut_horizon",
+  "displayName": "引力压层",
+  "recipeTime": 700,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "压成 16k 存储组件，留一枚装进至点时标。",
+    "基准耗能 11,200 FE/t · 35 秒 · 每批 7,840,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 11200
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:cell_component_4k",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_event_ingot",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:calculation_processor",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:enderium_plate",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 1296000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "ae2:cell_component_16k",
+      "amount": 3
+    }
+  ]
+}

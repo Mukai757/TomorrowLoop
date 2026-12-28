@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "DCD",
+    " B "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "D": {
+      "item": "kubejs:mm_conductor"
+    },
+    "C": {
+      "item": "minecraft:clock"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    }
+  },
+  "result": {
+    "item": "kubejs:mm_regulator",
+    "count": 1
+  }
+}

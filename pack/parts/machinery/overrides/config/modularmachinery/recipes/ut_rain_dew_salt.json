@@ -1,0 +1,44 @@
+{
+  "registryName": "ut_rain_dew_salt",
+  "machine": "ut_rain",
+  "displayName": "接住第一场雨",
+  "recipeTime": 160,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "这台塔只喝水。普通水桶正好能析出一批晨露盐。",
+    "基准耗能 8 FE/t · 8 秒 · 每批 1,280 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 8
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:time_sand",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:amethyst_shard",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "minecraft:water",
+      "amount": 1000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_dew_salt",
+      "amount": 8
+    }
+  ]
+}

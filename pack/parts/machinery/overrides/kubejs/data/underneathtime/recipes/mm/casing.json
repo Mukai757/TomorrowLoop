@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "DBD",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:smooth_stone"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "D": {
+      "item": "minecraft:cyan_dye"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    }
+  },
+  "result": {
+    "item": "kubejs:mm_casing",
+    "count": 16
+  }
+}

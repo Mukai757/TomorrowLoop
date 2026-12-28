@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GCG",
+    "DUD",
+    "GCG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "kubejs:mm_conductor"
+    },
+    "D": {
+      "item": "thermal:lumium_ingot"
+    },
+    "U": {
+      "item": "kubejs:mm_event_ingot"
+    }
+  },
+  "result": {
+    "item": "kubejs:mm_gilt",
+    "count": 24
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "E": {
+      "item": "kubejs:mm_casing"
+    },
+    "F": {
+      "item": "underneathtime:time_fragment"
+    },
+    "B": {
+      "item": "underneathtime:brass_plate"
+    },
+    "C": {
+      "item": "modularmachinery:blockcontroller"
+    },
+    "D": {
+      "item": "minecraft:glass"
+    },
+    "A": {
+      "item": "underneathtime:space_coil"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:ut_rain_controller",
+    "count": 1
+  }
+}

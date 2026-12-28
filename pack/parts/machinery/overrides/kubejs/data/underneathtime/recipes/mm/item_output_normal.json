@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_hourglass"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockoutputbus",
+      "nbt": "{BlockStateTag:{size:\"small\"}}"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "T": {
+      "item": "thermal:bronze_ingot"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockoutputbus",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"normal\"}}"
+  }
+}

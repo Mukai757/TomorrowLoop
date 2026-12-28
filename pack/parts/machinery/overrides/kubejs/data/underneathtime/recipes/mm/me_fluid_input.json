@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "PBP",
+    " C "
+  ],
+  "key": {
+    "L": {
+      "item": "kubejs:mm_memory_matrix"
+    },
+    "P": {
+      "item": "kubejs:mm_phase_fiber"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockfluidinputhatch",
+      "nbt": "{BlockStateTag:{size:\"normal\"}}"
+    },
+    "C": {
+      "item": "ae2:export_bus"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockmefluidinputbus",
+    "count": 1
+  }
+}

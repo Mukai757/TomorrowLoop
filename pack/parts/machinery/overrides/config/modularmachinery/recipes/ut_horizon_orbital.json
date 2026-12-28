@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_horizon_orbital",
+  "machine": "ut_horizon",
+  "displayName": "轨道排轮",
+  "recipeTime": 440,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "供已有空间合金生产线批量扩建。小批量仍推荐空间辊压机。",
+    "基准耗能 4,800 FE/t · 22 秒 · 每批 2,112,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 4800
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:space_alloy",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:time_crystal",
+      "amount": 3
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_anchor_ring",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_event_ingot",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 518400
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "underneathtime:orbital_gear",
+      "amount": 12
+    }
+  ]
+}

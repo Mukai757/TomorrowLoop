@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_meridian_component",
+  "machine": "ut_meridian",
+  "displayName": "沿子午线排片",
+  "recipeTime": 960,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "大宗存储扩容线路，已有 16k 产线才能获益。",
+    "基准耗能 32,000 FE/t · 48 秒 · 每批 30,720,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 32000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:cell_component_16k",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_solstice",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:calculation_processor",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:spacetime_alloy",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 10368000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "ae2:cell_component_64k",
+      "amount": 3
+    }
+  ]
+}

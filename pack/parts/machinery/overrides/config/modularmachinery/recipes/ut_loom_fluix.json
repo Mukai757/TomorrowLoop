@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_loom_fluix",
+  "machine": "ut_loom",
+  "displayName": "点亮交叉点",
+  "recipeTime": 360,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "保留充能赛特斯的工序。用锚定环稳定晶格，额外得到两枚水晶。",
+    "基准耗能 320 FE/t · 18 秒 · 每批 115,200 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 320
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:charged_certus_quartz_crystal",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:quartz",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:redstone",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_anchor_ring",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 3600
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "ae2:fluix_crystal",
+      "amount": 10
+    }
+  ]
+}

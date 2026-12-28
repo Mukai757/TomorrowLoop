@@ -1,0 +1,1212 @@
+{
+  "registryname": "ut_loom",
+  "localizedname": "相位织机",
+  "color": "99EE87",
+  "has-factory": false,
+  "requires-blueprint": false,
+  "parallelizable": false,
+  "parallelism": 1,
+  "max-parallelism": 1,
+  "failure-action": "still",
+  "parts": [
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockmeiteminputbus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockoutputbus",
+        "modularmachinery:blockmeitemoutputbus"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": "modularmachinery:blockenergyinputhatch"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 7,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 7,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 7,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 8,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 8,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 8,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_tide_lamp"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_regulator"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_tide_lamp"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": "underneathtime:brass_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": "underneathtime:brass_casing"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": "minecraft:white_stained_glass"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": "minecraft:white_stained_glass"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": "underneathtime:brass_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": "underneathtime:brass_casing"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 5,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 5,
+      "elements": "minecraft:white_stained_glass"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 5,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 6,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 6,
+      "elements": "minecraft:white_stained_glass"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 6,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 7,
+      "elements": "underneathtime:brass_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 7,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 7,
+      "elements": "underneathtime:brass_casing"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 8,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 8,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 8,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 8,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 5,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 6,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 6,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 7,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 7,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 7,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 7,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 7,
+      "elements": "minecraft:lime_stained_glass"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 7,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 7,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 8,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 8,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 8,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 8,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 8,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 1,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 4,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 4,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 7,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 7,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 7,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 7,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 7,
+      "elements": "ae2:quartz_glass"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 8,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 8,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 4,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 4,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 4,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 5,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 6,
+      "elements": "underneathtime:rift_glass"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 7,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 7,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 7,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 7,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 4,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 7,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 7,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 7,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 7,
+      "elements": "kubejs:mm_casing"
+    }
+  ],
+  "modifiers": [
+    {
+      "elements": "kubejs:mm_reclaimer",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "控制器正上方换回收摆轮，耗时 ×1.25，FE/t ×0.5",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 1.25
+      },
+      "modifiers": [
+        {
+          "target": "modularmachinery:energy",
+          "io": "input",
+          "operation": 1,
+          "multiplier": 0.5
+        }
+      ]
+    },
+    {
+      "elements": "kubejs:mm_accelerator",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "控制器正上方换超频摆轮，耗时 ×0.5，FE/t ×3",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.5
+      },
+      "modifiers": [
+        {
+          "target": "modularmachinery:energy",
+          "io": "input",
+          "operation": 1,
+          "multiplier": 3.0
+        }
+      ]
+    }
+  ]
+}

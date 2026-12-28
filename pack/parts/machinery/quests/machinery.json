@@ -1,0 +1,1539 @@
+{
+  "key": "machinery",
+  "group": "industry",
+  "order": 45,
+  "title": "七座观测站",
+  "icon": "kubejs:mm_meridian_heart",
+  "summary": "沿着每行的控制器装起大型多方块。七站交班，子午线合拢。",
+  "quests": [
+    {
+      "key": "start",
+      "title": "七份迟到的值班表",
+      "x": 0,
+      "y": -3,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "雨声里夹着一个报站的声音。值班表上共有七站，最后一行只盖了个空白的钟面。",
+        "沿着任务图一行一行往下走。每一行从控制器开始，装好机器、做出半成品，再加工出本站的作品。七台机器共用同一种接线顺序。",
+        "专属控制器和作品用隐藏进度记录。领到后先让它进入你的背包，再放置或交给自动化网络。"
+      ],
+      "deps": [
+        "main1.end"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:stick",
+          "count": 1
+        },
+        {
+          "item": "minecraft:blue_dye",
+          "count": 2
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.4,
+      "optional": false
+    },
+    {
+      "key": "supplies",
+      "title": "先做一批雨青机匣",
+      "x": 2,
+      "y": -3,
+      "icon": "kubejs:mm_casing",
+      "desc": [
+        "把平滑石头、铜锭、青色染料和黄铜压板送上工作台。一次制成十六个，雨滴塔本体需要二十一个。",
+        "云瓷隔热瓦需要方解石。去紫晶洞采时之砂原料时，顺便取一些白色的外壳。"
+      ],
+      "deps": [
+        "start"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/casing",
+          "title": "备妥雨青机匣"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:clay_ball",
+          "count": 8
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "governor",
+      "title": "把一只钟装到头顶",
+      "x": 4,
+      "y": -3,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "钟和两段叠片铜柱组成恒速摆轮。所有观测站都把它放在控制器正上方。",
+        "第五站能制造两种新摆轮。运行时拆机可能损失已投入的材料，请等物品全部输出后再换。"
+      ],
+      "deps": [
+        "supplies"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/regulator",
+          "title": "制成恒速摆轮"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:redstone",
+          "count": 8
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "ports",
+      "title": "五格面板，四个仓口",
+      "x": 6,
+      "y": -3,
+      "icon": "modularmachinery:blockinputbus",
+      "desc": [
+        "面对控制器，从左到右依次是&b流体输入仓&f、&a物品输入仓&f、控制器、&6物品输出仓&f、&c能源输入仓&f。正面留一排检修通道。",
+        "物品输入仓请从小型四格起步。微型只有一格，能让外壳成型，却放不下所有原料。对照任务里的推荐等级或选更大的仓。",
+        "升级前先取空，工作台需要上一级的仓。点 R 找到配方后，核对物品名称、容量和等级。"
+      ],
+      "deps": [
+        "governor"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:chest",
+          "count": 2
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "assembly",
+      "title": "主手拿一根木棍",
+      "x": 8,
+      "y": -3,
+      "icon": "minecraft:stick",
+      "desc": [
+        "在 JEI 中查找专属控制器，按 U 查看结构与加工配方。站在空地外沿朝里放下控制器，机器从它的背面向里生长。",
+        "主手拿木棍，站直右击控制器。生存模式会检查材料并逐块搭建。缺料就补齐后再试，也可以按预览逐层手搭。",
+        "预览会轮换可替代的仓室。首次只准备四个普通仓口，按对应任务的推荐等级选，不用把所有候选都做一遍。"
+      ],
+      "deps": [
+        "ports"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:torch",
+          "count": 6
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "repair",
+      "title": "机修手册 · 有电却不工作",
+      "x": 10,
+      "y": -3,
+      "icon": "underneathtime:conduit",
+      "desc": [
+        "无法成型时，先检查控制器朝向、缺失的方块、上一站的两盏灯，以及结构跨越的区块是否加载。",
+        "已经成型时，检查红石信号、仓室输入方向、流体种类与总容量。所有原料按 JEI 标出的具体物品匹配，同名异模组材料可能不通用。",
+        "缺电会暂停进度。双相导管约每五刻推送一次，仓室每次接收上限最好达到平均 FE/t 的五倍。进度满却没出货时请清空输出仓。"
+      ],
+      "deps": [
+        "assembly"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 20
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "rain_controller",
+      "title": "第1站 · 雨滴蒸馏塔",
+      "x": 0,
+      "y": 0.0,
+      "icon": "modularmachinery:ut_rain_controller",
+      "desc": [
+        "找一处空地。塔顶的漏斗只作外观，晴天和地下都能开工。第一台的流体仓接水，之后六台都接时间流体。",
+        "在下界找到荧石，就能合成第一批模块化合金锭。普通机械控制器用于合成本站的专属控制器。",
+        "建议 小型物品输入仓（4 格）、微型物品输出仓、小型流体输入仓（8,000 mB）和微型能源输入仓。"
+      ],
+      "deps": [
+        "assembly"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/rain_controller",
+          "title": "拿起雨滴蒸馏塔控制器"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 16
+        }
+      ],
+      "shape": "gear",
+      "size": 1.32,
+      "optional": false,
+      "subtitle": "先搭雨棚，再等一滴水"
+    },
+    {
+      "key": "rain_build",
+      "title": "先搭雨棚，再等一滴水",
+      "x": 2,
+      "y": 0.0,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "&b宽 5 × 深 5 × 高 7&f，共 106 块，含控制器。最高一层是一圈接雨盘，盘下有两根叠片铜柱。不要用真正的水源方块填塔心。",
+        "除控制器、四个仓口和恒速摆轮，另需 云瓷隔热瓦 ×34、雨青机匣 ×21、叠片铜柱 ×17、青色染色玻璃 ×11、平滑石头 ×7、淡蓝色染色玻璃 ×6、黄铜机壳 ×2、裂隙玻璃 ×1、星砂嵌板 ×1。",
+        "&6供电 &f空间燃机 Ⅰ 或任意稳定的 8 FE/t 电源。　&b供液 &f水桶或流体管道。",
+        "检查机器成型，确认能源和流体能送入对应仓室后打勾。"
+      ],
+      "deps": [
+        "rain_controller"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 20
+        }
+      ],
+      "shape": "rsquare",
+      "size": 1,
+      "optional": false,
+      "subtitle": "结构检修 · 106 块"
+    },
+    {
+      "key": "rain_material",
+      "title": "接住第一场雨",
+      "x": 4,
+      "y": 0.0,
+      "icon": "kubejs:mm_dew_salt",
+      "desc": [
+        "&7投入 &f时之砂 ×4、紫水晶碎片 ×2。",
+        "&b水 &f1,000 mB　&6供电 &f8 FE/t，运行 8 秒。",
+        "&a产出 &f晨露盐 ×8。这台塔只喝水。普通水桶正好能析出一批晨露盐。"
+      ],
+      "deps": [
+        "rain_build"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/rain_material",
+          "title": "取出晨露盐"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 20
+        }
+      ],
+      "shape": "diamond",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "rain",
+      "title": "时间玻片",
+      "x": 6,
+      "y": 0.0,
+      "icon": "kubejs:mm_hourglass",
+      "desc": [
+        "&7投入 &f晨露盐 ×2、玻璃 ×8、时间碎片、黄铜压板 ×2。",
+        "&b水 &f500 mB　&6供电 &f8 FE/t，运行 12 秒。",
+        "&a产出 &f时间玻片 ×4。两批共用一桶水。记得为下一座铸炉留一沓玻片。",
+        "材料攒够两批玻片，一批做控制器和升级仓，另一批送铸炉。"
+      ],
+      "deps": [
+        "rain_material"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/rain",
+          "title": "取出时间玻片"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 30
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.35,
+      "optional": false,
+      "subtitle": "封存水纹"
+    },
+    {
+      "key": "rain_extra",
+      "title": "初雨灯",
+      "x": 8,
+      "y": 0.0,
+      "icon": "kubejs:mm_rain_lamp",
+      "desc": [
+        "&7雨有两次落地的声音，第一声留在塔顶，第二声才落进杯里。",
+        "&7投入 &f时间玻片、玻璃 ×4、荧石粉 ×2、蓝色染料。",
+        "&b水 &f1,000 mB　&6供电 &f8 FE/t，运行 12 秒。",
+        "&a产出 &f初雨灯 ×4。第一盏灯。每座观测站都会用到上一站的灯，请额外留一盏。",
+        "把其中两盏嵌进潮汐铸炉。另留一盏，供最终展品使用。"
+      ],
+      "deps": [
+        "rain"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/rain_lamp",
+          "title": "收藏初雨灯"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 2
+        }
+      ],
+      "shape": "pentagon",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "rain_service",
+      "title": "回收雾中的金属",
+      "x": 10,
+      "y": 0.0,
+      "icon": "modularmachinery:itemmodularium",
+      "desc": [
+        "塔还能省去模块化合金锭需要的荧石粉。第一套仓室要用普通合成，塔启动后再补后续的锭。",
+        "&7投入 &f晨露盐、铁锭 ×4、金锭 ×2、红石粉 ×4。",
+        "&b水 &f500 mB　&6供电 &f8 FE/t，运行 15 秒。",
+        "&a产出 &f模块化合金锭 ×10。省下荧石粉，优先升级输入仓再扩建塔群。",
+        "本节按背包里的成品检测，已有同种成品也可完成。"
+      ],
+      "deps": [
+        "rain_extra"
+      ],
+      "tasks": [
+        {
+          "item": "modularmachinery:itemmodularium",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 24
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "tide_controller",
+      "title": "第2站 · 潮汐铸炉",
+      "x": 0,
+      "y": 3.25,
+      "icon": "modularmachinery:ut_tide_controller",
+      "desc": [
+        "首批青铜锭、殷钢锭和琥珀金锭可沿热力的熔炼或火焰弹配方准备。物品总线按指定物品匹配，认准 JEI 里的热力版本。",
+        "新站的前面板需要上站的两盏初雨灯。上站开一批可出四盏，留一盏做纪念。",
+        "建议 小型物品输入仓（4 格）、微型物品输出仓、小型流体输入仓（8,000 mB）和小型能源输入仓。"
+      ],
+      "deps": [
+        "rain"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/tide_controller",
+          "title": "拿起潮汐铸炉控制器"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 22
+        }
+      ],
+      "shape": "gear",
+      "size": 1.32,
+      "optional": false,
+      "subtitle": "把烟囱立在潮线之上"
+    },
+    {
+      "key": "tide_build",
+      "title": "把烟囱立在潮线之上",
+      "x": 2,
+      "y": 3.25,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "&b宽 7 × 深 5 × 高 8&f，共 160 块，含控制器。左侧换上时间流体输入。两座烟囱顶部各有一块星砂嵌板，岩浆块只用作内部耐火衬层。",
+        "除控制器、四个仓口和恒速摆轮，另需 雨青机匣 ×46、叠片铜柱 ×34、云瓷隔热瓦 ×25、橙色染色玻璃 ×17、磨制深板岩 ×13、岩浆块 ×7、平滑石头 ×6、初雨灯 ×2、青色染色玻璃 ×2、星砂嵌板 ×2。",
+        "&6供电 &f空间燃机 Ⅱ，按最高 64 FE/t 准备。　&b供液 &f分 · 集时器即可支持单机。",
+        "检查机器成型，确认能源和流体能送入对应仓室后打勾。"
+      ],
+      "deps": [
+        "tide_controller"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 25
+        }
+      ],
+      "shape": "rsquare",
+      "size": 1,
+      "optional": false,
+      "subtitle": "结构检修 · 160 块"
+    },
+    {
+      "key": "tide_material",
+      "title": "退潮取铜",
+      "x": 4,
+      "y": 3.25,
+      "icon": "kubejs:mm_tide_brass",
+      "desc": [
+        "&7投入 &f时间玻片、青铜锭 ×4、殷钢锭 ×2、红石粉 ×4。",
+        "&b时间流体 &f240 mB　&6供电 &f32 FE/t，运行 12 秒。",
+        "&a产出 &f潮生铜锭 ×8。从此处开始改接时间流体。别把上一台塔的水管接过来。"
+      ],
+      "deps": [
+        "tide_build"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/tide_material",
+          "title": "取出潮生铜锭"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 25
+        }
+      ],
+      "shape": "diamond",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "tide",
+      "title": "锚定环",
+      "x": 6,
+      "y": 3.25,
+      "icon": "kubejs:mm_anchor_ring",
+      "desc": [
+        "&7投入 &f潮生铜锭 ×2、琥珀金锭 ×2、空间线圈。",
+        "&b时间流体 &f360 mB　&6供电 &f40 FE/t，运行 16 秒。",
+        "&a产出 &f锚定环 ×4。锚定环将装入织机的梭座。相位丝也要用到它。",
+        "至少留一批锚定环做折跃梭。升级强化级仓室也需要锚定环。"
+      ],
+      "deps": [
+        "tide_material"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/tide",
+          "title": "取出锚定环"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 40
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.35,
+      "optional": false,
+      "subtitle": "退火定锚"
+    },
+    {
+      "key": "tide_extra",
+      "title": "归潮灯",
+      "x": 8,
+      "y": 3.25,
+      "icon": "kubejs:mm_tide_lamp",
+      "desc": [
+        "&7潮水每次都把同一枚铜扣送回岸边。它从未生锈。",
+        "&7投入 &f锚定环、玻璃 ×4、荧石粉 ×2、橙色染料。",
+        "&b时间流体 &f600 mB　&6供电 &f40 FE/t，运行 16 秒。",
+        "&a产出 &f归潮灯 ×4。第二盏灯。留两盏摆在织机下层的经轴座。",
+        "把其中两盏嵌进相位织机。另留一盏，供最终展品使用。"
+      ],
+      "deps": [
+        "tide"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/tide_lamp",
+          "title": "收藏归潮灯"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 2
+        }
+      ],
+      "shape": "pentagon",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "tide_service",
+      "title": "合金支线 · 红潮",
+      "x": 10,
+      "y": 3.25,
+      "icon": "thermal:signalum_ingot",
+      "desc": [
+        "额外炼出一锭信素，用作后续的板材和齿轮。晨露盐在这里会被消耗，记得保留雨滴塔的生产线。",
+        "&7投入 &f铜锭 ×3、银锭、红石粉 ×8、晨露盐 ×2。",
+        "&b时间流体 &f480 mB　&6供电 &f48 FE/t，运行 16 秒。",
+        "&a产出 &f信素锭 ×5。这条线适合备制信素齿轮和后续的超频零件。",
+        "本节按背包里的成品检测，已有同种成品也可完成。"
+      ],
+      "deps": [
+        "tide_extra"
+      ],
+      "tasks": [
+        {
+          "item": "thermal:signalum_ingot",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 28
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "loom_controller",
+      "title": "第3站 · 相位织机",
+      "x": 0,
+      "y": 6.5,
+      "icon": "modularmachinery:ut_loom_controller",
+      "desc": [
+        "先用充能赛特斯石英水晶、下界石英、红石粉做出福鲁伊克斯水晶。石英纤维和石英玻璃可以在 AE2 的配方页里找到。",
+        "新站的前面板需要上站的两盏归潮灯。上站开一批可出四盏，留一盏做纪念。",
+        "建议 小型物品输入仓（4 格）、微型物品输出仓、小型流体输入仓（8,000 mB）和中型能源输入仓。"
+      ],
+      "deps": [
+        "tide"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/loom_controller",
+          "title": "拿起相位织机控制器"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 28
+        }
+      ],
+      "shape": "gear",
+      "size": 1.32,
+      "optional": false,
+      "subtitle": "把经线拉直"
+    },
+    {
+      "key": "loom_build",
+      "title": "把经线拉直",
+      "x": 2,
+      "y": 6.5,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "&b宽 7 × 深 9 × 高 6&f，共 192 块，含控制器。三道门架之间有两条黄绿色经线。原版玻璃与 AE2 石英玻璃不能混放。两侧各一盏归潮灯。",
+        "除控制器、四个仓口和恒速摆轮，另需 雨青机匣 ×45、叠片铜柱 ×41、云瓷隔热瓦 ×31、石英玻璃 ×19、裂隙玻璃 ×11、黄绿色染色玻璃 ×10、星砂嵌板 ×9、平滑石头 ×8、黄铜机壳 ×6、白色染色玻璃 ×4、归潮灯 ×2。",
+        "&6供电 &f空间燃机 Ⅲ，按最高 320 FE/t 准备。　&b供液 &f时 · 集时器。",
+        "检查机器成型，确认能源和流体能送入对应仓室后打勾。"
+      ],
+      "deps": [
+        "loom_controller"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 30
+        }
+      ],
+      "shape": "rsquare",
+      "size": 1,
+      "optional": false,
+      "subtitle": "结构检修 · 192 块"
+    },
+    {
+      "key": "loom_material",
+      "title": "把距离绕上梭子",
+      "x": 4,
+      "y": 6.5,
+      "icon": "kubejs:mm_phase_shuttle",
+      "desc": [
+        "&7投入 &f锚定环、石英纤维 ×2、空间合金 ×2、共振线 ×4。",
+        "&b时间流体 &f1,200 mB　&6供电 &f160 FE/t，运行 12 秒。",
+        "&a产出 &f折跃梭 ×4。第一只梭子就位后再引入福鲁伊克斯水晶。"
+      ],
+      "deps": [
+        "loom_build"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/loom_material",
+          "title": "取出折跃梭"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 30
+        }
+      ],
+      "shape": "diamond",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "loom",
+      "title": "相位丝",
+      "x": 6,
+      "y": 6.5,
+      "icon": "kubejs:mm_phase_fiber",
+      "desc": [
+        "&7投入 &f折跃梭、福鲁伊克斯水晶、共振线 ×4、线 ×6。",
+        "&b时间流体 &f1,800 mB　&6供电 &f240 FE/t，运行 16 秒。",
+        "&a产出 &f相位丝 ×8。一只梭子拉出八段丝，建议分配给存储网和记忆蚀刻室各四段。",
+        "先留八段丝给主控和纸带。富余的丝再给线缆、蚀相框架和 ME 端口。"
+      ],
+      "deps": [
+        "loom_material"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/loom",
+          "title": "取出相位丝"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 50
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.35,
+      "optional": false,
+      "subtitle": "单向引纬"
+    },
+    {
+      "key": "loom_extra",
+      "title": "经纬灯",
+      "x": 8,
+      "y": 6.5,
+      "icon": "kubejs:mm_loom_lamp",
+      "desc": [
+        "&7沿着一根线走到底，你会从刚才的门里回来。",
+        "&7投入 &f相位丝 ×2、石英玻璃 ×4、荧石粉 ×2、黄绿色染料。",
+        "&b时间流体 &f2,400 mB　&6供电 &f200 FE/t，运行 16 秒。",
+        "&a产出 &f经纬灯 ×4。第三盏灯。绿色灯带为独立的档案柜编号。",
+        "把其中两盏嵌进记忆蚀刻室。另留一盏，供最终展品使用。"
+      ],
+      "deps": [
+        "loom"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/loom_lamp",
+          "title": "收藏经纬灯"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 2
+        }
+      ],
+      "shape": "pentagon",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "loom_service",
+      "title": "让线缆报出通道数",
+      "x": 10,
+      "y": 6.5,
+      "icon": "ae2:fluix_smart_cable",
+      "desc": [
+        "智能线缆可以显示当前使用的频道。按八根一组改造负载大的支路。",
+        "&7投入 &f相位丝 ×2、福鲁伊克斯色ME玻璃线缆 ×8、红石粉 ×4、荧石粉 ×4。",
+        "&b时间流体 &f2,400 mB　&6供电 &f200 FE/t，运行 12 秒。",
+        "&a产出 &f福鲁伊克斯色ME智能线缆 ×8。把玻璃线缆直接包覆成智能线缆，用亮点读出通道数。",
+        "本节按背包里的成品检测，已有同种成品也可完成。"
+      ],
+      "deps": [
+        "loom_extra"
+      ],
+      "tasks": [
+        {
+          "item": "ae2:fluix_smart_cable",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 32
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "archive_controller",
+      "title": "第4站 · 记忆蚀刻室",
+      "x": 0,
+      "y": 9.75,
+      "icon": "modularmachinery:ut_archive_controller",
+      "desc": [
+        "先在 AE2 压印器制出逻辑、运算和工程处理器。仓室里有三条批量压印线，但投产前仍要准备首批处理器和电路板。",
+        "新站的前面板需要上站的两盏经纬灯。上站开一批可出四盏，留一盏做纪念。",
+        "建议 中型物品输入仓（6 格）、微型物品输出仓、中型流体输入仓（64,000 mB）和中型能源输入仓。"
+      ],
+      "deps": [
+        "loom"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/archive_controller",
+          "title": "拿起记忆蚀刻室控制器"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 34
+        }
+      ],
+      "shape": "gear",
+      "size": 1.32,
+      "optional": false,
+      "subtitle": "给昨天编一个地址"
+    },
+    {
+      "key": "archive_build",
+      "title": "给昨天编一个地址",
+      "x": 2,
+      "y": 9.75,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "&b宽 9 × 深 7 × 高 8&f，共 274 块，含控制器。中央紫水晶记忆柱的两侧是四排检索架。中型输入仓有六格，足够容纳这一站的五种原料。",
+        "除控制器、四个仓口和恒速摆轮，另需 雨青机匣 ×70、叠片铜柱 ×46、云瓷隔热瓦 ×44、石英玻璃 ×40、裂隙玻璃 ×24、紫色染色玻璃 ×16、星砂嵌板 ×12、磨制深板岩 ×10、紫水晶块 ×3、经纬灯 ×2、黄铜机壳 ×1。",
+        "&6供电 &f按最高 880 FE/t 准备，可给多台发电机加储能。　&b供液 &f时 · 集时器。",
+        "检查机器成型，确认能源和流体能送入对应仓室后打勾。"
+      ],
+      "deps": [
+        "archive_controller"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 35
+        }
+      ],
+      "shape": "rsquare",
+      "size": 1,
+      "optional": false,
+      "subtitle": "结构检修 · 274 块"
+    },
+    {
+      "key": "archive_material",
+      "title": "打下第一行地址",
+      "x": 4,
+      "y": 9.75,
+      "icon": "kubejs:mm_punched_tape",
+      "desc": [
+        "&7投入 &f相位丝 ×2、记忆箔 ×2、逻辑处理器、纸 ×8。",
+        "&b时间流体 &f12,000 mB　&6供电 &f600 FE/t，运行 16 秒。",
+        "&a产出 &f定址纸带 ×6。第一次必须自己完成逻辑处理器。此后可用侧线成批压印。"
+      ],
+      "deps": [
+        "archive_build"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/archive_material",
+          "title": "取出定址纸带"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 35
+        }
+      ],
+      "shape": "diamond",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "archive",
+      "title": "记忆矩阵",
+      "x": 6,
+      "y": 9.75,
+      "icon": "kubejs:mm_memory_matrix",
+      "desc": [
+        "&7投入 &f定址纸带 ×2、工程处理器、运算处理器、石英玻璃 ×2、空间合金。",
+        "&b时间流体 &f24,000 mB　&6供电 &f800 FE/t，运行 20 秒。",
+        "&a产出 &f记忆矩阵 ×3。每块记忆矩阵保留三个方向的信息。把输入仓升级到至少六格。",
+        "下一站的光路、存储组件和 ME 端口都要记忆矩阵。建议至少生产两批。"
+      ],
+      "deps": [
+        "archive_material"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/archive",
+          "title": "取出记忆矩阵"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 60
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.35,
+      "optional": false,
+      "subtitle": "三轴寻址"
+    },
+    {
+      "key": "archive_extra",
+      "title": "底片灯",
+      "x": 8,
+      "y": 9.75,
+      "icon": "kubejs:mm_archive_lamp",
+      "desc": [
+        "&7第三卷的第十三格上，站台边的人回头看了看你。",
+        "&7投入 &f记忆矩阵、石英玻璃 ×4、荧石粉 ×2、紫色染料。",
+        "&b时间流体 &f24,000 mB　&6供电 &f720 FE/t，运行 20 秒。",
+        "&a产出 &f底片灯 ×4。第四盏灯。交给双星干涉仪，替两侧镜筒各保管一幅底片。",
+        "把其中两盏嵌进双星干涉仪。另留一盏，供最终展品使用。"
+      ],
+      "deps": [
+        "archive"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/archive_lamp",
+          "title": "收藏底片灯"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 2
+        }
+      ],
+      "shape": "pentagon",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "archive_service",
+      "title": "一次压印八枚",
+      "x": 10,
+      "y": 9.75,
+      "icon": "ae2:logic_processor",
+      "desc": [
+        "织机负责硅板，本机负责最后的压印。同一订单只放一种电路板。逻辑、工程和运算三条线的单批用量相同。",
+        "&7投入 &f定址纸带、逻辑电路板 ×6、硅板 ×6、红石粉 ×8。",
+        "&b时间流体 &f18,000 mB　&6供电 &f640 FE/t，运行 16 秒。",
+        "&a产出 &f逻辑处理器 ×8。六套电路与硅板压成八枚处理器。三种电路分开排单，避免串仓。",
+        "本节按背包里的成品检测，已有同种成品也可完成。"
+      ],
+      "deps": [
+        "archive_extra"
+      ],
+      "tasks": [
+        {
+          "item": "ae2:logic_processor",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 36
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "binary_controller",
+      "title": "第5站 · 双星干涉仪",
+      "x": 0,
+      "y": 13.0,
+      "icon": "modularmachinery:ut_binary_controller",
+      "desc": [
+        "先做核心模组的「第一束光」仪式。控制器用一枚月相透镜，开工还需要另一枚。双环沿宽度展开，宽边要留足十三格。",
+        "新站的前面板需要上站的两盏底片灯。上站开一批可出四盏，留一盏做纪念。",
+        "建议 中型物品输入仓（6 格）、微型物品输出仓、强化流体输入仓（512,000 mB）和强化能源输入仓。"
+      ],
+      "deps": [
+        "archive"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/binary_controller",
+          "title": "拿起双星干涉仪控制器"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 40
+        }
+      ],
+      "shape": "gear",
+      "size": 1.32,
+      "optional": false,
+      "subtitle": "给两颗星各留一条光路"
+    },
+    {
+      "key": "binary_build",
+      "title": "给两颗星各留一条光路",
+      "x": 2,
+      "y": 13.0,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "&b宽 13 × 深 7 × 高 9&f，共 232 块，含控制器。面对控制器，左侧镜筒用聚能石英玻璃，右侧用流明玻璃。若未成型，先核对两侧的镜片是否放反。",
+        "除控制器、四个仓口和恒速摆轮，另需 蚀相框架 ×60、雨青机匣 ×51、叠片铜柱 ×38、云瓷隔热瓦 ×28、聚能石英玻璃 ×14、流明玻璃 ×14、黑曜砖 ×8、星砂嵌板 ×8、石英玻璃 ×2、底片灯 ×2、紫水晶块 ×1。",
+        "&6供电 &f按最高 4,000 FE/t 准备，换摆轮后重新核对功率。　&b供液 &f日 · 集时器。",
+        "检查机器成型，确认能源和流体能送入对应仓室后打勾。"
+      ],
+      "deps": [
+        "binary_controller"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 40
+        }
+      ],
+      "shape": "rsquare",
+      "size": 1,
+      "optional": false,
+      "subtitle": "结构检修 · 232 块"
+    },
+    {
+      "key": "binary_material",
+      "title": "分昼为夜",
+      "x": 4,
+      "y": 13.0,
+      "icon": "kubejs:mm_splitter",
+      "desc": [
+        "&7投入 &f记忆矩阵、月相透镜、聚能石英玻璃 ×2、流明锭 ×4。",
+        "&b时间流体 &f86,400 mB　&6供电 &f2,000 FE/t，运行 24 秒。",
+        "&a产出 &f分光棱镜 ×4。先举行第一束光仪式取得月相透镜。这里把月光分向左右两臂。"
+      ],
+      "deps": [
+        "binary_build"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/binary_material",
+          "title": "取出分光棱镜"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 40
+        }
+      ],
+      "shape": "diamond",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "binary",
+      "title": "视差透镜",
+      "x": 6,
+      "y": 13.0,
+      "icon": "kubejs:mm_parallax_lens",
+      "desc": [
+        "&7投入 &f分光棱镜 ×2、时锭 ×2、光线轴 ×2、信素板 ×2、相位丝 ×2。",
+        "&b时间流体 &f172,800 mB　&6供电 &f3,200 FE/t，运行 30 秒。",
+        "&a产出 &f视差透镜 ×3。三枚透镜中至少留一枚给最后的天仪。",
+        "两枚分光棱镜做出三枚视差透镜。回收摆轮直接使用分光棱镜，超频摆轮才用成品透镜。"
+      ],
+      "deps": [
+        "binary_material"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/binary",
+          "title": "取出视差透镜"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 70
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.35,
+      "optional": false,
+      "subtitle": "两道光的距离"
+    },
+    {
+      "key": "binary_extra",
+      "title": "交食灯",
+      "x": 8,
+      "y": 13.0,
+      "icon": "kubejs:mm_binary_lamp",
+      "desc": [
+        "&7左眼看见白昼，右眼看见夜晚。两只眼睛都闭上时，钟响了。",
+        "&7投入 &f视差透镜、流明玻璃 ×4、荧石粉 ×2、黄色染料。",
+        "&b时间流体 &f172,800 mB　&6供电 &f2,400 FE/t，运行 22 秒。",
+        "&a产出 &f交食灯 ×4。第五盏灯。锻台两侧的灯是引力坍缩时唯一稳定的参照。",
+        "把其中两盏嵌进视界锻台。另留一盏，供最终展品使用。"
+      ],
+      "deps": [
+        "binary"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/binary_lamp",
+          "title": "收藏交食灯"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 2
+        }
+      ],
+      "shape": "pentagon",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "binary_service",
+      "title": "一枚摆轮，两种选择",
+      "x": 10,
+      "y": 13.0,
+      "icon": "kubejs:mm_reclaimer",
+      "desc": [
+        "停机再拆控制器头顶的恒速摆轮。回收摆轮省电，超频摆轮提速。升级只改变工期与功率，单批液量、物料和产量不变。",
+        "&7投入 &f恒速摆轮、分光棱镜 ×2、流明齿轮、能源卡 ×2。",
+        "&b时间流体 &f172,800 mB　&6供电 &f2,400 FE/t，运行 24 秒。",
+        "&a产出 &f回收摆轮。停机后替换控制器头顶摆轮。每刻功率减半，用时增加四分之一。",
+        "本节按背包里的成品检测，已有同种成品也可完成。"
+      ],
+      "deps": [
+        "binary_extra"
+      ],
+      "tasks": [
+        {
+          "item": "kubejs:mm_reclaimer",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 40
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "horizon_controller",
+      "title": "第6站 · 视界锻台",
+      "x": 0,
+      "y": 16.25,
+      "icon": "modularmachinery:ut_horizon_controller",
+      "desc": [
+        "第一枚星核沿核心模组的路线取得。不要把视界板全塞进控制器里，熔炼引力致密锭还需要两片。",
+        "新站的前面板需要上站的两盏交食灯。上站开一批可出四盏，留一盏做纪念。",
+        "建议 中型物品输入仓（6 格）、微型物品输出仓、大型流体输入仓（4,000,000 mB）和强化能源输入仓。"
+      ],
+      "deps": [
+        "binary"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/horizon_controller",
+          "title": "拿起视界锻台控制器"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 46
+        }
+      ],
+      "shape": "gear",
+      "size": 1.32,
+      "optional": false,
+      "subtitle": "锻锤越过白线"
+    },
+    {
+      "key": "horizon_build",
+      "title": "锻锤越过白线",
+      "x": 2,
+      "y": 16.25,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "&b宽 11 × 深 11 × 高 10&f，共 435 块，含控制器。四角各有一根回弯的支柱。4,000,000 mB 的大型流体仓可装下一批整合组件所需的时间流体。",
+        "除控制器、四个仓口和恒速摆轮，另需 蚀相框架 ×102、叠片铜柱 ×76、黑曜砖 ×74、雨青机匣 ×56、末影玻璃 ×56、星砂嵌板 ×26、红色染色玻璃 ×24、岩浆块 ×6、云瓷隔热瓦 ×4、紫水晶块 ×3、交食灯 ×2。",
+        "&6供电 &f按最高 16,000 FE/t 准备。　&b供液 &f日 · 集时器，建议专线。",
+        "检查机器成型，确认能源和流体能送入对应仓室后打勾。"
+      ],
+      "deps": [
+        "horizon_controller"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 45
+        }
+      ],
+      "shape": "rsquare",
+      "size": 1,
+      "optional": false,
+      "subtitle": "结构检修 · 435 块"
+    },
+    {
+      "key": "horizon_material",
+      "title": "将星核锻成薄片",
+      "x": 4,
+      "y": 16.25,
+      "icon": "kubejs:mm_event_ingot",
+      "desc": [
+        "&7投入 &f视差透镜、星核、末影锭 ×4、视界板 ×2。",
+        "&b时间流体 &f864,000 mB　&6供电 &f6,400 FE/t，运行 30 秒。",
+        "&a产出 &f引力致密锭 ×6。第一枚星核请按核心模组的指引取得。多备一枚，以免耽误后续装配。"
+      ],
+      "deps": [
+        "horizon_build"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/horizon_material",
+          "title": "取出引力致密锭"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 45
+        }
+      ],
+      "shape": "diamond",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "horizon",
+      "title": "视界核",
+      "x": 6,
+      "y": 16.25,
+      "icon": "kubejs:mm_horizon_core",
+      "desc": [
+        "&7投入 &f引力致密锭 ×2、记忆矩阵、4k ME存储组件、虚空珠、末影板 ×2。",
+        "&b时间流体 &f1,728,000 mB　&6供电 &f12,000 FE/t，运行 40 秒。",
+        "&a产出 &f视界核 ×3。先腾空输出仓。最后一座天仪还需要同批的三枚视界核。",
+        "下一站的控制器、时标与最终校准一共需要四枚视界核，点灯还要一枚。做两批，余下一枚备用。"
+      ],
+      "deps": [
+        "horizon_material"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/horizon",
+          "title": "取出视界核"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 80
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.35,
+      "optional": false,
+      "subtitle": "落过白线"
+    },
+    {
+      "key": "horizon_extra",
+      "title": "界外灯",
+      "x": 8,
+      "y": 16.25,
+      "icon": "kubejs:mm_horizon_lamp",
+      "desc": [
+        "&7第七锤没有声音。退到白线外，你会听见它。",
+        "&7投入 &f视界核、末影玻璃 ×4、荧石粉 ×2、品红色染料。",
+        "&b时间流体 &f1,296,000 mB　&6供电 &f9,600 FE/t，运行 30 秒。",
+        "&a产出 &f界外灯 ×4。第六盏灯。两盏立在子午线天仪的门柱上，另一盏入藏。",
+        "把其中两盏嵌进子午线天仪。另留一盏，供最终展品使用。"
+      ],
+      "deps": [
+        "horizon"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/horizon_lamp",
+          "title": "收藏界外灯"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 2
+        }
+      ],
+      "shape": "pentagon",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "horizon_service",
+      "title": "给天仪备好两片 16k",
+      "x": 10,
+      "y": 16.25,
+      "icon": "ae2:cell_component_16k",
+      "desc": [
+        "天仪控制器与至点时标各需要一片 16k ME 存储组件。可用 AE2 标准配方，或在这里批量压片。",
+        "&7投入 &f4k ME存储组件 ×6、引力致密锭、运算处理器 ×2、末影板 ×2。",
+        "&b时间流体 &f1,296,000 mB　&6供电 &f11,200 FE/t，运行 35 秒。",
+        "&a产出 &f16k ME存储组件 ×3。压成 16k 存储组件，留一枚装进至点时标。",
+        "本节按背包里的成品检测，已有同种成品也可完成。"
+      ],
+      "deps": [
+        "horizon_extra"
+      ],
+      "tasks": [
+        {
+          "item": "ae2:cell_component_16k",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 44
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "meridian_controller",
+      "title": "第7站 · 子午线天仪",
+      "x": 0,
+      "y": 19.5,
+      "icon": "modularmachinery:ut_meridian_controller",
+      "desc": [
+        "用 F3 + G 打开区块边界。场地预留 15 × 15 格、净高 15 格，把控制器放在靠外一边的中点并朝外。建议整座天仪放进同一区块。",
+        "新站的前面板需要上站的两盏界外灯。上站开一批可出四盏，留一盏做纪念。",
+        "建议 强化物品输入仓（9 格）、微型物品输出仓、巨型流体输入仓（32,000,000 mB）和大型能源输入仓。"
+      ],
+      "deps": [
+        "horizon"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/meridian_controller",
+          "title": "拿起子午线天仪控制器"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 52
+        }
+      ],
+      "shape": "gear",
+      "size": 1.32,
+      "optional": false,
+      "subtitle": "让影子停在正午"
+    },
+    {
+      "key": "meridian_build",
+      "title": "让影子停在正午",
+      "x": 2,
+      "y": 19.5,
+      "icon": "kubejs:mm_regulator",
+      "desc": [
+        "&b宽 15 × 深 15 × 高 15&f，共 485 块，含控制器。外圈立起日珥导轨，内圈藏着第二道时环。一次投八种物品，强化输入仓有九格。大宗生产请先试一批。",
+        "除控制器、四个仓口和恒速摆轮，另需 叠片铜柱 ×95、蚀相框架 ×93、日珥导轨 ×91、黑曜砖 ×48、裂隙玻璃 ×46、雨青机匣 ×30、云瓷隔热瓦 ×28、星砂嵌板 ×22、紫色染色玻璃 ×12、末影玻璃 ×6、流明玻璃 ×4、聚能石英玻璃 ×2、界外灯 ×2。",
+        "&6供电 &f按最高 64,000 FE/t 准备。超频时最高需要 192,000 FE/t。　&b供液 &f月 · 集时器。",
+        "检查机器成型，确认能源和流体能送入对应仓室后打勾。"
+      ],
+      "deps": [
+        "meridian_controller"
+      ],
+      "tasks": [
+        "check"
+      ],
+      "rewards": [
+        {
+          "xp": 50
+        }
+      ],
+      "shape": "rsquare",
+      "size": 1,
+      "optional": false,
+      "subtitle": "结构检修 · 485 块"
+    },
+    {
+      "key": "meridian_material",
+      "title": "读出两次至点",
+      "x": 4,
+      "y": 19.5,
+      "icon": "kubejs:mm_solstice",
+      "desc": [
+        "&7投入 &f视界核、时空合金 ×2、16k ME存储组件、潮生铜锭 ×4、光线轴 ×4。",
+        "&b时间流体 &f7,776,000 mB　&6供电 &f24,000 FE/t，运行 48 秒。",
+        "&a产出 &f至点时标 ×2。两枚时标分别记录最长和最短的一天，它们要一起送进下一道工序。"
+      ],
+      "deps": [
+        "meridian_build"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/meridian_material",
+          "title": "取出至点时标"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 50
+        }
+      ],
+      "shape": "diamond",
+      "size": 1,
+      "optional": false
+    },
+    {
+      "key": "meridian",
+      "title": "子午天枢",
+      "x": 6,
+      "y": 19.5,
+      "icon": "kubejs:mm_meridian_heart",
+      "desc": [
+        "&7投入 &f时间玻片 ×8、锚定环 ×4、相位丝 ×8、记忆矩阵 ×2、视差透镜 ×2、视界核 ×2、至点时标 ×2、时空合金 ×2。",
+        "&b时间流体 &f31,104,000 mB　&6供电 &f48,000 FE/t，运行 72 秒。",
+        "&a产出 &f子午天枢。加强到九格的输入仓一次接收八项。别忘了保留足够的能源持续工作。",
+        "子午天枢是七站的联合成品。保留它参与环线重启。正午灯和纪念碑只使用时标及灯具。"
+      ],
+      "deps": [
+        "meridian_material"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/meridian",
+          "title": "取出子午天枢"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 90
+        }
+      ],
+      "shape": "hexagon",
+      "size": 1.35,
+      "optional": false,
+      "subtitle": "七站同时对表"
+    },
+    {
+      "key": "meridian_extra",
+      "title": "正午灯",
+      "x": 8,
+      "y": 19.5,
+      "icon": "kubejs:mm_meridian_lamp",
+      "desc": [
+        "&7七盏灯沿着旧航线连成一线。最后一盏的影子，指向最初的雨。",
+        "&7投入 &f至点时标、流明玻璃 ×4、荧石粉 ×2、白色染料。",
+        "&b时间流体 &f10,368,000 mB　&6供电 &f30,000 FE/t，运行 50 秒。",
+        "&a产出 &f正午灯 ×4。第七盏灯。找齐七种灯，回到同一台天仪完成纪念碑。",
+        "每座站各取一盏。旧档案里有把七盏灯装进同一块纪念碑的方法。"
+      ],
+      "deps": [
+        "meridian"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/meridian_lamp",
+          "title": "收藏正午灯"
+        }
+      ],
+      "rewards": [
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 2
+        }
+      ],
+      "shape": "pentagon",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "meridian_service",
+      "title": "把 16k 堆成 64k",
+      "x": 10,
+      "y": 19.5,
+      "icon": "ae2:cell_component_64k",
+      "desc": [
+        "取六片 16k 组件做一批。再做第二批，就能送六片 64k 进恒星阵列压成三片 256k。",
+        "&7投入 &f16k ME存储组件 ×6、至点时标、运算处理器 ×2、时空合金。",
+        "&b时间流体 &f10,368,000 mB　&6供电 &f32,000 FE/t，运行 48 秒。",
+        "&a产出 &f64k ME存储组件 ×3。大宗存储扩容线路，已有 16k 产线才能获益。",
+        "本节按背包里的成品检测，已有同种成品也可完成。"
+      ],
+      "deps": [
+        "meridian_extra"
+      ],
+      "tasks": [
+        {
+          "item": "ae2:cell_component_64k",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 48
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "network",
+      "title": "把仓口接入 ME 网络",
+      "x": 12,
+      "y": 9.75,
+      "icon": "modularmachinery:blockmeiteminputbus",
+      "desc": [
+        "用中型物品输入仓、记忆矩阵、相位丝和 ME 输出总线制作 ME 机械物品输入总线。ME 网络向机器输出，机器这端接收。",
+        "停机后替换原物品输入仓，接通供电与通道。在 ME 仓中标记要供应的材料。取料失败时先检查频道、标记和库存。",
+        "还有两种可替代端口，分别用于物品输出与流体输入。大额流体订单请优先测试普通的大容量流体仓。"
+      ],
+      "deps": [
+        "archive_service"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/me_item_input",
+          "title": "制成 ME 机械物品输入总线"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 60
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "governors",
+      "title": "同一副机架的两种节奏",
+      "x": 12,
+      "y": 13,
+      "icon": "kubejs:mm_accelerator",
+      "desc": [
+        "回收摆轮令功率减半、工期增加四分之一，整批节约 37.5% 电量。",
+        "超频摆轮令功率增至三倍、工期减半，整批多耗 50% 电量。换上前先看电网余量。",
+        "两种摆轮只能选一块装在控制器正上方。分别做出两块并让它们进过背包即可完成。"
+      ],
+      "deps": [
+        "binary_service"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/reclaimer",
+          "title": "回收摆轮"
+        },
+        {
+          "advancement": "underneathtime:mm/accelerator",
+          "title": "超频摆轮"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 65
+        }
+      ],
+      "shape": "circle",
+      "size": 1,
+      "optional": true
+    },
+    {
+      "key": "observatory",
+      "title": "没有影子的午后",
+      "x": 8,
+      "y": 22.75,
+      "icon": "kubejs:mm_observatory",
+      "desc": [
+        "值班表终于填满。翻过来，是当年站台上的一排方格，每一格都画着一种颜色的灯。",
+        "&7投入 &f初雨灯、归潮灯、经纬灯、底片灯、交食灯、界外灯、正午灯、报时钟。",
+        "&b时间流体 &f31,104,000 mB　&6供电 &f64,000 FE/t，运行 90 秒。",
+        "&a产出 &f环线纪念碑。特藏线路。每种灯消耗一盏，纪念碑只用于展示，不会消耗子午天枢。",
+        "把纪念碑立在常走的那条路旁。灯亮了，留一盏给晚归的人。"
+      ],
+      "deps": [
+        "meridian_extra"
+      ],
+      "tasks": [
+        {
+          "advancement": "underneathtime:mm/observatory",
+          "title": "制成环线纪念碑"
+        }
+      ],
+      "rewards": [
+        {
+          "xp": 140
+        }
+      ],
+      "shape": "heart",
+      "size": 1.55,
+      "optional": true
+    }
+  ]
+}

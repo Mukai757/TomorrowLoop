@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_binary_splitter",
+  "machine": "ut_binary",
+  "displayName": "分昼为夜",
+  "recipeTime": 480,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "先举行第一束光仪式取得月相透镜。这里把月光分向左右两臂。",
+    "基准耗能 2,000 FE/t · 24 秒 · 每批 960,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 2000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_memory_matrix",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:moon_lens",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:quartz_vibrant_glass",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:lumium_ingot",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 86400
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_splitter",
+      "amount": 4
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "E": {
+      "item": "underneathtime:space_alloy"
+    },
+    "F": {
+      "item": "kubejs:mm_anchor_ring"
+    },
+    "B": {
+      "item": "kubejs:mm_conductor"
+    },
+    "C": {
+      "item": "modularmachinery:blockcontroller"
+    },
+    "D": {
+      "item": "ae2:fluix_crystal"
+    },
+    "A": {
+      "item": "ae2:quartz_fiber"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:ut_loom_controller",
+    "count": 1
+  }
+}

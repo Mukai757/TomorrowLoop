@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>七座观测站 · 时空深渊</title>
+<style>
+/*__LUNAR_BOOK__*/
+/*__STATIONS__*/
+</style>
+</head>
+<body>
+<header><div class="head">
+ <div class="group"><span class="lunar-seal" aria-hidden="true"><i></i></span><div><h1>七座观测站</h1><div class="eyebrow">时空深渊　·　明日环线</div></div></div>
+ <div class="bar"><span>离线装配手册　·　<b class="mono">MMC 2.0.3</b></span></div>
+</div></header>
+<div class="shell">
+<nav class="tabs" id="stations" aria-label="观测站"></nav>
+<main>
+ <section class="station">
+   <div class="mark"><img class="logo" id="logo" alt=""></div><div class="number" id="seq"></div><div><h2 id="name"></h2><small id="dimensions"></small></div>
+   <blockquote id="story"></blockquote>
+ </section>
+ <div class="grid">
+   <section class="panel">
+     <div class="stage">
+       <canvas id="preview" tabindex="0" aria-label="立体蓝图。拖动旋转，滚轮缩放，点选材料。"></canvas>
+       <div class="legend">拖动旋转 · 滚轮缩放<br>点选方块定位材料</div>
+       <div class="bar">
+         <button id="turnLeft" title="左转 90°" aria-label="左转 90°">↶</button>
+         <button id="turnRight" title="右转 90°" aria-label="右转 90°">↷</button>
+         <button id="home">复位</button>
+       </div>
+       <div class="tracking"><span id="readout" aria-live="polite"></span><button id="track" hidden>定位材料</button></div>
+     </div>
+     <div class="controls">
+       <button id="prev" aria-label="下移一层">−</button><span id="levelNum"></span>
+       <input type="range" id="level" min="1" value="1" aria-label="选择层数">
+       <button id="next" aria-label="上移一层">＋</button>
+       <button id="solo">单层</button><button id="whole">整机</button>
+     </div>
+   </section>
+   <section class="panel right">
+     <div>
+       <div class="spread"><h3 id="floor"></h3><span id="floorBlock" class="dim"></span></div>
+       <div class="topview">
+         <div><canvas id="layer" width="512" height="512" aria-label="当前层固定俯视图"></canvas><div class="center micro">▼　控制器朝向　▼</div></div>
+         <div><p id="build"></p><p id="hover" class="dim"></p></div>
+       </div>
+     </div>
+     <div class="parts-wrap">
+       <div class="spread"><h3>材料清单</h3><div class="bar"><span class="micro">全机 / 本层</span><button class="small-button" id="clear">清除筛选</button><button class="small-button" id="export">导出</button></div></div>
+       <div id="parts"></div>
+     </div>
+   </section>
+ </div>
+ <aside class="panel note">
+   <div><b><i class="folio lens"></i><span id="lead"></span></b><p id="intro"></p></div>
+   <div><b><i class="folio bridge"></i>面向控制器，从左至右接线</b><p id="ports"></p><div class="ports" id="layout"></div></div>
+   <div><b><i class="folio book"></i>首次装配</b>主手持木棍，站直右击控制器。正上方装摆轮。等物品全部输出后再更换零件，运行中拆开结构会损失材料。</div>
+ </aside>
+ <div class="section-head"><h2><i class="folio forge"></i>加工台账</h2><div class="filters" id="modes"><button>恒速摆轮</button><button>回收摆轮</button><button>超频摆轮</button></div></div>
+ <p id="energyNote"></p>
+ <section id="table" aria-label="加工配方"></section>
+ <footer><span>图中本体与七站使用游戏原图，其他方块及端口为示意。站内配方使用 JEI 指定物品，同名锭请核对模组。</span><span class="mono">07 站　·　49 道工序　·　MC 1.20.1</span></footer>
+</main>
+</div>
+<script>
+'use strict';
+const archive=/* EMBED_ARCHIVE */;
+const $=id=>document.getElementById(id);
+const sources=archive.images,cache={},nfmt=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:3});
+const fmt=n=>nfmt.format(n);
+const pad=n=>String(n).padStart(2,'0');
+const art=id=>sources[id]?'<img class="product-icon" alt="" src="'+sources[id]+'">':'';
+const preview=$('preview'),layer=$('layer'),choice=$('level');
+const modeNames=['恒速摆轮','回收摆轮','超频摆轮'],modeIds=['regulator','reclaimer','accelerator'];
+let n=0,s,blocks=[],angle=-.62,pitch=.48,zoom=1,y=0,solo=false,focus='',mode=0,hits=[],scheduled=false;
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+function info(c){
+ const item=s.codes[c];
+ if(c==='R'&&mode)return Object.assign({},item,{id:'kubejs:mm_'+modeIds[mode],name:modeNames[mode]});
+ if(c==='E'&&mode)return Object.assign({},item,{name:energyGrade()+'能源输入仓'});
+ return item;
+}
+function peak(){return Math.max(...s.recipes.map(r=>r.fe*[1,.5,3][mode]));}
+function energyGrade(){return archive.sizes[Math.max(s.amps,archive.gear.findIndex(x=>x>=peak()*5))];}
+function portText(){return s.ports.replace(s.codes.E.name,info('E').name);}
+function load(i){
+ n=i;s=archive.machines[n];blocks=[];
+ const [width,height,depth]=s.dims;
+ s.levels.forEach((floor,j)=>floor.forEach((row,k)=>[...row].forEach((c,m)=>{
+   if(c!=='.')blocks.push({x:m-(width-1)/2,z:depth-1-k,y:j,c});
+ })));
+ document.documentElement.style.setProperty('--a',s.tone);
+ document.querySelectorAll('#stations button').forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',String(i===j));});
+ $('seq').textContent=pad(i+1);$('name').textContent=s.title;
+ $('logo').src=sources['kubejs:mm_'+s.key+'_lamp'];
+ $('dimensions').textContent='宽 '+width+' × 深 '+depth+' × 高 '+height+'　/　共 '+s.quantity+' 块';
+ for(const key of ['story','lead','intro','ports','build'])$(key).textContent=s[key];
+ $('layout').innerHTML=['进液','进物','控制器','出物','进电'].map((v,j)=>'<div class="port" style="--c:'+info('FI@UE'[j]).color+'">'+art(info('FI@UE'[j]).id)+v+'</div>').join('');
+ choice.max=height;mode=0;reset();recipes();
+}
+function reset(){
+ angle=-.62;pitch=.48;zoom=1;solo=false;focus='';y=s.dims[1]-1;
+ update();
+}
+function setLevel(v){y=clamp(Math.round(v),0,s.dims[1]-1); update();}
+function select(c){focus=c===focus?'':c;update();}
+function update(){
+ choice.value=y+1;
+ $('prev').disabled=!y;$('next').disabled=y===s.dims[1]-1;
+ $('solo').classList.toggle('active',solo);$('solo').setAttribute('aria-pressed',String(solo));
+ $('whole').classList.toggle('active',!solo&&y===s.dims[1]-1);
+ $('levelNum').textContent=(y+1)+' / '+s.dims[1]+' 层';
+ $('floor').textContent='第 '+(y+1)+' 层 · 俯视';
+ const counts={};let total=0;
+ blocks.forEach(b=>{if(b.y===y){counts[b.c]=(counts[b.c]||0)+1;total++;}});
+ $('floorBlock').textContent=total+' 块';
+ $('ports').textContent=portText();
+ $('hover').textContent=focus?info(focus).name+' · 本层 '+(counts[focus]||0)+' 块':'俯视图固定正面在下。点材料可高亮位置。';
+ $('readout').textContent=focus?info(focus).name+'　'+info(focus).id:solo?'仅显示当前层':'已显示底部 '+(y+1)+' 层';
+ $('track').hidden=!focus;
+ $('track').textContent=counts[focus]?'下一处':'定位材料';
+ const list=$('parts');const scroll=list.scrollTop;
+ list.innerHTML=Object.keys(s.codes).map(c=>{
+  let item=info(c),sprite=art(item.id);
+  return '<button class="part'+(focus===c?' active':'')+'" aria-pressed="'+(focus===c)+'" data-key="'+c+'" title="'+item.id+'"><span class="keycap" style="background:'+item.color+'">'+sprite+'</span><b class="mono">'+c+'</b><span>'+item.name+'</span><span class="total num">'+item.count+'</span><small class="mono">/ '+(counts[c]||0)+'</small></button>';
+ }).join('');
+ list.scrollTop=scroll;
+ list.querySelectorAll('button').forEach(btn=>btn.onclick=()=>select(btn.dataset.key));
+ $('clear').disabled=!focus;
+ schedule();
+}
+function schedule(){
+ if(scheduled)return;scheduled=true;
+ requestAnimationFrame(()=>{scheduled=false;render();drawFloor();});
+}
+function drawFloor(){
+ const g=layer.getContext('2d');g.clearRect(0,0,512,512);g.imageSmoothingEnabled=false;
+ let [w,h,d]=s.dims,a=512/Math.max(w,d),x0=(512-w*a)/2,z0=(512-d*a)/2;
+ for(let row=0;row<d;row++)for(let col=0;col<w;col++){
+  const c=s.levels[y][row][col],x=x0+col*a,z=z0+row*a;
+  g.fillStyle='#1e3057';g.fillRect(x+1,z+1,a-2,a-2);
+  if(c==='.')continue;
+  const item=info(c);
+  g.globalAlpha=(focus&&c!==focus)?.24:1;
+  g.fillStyle=item.color;g.fillRect(x+1,z+1,a-2,a-2);
+  const tex=cache[item.id];
+  if(tex?.complete&&tex.naturalWidth)g.drawImage(tex,0,0,tex.naturalWidth,tex.naturalWidth,x+1,z+1,a-2,a-2);
+  g.fillStyle='#08121bc9';g.fillRect(x+.23*a,z+.22*a,a*.54,a*.56);
+  g.textAlign='center';g.textBaseline='middle';g.fillStyle='#ffffff';g.font='bold '+Math.floor(a*.48)+'px Consolas,monospace';
+  g.fillText(c,x+a/2,z+a*.52);g.globalAlpha=1;
+ }
+}
+function floorAt(e){
+ const b=layer.getBoundingClientRect(),[w,h,d]=s.dims,t=Math.max(w,d);
+ const i=Math.floor((e.clientX-b.left)/b.width*t-(t-w)/2);
+ const j=Math.floor((e.clientY-b.top)/b.height*t-(t-d)/2);
+ return (s.levels[y][j]||'')[i]||'.';
+}
+layer.onclick=e=>{const c=floorAt(e);if(c!=='.')select(c);};
+layer.onpointermove=e=>{const c=floorAt(e);layer.title=c==='.'?'':info(c).name;};
+function render(){
+ if(!s)return;
+ const rect=preview.getBoundingClientRect(),W=rect.width,H=rect.height,ratio=2;
+ if(!W||!H)return;
+ if(preview.width!==Math.round(W*ratio)||preview.height!==Math.round(H*ratio)){
+  preview.width=Math.round(W*ratio);preview.height=Math.round(H*ratio);
+ }
+ const g=preview.getContext('2d');g.setTransform(ratio,0,0,ratio,0,0);g.clearRect(0,0,W,H);g.imageSmoothingEnabled=false;
+ const [w,h,d]=s.dims,co=Math.cos(angle),si=Math.sin(angle),cp=Math.cos(pitch),sp=Math.sin(pitch);
+ const height=solo?1:h,scale=Math.min((W-32)/(w*Math.abs(co)+d*Math.abs(si)),(H-84)/(height*cp+sp*(w*Math.abs(si)+d*Math.abs(co))))*zoom;
+ const zc=(d-1)/2,yc=solo?y:(h-1)/2;
+ const p=(x,j,k)=>[W/2+(x*co-(k-zc)*si)*scale,H/2+4-((j-yc)*cp+(x*si+(k-zc)*co)*sp)*scale];
+ function poly(points,fill,stroke){
+  g.beginPath();points.forEach(([x,v],i)=>i?g.lineTo(x,v):g.moveTo(x,v));g.closePath();
+  if(fill){g.fillStyle=fill;g.fill();}
+  if(stroke){g.strokeStyle=stroke;g.stroke();}
+ }
+ function wall(c,v,shade,active){
+  const part=info(c);
+  const tex=cache[part.id];
+  if(tex?.complete&&tex.naturalWidth){
+   g.save();
+   g.transform((v[1][0]-v[0][0])/16,(v[1][1]-v[0][1])/16,(v[3][0]-v[0][0])/16,(v[3][1]-v[0][1])/16,v[0][0],v[0][1]);
+   g.drawImage(tex,0,0,tex.naturalWidth,tex.naturalWidth,0,0,16,16);
+   g.restore();
+  }else poly(v,part.color,null);
+  g.lineWidth=active?1.3:.65;
+  poly(v,shade,active?'#fff0bf':'#07101eb8');
+  if(!tex&&(c==='@'||'FIUE'.includes(c))){
+    const mx=(v[0][0]+v[2][0])/2,my=(v[0][1]+v[2][1])/2;
+    const inset=f=>v.map(([x,z])=>[mx+f*(x-mx),my+f*(z-my)]);
+    poly(inset(.74),'#111e30','#6b808e');
+    poly(inset(.34),part.color,null);
+  }
+  hits.push({v,c});
+ }
+ hits=[];
+ const base=solo?y-.501:-.501;
+ for(let a=0;a<=w;a++){
+  let u=a-w/2;poly([p(u,base,-.5),p(u,base,d-.5)],null,'#79a9c137');
+ }
+ for(let a=0;a<=d;a++){
+  let zz=a-.5;poly([p(-w/2,base,zz),p(w/2,base,zz)],null,'#79a9c137');
+ }
+ const fs=p(0,base,-.6);g.save();g.fillStyle='#f1cf98';g.fillRect(fs[0]-6,fs[1],12,2);g.restore();
+ let shown=blocks.filter(b=>b.y<=y&&(!solo||b.y===y));
+ const key=(x,j,z)=>x+25*(j+25*z);
+ let visible=shown.filter(b=>!focus||b.c===focus);
+ if(focus){
+   g.globalAlpha=.065;
+   for(const b of shown){
+    const q=p(b.x,b.y,b.z);
+    g.fillStyle=info(b.c).color;g.fillRect(q[0]-scale*.32,q[1]-scale*.32,scale*.64,scale*.64);
+   }
+   g.globalAlpha=1;
+ }
+ const occ=new Set(visible.map(b=>key(b.x,b.y,b.z)));
+ const depth=b=>(b.x*si+b.z*co)*cp-b.y*sp;
+ visible.sort((a,b)=>depth(b)-depth(a));
+ const dx=si>=0?-1:1,dz=co>=0?-1:1;
+ for(let b of visible){
+  const {x,y:j,z,c}=b;
+  const q=(u,v,k)=>p(x+u*.5,j+v*.5,z+k*.5),active=focus===c;
+  if(!occ.has(key(x+dx,j,z))&&Math.abs(si)>.0001)wall(c,[q(dx,1,1),q(dx,1,-1),q(dx,-1,-1),q(dx,-1,1)],'#07152345',active);
+  if(!occ.has(key(x,j,z+dz))&&Math.abs(co)>.0001)wall(c,[q(-1,1,dz),q(1,1,dz),q(1,-1,dz),q(-1,-1,dz)],'#08162b19',active);
+  if(!occ.has(key(x,j+1,z)))wall(c,[q(-1,1,1),q(1,1,1),q(1,1,-1),q(-1,1,-1)],'#f9fbff22',active);
+ }
+}
+function pick(e){
+ const rect=preview.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;
+ for(let j=hits.length-1;j>=0;j--){
+   let {v,c}=hits[j],inside=false;
+   for(let i=0,k=3;i<4;k=i++){
+     const [x1,y1]=v[i],[x2,y2]=v[k];
+     if(((y1>y)!==(y2>y))&&(x<(x2-x1)*(y-y1)/(y2-y1)+x1))inside=!inside;
+   }
+   if(inside)return c;
+ }
+ return '';
+}
+let drag;
+preview.onpointerdown=e=>{
+ preview.setPointerCapture(e.pointerId);
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY,a:angle,p:pitch};
+};
+preview.onpointermove=e=>{
+ if(!drag){const c=pick(e);preview.title=c?info(c).name:'';return;}
+ angle=drag.a+(e.clientX-drag.x)*.009;
+ pitch=clamp(drag.p+(e.clientY-drag.y)*.006,.13,1.48);schedule();
+};
+preview.onpointerup=e=>{
+ if(drag&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<4)select(pick(e));
+ drag=null;
+};
+preview.onpointercancel=()=>{drag=null;};
+preview.addEventListener('wheel',e=>{e.preventDefault();zoom=clamp(zoom*Math.exp(-e.deltaY*.001),.5,3.5);schedule();},{passive:false});
+$('turnLeft').onclick=()=>{angle-=Math.PI/2;schedule();};
+$('turnRight').onclick=()=>{angle+=Math.PI/2;schedule();};
+$('prev').onclick=()=>setLevel(y-1);$('next').onclick=()=>setLevel(y+1);
+$('home').onclick=reset;
+$('solo').onclick=()=>{solo=!solo;update();};
+$('whole').onclick=()=>{solo=false;setLevel(s.dims[1]-1);};
+$('clear').onclick=()=>select('');
+$('track').onclick=()=>{
+ if(!focus)return;
+ // Jump to the next layer containing this material and retain the selection.
+ for(let i=1;i<=s.dims[1];i++){
+   const z=(y+i)%s.dims[1];
+   if(s.levels[z].some(row=>row.includes(focus))){solo=true;setLevel(z);return;}
+ }
+};
+choice.oninput=()=>setLevel(+choice.value-1);
+preview.onkeydown=e=>{
+ const handlers={ArrowUp:'next',ArrowDown:'prev',ArrowLeft:'turnLeft',ArrowRight:'turnRight',Escape:'home'};
+ if(handlers[e.key]){e.preventDefault();$(handlers[e.key]).click();}
+};
+$('export').onclick=()=>{
+ const rows=[s.title+' · 备料单',portText(),modeNames[mode]+' · 每刻最高 '+fmt(peak())+' FE','',...Object.keys(s.codes).map(c=>[c,info(c).name,info(c).count,info(c).id].join('\t'))];
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob(['\ufeff',rows.join('\r\n')],{type:'text/plain;charset=utf-8'}));
+ a.download=s.title+'-备料单.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+};
+function recipes(){
+ const fe=[1,.5,3][mode],period=[1,1.25,.5][mode];
+ document.querySelectorAll('#modes button').forEach((b,k)=>{b.classList.toggle('active',mode===k);b.setAttribute('aria-pressed',String(mode===k));});
+ $('energyNote').textContent='基准供给　'+s.sources+'　此摆轮每刻最高 '+fmt(peak())+' FE。用双相导管供能时，建议配'+energyGrade()+'能源输入仓。';
+ $('table').innerHTML=s.recipes.map(r=>{
+   const watt=r.fe*fe,ticks=r.t*period;
+   return '<article class="panel recipe'+(r.primary?' primary':'')+'"><div class="spread"><h3>'+r.name+'</h3><small>'+(r.primary?'主产物':r.unit+' '+fmt(r.mb)+' mB')+'</small></div>'+
+    '<div class="feed">'+r.feed+'</div><div class="output">'+art(r.icon)+'<span>→ '+r.product+'</span></div>'+
+    '<div class="metrics">'+(r.primary?'<span>'+r.unit+' '+fmt(r.mb)+' mB</span>':'')+'<span>'+fmt(watt)+' FE/t</span><span>'+fmt(ticks/20)+' 秒</span><span>'+fmt(watt*ticks)+' FE</span></div>'+
+    '<div class="foot">'+r.hint+'<br><code>'+r.id+'</code></div></article>';
+ }).join('');
+}
+$('stations').innerHTML=archive.machines.map((m,i)=>'<button style="--key:'+m.tone+'">'+art(m.icon)+'<span><b>'+pad(i+1)+'</b>'+m.title+'</span></button>').join('');
+document.querySelectorAll('#stations button').forEach((b,i)=>b.onclick=()=>load(i));
+document.querySelectorAll('#modes button').forEach((b,i)=>{b.innerHTML=art('kubejs:mm_'+modeIds[i])+modeNames[i];b.onclick=()=>{mode=i;recipes();update();};});
+window.addEventListener('resize',schedule);
+for(const [key,src] of Object.entries(sources)){let image=new Image();cache[key]=image;image.onload=schedule;image.src=src;}
+load(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_tide_tide_brass",
+  "machine": "ut_tide",
+  "displayName": "退潮取铜",
+  "recipeTime": 240,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "从此处开始改接时间流体。别把上一台塔的水管接过来。",
+    "基准耗能 32 FE/t · 12 秒 · 每批 7,680 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 32
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_hourglass",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:bronze_ingot",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:invar_ingot",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:redstone",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 240
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_tide_brass",
+      "amount": 8
+    }
+  ]
+}

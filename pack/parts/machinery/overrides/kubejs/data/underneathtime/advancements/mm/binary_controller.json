@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modularmachinery:ut_binary_controller"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

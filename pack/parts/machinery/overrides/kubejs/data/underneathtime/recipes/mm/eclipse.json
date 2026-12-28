@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ODO",
+    "PCP",
+    "ODO"
+  ],
+  "key": {
+    "O": {
+      "item": "underneathtime:obsidian_bricks"
+    },
+    "D": {
+      "item": "underneathtime:space_alloy"
+    },
+    "P": {
+      "item": "kubejs:mm_phase_fiber"
+    },
+    "C": {
+      "item": "kubejs:mm_casing"
+    }
+  },
+  "result": {
+    "item": "kubejs:mm_eclipse",
+    "count": 16
+  }
+}

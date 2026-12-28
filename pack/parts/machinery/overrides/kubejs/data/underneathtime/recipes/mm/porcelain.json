@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "QWQ",
+    "SCS",
+    "QWQ"
+  ],
+  "key": {
+    "Q": {
+      "item": "minecraft:clay_ball"
+    },
+    "W": {
+      "item": "minecraft:white_dye"
+    },
+    "S": {
+      "item": "minecraft:smooth_stone"
+    },
+    "C": {
+      "item": "minecraft:calcite"
+    }
+  },
+  "result": {
+    "item": "kubejs:mm_porcelain",
+    "count": 16
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "E": {
+      "item": "kubejs:mm_gilt"
+    },
+    "F": {
+      "item": "kubejs:mm_horizon_core"
+    },
+    "B": {
+      "item": "kubejs:mm_eclipse"
+    },
+    "C": {
+      "item": "modularmachinery:blockcontroller"
+    },
+    "D": {
+      "item": "ae2:cell_component_16k"
+    },
+    "A": {
+      "item": "underneathtime:spacetime_alloy"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:ut_meridian_controller",
+    "count": 1
+  }
+}

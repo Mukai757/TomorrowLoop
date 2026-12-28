@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_anchor_ring"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockinputbus",
+      "nbt": "{BlockStateTag:{size:\"normal\"}}"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "T": {
+      "item": "thermal:invar_ingot"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockinputbus",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"reinforced\"}}"
+  }
+}

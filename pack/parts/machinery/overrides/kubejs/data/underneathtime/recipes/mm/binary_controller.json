@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "E": {
+      "item": "kubejs:mm_eclipse"
+    },
+    "F": {
+      "item": "kubejs:mm_memory_matrix"
+    },
+    "B": {
+      "item": "thermal:lumium_ingot"
+    },
+    "C": {
+      "item": "modularmachinery:blockcontroller"
+    },
+    "D": {
+      "item": "underneathtime:moon_lens"
+    },
+    "A": {
+      "item": "underneathtime:chrono_ingot"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:ut_binary_controller",
+    "count": 1
+  }
+}

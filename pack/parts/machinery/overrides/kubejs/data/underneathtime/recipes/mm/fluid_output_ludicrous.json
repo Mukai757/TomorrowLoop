@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_parallax_lens"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockfluidoutputhatch",
+      "nbt": "{BlockStateTag:{size:\"huge\"}}"
+    },
+    "C": {
+      "item": "minecraft:bucket"
+    },
+    "T": {
+      "item": "thermal:enderium_ingot"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockfluidoutputhatch",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"ludicrous\"}}"
+  }
+}

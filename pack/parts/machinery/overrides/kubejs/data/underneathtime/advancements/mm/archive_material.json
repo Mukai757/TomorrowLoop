@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "kubejs:mm_punched_tape"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

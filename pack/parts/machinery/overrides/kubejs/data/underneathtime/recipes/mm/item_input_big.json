@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "TBT",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "kubejs:mm_phase_fiber"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "modularmachinery:blockinputbus",
+      "nbt": "{BlockStateTag:{size:\"reinforced\"}}"
+    },
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "T": {
+      "item": "thermal:signalum_ingot"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:blockinputbus",
+    "count": 1,
+    "nbt": "{BlockStateTag:{size:\"big\"}}"
+  }
+}

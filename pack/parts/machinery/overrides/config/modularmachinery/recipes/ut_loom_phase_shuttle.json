@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_loom_phase_shuttle",
+  "machine": "ut_loom",
+  "displayName": "把距离绕上梭子",
+  "recipeTime": 240,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "第一只梭子就位后再引入福鲁伊克斯水晶。",
+    "基准耗能 160 FE/t · 12 秒 · 每批 38,400 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 160
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_anchor_ring",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:quartz_fiber",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:space_alloy",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:resonant_wire",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 1200
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_phase_shuttle",
+      "amount": 4
+    }
+  ]
+}

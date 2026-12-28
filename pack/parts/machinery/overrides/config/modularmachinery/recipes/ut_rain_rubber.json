@@ -1,0 +1,50 @@
+{
+  "registryName": "ut_rain_rubber",
+  "machine": "ut_rain",
+  "displayName": "热雨硫化",
+  "recipeTime": 240,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "从蒲公英或藤蔓制取橡胶，再用塔内余热硫化。",
+    "基准耗能 8 FE/t · 12 秒 · 每批 1,920 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 8
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:rubber",
+      "amount": 8
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:coal",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_dew_salt",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "minecraft:water",
+      "amount": 1000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "thermal:cured_rubber",
+      "amount": 10
+    }
+  ]
+}

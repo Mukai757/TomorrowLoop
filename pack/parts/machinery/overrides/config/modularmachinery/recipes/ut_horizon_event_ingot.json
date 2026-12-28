@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_horizon_event_ingot",
+  "machine": "ut_horizon",
+  "displayName": "将星核锻成薄片",
+  "recipeTime": 600,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "第一枚星核请按核心模组的指引取得。多备一枚，以免耽误后续装配。",
+    "基准耗能 6,400 FE/t · 30 秒 · 每批 3,840,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 6400
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_parallax_lens",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:star_core",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "thermal:enderium_ingot",
+      "amount": 4
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:horizon_plate",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 864000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_event_ingot",
+      "amount": 6
+    }
+  ]
+}

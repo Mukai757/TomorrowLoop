@@ -1,0 +1,310 @@
+
+#How Modular Machinery looks.
+[appearance]
+	#The machine colour, as a hex string without a leading #.
+	#Tints the modularium, whose texture is authored in pure greyscale for this purpose.
+	#Default D7D7D7 is the measured mean colour of the mod's own machine casing texture.
+	machineColor = "D7D7D7"
+
+#Controller ownership protection.
+#When enabled, a controller may only be broken or re-placed by its owner.
+#Creative players bypass this check.
+[general]
+	enable-security-system = false
+	#Directional energy output port range in blocks (gugu-utils default: 3).
+	#The first block entity or occluding block stops the ray; unloaded chunks are never loaded.
+	#Range: 1 ~ 256
+	energy-output-port-range = 3
+	#Expose the Flux Networks energy capability on ordinary FE hatches.
+	#Shares the existing FE buffer and respects its direction, capacity and transfer limit.
+	#Disabling this does not disable ordinary Forge Energy connections.
+	enable-fluxnetworks-integration = true
+	#Clear controller customData and custom modifiers when its structure becomes invalid.
+	clean-custom-data-on-structure-check-failed = false
+	#Default progress policy when a machine does not declare failure-action.
+	#Allowed values: still, decrease, reset.
+	default-failure-actions = "still"
+	#Item that starts survival machine assembly (MMCE default: minecraft:stick).
+	auto-assembly-item = "minecraft:stick"
+	#Ticks between blocks placed by survival auto-assembly (MMCE default: 5).
+	#Range: 1 ~ 1000
+	auto-assembly-interval = 5
+	#Require every assembly material before starting the queue.
+	auto-assembly-need-all = true
+	#Skip structure parts that declare block-entity NBT during auto-assembly.
+	#MMCE source setting: skipBlockContainNBT (default: false).
+	auto-assembly-skip-block-containing-nbt = false
+	#Allow survival assembly to extract missing items/fluids through a carried AE2 wireless terminal.
+	auto-assembly-wireless = true
+	#Request missing craftable materials from AE2 and wait for them before continuing assembly.
+	auto-assembly-auto-craft = true
+	#Cancel assembly after this many ticks without progress while waiting for wireless materials.
+	#Already submitted AE2 crafting orders continue and leave their output in ME storage.
+	#Range: 200 ~ 72000
+	auto-assembly-wait-timeout = 12000
+
+#Fluid hatch tank sizes, in millibuckets (mB).
+#One section per tier under the tier's own name; the key inside it is `size`.
+#Upstream: Config.java:64 -> FluidHatchSize.loadFromConfig (FluidHatchSize.java:45),
+#section "fluidhatch.<TIER>", key "size", range 1 .. 2147483647.
+[fluidhatch]
+	#Tank capacity for the tiny fluid hatch, in mB.
+	#Default 100 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	tiny = 1000
+	#Tank capacity for the small fluid hatch, in mB.
+	#Default 400 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	small = 8000
+	#Tank capacity for the normal fluid hatch, in mB.
+	#Default 1000 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	normal = 64000
+	#Tank capacity for the reinforced fluid hatch, in mB.
+	#Default 2000 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	reinforced = 512000
+	#Tank capacity for the big fluid hatch, in mB.
+	#Default 4500 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	big = 4000000
+	#Tank capacity for the huge fluid hatch, in mB.
+	#Default 8000 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	huge = 32000000
+	#Tank capacity for the ludicrous fluid hatch, in mB.
+	#Default 16000 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	ludicrous = 128000000
+	#Tank capacity for the vacuum fluid hatch, in mB.
+	#Default 32000 is the jar's own value for this tier.
+	#Range 1 .. 2147483647, matching upstream's lower bound of 1.
+	#Range: > 1
+	vacuum = 512000000
+
+#Energy hatch storage and transfer, in Forge Energy (FE).
+#Upstream: Config.java:65 -> EnergyHatchData.loadFromConfig
+#(EnergyHatchData.java:69 and :71), sections "energyhatch.size" /
+#"energyhatch.limit"; this port uses lowercase tier keys.
+#UPSTREAM DECLARES BOTH OVER 0 .. Long.MAX_VALUE; this port caps them at
+#Integer.MAX_VALUE, and that is a recorded difference rather than a preference:
+#Forge Energy on 1.20.1 is int-based (IEnergyStorage#getMaxEnergyStored returns int),
+#so a hatch above 2.1 GE cannot be represented through the capability at all and would
+#clamp silently. See EnergyHatchData#getMaxEnergy, which says the same thing.
+[energyhatch]
+
+	[energyhatch.size]
+		#Energy buffer for the tiny energy hatch, in FE.
+		#Default 1000 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		tiny = 1000
+		#Energy buffer for the small energy hatch, in FE.
+		#Default 10000 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		small = 10000
+		#Energy buffer for the normal energy hatch, in FE.
+		#Default 100000 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		normal = 100000
+		#Energy buffer for the reinforced energy hatch, in FE.
+		#Default 1000000 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		reinforced = 1000000
+		#Energy buffer for the big energy hatch, in FE.
+		#Default 10000000 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		big = 10000000
+		#Energy buffer for the huge energy hatch, in FE.
+		#Default 100000000 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		huge = 100000000
+		#Energy buffer for the ludicrous energy hatch, in FE.
+		#Default 1000000000 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		ludicrous = 1000000000
+		#Energy buffer for the ultimate energy hatch, in FE.
+		#Default 2147483647 is the Continuum capacity for this tier; existing settings are preserved.
+		#Range: 1 ~ 2147483647
+		ultimate = 2147483647
+
+	[energyhatch.limit]
+		#Maximum FE moved per tick by the tiny energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		tiny = 0
+		#Maximum FE moved per tick by the small energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		small = 0
+		#Maximum FE moved per tick by the normal energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		normal = 0
+		#Maximum FE moved per tick by the reinforced energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		reinforced = 0
+		#Maximum FE moved per tick by the big energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		big = 0
+		#Maximum FE moved per tick by the huge energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		huge = 0
+		#Maximum FE moved per tick by the ludicrous energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		ludicrous = 0
+		#Maximum FE moved per tick by the ultimate energy hatch.
+		#0 (default) = 10% of configured capacity, rounded down, at least 1 FE.
+		#Positive values are explicit limits; existing settings are preserved.
+		#Range: 0 ~ 2147483647
+		ultimate = 0
+
+#Parallel controller ceilings: the most recipe copies one controller may run at once.
+#Upstream: Config.java:66 -> ParallelControllerData.loadFromConfig
+#(ParallelControllerData.java:25), section "parallel-controller.<tier>",
+#key "max-parallelism", range 1 .. 2147483647.
+[parallel-controller]
+	#Default machine batching policy. Explicit machine parallelizable/script settings override it.
+	machine-parallelize-enabled-bydefault = true
+	#Default recipe batching policy. Explicit recipe parallelized/script settings override it.
+	recipe-parallelize-enabled-bydefault = true
+	#Default machine batch ceiling, independent of factory thread count.
+	#Range: > 1
+	max-machine-parallelism = 2048
+	#Maximum parallelism for the normal parallel controller.
+	#Default 4 is the jar's own value for this tier.
+	#Range: > 1
+	normal = 4
+	#Maximum parallelism for the reinforced parallel controller.
+	#Default 16 is the jar's own value for this tier.
+	#Range: > 1
+	reinforced = 16
+	#Maximum parallelism for the elite parallel controller.
+	#Default 64 is the jar's own value for this tier.
+	#Range: > 1
+	elite = 64
+	#Maximum parallelism for the super parallel controller.
+	#Default 256 is the jar's own value for this tier.
+	#Range: > 1
+	super = 256
+	#Maximum parallelism for the ultimate parallel controller.
+	#Default 512 is the jar's own value for this tier.
+	#Range: > 1
+	ultimate = 512
+
+[mods]
+
+	[mods.botania]
+		#ModularMagic mana buffer capacity, matching the source default.
+		#Range: > 0
+		"Mana Capacity" = 100000
+
+[neco]
+
+	[neco.efabricator]
+		#Coolant conversions: input|input mB|output|output mB|cooling units.
+		#Use full fluid registry IDs. An unqualified source name resolves only if its registry path is unique.
+		#Use -|0 for no output. Missing/ambiguous fluids disable the entry; gases are not fluids.
+		#Cooling units must be 1..100000. Defaults follow NECO; installed fluids are required.
+		#Reloadable; accepted conversions retain their original terms until their output is delivered.
+		coolants = ["minecraft:water|1|steam|1|15", "ice|1|minecraft:water|1|30", "ic2coolant|1|ic2hot_coolant|1|90", "liquid_helium|1|helium|320|170", "liquid_nitrogen|1|nitrogen|320|190", "cryotheum|1|-|0|240"]
+
+[factory-system]
+	#Register a dedicated factory controller for every machine at startup. Requires restart.
+	enable-factory-controller-bydefault = false
+	#Default factory thread ceiling. MMCE's loaded default is 10 (its field initializer was 20).
+	#Changes apply when machine definitions are reloaded; existing paid runs retain their batch.
+	#Range: 1 ~ 100
+	default-factory-max-thread = 10
+
+#Upgrade bus slot counts: how many machine upgrades a bus of a tier holds.
+#Upstream: Config.java:67 -> UpgradeBusData.loadFromConfig (UpgradeBusData.java:25),
+#section "upgrade-bus.<tier>", key "max-upgrade_slot" -- WITH AN UNDERSCORE, which
+#is upstream's spelling and is kept so an upstream config file reads correctly here.
+[upgrade-bus]
+	#Upgrade slots for the normal upgrade bus.
+	#Default 3 is the jar's own value for this tier.
+	#Upstream bounds this at 1 .. 18 and 18 is a GEOMETRY fact, not taste:
+	#ContainerUpgradeBus wraps every 3 slots from y=17 and the panel is 213
+	#pixels tall, so a larger count would be drawn off the bottom of the screen.
+	#Range: 1 ~ 18
+	normal = 3
+	#Upgrade slots for the reinforced upgrade bus.
+	#Default 6 is the jar's own value for this tier.
+	#Upstream bounds this at 1 .. 18 and 18 is a GEOMETRY fact, not taste:
+	#ContainerUpgradeBus wraps every 3 slots from y=17 and the panel is 213
+	#pixels tall, so a larger count would be drawn off the bottom of the screen.
+	#Range: 1 ~ 18
+	reinforced = 6
+	#Upgrade slots for the elite upgrade bus.
+	#Default 9 is the jar's own value for this tier.
+	#Upstream bounds this at 1 .. 18 and 18 is a GEOMETRY fact, not taste:
+	#ContainerUpgradeBus wraps every 3 slots from y=17 and the panel is 213
+	#pixels tall, so a larger count would be drawn off the bottom of the screen.
+	#Range: 1 ~ 18
+	elite = 9
+	#Upgrade slots for the super upgrade bus.
+	#Default 12 is the jar's own value for this tier.
+	#Upstream bounds this at 1 .. 18 and 18 is a GEOMETRY fact, not taste:
+	#ContainerUpgradeBus wraps every 3 slots from y=17 and the panel is 213
+	#pixels tall, so a larger count would be drawn off the bottom of the screen.
+	#Range: 1 ~ 18
+	super = 12
+	#Upgrade slots for the ultimate upgrade bus.
+	#Default 18 is the jar's own value for this tier.
+	#Upstream bounds this at 1 .. 18 and 18 is a GEOMETRY fact, not taste:
+	#ContainerUpgradeBus wraps every 3 slots from y=17 and the panel is 213
+	#pixels tall, so a larger count would be drawn off the bottom of the screen.
+	#Range: 1 ~ 18
+	ultimate = 18
+
+#The One Probe machine overlay.
+#Colours are ARGB hexadecimal values, without a leading #.
+[display]
+
+	[display.energy]
+		#Show the FE/RF storage and transfer lines on an energy hatch tooltip.
+		#Upstream key FE_RF_Tooltip. Both units have multiplier 1, so this gates the two lines
+		#rather than converting them: with it false a hatch reports no energy figures at all.
+		FE_RF_Tooltip = true
+		#Show IC2 EU section on an energy hatch tooltip.
+		#Upstream key IC2_EU_Tooltip; upstream notes it only has an effect when IC2 is installed,
+		#and the port implements no IC2 integration, so nothing emits that section yet -- the
+		#switch is declared and readable rather than missing.
+		IC2_EU_Tooltip = true
+		#Show GregTech EU section on an energy hatch tooltip.
+		#Upstream key GT_EU_Tooltip; the IC2_EU_Tooltip note above applies for the same reason.
+		GT_EU_Tooltip = true
+		#The unit every energy figure is shown in.
+		#Available options: 'FE', 'RF', 'IC2_EU', 'GT_EU' - Default: FE.
+		#Upstream's own wording. Any other value falls back to FE (EnergyType.getType).
+		Display_Energy_Type = "FE"
+
+	[display.theoneprobe]
+		RECIPE_PROGRESSBAR_FILLED_COLOR = "CC54FF9F"
+		RECIPE_PROGRESSBAR_ALTERNATE_FILLED_COLOR = "CC4EEE94"
+		RECIPE_PROGRESSBAR_BORDER_COLOR = "CC43CD80"
+		RECIPE_PROGRESSBAR_BACKGROUND_COLOR = "FF000000"
+		FAILURE_PROGRESSBAR_FILLED_COLOR = "CCFF6347"
+		FAILURE_PROGRESSBAR_ALTERNATE_FILLED_COLOR = "CCFF4500"
+		FAILURE_PROGRESSBAR_BORDER_COLOR = "CCFF6347"
+		SHOW_RECIPE_PROGRESSBAR_DECIMAL_POINTS = true
+		SHOW_PARALLEL_CONTROLLER_INFO = true
+

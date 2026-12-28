@@ -1,0 +1,50 @@
+mmc_registry_name	machine	input_items	fluid	mB	FE_per_tick	ticks	output_items	FE_total
+ut_rain_dew_salt	ut_rain	underneathtime:time_sand × 4, minecraft:amethyst_shard × 2	minecraft:water	1000	8	160	kubejs:mm_dew_salt × 8	1280
+ut_rain_hourglass	ut_rain	kubejs:mm_dew_salt × 2, minecraft:glass × 8, underneathtime:time_fragment, underneathtime:brass_plate × 2	minecraft:water	500	8	240	kubejs:mm_hourglass × 4	1920
+ut_rain_modularium	ut_rain	kubejs:mm_dew_salt, minecraft:iron_ingot × 4, minecraft:gold_ingot × 2, minecraft:redstone × 4	minecraft:water	500	8	300	modularmachinery:itemmodularium × 10	2400
+ut_rain_quartz	ut_rain	kubejs:mm_dew_salt, minecraft:quartz × 4	minecraft:water	500	8	100	thermal:quartz_dust × 4	800
+ut_rain_rubber	ut_rain	thermal:rubber × 8, minecraft:coal, kubejs:mm_dew_salt	minecraft:water	1000	8	240	thermal:cured_rubber × 10	1920
+ut_rain_quartz_glass	ut_rain	minecraft:glass × 8, ae2:certus_quartz_dust × 2, kubejs:mm_hourglass	minecraft:water	1000	8	280	ae2:quartz_glass × 12	2240
+ut_rain_lamp	ut_rain	kubejs:mm_hourglass, minecraft:glass × 4, minecraft:glowstone_dust × 2, minecraft:blue_dye	minecraft:water	1000	8	240	kubejs:mm_rain_lamp × 4	1920
+ut_tide_tide_brass	ut_tide	kubejs:mm_hourglass, thermal:bronze_ingot × 4, thermal:invar_ingot × 2, minecraft:redstone × 4	underneathtime:chronoplasm	240	32	240	kubejs:mm_tide_brass × 8	7680
+ut_tide_anchor_ring	ut_tide	kubejs:mm_tide_brass × 2, thermal:electrum_ingot × 2, underneathtime:space_coil	underneathtime:chronoplasm	360	40	320	kubejs:mm_anchor_ring × 4	12800
+ut_tide_invar	ut_tide	minecraft:iron_ingot × 4, thermal:nickel_ingot × 2, kubejs:mm_dew_salt	underneathtime:chronoplasm	240	32	240	thermal:invar_ingot × 7	7680
+ut_tide_signalum	ut_tide	minecraft:copper_ingot × 3, thermal:silver_ingot, minecraft:redstone × 8, kubejs:mm_dew_salt × 2	underneathtime:chronoplasm	480	48	320	thermal:signalum_ingot × 5	15360
+ut_tide_obsidian_glass	ut_tide	minecraft:obsidian × 4, minecraft:quartz × 4, kubejs:mm_tide_brass, thermal:lead_ingot × 2	underneathtime:chronoplasm	660	64	360	thermal:obsidian_glass × 8	23040
+ut_tide_invar_gear	ut_tide	thermal:invar_ingot × 6, kubejs:mm_tide_brass × 2, kubejs:mm_hourglass	underneathtime:chronoplasm	360	48	240	thermal:invar_gear × 2	11520
+ut_tide_lamp	ut_tide	kubejs:mm_anchor_ring, minecraft:glass × 4, minecraft:glowstone_dust × 2, minecraft:orange_dye	underneathtime:chronoplasm	600	40	320	kubejs:mm_tide_lamp × 4	12800
+ut_loom_phase_shuttle	ut_loom	kubejs:mm_anchor_ring, ae2:quartz_fiber × 2, underneathtime:space_alloy × 2, underneathtime:resonant_wire × 4	underneathtime:chronoplasm	1200	160	240	kubejs:mm_phase_shuttle × 4	38400
+ut_loom_phase_fiber	ut_loom	kubejs:mm_phase_shuttle, ae2:fluix_crystal, underneathtime:resonant_wire × 4, minecraft:string × 6	underneathtime:chronoplasm	1800	240	320	kubejs:mm_phase_fiber × 8	76800
+ut_loom_smart_cable	ut_loom	kubejs:mm_phase_fiber × 2, ae2:fluix_glass_cable × 8, minecraft:redstone × 4, minecraft:glowstone_dust × 4	underneathtime:chronoplasm	2400	200	240	ae2:fluix_smart_cable × 8	48000
+ut_loom_fluix	ut_loom	ae2:charged_certus_quartz_crystal × 4, minecraft:quartz × 4, minecraft:redstone × 4, kubejs:mm_anchor_ring	underneathtime:chronoplasm	3600	320	360	ae2:fluix_crystal × 10	115200
+ut_loom_silicon	ut_loom	ae2:silicon × 8, kubejs:mm_phase_fiber × 2, thermal:copper_plate	underneathtime:chronoplasm	3600	280	320	ae2:printed_silicon × 8	89600
+ut_loom_wool	ut_loom	minecraft:white_wool × 8, kubejs:mm_phase_shuttle	underneathtime:chronoplasm	1200	160	200	minecraft:string × 32	32000
+ut_loom_lamp	ut_loom	kubejs:mm_phase_fiber × 2, ae2:quartz_glass × 4, minecraft:glowstone_dust × 2, minecraft:lime_dye	underneathtime:chronoplasm	2400	200	320	kubejs:mm_loom_lamp × 4	64000
+ut_archive_punched_tape	ut_archive	kubejs:mm_phase_fiber × 2, underneathtime:memory_foil × 2, ae2:logic_processor, minecraft:paper × 8	underneathtime:chronoplasm	12000	600	320	kubejs:mm_punched_tape × 6	192000
+ut_archive_memory_matrix	ut_archive	kubejs:mm_punched_tape × 2, ae2:engineering_processor, ae2:calculation_processor, ae2:quartz_glass × 2, underneathtime:space_alloy	underneathtime:chronoplasm	24000	800	400	kubejs:mm_memory_matrix × 3	320000
+ut_archive_logic	ut_archive	kubejs:mm_punched_tape, ae2:printed_logic_processor × 6, ae2:printed_silicon × 6, minecraft:redstone × 8	underneathtime:chronoplasm	18000	640	320	ae2:logic_processor × 8	204800
+ut_archive_calculation	ut_archive	kubejs:mm_punched_tape, ae2:printed_calculation_processor × 6, ae2:printed_silicon × 6, minecraft:redstone × 8	underneathtime:chronoplasm	18000	640	320	ae2:calculation_processor × 8	204800
+ut_archive_engineering	ut_archive	kubejs:mm_punched_tape, ae2:printed_engineering_processor × 6, ae2:printed_silicon × 6, minecraft:redstone × 8	underneathtime:chronoplasm	18000	640	320	ae2:engineering_processor × 8	204800
+ut_archive_component	ut_archive	ae2:cell_component_1k × 6, kubejs:mm_memory_matrix, ae2:calculation_processor × 2, thermal:signalum_plate × 2	underneathtime:chronoplasm	48000	880	480	ae2:cell_component_4k × 3	422400
+ut_archive_lamp	ut_archive	kubejs:mm_memory_matrix, ae2:quartz_glass × 4, minecraft:glowstone_dust × 2, minecraft:purple_dye	underneathtime:chronoplasm	24000	720	400	kubejs:mm_archive_lamp × 4	288000
+ut_binary_splitter	ut_binary	kubejs:mm_memory_matrix, underneathtime:moon_lens, ae2:quartz_vibrant_glass × 2, thermal:lumium_ingot × 4	underneathtime:chronoplasm	86400	2000	480	kubejs:mm_splitter × 4	960000
+ut_binary_parallax_lens	ut_binary	kubejs:mm_splitter × 2, underneathtime:chrono_ingot × 2, underneathtime:light_spool × 2, thermal:signalum_plate × 2, kubejs:mm_phase_fiber × 2	underneathtime:chronoplasm	172800	3200	600	kubejs:mm_parallax_lens × 3	1920000
+ut_binary_lumium	ut_binary	thermal:tin_ingot × 6, thermal:silver_ingot × 2, minecraft:glowstone_dust × 8, kubejs:mm_punched_tape	underneathtime:chronoplasm	86400	1600	360	thermal:lumium_ingot × 10	576000
+ut_binary_enderium	ut_binary	thermal:lead_ingot × 6, minecraft:ender_pearl × 4, thermal:diamond_dust × 2, kubejs:mm_splitter	underneathtime:chronoplasm	259200	3600	640	thermal:enderium_ingot × 8	2304000
+ut_binary_reclaimer	ut_binary	kubejs:mm_regulator, kubejs:mm_splitter × 2, thermal:lumium_gear, ae2:energy_card × 2	underneathtime:chronoplasm	172800	2400	480	kubejs:mm_reclaimer	1152000
+ut_binary_accelerator	ut_binary	kubejs:mm_regulator, kubejs:mm_parallax_lens, thermal:signalum_gear, ae2:speed_card × 2	underneathtime:chronoplasm	345600	4000	480	kubejs:mm_accelerator	1920000
+ut_binary_lamp	ut_binary	kubejs:mm_parallax_lens, thermal:lumium_glass × 4, minecraft:glowstone_dust × 2, minecraft:yellow_dye	underneathtime:chronoplasm	172800	2400	440	kubejs:mm_binary_lamp × 4	1056000
+ut_horizon_event_ingot	ut_horizon	kubejs:mm_parallax_lens, underneathtime:star_core, thermal:enderium_ingot × 4, underneathtime:horizon_plate × 2	underneathtime:chronoplasm	864000	6400	600	kubejs:mm_event_ingot × 6	3840000
+ut_horizon_horizon_core	ut_horizon	kubejs:mm_event_ingot × 2, kubejs:mm_memory_matrix, ae2:cell_component_4k, underneathtime:void_pearl, thermal:enderium_plate × 2	underneathtime:chronoplasm	1728000	12000	800	kubejs:mm_horizon_core × 3	9600000
+ut_horizon_spatial	ut_horizon	ae2:spatial_cell_component_2 × 6, kubejs:mm_event_ingot, ae2:engineering_processor × 2, underneathtime:void_crystal × 2	underneathtime:chronoplasm	2592000	16000	900	ae2:spatial_cell_component_16 × 3	14400000
+ut_horizon_component	ut_horizon	ae2:cell_component_4k × 6, kubejs:mm_event_ingot, ae2:calculation_processor × 2, thermal:enderium_plate × 2	underneathtime:chronoplasm	1296000	11200	700	ae2:cell_component_16k × 3	7840000
+ut_horizon_orbital	ut_horizon	underneathtime:space_alloy × 6, underneathtime:time_crystal × 3, kubejs:mm_anchor_ring, kubejs:mm_event_ingot	underneathtime:chronoplasm	518400	4800	440	underneathtime:orbital_gear × 12	2112000
+ut_horizon_thermal	ut_horizon	thermal:upgrade_augment_2 × 2, kubejs:mm_horizon_core, thermal:enderium_gear × 2, thermal:enderium_glass × 2	underneathtime:chronoplasm	2592000	14800	720	thermal:upgrade_augment_3 × 3	10656000
+ut_horizon_lamp	ut_horizon	kubejs:mm_horizon_core, thermal:enderium_glass × 4, minecraft:glowstone_dust × 2, minecraft:magenta_dye	underneathtime:chronoplasm	1296000	9600	600	kubejs:mm_horizon_lamp × 4	5760000
+ut_meridian_solstice	ut_meridian	kubejs:mm_horizon_core, underneathtime:spacetime_alloy × 2, ae2:cell_component_16k, kubejs:mm_tide_brass × 4, underneathtime:light_spool × 4	underneathtime:chronoplasm	7776000	24000	960	kubejs:mm_solstice × 2	23040000
+ut_meridian_meridian_heart	ut_meridian	kubejs:mm_hourglass × 8, kubejs:mm_anchor_ring × 4, kubejs:mm_phase_fiber × 8, kubejs:mm_memory_matrix × 2, kubejs:mm_parallax_lens × 2, kubejs:mm_horizon_core × 2, kubejs:mm_solstice × 2, underneathtime:spacetime_alloy × 2	underneathtime:chronoplasm	31104000	48000	1440	kubejs:mm_meridian_heart	69120000
+ut_meridian_component	ut_meridian	ae2:cell_component_16k × 6, kubejs:mm_solstice, ae2:calculation_processor × 2, underneathtime:spacetime_alloy	underneathtime:chronoplasm	10368000	32000	960	ae2:cell_component_64k × 3	30720000
+ut_meridian_dense	ut_meridian	ae2:cell_component_64k × 6, kubejs:mm_horizon_core, kubejs:mm_solstice, ae2:calculation_processor × 2, underneathtime:spacetime_alloy × 2	underneathtime:chronoplasm	23328000	56000	1280	ae2:cell_component_256k × 3	71680000
+ut_meridian_join	ut_meridian	ae2:spatial_cell_component_16 × 6, kubejs:mm_solstice, ae2:engineering_processor × 2, underneathtime:spacetime_alloy × 2	underneathtime:chronoplasm	23328000	56000	1280	ae2:spatial_cell_component_128 × 3	71680000
+ut_meridian_lamp	ut_meridian	kubejs:mm_solstice, thermal:lumium_glass × 4, minecraft:glowstone_dust × 2, minecraft:white_dye	underneathtime:chronoplasm	10368000	30000	1000	kubejs:mm_meridian_lamp × 4	30000000
+ut_meridian_observatory	ut_meridian	kubejs:mm_rain_lamp, kubejs:mm_tide_lamp, kubejs:mm_loom_lamp, kubejs:mm_archive_lamp, kubejs:mm_binary_lamp, kubejs:mm_horizon_lamp, kubejs:mm_meridian_lamp, underneathtime:station_clock	underneathtime:chronoplasm	31104000	64000	1800	kubejs:mm_observatory	115200000

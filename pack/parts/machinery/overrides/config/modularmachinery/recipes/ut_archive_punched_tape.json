@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_archive_punched_tape",
+  "machine": "ut_archive",
+  "displayName": "打下第一行地址",
+  "recipeTime": 320,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "第一次必须自己完成逻辑处理器。此后可用侧线成批压印。",
+    "基准耗能 600 FE/t · 16 秒 · 每批 192,000 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 600
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_phase_fiber",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "underneathtime:memory_foil",
+      "amount": 2
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:logic_processor",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:paper",
+      "amount": 8
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 12000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "kubejs:mm_punched_tape",
+      "amount": 6
+    }
+  ]
+}

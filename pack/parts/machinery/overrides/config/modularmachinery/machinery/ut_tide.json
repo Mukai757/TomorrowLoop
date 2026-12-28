@@ -1,0 +1,1020 @@
+{
+  "registryname": "ut_tide",
+  "localizedname": "潮汐铸炉",
+  "color": "FF9954",
+  "has-factory": false,
+  "requires-blueprint": false,
+  "parallelizable": false,
+  "parallelism": 1,
+  "max-parallelism": 1,
+  "failure-action": "still",
+  "parts": [
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockfluidinputhatch",
+        "modularmachinery:blockmefluidinputbus"
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockinputbus",
+        "modularmachinery:blockmeiteminputbus"
+      ]
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "elements": [
+        "modularmachinery:blockoutputbus",
+        "modularmachinery:blockmeitemoutputbus"
+      ]
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "elements": "modularmachinery:blockenergyinputhatch"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:magma_block"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:magma_block"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:magma_block"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "elements": "minecraft:smooth_stone"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_rain_lamp"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_regulator"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "elements": "kubejs:mm_rain_lamp"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "elements": "minecraft:magma_block"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 0,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 1,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 1,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:cyan_stained_glass"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:magma_block"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:magma_block"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:magma_block"
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 2,
+      "elements": "minecraft:cyan_stained_glass"
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 3,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 2,
+      "z": 3,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 4,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 2,
+      "z": 4,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 2,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 1,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 1,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 1,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 2,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 2,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 2,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "z": 3,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 3,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 3,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 3,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -1,
+      "y": 3,
+      "z": 3,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 3,
+      "elements": "minecraft:orange_stained_glass"
+    },
+    {
+      "x": -3,
+      "y": 3,
+      "z": 3,
+      "elements": "minecraft:polished_deepslate"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 3,
+      "z": 4,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 2,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 2,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -1,
+      "y": 4,
+      "z": 3,
+      "elements": "kubejs:mm_conductor"
+    },
+    {
+      "x": -2,
+      "y": 4,
+      "z": 3,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -3,
+      "y": 4,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 1,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -1,
+      "y": 5,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -3,
+      "y": 5,
+      "z": 2,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": -2,
+      "y": 5,
+      "z": 3,
+      "elements": "kubejs:mm_casing"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 1,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -3,
+      "y": 6,
+      "z": 2,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": -2,
+      "y": 6,
+      "z": 3,
+      "elements": "kubejs:mm_porcelain"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 2,
+      "elements": "underneathtime:star_inlay"
+    },
+    {
+      "x": -2,
+      "y": 7,
+      "z": 2,
+      "elements": "underneathtime:star_inlay"
+    }
+  ],
+  "modifiers": [
+    {
+      "elements": "kubejs:mm_reclaimer",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "控制器正上方换回收摆轮，耗时 ×1.25，FE/t ×0.5",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 1.25
+      },
+      "modifiers": [
+        {
+          "target": "modularmachinery:energy",
+          "io": "input",
+          "operation": 1,
+          "multiplier": 0.5
+        }
+      ]
+    },
+    {
+      "elements": "kubejs:mm_accelerator",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "description": "控制器正上方换超频摆轮，耗时 ×0.5，FE/t ×3",
+      "modifier": {
+        "target": "modularmachinery:duration",
+        "io": "input",
+        "operation": 1,
+        "multiplier": 0.5
+      },
+      "modifiers": [
+        {
+          "target": "modularmachinery:energy",
+          "io": "input",
+          "operation": 1,
+          "multiplier": 3.0
+        }
+      ]
+    }
+  ]
+}

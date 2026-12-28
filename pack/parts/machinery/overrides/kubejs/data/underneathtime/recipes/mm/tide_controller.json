@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "E": {
+      "item": "kubejs:mm_conductor"
+    },
+    "F": {
+      "item": "kubejs:mm_hourglass"
+    },
+    "B": {
+      "item": "thermal:bronze_ingot"
+    },
+    "C": {
+      "item": "modularmachinery:blockcontroller"
+    },
+    "D": {
+      "item": "thermal:invar_gear"
+    },
+    "A": {
+      "item": "thermal:rf_coil"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:ut_tide_controller",
+    "count": 1
+  }
+}

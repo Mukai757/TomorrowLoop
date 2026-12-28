@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "E": {
+      "item": "thermal:machine_frame"
+    },
+    "F": {
+      "item": "kubejs:mm_phase_fiber"
+    },
+    "B": {
+      "item": "ae2:quartz_glass"
+    },
+    "C": {
+      "item": "modularmachinery:blockcontroller"
+    },
+    "D": {
+      "item": "underneathtime:memory_foil"
+    },
+    "A": {
+      "item": "ae2:logic_processor"
+    }
+  },
+  "result": {
+    "item": "modularmachinery:ut_archive_controller",
+    "count": 1
+  }
+}

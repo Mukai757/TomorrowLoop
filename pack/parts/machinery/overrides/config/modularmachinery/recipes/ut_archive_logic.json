@@ -1,0 +1,56 @@
+{
+  "registryName": "ut_archive_logic",
+  "machine": "ut_archive",
+  "displayName": "八联压印 · 逻辑",
+  "recipeTime": 320,
+  "priority": 0,
+  "parallelized": false,
+  "cancelIfPerTickFails": false,
+  "tooltips": [
+    "六套电路与硅板压成八枚处理器。三种电路分开排单，避免串仓。",
+    "基准耗能 640 FE/t · 16 秒 · 每批 204,800 FE"
+  ],
+  "requirements": [
+    {
+      "type": "modularmachinery:energy",
+      "io-type": "input",
+      "energyPerTick": 640
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "kubejs:mm_punched_tape",
+      "amount": 1
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:printed_logic_processor",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "ae2:printed_silicon",
+      "amount": 6
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "input",
+      "item": "minecraft:redstone",
+      "amount": 8
+    },
+    {
+      "type": "modularmachinery:fluid",
+      "io-type": "input",
+      "fluid": "underneathtime:chronoplasm",
+      "amount": 18000
+    },
+    {
+      "type": "modularmachinery:item",
+      "io-type": "output",
+      "item": "ae2:logic_processor",
+      "amount": 8
+    }
+  ]
+}

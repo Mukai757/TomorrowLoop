@@ -1,0 +1,8 @@
+station	controller	controller_recipe	quest	product	process_id	advancement	lamp	intermediate	station_blocks
+rain	modularmachinery:ut_rain_controller	underneathtime:mm/rain_controller	machinery.rain	kubejs:mm_hourglass	ut_rain_hourglass	underneathtime:mm/rain	kubejs:mm_rain_lamp	kubejs:mm_dew_salt	106
+tide	modularmachinery:ut_tide_controller	underneathtime:mm/tide_controller	machinery.tide	kubejs:mm_anchor_ring	ut_tide_anchor_ring	underneathtime:mm/tide	kubejs:mm_tide_lamp	kubejs:mm_tide_brass	160
+loom	modularmachinery:ut_loom_controller	underneathtime:mm/loom_controller	machinery.loom	kubejs:mm_phase_fiber	ut_loom_phase_fiber	underneathtime:mm/loom	kubejs:mm_loom_lamp	kubejs:mm_phase_shuttle	192
+archive	modularmachinery:ut_archive_controller	underneathtime:mm/archive_controller	machinery.archive	kubejs:mm_memory_matrix	ut_archive_memory_matrix	underneathtime:mm/archive	kubejs:mm_archive_lamp	kubejs:mm_punched_tape	274
+binary	modularmachinery:ut_binary_controller	underneathtime:mm/binary_controller	machinery.binary	kubejs:mm_parallax_lens	ut_binary_parallax_lens	underneathtime:mm/binary	kubejs:mm_binary_lamp	kubejs:mm_splitter	232
+horizon	modularmachinery:ut_horizon_controller	underneathtime:mm/horizon_controller	machinery.horizon	kubejs:mm_horizon_core	ut_horizon_horizon_core	underneathtime:mm/horizon	kubejs:mm_horizon_lamp	kubejs:mm_event_ingot	435
+meridian	modularmachinery:ut_meridian_controller	underneathtime:mm/meridian_controller	machinery.meridian	kubejs:mm_meridian_heart	ut_meridian_meridian_heart	underneathtime:mm/meridian	kubejs:mm_meridian_lamp	kubejs:mm_solstice	485
