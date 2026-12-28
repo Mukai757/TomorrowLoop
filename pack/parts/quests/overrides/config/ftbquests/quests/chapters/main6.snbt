@@ -1,0 +1,711 @@
+{
+	id: "3084DFE79F9E4550"
+	filename: "main6"
+	group: "3CB78FCC8B2610CC"
+	order_index: 6
+	title: "&6Ⅵ &r天穹的背面"
+	subtitle: [
+		"&7第六站  四相环城、末地群岛和一座可以长出钻石的矿井。"
+		"&6菱形 &7始末站  &b六边形 &7行程  &a外侧 &7自选实践"
+	]
+	icon: "underneathtime:spindle"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.25d
+			height: 1.125d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/main6.png"
+			alpha: 228
+		}
+	]
+	quest_links: [
+		{
+			id: "6125711F9C6FAF48"
+			linked_quest: "54D78F6EAD3D81A5"
+			x: -6.75d
+			y: -1.25d
+			size: 1.05d
+			shape: "rsquare"
+		}
+	]
+	quests: [
+		{
+			id: "12E6A4DF2376E62C"
+			title: "四条路汇在圆盘上"
+			subtitle: "&66-01  &7四相环城"
+			icon: "underneathtime:star_core"
+			x: -4.5d
+			y: -1.25d
+			shape: "diamond"
+			size: 1.5d
+			description: [
+				"从航线页前往三世界。普通跨界要 12 小时，首胜列车长的奖金够用。把余额留在身上，确认抵达 &e543 109 271&r 再存回银行。"
+				""
+				"绿道去停驶的列车，金道去商行，红道去研究所，蓝道去东门。余下的故事藏在旧日底片。先去看一下那里熟悉的黑曜石。"
+				""
+				"&7时之书自动发放  &b30分 &7· 空间合金 ×6"
+			]
+			dependencies: ["54D78F6EAD3D81A5"]
+			tasks: [
+				{
+					id: "12C03BF3299261D1"
+					type: "advancement"
+					title: "时之书 · 四相环城"
+					advancement: "underneathtime:story/city3"
+					icon: "underneathtime:star_core"
+				}
+			]
+			rewards: [
+				{
+					id: "541468A5A48C9133"
+					type: "xp"
+					xp: 42
+				}
+			]
+		}
+		{
+			id: "48EBEC5AF812291D"
+			title: "地图尽头，另一端的岛"
+			subtitle: "&66-02  &7空间从何处诞生"
+			icon: "minecraft:end_stone"
+			x: -2.25d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"坐免费航线回零世界，投末影之眼寻找要塞。打开传送门前准备弓箭、食物、水桶和桥材。在零世界的床上设置重生点。"
+				""
+				"进入末地即记下这一格。打完龙后要去外围找紫颂果，建议再带一组珍珠。回程前检查藏在末地石里的矿脉。"
+				""
+				"&7时之书自动发放  &b40分 &7· 末影珍珠 ×4"
+			]
+			dependencies: ["12E6A4DF2376E62C"]
+			tasks: [
+				{
+					id: "062FF34422F9E215"
+					type: "advancement"
+					title: "时之书 · 空间从何处诞生"
+					advancement: "underneathtime:story/end"
+					icon: "minecraft:end_stone"
+				}
+			]
+			rewards: [
+				{
+					id: "5E1E9B8A8B1BD9A6"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "7A2A885074717359"
+			title: "带回一小块虚空"
+			subtitle: "&66-03  &7看不见的矿脉"
+			icon: "underneathtime:void_crystal"
+			x: 0.0d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"在末地岛用钻石级以上的镐开采虚空矿。若矿脉没有露头，另有一条路线可用。"
+				""
+				"把 &64 份空之尘与 1 枚紫颂果&r 送上织星机，3600 mB、22000 FE 可出两枚虚空晶。时之书会补给四枚，留一枚给裂隙采矿机试车。"
+				""
+				"&7时之书自动发放  &b1时 &7· 虚空晶 ×4"
+			]
+			dependencies: ["48EBEC5AF812291D"]
+			tasks: [
+				{
+					id: "0DC401368FE55AF2"
+					type: "advancement"
+					title: "时之书 · 看不见的矿脉"
+					advancement: "underneathtime:story/void_crystal"
+					icon: "underneathtime:void_crystal"
+				}
+			]
+			rewards: [
+				{
+					id: "740A136149E7B9BF"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "593352E29016A6DB"
+			title: "两块板就能夹住地平线"
+			subtitle: "&66-04  &7把地平线压平"
+			icon: "underneathtime:horizon_plate"
+			x: 2.25d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"放入两块空间合金和一枚虚空晶。空间辊压机消耗 36000 mB 与 120000 FE，240 刻后给出两块视界板。"
+				""
+				"先压够四块做日级升级，耦合器和采矿机还会额外吃板。升级空间燃机 Ⅳ 也要四块板，底部中央另装一只&6双相轴承&r。"
+				""
+				"&7时之书自动发放  &b20分 &7· 记忆箔 ×4"
+			]
+			dependencies: ["7A2A885074717359"]
+			tasks: [
+				{
+					id: "50BED8BA12B043ED"
+					type: "advancement"
+					title: "时之书 · 把地平线压平"
+					advancement: "underneathtime:story/horizon_plate"
+					icon: "underneathtime:horizon_plate"
+				}
+			]
+			rewards: [
+				{
+					id: "1B033D961E8E944C"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "4A478D5EBBF99664"
+			title: "一日从这一格开始"
+			subtitle: "&66-05  &7一天之内"
+			icon: "underneathtime:day_producer"
+			x: 4.5d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"排空时级集时器放中央，四角放视界板，左右放虚空晶。上方放雨滴蒸馏塔的&6时间玻片&r，下方放&6时序处理器&r，升到&b日 · 集时器&r。"
+				""
+				"可用 AE2 压印器将方位载带、蓄相簧和硅板压成时序处理器，按 R 核对上下位置。日级每秒基础产出 86400 mB，是否开工仍以目标机内库存为准。"
+				""
+				"&7时之书自动发放  &b1时 &7· 星砂嵌板 ×4"
+			]
+			dependencies: ["593352E29016A6DB"]
+			tasks: [
+				{
+					id: "3840B2E26C661E05"
+					type: "advancement"
+					title: "时之书 · 一天之内"
+					advancement: "underneathtime:story/day_producer"
+					icon: "underneathtime:day_producer"
+				}
+			]
+			rewards: [
+				{
+					id: "1EB126965F8A51EE"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "5BED289946A7AB69"
+			title: "九块底砖，四根立柱"
+			subtitle: "&66-06  &7两条路的交点"
+			icon: "underneathtime:spindle"
+			x: 4.5d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"合成&6时轴耦合器&r时，中心放相位织机产的&6相位丝&r。控制器下铺 3×3 底板。中心黄铜机壳，四角星砂嵌板，边心黑曜砖。在每个角上放一层机壳，再放一层裂隙玻璃。"
+				""
+				"控制器位于中央，底板的上一层。按机器里的结构检查键，高亮缺块。JEI 的搭建图上方朝北，鼠标指向色格可读相对坐标。"
+				""
+				"&7时之书自动发放  &b30分 &7· 时锭 ×6"
+			]
+			dependencies: ["4A478D5EBBF99664"]
+			tasks: [
+				{
+					id: "1BCF7AE504AD47A7"
+					type: "advancement"
+					title: "时之书 · 两条路的交点"
+					advancement: "underneathtime:story/spindle"
+					icon: "underneathtime:spindle"
+				}
+			]
+			rewards: [
+				{
+					id: "46F020D534EAC7D3"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "625BC867B3B248BC"
+			title: "把两条时间线接在一起"
+			subtitle: "&66-07  &7同时存在"
+			icon: "underneathtime:spacetime_alloy"
+			x: 2.25d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"在成型的耦合器里放两枚时锭和一块视界板。整批 &b360000 mB&r、&e360000 FE&r，基础周期 360 刻，得到两块时空合金。"
+				""
+				"两块正好够做裂隙采矿机的控制器。月级升级另需四块。先给生产线留一格稳定输出，后面还要用它织一对翼。"
+				""
+				"&7时之书自动发放  &b1时 &7· 视界板 ×4"
+			]
+			dependencies: ["5BED289946A7AB69"]
+			tasks: [
+				{
+					id: "53F39B3A0F5CE8AA"
+					type: "advancement"
+					title: "时之书 · 同时存在"
+					advancement: "underneathtime:story/spacetime_alloy"
+					icon: "underneathtime:spacetime_alloy"
+				}
+			]
+			rewards: [
+				{
+					id: "084CD2ECE2182E24"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "3B466557C733A90D"
+			title: "把矿井建在地面"
+			subtitle: "&66-08  &7空无之矿"
+			icon: "underneathtime:rift_miner"
+			x: 0.0d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"合成裂隙采矿机时，下排两枚&6远星折光镜&r夹一枚星核。控制器下铺 5×5 底板，黄铜机壳居中，四角星砂嵌板，余下 20 格填黑曜砖。四角各叠两层机壳，上盖裂隙玻璃。"
+				""
+				"在控制器正上方两格放&d哭泣的黑曜石&r。底板配方与刚才的耦合器不同，检查前先数外沿长度和角柱高度。"
+				""
+				"&7时之书自动发放  &b30分 &7· 虚空晶 ×3"
+			]
+			dependencies: ["625BC867B3B248BC"]
+			tasks: [
+				{
+					id: "736E97132DA7E228"
+					type: "advancement"
+					title: "时之书 · 空无之矿"
+					advancement: "underneathtime:story/rift_miner"
+					icon: "underneathtime:rift_miner"
+				}
+			]
+			rewards: [
+				{
+					id: "3EED6A28376BA90A"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "6B6A6D09E88631EB"
+			title: "种下一枚钻石"
+			subtitle: "&66-09  &7无中生有"
+			icon: "minecraft:diamond"
+			x: -2.25d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"亲自放置控制器，用一枚虚空晶配一颗钻石试车。整批 1080000 mB、2400000 FE，540 刻后得到九颗钻石。其他成功的采矿机配方也能触发记录。"
+				""
+				"若虚空晶快用完，改用一枚虚空晶和一枚末影珍珠，得到三枚虚空晶。留一格种晶库存，别把全部产物送去压板。"
+				""
+				"&7时之书自动发放  &b1时 &7· 棱光尘 ×6"
+			]
+			dependencies: ["3B466557C733A90D"]
+			tasks: [
+				{
+					id: "3B6B7B7973AC38A8"
+					type: "advancement"
+					title: "时之书 · 无中生有"
+					advancement: "underneathtime:story/work_rift_miner"
+					icon: "minecraft:diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "773082359669861E"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "1C106643F5CEA801"
+			title: "三十天的月光"
+			subtitle: "&66-10  &7一轮月相"
+			icon: "underneathtime:month_producer"
+			x: -4.5d
+			y: 1.25d
+			shape: "diamond"
+			size: 1.5d
+			description: [
+				"升级&b月 · 集时器&r需要日级机、四块时空合金、两枚天顶棱镜、上方一枚星核、下方一枚&6站点索引&r。用冻结底片、记忆矩阵和时序处理器压印索引。"
+				""
+				"每秒 2592000 mB，正好是蒸馏一份昨日的液体量。以后升空间燃机 Ⅵ 也需要站点索引，建议再压一份备用。"
+				""
+				"&7时之书自动发放  &b1时 &7· 天顶棱镜 ×2"
+			]
+			dependencies: ["6B6A6D09E88631EB"]
+			tasks: [
+				{
+					id: "394E7B82E36CBBD9"
+					type: "advancement"
+					title: "时之书 · 一轮月相"
+					advancement: "underneathtime:story/month_producer"
+					icon: "underneathtime:month_producer"
+				}
+			]
+			rewards: [
+				{
+					id: "6C8694EF79B60558"
+					type: "xp"
+					xp: 42
+				}
+				{
+					id: "6941987BF6FAA01B"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "2E7BAAF5FD955A8D"
+			title: "金道南面的工坊"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:sea_lantern"
+			x: -4.5d
+			y: -3.45d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"从中央圆盘走金道，在商行南边找工坊。前往 &e524 110 287&r 附近，留意当地的玻璃、铜锭和照明材料。"
+				""
+				"靠近柜台即可完成。这里卖的有些建材可直接补进多方块厂房，定价按整批计算。"
+			]
+			dependencies: ["12E6A4DF2376E62C"]
+			tasks: [
+				{
+					id: "6A81038CC9A7B6B8"
+					type: "location"
+					title: "抵达环城行匠工坊"
+					dimension: "underneathtime:world_dev"
+					ignore_dimension: false
+					position: [I; 518, 106, 283]
+					size: [I; 13, 7, 9]
+				}
+			]
+			rewards: [
+				{
+					id: "63A0EA0649BBEB74"
+					type: "item"
+					item: "minecraft:sea_lantern"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "49CDB5057B9D5CCD"
+			title: "替龙留一瞬呼吸"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:dragon_breath"
+			x: -2.25d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"用玻璃瓶收集龙留下的紫色吐息。若初次屠龙已经结束，回家在静夜祭坛做「一片龙息」也行。"
+				""
+				"祭坛四方为两枚虚空晶、一颗末地水晶和一块视界板。主手用玻璃瓶，一次会给两瓶。第七章的永恒之心有一条路线需要它们。"
+			]
+			dependencies: ["48EBEC5AF812291D"]
+			tasks: [
+				{
+					id: "2AF5BD314BC735A5"
+					type: "advancement"
+					title: "获得龙息"
+					advancement: "underneathtime:line/breath"
+					icon: "minecraft:dragon_breath"
+				}
+			]
+			rewards: [
+				{
+					id: "43666E6CCC2D5CFC"
+					type: "xp"
+					xp: 64
+				}
+			]
+		}
+		{
+			id: "560DEB4F9336435F"
+			title: "把光切出六个面"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:zenith_prism"
+			x: 0.0d
+			y: -3.45d
+			shape: "pentagon"
+			optional: true
+			description: [
+				"静夜仪式「星光六面」。主手紫水晶块，四方分别放光线轴、虚空晶、棱光尘和月相透镜。原价 600 秒，产物两枚。"
+				""
+				"若你已有富余虚空珠，织星机也能用一枚虚空珠和一个完整紫水晶簇织出一枚棱镜。"
+			]
+			dependencies: ["7A2A885074717359"]
+			tasks: [
+				{
+					id: "6AABAC85A7AE4738"
+					type: "advancement"
+					title: "获得天顶棱镜"
+					advancement: "underneathtime:line/prism"
+					icon: "underneathtime:zenith_prism"
+				}
+			]
+			rewards: [
+				{
+					id: "1E224088C5481583"
+					type: "xp"
+					xp: 56
+				}
+			]
+		}
+		{
+			id: "01ADB2DCED527B60"
+			title: "两座城市的同一格信箱"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:relay_station"
+			x: 2.25d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"一批会做出两台跨界收发台。两端请同一个人放置，选择同一个编号。一台切到发往，另一台切到接收，给两边都接上时间流体和 FE。"
+				""
+				"首件包裹用一张纸。收到纸的那一刻，旧日手记「向昨天寄信」也会亮起来。"
+			]
+			dependencies: ["593352E29016A6DB"]
+			tasks: [
+				{
+					id: "7860EC8AE8510902"
+					type: "advancement"
+					title: "取得跨界收发台"
+					advancement: "underneathtime:line/mail"
+					icon: "underneathtime:relay_station"
+				}
+			]
+			rewards: [
+				{
+					id: "0EA4E606B5F84C6B"
+					type: "item"
+					item: "minecraft:paper"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "18865ADD2BBDB784"
+			title: "把次日班表压进矩阵"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "kubejs:mm_memory_matrix"
+			x: 4.5d
+			y: -3.45d
+			shape: "octagon"
+			optional: true
+			description: [
+				"把 AE2 处理器带进记忆蚀刻室。第一步需要逻辑处理器、纸、相位丝和记忆箔，先得到定址纸带。第二步改用工程和运算处理器。"
+				""
+				"给每批预备两段纸带、两块石英玻璃和一块空间合金，通入 24000 mB 时间流体，保持 800 FE/t。出炉三枚记忆矩阵，先留一枚做月级升级的站点索引。"
+			]
+			dependencies: ["4A478D5EBBF99664"]
+			tasks: [
+				{
+					id: "30571796454AF5AA"
+					type: "advancement"
+					title: "取得记忆矩阵"
+					advancement: "underneathtime:mm/archive"
+					icon: "kubejs:mm_memory_matrix"
+				}
+			]
+			rewards: [
+				{
+					id: "13A71554E9DA43F3"
+					type: "xp"
+					xp: 72
+				}
+			]
+		}
+		{
+			id: "31335AC1CE3F67AB"
+			title: "星核的第二种来路"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:end_crystal"
+			x: 4.5d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"合成末地水晶，把它保留为工业原料，不要放在基地里。耦合器用一枚末地水晶加一块时空合金，能产出两枚星核。"
+				""
+				"整批需要 2592000 mB 与 2600000 FE。后续升级缺星核时，此路线能节省重复仪式的时间。"
+			]
+			dependencies: ["5BED289946A7AB69"]
+			tasks: [
+				{
+					id: "67B6E6595585F2FB"
+					type: "advancement"
+					title: "获得末地水晶"
+					advancement: "underneathtime:line/end_crystal"
+					icon: "minecraft:end_crystal"
+				}
+			]
+			rewards: [
+				{
+					id: "33945F43E06FF537"
+					type: "xp"
+					xp: 64
+				}
+			]
+		}
+		{
+			id: "4461D9143AF7B75B"
+			title: "框住一次坍缩"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:void_frame"
+			x: 2.25d
+			y: 3.45d
+			shape: "gear"
+			optional: true
+			description: [
+				"时轴耦合器输入一枚星核、两块时空合金。支付 2592000 mB 与 1200000 FE，基础 480 刻，得到一个虚空框架。"
+				""
+				"年级集时器会用掉四个。要做双翼合鸣和永恒之心，继续在这里备货。"
+			]
+			dependencies: ["625BC867B3B248BC"]
+			tasks: [
+				{
+					id: "4B784CF6086911B4"
+					type: "advancement"
+					title: "获得虚空框架"
+					advancement: "underneathtime:line/void_frame"
+					icon: "underneathtime:void_frame"
+				}
+			]
+			rewards: [
+				{
+					id: "0C847D431D8E3C41"
+					type: "xp"
+					xp: 68
+				}
+			]
+		}
+		{
+			id: "71DBA766EA40C95F"
+			title: "想要头颅，先留一把沙"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:wither_skeleton_skull"
+			x: 0.0d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"一枚虚空晶和四块灵魂沙送入裂隙采矿机，5184000 mB 与 8400000 FE 可产出一颗凋灵骷髅头颅。也可在下界要塞寻找。"
+				""
+				"备齐三颗才考虑挑战凋灵。远离主城和设备，在安全的隔离场地开战。若不想挑战，永恒之心还有另两条路径。"
+			]
+			dependencies: ["3B466557C733A90D"]
+			tasks: [
+				{
+					id: "6F456DC79758F12C"
+					type: "advancement"
+					title: "获得凋灵骷髅头颅"
+					advancement: "underneathtime:line/skull"
+					icon: "minecraft:wither_skeleton_skull"
+				}
+			]
+			rewards: [
+				{
+					id: "3F872B94761772D7"
+					type: "xp"
+					xp: 72
+				}
+			]
+		}
+		{
+			id: "76311D9E32770EC7"
+			title: "出发前收好外壳"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:shulker_shell"
+			x: -2.25d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"在末地城取得两枚潜影壳。先别都拿去做箱子。织星机接收一枚壳和一块视界板，基础 300 刻产两枚壳。"
+				""
+				"每次循环净增一枚壳，保留一枚作种材。也能用联运戳配紫颂果、末地石与虚空晶换来第一枚。"
+			]
+			dependencies: ["6B6A6D09E88631EB"]
+			tasks: [
+				{
+					id: "2C8E5C01E724DE49"
+					type: "item"
+					item: "minecraft:shulker_shell"
+					count: 2L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			rewards: [
+				{
+					id: "37F26C437806FCAE"
+					type: "item"
+					item: "minecraft:chest"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "5C7AEEAECD4DAC94"
+			title: "岛上没有船怎么办"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:elytra"
+			x: -4.5d
+			y: 3.45d
+			shape: "pentagon"
+			optional: true
+			description: [
+				"找末地船，或者用耦合器制作一件鞘翅。工业路线需要两枚虚空晶、四只光线轴、15552000 mB 和 5400000 FE。"
+				""
+				"两种单翼各要一件原版鞘翅。别在同一件上反复尝试，先备出第二件，下一站再合鸣。"
+			]
+			dependencies: ["1C106643F5CEA801"]
+			tasks: [
+				{
+					id: "1500449C2149A3DC"
+					type: "advancement"
+					title: "获得鞘翅"
+					advancement: "underneathtime:line/elytra"
+					icon: "minecraft:elytra"
+				}
+			]
+			rewards: [
+				{
+					id: "197512963726D79D"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+	]
+}

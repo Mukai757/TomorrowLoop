@@ -1,0 +1,756 @@
+{
+	id: "616127A108DC3676"
+	filename: "network"
+	group: "14EF4D3760CC888E"
+	order_index: 10
+	title: "借一枚星星压住仓库"
+	subtitle: ["自动合成、物质聚合与跨界网络。请在最后一章前开始生产奇点。"]
+	icon: "ae2:singularity"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/network.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "34D54032E3DD25EF"
+			title: "一块空白，一种做法"
+			icon: "ae2:blank_pattern"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"在合成终端背后留出一面独立的自动化墙。空白样板负责抄配方，样板供应器保存配方，CPU 负责分配材料。"
+				"&6长交期预警&r本章末的两枚普通奇点一共需要聚合 512000 个普通物品。提前投产，去做别的事时让基地继续运转。"
+			]
+			dependencies: ["7101313D2DAD0260"]
+			tasks: [
+				{
+					id: "2F8861E3C976665E"
+					type: "advancement"
+					title: "曾获得 · 一块空白，一种做法"
+					advancement: "utline:practice/network_start"
+					icon: "ae2:blank_pattern"
+				}
+			]
+			rewards: [
+				{
+					id: "71805A25F160DD5C"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "1083B6E583B6EB25"
+			title: "让第一个样板足够简单"
+			icon: "ae2:pattern_encoding_terminal"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"放好样板编码终端，选择工作台合成模式。把四根木板合成工作台的配方写入一张空白样板。"
+				"第一次练习只用同一种木板，先关闭替代，减少网络挑错材料的机会。"
+			]
+			dependencies: ["34D54032E3DD25EF"]
+			tasks: [
+				{
+					id: "2E4385A0CBBA2E2B"
+					type: "advancement"
+					title: "曾获得 · 让第一个样板足够简单"
+					advancement: "utline:practice/network_write"
+					icon: "ae2:pattern_encoding_terminal"
+				}
+			]
+			rewards: [
+				{
+					id: "2B9DAD7A9303AE50"
+					type: "item"
+					item: "minecraft:oak_planks"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "540628975C78D3F9"
+			title: "这一格归谁管"
+			icon: "ae2:pattern_provider"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"把样板供应器装在线上。给一面留出位置接分子装配室，把合成好的样板放进去。"
+				"若机器堵塞，先检查供应器是否在向错误的方向推料。"
+			]
+			dependencies: ["1083B6E583B6EB25"]
+			tasks: [
+				{
+					id: "13D879D086D62606"
+					type: "advancement"
+					title: "曾获得 · 这一格归谁管"
+					advancement: "utline:practice/network_rack"
+					icon: "ae2:pattern_provider"
+				}
+			]
+			rewards: [
+				{
+					id: "27660CB37175813C"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "54B1DB6E96DC7AF9"
+			title: "会照图施工的房间"
+			icon: "ae2:molecular_assembler"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"分子装配室与供应器相邻。本包底部中间是&6定相振子&r，左右是铁，工作台居中。"
+				"它擅长普通合成。要让外部机器干活，在编码终端改用处理样板。"
+			]
+			dependencies: ["540628975C78D3F9"]
+			tasks: [
+				{
+					id: "4773EEE6DF2831E4"
+					type: "advancement"
+					title: "曾获得 · 会照图施工的房间"
+					advancement: "utline:practice/network_assemble"
+					icon: "ae2:molecular_assembler"
+				}
+			]
+			rewards: [
+				{
+					id: "195214FFBE211DB0"
+					type: "item"
+					item: "ae2:silicon"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "617729779D1806A5"
+			title: "芯片里藏着一个时钟"
+			icon: "ae2:crafting_unit"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"本包合成单元中心换成时序处理器。左右玻璃线缆、上下运算处理器，角上放铁。"
+				"单独的合成单元装不下一项工作。先把它升级为带合成存储器的方块。"
+			]
+			dependencies: ["54B1DB6E96DC7AF9"]
+			tasks: [
+				{
+					id: "142E991263BBC221"
+					type: "advancement"
+					title: "曾获得 · 芯片里藏着一个时钟"
+					advancement: "utline:practice/network_unit"
+					icon: "ae2:crafting_unit"
+				}
+			]
+			rewards: [
+				{
+					id: "3A5A9C624FB93A8A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "7B57BF20275740DE"
+			title: "第一次委托"
+			icon: "ae2:1k_crafting_storage"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"把 1k 合成存储器接上网，终端里发起一份工作台合成。若显示缺料，展开计划看看需要的木板种类。"
+				"一组 CPU 同时执行一单。增加存储器扩展单次能承载的工作，另建一组可并发接单。"
+			]
+			dependencies: ["617729779D1806A5"]
+			tasks: [
+				{
+					id: "23E2C12B7A6198C5"
+					type: "advancement"
+					title: "曾获得 · 第一次委托"
+					advancement: "utline:practice/network_small"
+					icon: "ae2:1k_crafting_storage"
+				}
+			]
+			rewards: [
+				{
+					id: "6558EE118936C53A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7F477924CD3096CF"
+					type: "item"
+					item: "ae2:blank_pattern"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "6B061F42FADC47F1"
+			title: "用三枚换一级"
+			icon: "ae2:cell_component_4k"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"先编码 1k 存储组件，再编码 4k 组件。让系统从石英、处理器等材料递归合成。"
+				"如果提示缺少处理器，可用处理样板指向压印器。不要把重复使用的压印模板写进消耗栏。"
+			]
+			dependencies: ["7B57BF20275740DE"]
+			tasks: [
+				{
+					id: "501A0259E30E2577"
+					type: "advancement"
+					title: "曾获得 · 用三枚换一级"
+					advancement: "utline:practice/network_medium"
+					icon: "ae2:cell_component_4k"
+				}
+			]
+			rewards: [
+				{
+					id: "370C7C707D118A0C"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 10
+				}
+			]
+		}
+		{
+			id: "4347B0FB7CA6A52B"
+			title: "给黑匣留个副本"
+			icon: "ae2:cell_component_16k"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"16k 存储组件有两条去路。继续合成 64k，或者直接装入旧车黑匣。"
+				"这趟旅程至少需要两只黑匣。请保留这张中间样板，免得每次都要重新计算。"
+			]
+			dependencies: ["6B061F42FADC47F1"]
+			tasks: [
+				{
+					id: "6FECB3B9722B9E08"
+					type: "advancement"
+					title: "曾获得 · 给黑匣留个副本"
+					advancement: "utline:practice/network_large"
+					icon: "ae2:cell_component_16k"
+				}
+			]
+			rewards: [
+				{
+					id: "027578EB3A034B0E"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "74A05CACE19B6178"
+			title: "先别装外壳"
+			icon: "ae2:cell_component_64k"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"做一枚裸的&664k ME 存储组件&r，放在随身物品栏，别封进存储元件。它是聚合器的缓存。"
+				"子午线阵列还需要两枚。生产结束后把暂借的那一枚取下来，检查库存再追加。"
+			]
+			dependencies: ["4347B0FB7CA6A52B"]
+			tasks: [
+				{
+					id: "06E5ECD4E4DDA413"
+					type: "advancement"
+					title: "曾获得 · 先别装外壳"
+					advancement: "utline:practice/network_giant"
+					icon: "ae2:cell_component_64k"
+				}
+			]
+			rewards: [
+				{
+					id: "19F1F06F93367482"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			id: "76BC3DBD502B4EA8"
+			title: "往无底洞里扔什么"
+			icon: "ae2:condenser"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在物质聚合器插入刚才的组件，输出模式切换到&6奇点&r。先用一组圆石核对进度，再接圆石机。"
+				"输入的东西会被销毁。用单独的白名单和缓冲箱，严禁把主网无过滤地接进去。"
+			]
+			dependencies: ["74A05CACE19B6178"]
+			tasks: [
+				{
+					id: "4A09C2579F140FCB"
+					type: "advancement"
+					title: "曾获得 · 往无底洞里扔什么"
+					advancement: "utline:practice/network_sink"
+					icon: "ae2:condenser"
+				}
+			]
+			rewards: [
+				{
+					id: "1C58F81875960CE4"
+					type: "item"
+					item: "minecraft:cobblestone"
+					count: 48
+				}
+			]
+		}
+		{
+			id: "0221AE7DDC523CCF"
+			title: "一枚普通奇点"
+			icon: "ae2:singularity"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"这套配置每枚需要 256000 点。每件普通物品算一点，水每 125 mB 算一点，整桶水可换八点。"
+				"若每秒真能送入 64 块圆石，一枚约 67 分钟。读表测一段时间，瓶颈可能是搬运而非产量。"
+			]
+			dependencies: ["76BC3DBD502B4EA8"]
+			tasks: [
+				{
+					id: "7740BB2FBEFC87FE"
+					type: "advancement"
+					title: "曾获得 · 一枚普通奇点"
+					advancement: "utline:practice/network_one"
+					icon: "ae2:singularity"
+				}
+			]
+			rewards: [
+				{
+					id: "1CD2966DAA3E8D9F"
+					type: "xp"
+					xp: 140
+				}
+			]
+		}
+		{
+			id: "6DB5D9783270651E"
+			title: "把两颗星放在一起"
+			icon: "ae2:singularity"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"让&6两枚普通奇点以一组&r经过你的背包。完成后留给五号部件。不要把它们引爆成纠缠态。"
+				"能量不断、目标区块持续加载才能积累。多人服外出前先确认区块加载规则。"
+			]
+			dependencies: ["0221AE7DDC523CCF"]
+			tasks: [
+				{
+					id: "4D961D44B7383154"
+					type: "advancement"
+					title: "曾获得 · 把两颗星放在一起"
+					advancement: "utline:practice/network_end"
+					icon: "ae2:singularity"
+				}
+			]
+			rewards: [
+				{
+					id: "2C303B1CD6D43620"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "19572DAB22E96245"
+					type: "item"
+					item: "ae2:blank_pattern"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "0958BB6B2F12060D"
+			title: "加速最忙的那一台"
+			icon: "ae2:speed_card"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["观察配方卡住时，哪台设备一直有材料却加工不过来。把加速卡放在那一台，检查网络电量。"]
+			dependencies: ["34D54032E3DD25EF"]
+			tasks: [
+				{
+					id: "4B0CF54BA10F4F89"
+					type: "advancement"
+					title: "曾获得 · 加速最忙的那一台"
+					advancement: "utline:practice/network_speed"
+					icon: "ae2:speed_card"
+				}
+			]
+			rewards: [
+				{
+					id: "681FD8853D502A9B"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "0DEC4DD4D2C38838"
+			title: "不拆墙改样板"
+			icon: "ae2:pattern_access_terminal"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["样板管理终端能集中访问接入网络的供应器。把供应器按机器重命名，分开熔炉、压印和装配的样板。"]
+			dependencies: ["1083B6E583B6EB25"]
+			tasks: [
+				{
+					id: "534EEDEA11D9CDDC"
+					type: "advancement"
+					title: "曾获得 · 不拆墙改样板"
+					advancement: "utline:practice/network_monitor"
+					icon: "ae2:pattern_access_terminal"
+				}
+			]
+			rewards: [
+				{
+					id: "1684CCD12ECFD239"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "2B99B225CDF86A7B"
+			title: "加工样板的回路"
+			icon: "ae2:export_bus"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"输出总线可以稳定供给燃料或催化剂。加工的原料交给样板供应器投送，产物必须有路回到 ME。"
+				"机器有副产物时，给副产物单独出口。"
+			]
+			dependencies: ["540628975C78D3F9"]
+			tasks: [
+				{
+					id: "287C4102AB59FB05"
+					type: "advancement"
+					title: "曾获得 · 加工样板的回路"
+					advancement: "utline:practice/network_bus"
+					icon: "ae2:export_bus"
+				}
+			]
+			rewards: [
+				{
+					id: "39F12DE7A8A82B8F"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "231A554553F31BB1"
+			title: "让一次委托并行"
+			icon: "ae2:crafting_accelerator"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["把并行处理单元放在合成存储器旁。整组 CPU 要填成实心长方体。多台装配室并排时，并行处理才有发挥的地方。"]
+			dependencies: ["54B1DB6E96DC7AF9"]
+			tasks: [
+				{
+					id: "26E1CF1630D1ACAB"
+					type: "advancement"
+					title: "曾获得 · 让一次委托并行"
+					advancement: "utline:practice/network_expand"
+					icon: "ae2:crafting_accelerator"
+				}
+			]
+			rewards: [
+				{
+					id: "0AA7D21A4018D7EB"
+					type: "xp"
+					xp: 55
+				}
+			]
+		}
+		{
+			id: "1E9122D94FABE038"
+			title: "隔墙盘点"
+			icon: "ae2:wireless_access_point"
+			x: 3.375d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["无线访问点装在线上，装入无线增幅卡可扩大覆盖。先按实际厂房范围测试，别把待机耗电提得太高。"]
+			dependencies: ["617729779D1806A5"]
+			tasks: [
+				{
+					id: "2E4C6DDF9FCEFEC3"
+					type: "advancement"
+					title: "曾获得 · 隔墙盘点"
+					advancement: "utline:practice/network_arm"
+					icon: "ae2:wireless_access_point"
+				}
+			]
+			rewards: [
+				{
+					id: "7909031E718CEA16"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "697846C7685D5B06"
+			title: "站在机器旁下单"
+			icon: "ae2:wireless_crafting_terminal"
+			x: 5.625d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"无线合成终端需要先与网络绑定并充电。离开访问点后若失联，逐步走回测试覆盖边界。"
+				"下单时多留一双眼睛看供应器的输入面。"
+			]
+			dependencies: ["1E9122D94FABE038"]
+			tasks: [
+				{
+					id: "4B141E074A944830"
+					type: "advancement"
+					title: "曾获得 · 站在机器旁下单"
+					advancement: "utline:practice/network_pocket"
+					icon: "ae2:wireless_crafting_terminal"
+				}
+			]
+			rewards: [
+				{
+					id: "0A1D3F95E1745DCD"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "23E033D4388BFD18"
+			title: "第三颗星的命运"
+			icon: "ae2:quantum_entangled_singularity"
+			x: -5.625d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"另做一枚普通奇点，按 JEI 使用末影粉尘和爆炸转化。选在远离工厂的空地，保护自己。"
+				"成对的量子缠绕态奇点要分别装进两端，别混用另一对。"
+			]
+			dependencies: ["0221AE7DDC523CCF"]
+			tasks: [
+				{
+					id: "4686B96F238FF2EE"
+					type: "advancement"
+					title: "曾获得 · 第三颗星的命运"
+					advancement: "utline:practice/network_pair"
+					icon: "ae2:quantum_entangled_singularity"
+				}
+			]
+			rewards: [
+				{
+					id: "55E5BCFF2826A4FA"
+					type: "xp"
+					xp: 95
+				}
+			]
+		}
+		{
+			id: "19E2E45A327C3BD9"
+			title: "陨石也抵达不了的地方"
+			icon: "ae2:quantum_link"
+			x: -3.375d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"每端用八个量子环围着一个量子链接仓。链接仓中心要远星折光镜，两端都需要供电并加载。"
+				"和二号部件共用量子环，先给主线留两只。"
+			]
+			dependencies: ["1D49C8DABBA681F6"]
+			tasks: [
+				{
+					id: "07F72A817D82BD59"
+					type: "advancement"
+					title: "曾获得 · 陨石也抵达不了的地方"
+					advancement: "utline:practice/network_link"
+					icon: "ae2:quantum_link"
+				}
+			]
+			rewards: [
+				{
+					id: "6D500E537A8D4135"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "1D49C8DABBA681F6"
+			title: "环的八分之一"
+			icon: "ae2:quantum_ring"
+			x: -1.125d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["制作一块量子环。始发站只把两块作为隧道零件，想另搭真正的量子桥，请额外准备十六块。"]
+			dependencies: ["74A05CACE19B6178"]
+			tasks: [
+				{
+					id: "43A6BCD8F6F0B73B"
+					type: "advancement"
+					title: "曾获得 · 环的八分之一"
+					advancement: "utline:practice/network_ring"
+					icon: "ae2:quantum_ring"
+				}
+			]
+			rewards: [
+				{
+					id: "1A124F2CD5BB223D"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "70873A320B541BC5"
+			title: "这只盘装的是地方"
+			icon: "ae2:spatial_cell_component_16"
+			x: 1.125d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"合成一枚 16³ 空间存储组件。它吃四枚 2³ 空间组件和工程处理器。"
+				"不要把它封装成空间存储元件。二号部件用裸件。"
+			]
+			dependencies: ["4347B0FB7CA6A52B"]
+			tasks: [
+				{
+					id: "4A8010A6D99BB73D"
+					type: "advancement"
+					title: "曾获得 · 这只盘装的是地方"
+					advancement: "utline:practice/network_space"
+					icon: "ae2:spatial_cell_component_16"
+				}
+			]
+			rewards: [
+				{
+					id: "0B22084BE3FE41B0"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "409FD26AA6CE8564"
+			title: "一条隧道，两个端点"
+			icon: "ae2:me_p2p_tunnel"
+			x: 3.375d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在独立承载网接两个 ME 点对点通道，用内存卡把输入端设置复制到输出端。不要让传输的网络首尾连回同一主干。"]
+			dependencies: ["6B061F42FADC47F1"]
+			tasks: [
+				{
+					id: "6F8E0F49E01F209A"
+					type: "advancement"
+					title: "曾获得 · 一条隧道，两个端点"
+					advancement: "utline:practice/network_tunnel"
+					icon: "ae2:me_p2p_tunnel"
+				}
+			]
+			rewards: [
+				{
+					id: "15059E126F98C3A4"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "4600C17EF68BAF95"
+			title: "从八到三十二"
+			icon: "ae2:fluix_smart_dense_cable"
+			x: 5.625d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["从控制器某一面接出致密智能线缆，沿线分支改成普通线缆。用亮灯数分配频道，留下检修余量。"]
+			dependencies: ["7B57BF20275740DE"]
+			tasks: [
+				{
+					id: "7D6D669ABFF207B3"
+					type: "advancement"
+					title: "曾获得 · 从八到三十二"
+					advancement: "utline:practice/network_dense"
+					icon: "ae2:fluix_smart_dense_cable"
+				}
+			]
+			rewards: [
+				{
+					id: "55708A057A8877E7"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+	]
+}

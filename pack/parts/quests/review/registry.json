@@ -1,0 +1,15 @@
+{
+  "story": 61,
+  "memory": 20,
+  "challenge": 9,
+  "mainQuests": 122,
+  "allOwn": 193,
+  "hidden": 68,
+  "modules": 34,
+  "registry": {
+    "verifiedAgainst": "reference",
+    "unresolved": [],
+    "generated": 0,
+    "pending": []
+  }
+}

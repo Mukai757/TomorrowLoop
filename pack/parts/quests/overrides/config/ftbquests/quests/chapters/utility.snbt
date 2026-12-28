@@ -1,0 +1,748 @@
+{
+	id: "515609402CE39D15"
+	filename: "utility"
+	group: "4B25260C5073F0F1"
+	order_index: 1
+	title: "站前小卖部与工具间"
+	subtitle: ["找路、装货、做饭和铺设第一段物流管。可以随时插入主线。"]
+	icon: "sophisticatedbackpacks:backpack"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/utility.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6AD2298761C86202"
+			title: "远行前先找个袋子"
+			icon: "sophisticatedbackpacks:backpack"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"皮革、线和箱子做基础背包。打开后检查可用升级槽。"
+				"要提交的货物从背包取回人物主物品栏。调度员不会替你翻包。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "441627051803A853"
+					type: "advancement"
+					title: "曾获得 · 远行前先找个袋子"
+					advancement: "utline:practice/utility_start"
+					icon: "sophisticatedbackpacks:backpack"
+				}
+			]
+			rewards: [
+				{
+					id: "2DE7013131021C70"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "69E8CCD45F08F366"
+			title: "一床不改家的被子"
+			icon: "comforts:sleeping_bag_white"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"带上白色睡袋，在安全的地面过夜。它适合不想把出生点留在荒郊的旅行者。"
+				"游戏内跳过夜晚不会把工厂瞬间加速一夜。"
+			]
+			dependencies: ["6AD2298761C86202"]
+			tasks: [
+				{
+					id: "0CCB9408FA6185B5"
+					type: "advancement"
+					title: "曾获得 · 一床不改家的被子"
+					advancement: "utline:practice/utility_sleep"
+					icon: "comforts:sleeping_bag_white"
+				}
+			]
+			rewards: [
+				{
+					id: "2FA449068AF9301E"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "2778A29E124C1F13"
+			title: "水边的方向"
+			icon: "naturescompass:naturescompass"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"自然指南针可以按群系查找地点。搜索沼泽或河流，跟着指向前进，记下哪种植物生在哪一带。"
+				"大地图和任务书按键冲突时，在控制选项里搜索对应模组名。"
+			]
+			dependencies: ["69E8CCD45F08F366"]
+			tasks: [
+				{
+					id: "31DF814D81F335BF"
+					type: "advancement"
+					title: "曾获得 · 水边的方向"
+					advancement: "utline:practice/utility_plain"
+					icon: "naturescompass:naturescompass"
+				}
+			]
+			rewards: [
+				{
+					id: "4BA54EE6ED8BE2F7"
+					type: "item"
+					item: "minecraft:sugar_cane"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "2EAF137A1F3DCD0A"
+			title: "找一座能看清轮廓的建筑"
+			icon: "structurecompass:structure_compass"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"使用结构指南针，先找一种本维度能生成的建筑。找不到时换一张地图或向外探索再试。"
+				"三座旧城属于时之书里的独立站点，用&6/ut&r打开航线。"
+			]
+			dependencies: ["2778A29E124C1F13"]
+			tasks: [
+				{
+					id: "7D7C8A33F6F52290"
+					type: "advancement"
+					title: "曾获得 · 找一座能看清轮廓的建筑"
+					advancement: "utline:practice/utility_building"
+					icon: "structurecompass:structure_compass"
+				}
+			]
+			rewards: [
+				{
+					id: "40E6FD7006489CBA"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "0836519E2AD643C1"
+			title: "雨棚底下放一只桶"
+			icon: "sophisticatedstorage:barrel"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"制作精妙存储的木桶。把样品与产线输出分开，给时砂、游丝、联运戳各留一格。"
+				"普通原版木桶可以做材料，交任务时拿升级后的那一只。"
+			]
+			dependencies: ["2EAF137A1F3DCD0A"]
+			tasks: [
+				{
+					id: "322D6726536D024F"
+					type: "advancement"
+					title: "曾获得 · 雨棚底下放一只桶"
+					advancement: "utline:practice/utility_home"
+					icon: "sophisticatedstorage:barrel"
+				}
+			]
+			rewards: [
+				{
+					id: "143FF542328132BB"
+					type: "item"
+					item: "minecraft:oak_planks"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "5BE4F4B2BE1DD923"
+			title: "只有一头负责抽取"
+			icon: "pipez:item_pipe"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"先放两只箱子，用物品管连接。再拿 Pipez 扳手潜行右击靠近来源箱的接头，看到抽取标记后放入一块石头。"
+				"如果东西回到了原箱，检查是否误设了两端抽取。"
+			]
+			dependencies: ["0836519E2AD643C1"]
+			tasks: [
+				{
+					id: "0D155C74CF2F0E1A"
+					type: "advancement"
+					title: "曾获得 · 只有一头负责抽取"
+					advancement: "utline:practice/utility_pipe"
+					icon: "pipez:item_pipe"
+				}
+			]
+			rewards: [
+				{
+					id: "5C84FF57D0EFA88A"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "34996F5876A72AF8"
+			title: "每一头都有自己的方向"
+			icon: "pipez:wrench"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"给发电、流体和物品用的三种管线留不同高度。扳手切换接口时尽量点靠近机器的那一段。"
+				"拆机前先断开输入，等最后一批产物出来后再动手。"
+			]
+			dependencies: ["5BE4F4B2BE1DD923"]
+			tasks: [
+				{
+					id: "0E5DE2A50311695B"
+					type: "advancement"
+					title: "曾获得 · 每一头都有自己的方向"
+					advancement: "utline:practice/utility_spanner"
+					icon: "pipez:wrench"
+				}
+			]
+			rewards: [
+				{
+					id: "26BDCCE1228CE0F9"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "01C02B036D4E1B26"
+			title: "改变流速"
+			icon: "pipez:basic_upgrade"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["把基础升级放在抽取端。观察每次搬的量和两次搬运之间的间隔。更高等级可以提供更多过滤和分配方式。"]
+			dependencies: ["34996F5876A72AF8"]
+			tasks: [
+				{
+					id: "3E6B582FAEF70C8C"
+					type: "advancement"
+					title: "曾获得 · 改变流速"
+					advancement: "utline:practice/utility_upgrade"
+					icon: "pipez:basic_upgrade"
+				}
+			]
+			rewards: [
+				{
+					id: "5000EB18157897B9"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "65AE6570BB616405"
+			title: "电来了，机器却没动"
+			icon: "pipez:energy_pipe"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["能量管要从储能设备可输出的一面抽取。看看耗电设备的能量条是否在升，满电不工作再去查配方、温度和输出。"]
+			dependencies: ["01C02B036D4E1B26"]
+			tasks: [
+				{
+					id: "61F6A45D0C971036"
+					type: "advancement"
+					title: "曾获得 · 电来了，机器却没动"
+					advancement: "utline:practice/utility_energy"
+					icon: "pipez:energy_pipe"
+				}
+			]
+			rewards: [
+				{
+					id: "1923552FCA25DF1A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "08C6BAEC34467AB4"
+			title: "水和时间要分开"
+			icon: "pipez:fluid_pipe"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"流体管连接两只相容的罐。别让水和时流共用无过滤的输入端。"
+				"给始发站供液时用空手右击读表，看每秒到底送进了几桶。"
+			]
+			dependencies: ["65AE6570BB616405"]
+			tasks: [
+				{
+					id: "69215F3699D7BBBD"
+					type: "advancement"
+					title: "曾获得 · 水和时间要分开"
+					advancement: "utline:practice/utility_fluid"
+					icon: "pipez:fluid_pipe"
+				}
+			]
+			rewards: [
+				{
+					id: "25B7BF14C4055B68"
+					type: "item"
+					item: "minecraft:bucket"
+					count: 1
+				}
+			]
+		}
+		{
+			id: "38A1526BEC9929C0"
+			title: "绕过半堵墙"
+			icon: "modularrouters:modular_router"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"用模块化路由器在机器旁造一座中转台。先装拉取模块读旁边的箱子，再装发送模块把东西送去另一边。"
+				"模块顺序和朝向都要检查，路由器中间有一格缓冲。"
+			]
+			dependencies: ["08C6BAEC34467AB4"]
+			tasks: [
+				{
+					id: "26D2598222CF251C"
+					type: "advancement"
+					title: "曾获得 · 绕过半堵墙"
+					advancement: "utline:practice/utility_router"
+					icon: "modularrouters:modular_router"
+				}
+			]
+			rewards: [
+				{
+					id: "68D3AEAEFAC3DF02"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "4F3B715932F898AE"
+			title: "整个仓库只有一扇门"
+			icon: "sophisticatedstorage:controller"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"让精妙存储的控制器接到成组容器。用一根管道测试进出，再考虑给 ME 存储总线做外接仓。"
+				"对爆量物品锁定专用桶，溢出留一个能从门口看见的告警箱。"
+			]
+			dependencies: ["38A1526BEC9929C0"]
+			tasks: [
+				{
+					id: "6580679291DEF4DC"
+					type: "advancement"
+					title: "曾获得 · 整个仓库只有一扇门"
+					advancement: "utline:practice/utility_end"
+					icon: "sophisticatedstorage:controller"
+				}
+			]
+			rewards: [
+				{
+					id: "3178DAA757A91267"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "3E12D1484EA086F7"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "07DA8D76A58D14AA"
+			title: "缝一圈铁片"
+			icon: "sophisticatedbackpacks:iron_backpack"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["把普通背包升级成铁背包。升级前留一点整理空间，独一份的任务道具最好单独放。"]
+			dependencies: ["6AD2298761C86202"]
+			tasks: [
+				{
+					id: "053C8BD9C8EBCED4"
+					type: "advancement"
+					title: "曾获得 · 缝一圈铁片"
+					advancement: "utline:practice/utility_iron"
+					icon: "sophisticatedbackpacks:iron_backpack"
+				}
+			]
+			rewards: [
+				{
+					id: "0FA1980135AFA8D9"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "1DE8199C83020B78"
+			title: "会提醒你的便当盒"
+			icon: "sophisticatedbackpacks:feeding_upgrade"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["背包装上喂食升级，设置白名单，只让它动普通口粮。首领战前手动吃稀有料理，保留战略物资。"]
+			dependencies: ["07DA8D76A58D14AA"]
+			tasks: [
+				{
+					id: "75BF00B05E091B24"
+					type: "advancement"
+					title: "曾获得 · 会提醒你的便当盒"
+					advancement: "utline:practice/utility_food"
+					icon: "sophisticatedbackpacks:feeding_upgrade"
+				}
+			]
+			rewards: [
+				{
+					id: "1557B7A28447D061"
+					type: "xp"
+					xp: 55
+				}
+			]
+		}
+		{
+			id: "4832825D17BA9158"
+			title: "工厂夜班"
+			icon: "torchmaster:megatorch"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"给地下仓库入口装一根巨型火把，压制附近常规敌对生物自然生成。"
+				"刷怪笼和特殊事件另看机制。要靠刷怪收集材料时，先把区域分开。"
+			]
+			dependencies: ["2778A29E124C1F13"]
+			tasks: [
+				{
+					id: "1F1DAF5237F4B608"
+					type: "advancement"
+					title: "曾获得 · 工厂夜班"
+					advancement: "utline:practice/utility_flare"
+					icon: "torchmaster:megatorch"
+				}
+			]
+			rewards: [
+				{
+					id: "7CAF317E346DBB6E"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "05906E875F14D1C4"
+			title: "一次铺一面墙"
+			icon: "constructionwand:iron_wand"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"手持搭建杖看外框预览，先从地板的窄边试一次，留意背包消耗和耐久。"
+				"在自己的工地练习，旧城核心区受保护。"
+			]
+			dependencies: ["2EAF137A1F3DCD0A"]
+			tasks: [
+				{
+					id: "1602C57B9B06D38C"
+					type: "advancement"
+					title: "曾获得 · 一次铺一面墙"
+					advancement: "utline:practice/utility_wand"
+					icon: "constructionwand:iron_wand"
+				}
+			]
+			rewards: [
+				{
+					id: "6F10B3C5E139E27D"
+					type: "item"
+					item: "minecraft:stone_bricks"
+					count: 24
+				}
+			]
+		}
+		{
+			id: "7A014FCB17110C40"
+			title: "上下楼不用转身"
+			icon: "elevatorid:elevator_white"
+			x: 3.375d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"把两块同色电梯放在同一组 X、Z 上，中间先隔一层楼。站上去跳跃上楼，潜行下楼。"
+				"本任务只检测一块白色电梯。"
+			]
+			dependencies: ["0836519E2AD643C1"]
+			tasks: [
+				{
+					id: "1FD5E16DBC0BE013"
+					type: "advancement"
+					title: "曾获得 · 上下楼不用转身"
+					advancement: "utline:practice/utility_lift"
+					icon: "elevatorid:elevator_white"
+				}
+			]
+			rewards: [
+				{
+					id: "53C1F83202ED38A3"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3809D210BE8B33D3"
+			title: "把路线写进程序"
+			icon: "sfm:cable"
+			x: 5.625d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["铺一段超级工厂管理器线缆，把物品柜和机器接到管理器。用标签工具给它们取名，在程序里引用这些名字。"]
+			dependencies: ["5BE4F4B2BE1DD923"]
+			tasks: [
+				{
+					id: "16BC1F1A3334DC3B"
+					type: "advancement"
+					title: "曾获得 · 把路线写进程序"
+					advancement: "utline:practice/utility_cable"
+					icon: "sfm:cable"
+				}
+			]
+			rewards: [
+				{
+					id: "0A2B88A34981909B"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "26B7D888DC251BA3"
+			title: "一只素烧盆"
+			icon: "botanypots:terracotta_botany_pot"
+			x: -5.625d
+			y: 5.7d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"普通陶瓦植物盆放合适的土壤，再放种子。先用小麦测试，具体兼容列表看 JEI。"
+				"星圃的八阶段作物按星圃教程露天栽培。"
+			]
+			dependencies: ["4F3B715932F898AE"]
+			tasks: [
+				{
+					id: "6C6B971D4B7C5ABF"
+					type: "advancement"
+					title: "曾获得 · 一只素烧盆"
+					advancement: "utline:practice/utility_pot"
+					icon: "botanypots:terracotta_botany_pot"
+				}
+			]
+			rewards: [
+				{
+					id: "3CDAE7FD3EB27043"
+					type: "item"
+					item: "minecraft:wheat_seeds"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "54A97A7F16379D80"
+			title: "把食谱放在桌面上"
+			icon: "cookingforblockheads:cooking_table"
+			x: -3.375d
+			y: 5.7d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["做烹饪桌，让它贴着冰箱等厨房方块。放进几种食材，观察菜单哪些菜可以当场做。"]
+			dependencies: ["26B7D888DC251BA3"]
+			tasks: [
+				{
+					id: "0F246A76CDAF8580"
+					type: "advancement"
+					title: "曾获得 · 把食谱放在桌面上"
+					advancement: "utline:practice/utility_cook"
+					icon: "cookingforblockheads:cooking_table"
+				}
+			]
+			rewards: [
+				{
+					id: "00E63EB375E5505D"
+					type: "item"
+					item: "minecraft:carrot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "13D9A0BB3FEA48D2"
+			title: "把下一季留在冰箱"
+			icon: "cookingforblockheads:fridge"
+			x: -1.125d
+			y: 5.7d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["冰箱贴着厨房网络，给熟肉、粮食与果蔬分格。这里不需要和工业金属用同一张仓储网。"]
+			dependencies: ["54A97A7F16379D80"]
+			tasks: [
+				{
+					id: "2A549B8EC42AEB5E"
+					type: "advancement"
+					title: "曾获得 · 把下一季留在冰箱"
+					advancement: "utline:practice/utility_fridge"
+					icon: "cookingforblockheads:fridge"
+				}
+			]
+			rewards: [
+				{
+					id: "309B117568832E5C"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "1CB7639C7D3702A4"
+			title: "一次只拿一种"
+			icon: "modularrouters:puller_module_1"
+			x: -3.375d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["在路由器装入一级拉取模块，设置面对箱子的方向。先白名单一块铜，再开机核对。"]
+			dependencies: ["38A1526BEC9929C0"]
+			tasks: [
+				{
+					id: "5811E95861943913"
+					type: "advancement"
+					title: "曾获得 · 一次只拿一种"
+					advancement: "utline:practice/utility_pull"
+					icon: "modularrouters:puller_module_1"
+				}
+			]
+			rewards: [
+				{
+					id: "505121E547E3E164"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "12F0DE43A1EA48AA"
+			title: "先拿，后送"
+			icon: "modularrouters:sender_module_1"
+			x: -1.125d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["把一级发送模块放在拉取模块后面。确保目标端也接受指定物品，清空缓冲再试另一种。"]
+			dependencies: ["1CB7639C7D3702A4"]
+			tasks: [
+				{
+					id: "750B03B66D669C17"
+					type: "advancement"
+					title: "曾获得 · 先拿，后送"
+					advancement: "utline:practice/utility_send"
+					icon: "modularrouters:sender_module_1"
+				}
+			]
+			rewards: [
+				{
+					id: "20ECD4E6A2FB4921"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "6C8DF83A2B8ED81E"
+			title: "给工厂装上另一只脑子"
+			icon: "sfm:manager"
+			x: 5.625d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"管理器适合把多台设备的定时搬运统一起来。先从一个输入和一个输出练起，再用复制的程序扩到整个车间。"
+				"试车时不接总仓。错误的范围可能把所有机器都填满。"
+			]
+			dependencies: ["34996F5876A72AF8"]
+			tasks: [
+				{
+					id: "333A6EC40E411E05"
+					type: "advancement"
+					title: "曾获得 · 给工厂装上另一只脑子"
+					advancement: "utline:practice/utility_mgr"
+					icon: "sfm:manager"
+				}
+			]
+			rewards: [
+				{
+					id: "139723D7415F118C"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+	]
+}

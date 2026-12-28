@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "entry_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_sword",
+              "underneathtime:gear_rift_dagger",
+              "underneathtime:gear_void_dagger",
+              "underneathtime:gear_pickaxe",
+              "underneathtime:gear_helmet",
+              "underneathtime:gear_chestplate",
+              "underneathtime:gear_leggings",
+              "underneathtime:gear_boots"
+            ],
+            "nbt": "{UTAbyssDial:{Inlays:[{id:\"underneathtime:module_overclock\"}]}}"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4288 @@
+{
+  "chapters": [
+    {
+      "key": "main1",
+      "id": "5E9FAF07301292D3",
+      "group": "main",
+      "title": "&6Ⅰ &r灰烬里的人",
+      "quests": 16,
+      "optional": 8
+    },
+    {
+      "key": "main2",
+      "id": "28B2C9406E491D89",
+      "group": "main",
+      "title": "&6Ⅱ &r露天观测者",
+      "quests": 16,
+      "optional": 8
+    },
+    {
+      "key": "main3",
+      "id": "0CFFD0F7EC903834",
+      "group": "main",
+      "title": "&6Ⅲ &r黄铜与潮汐",
+      "quests": 16,
+      "optional": 8
+    },
+    {
+      "key": "main4",
+      "id": "40F5789897E6D596",
+      "group": "main",
+      "title": "&6Ⅳ &r六小时的车票",
+      "quests": 16,
+      "optional": 8
+    },
+    {
+      "key": "main5",
+      "id": "4DE9A1F9F612BF74",
+      "group": "main",
+      "title": "&6Ⅴ &r无影列车",
+      "quests": 20,
+      "optional": 10
+    },
+    {
+      "key": "main6",
+      "id": "3084DFE79F9E4550",
+      "group": "main",
+      "title": "&6Ⅵ &r天穹的背面",
+      "quests": 20,
+      "optional": 10
+    },
+    {
+      "key": "main7",
+      "id": "682BFFDC922D58C6",
+      "group": "main",
+      "title": "&6Ⅶ &r第十三刻",
+      "quests": 18,
+      "optional": 9
+    },
+    {
+      "key": "main8",
+      "id": "63AC36B9ACC0E61D",
+      "group": "main",
+      "title": "第八章 · 开往所有明天",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "boiler",
+      "id": "486D626218AB74DF",
+      "group": "industry",
+      "title": "炉火点亮的码头",
+      "quests": 23,
+      "optional": 11
+    },
+    {
+      "key": "rotary",
+      "id": "55FD8DC94F452492",
+      "group": "industry",
+      "title": "一列会掉头的车",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "electric",
+      "id": "3A5CB7593F0B5647",
+      "group": "industry",
+      "title": "配电间夜班",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "calibration",
+      "id": "24F9448B49847E96",
+      "group": "industry",
+      "title": "刻度与底片",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "storage",
+      "id": "67F57CD6BE7E721E",
+      "group": "industry",
+      "title": "把仓库折进一块石英",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "network",
+      "id": "616127A108DC3676",
+      "group": "industry",
+      "title": "借一枚星星压住仓库",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "machinery",
+      "id": "18537EC8002F14DC",
+      "group": "industry",
+      "title": "七座观测站",
+      "quests": 51,
+      "optional": 12
+    },
+    {
+      "key": "astral_mana",
+      "id": "448CAB36E237B9A5",
+      "group": "arcana",
+      "title": "池边星历",
+      "quests": 18,
+      "optional": 3
+    },
+    {
+      "key": "astral_observatory",
+      "id": "243E64097236E91D",
+      "group": "arcana",
+      "title": "八座天幕",
+      "quests": 18,
+      "optional": 4
+    },
+    {
+      "key": "gear",
+      "id": "5A5D0B83E30EBA5A",
+      "group": "gear",
+      "title": "&e时序刻盘 &r· 四种夜班",
+      "quests": 36,
+      "optional": 30
+    },
+    {
+      "key": "freight",
+      "id": "1DA9F28FE2ADDE71",
+      "group": "explore",
+      "title": "三城联运局",
+      "quests": 24,
+      "optional": 16
+    },
+    {
+      "key": "twilight",
+      "id": "704A56954AFCA986",
+      "group": "explore",
+      "title": "落日以西的加班车",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "utility",
+      "id": "515609402CE39D15",
+      "group": "life",
+      "title": "站前小卖部与工具间",
+      "quests": 24,
+      "optional": 12
+    },
+    {
+      "key": "astral_garden",
+      "id": "6D387C9C95F8B56E",
+      "group": "life",
+      "title": "星圃食堂",
+      "quests": 18,
+      "optional": 5
+    },
+    {
+      "key": "legacy",
+      "id": "752C614833BD7C13",
+      "group": "legacy",
+      "title": "&3旧日底片 &r· 三城与二十个瞬间",
+      "quests": 35,
+      "optional": 26
+    }
+  ],
+  "quests": 537,
+  "tasks": {
+    "advancement": 498,
+    "item": 26,
+    "location": 9,
+    "kill": 1,
+    "checkmark": 15
+  },
+  "rewards": {
+    "xp": 387,
+    "item": 227
+  },
+  "ids": {
+    "main1.start": "704C7DF88E98CFEA",
+    "main1.city1": "4D95622027D9DAE4",
+    "main1.sell": "693C1ABE706CC055",
+    "main1.extend": "2F0385B3D3681E38",
+    "main1.hourglass_1": "7428CF33FD5538F6",
+    "main1.store": "619EEE6DA9C2F249",
+    "main1.time_crystal": "15842D65D8F08B29",
+    "main1.end": "6ADB824DB5EA5E84",
+    "main1.book": "53A23393CCC4445A",
+    "main1.pier": "163AD0669FAAFE0D",
+    "main1.barrel": "72A302036F21CF94",
+    "main1.shield": "638BA9C8767A718B",
+    "main1.glass": "5BF6C747ED69A594",
+    "main1.safe": "317AF7D312FA5160",
+    "main1.sand": "20D760FAD8578913",
+    "main1.reserve": "50FFC78ED59F56ED",
+    "main2.start": "2437C821CF4BC425",
+    "main2.dawn": "11A88FB1E4E0AACF",
+    "main2.time_altar": "523D94E365D6FDA5",
+    "main2.pedestal": "2CEC80BAF16B3393",
+    "main2.moon_lens": "6727C238272DC0E5",
+    "main2.dusk": "17AF91E28460A135",
+    "main2.quiet": "7535A331086AE638",
+    "main2.end": "5F658EAAF352EEC2",
+    "main2.timepiece": "19C7C757CD4D89CA",
+    "main2.dial": "1B54034074BF5435",
+    "main2.stone": "74E4A2BBFA103BC3",
+    "main2.ink": "3FC378ADA4ACC613",
+    "main2.sun": "2C55947137CEF4C6",
+    "main2.dusk_disc": "104C6504516A2735",
+    "main2.quiet_disc": "51CD0E8FB4362B11",
+    "main2.duct": "368DB85CBE529B4B",
+    "main3.start": "20D5A0BB61BBDD15",
+    "main3.space_producer_0": "2CCD7B05B5972369",
+    "main3.first_flux": "18417BC179E5C21E",
+    "main3.time_pulverizer": "690CDFA0118D2664",
+    "main3.work_time_pulverizer": "57B32EE04CBFBCCC",
+    "main3.alloy_press": "795B6D9A481B1D4A",
+    "main3.space_alloy": "4A327C858351E610",
+    "main3.end": "711FB191EBCE4FE3",
+    "main3.gauge": "02B40FFB3A38E90F",
+    "main3.coal": "6B22369054F5FEED",
+    "main3.tuning": "6BE9020A08224587",
+    "main3.sieve": "39C884CB125E0877",
+    "main3.double": "747D8D36A7C4EF8C",
+    "main3.wire": "2D852C048C56A4B2",
+    "main3.orbit": "5F1506F5DFAA5E56",
+    "main3.rain": "6AC8695A55817242",
+    "main4.start": "29204B9FA85DF786",
+    "main4.gear_sword": "5095E1914F9D6933",
+    "main4.socket": "5305A1F9F8C6D143",
+    "main4.time_diamond": "26BA40D0AA5F1507",
+    "main4.rift_key": "553CF0B9E172C63D",
+    "main4.echo_seal": "355A2F554633D3A2",
+    "main4.echo": "5C7141FC3C4B32F7",
+    "main4.end": "6B2440F28AA800A9",
+    "main4.pick": "4757F8697A599193",
+    "main4.pulse": "25082C69A864470A",
+    "main4.spar": "4703F230B356526C",
+    "main4.locker": "13D9D362C7CEED94",
+    "main4.bed": "2F4DB2CB709460C2",
+    "main4.range": "5EE46FC0C3D5DF37",
+    "main4.dispatch": "03D257A27E8CF3FA",
+    "main4.bazaar": "3C3D3A95E262AF83",
+    "main5.start": "57A0337798982BCD",
+    "main5.space_producer_1": "7B1937FD0DF0551C",
+    "main5.star_loom": "1AC222723DAE3013",
+    "main5.light_spool": "41197643306EC135",
+    "main5.work_star_loom": "7C08DEFA5153A36E",
+    "main5.hour_producer": "5400D2C3CCF49C03",
+    "main5.paradox_furnace": "1B5CE3EC62472151",
+    "main5.void_pearl": "71FB8EA601827195",
+    "main5.umbra_seal": "3A03764565881A30",
+    "main5.end": "54D78F6EAD3D81A5",
+    "main5.rods": "52250056CFD0A659",
+    "main5.tide": "24B4816D9B793E72",
+    "main5.threads": "75DA89679E67F033",
+    "main5.supply": "226B7000B27C40AE",
+    "main5.capsule": "61079FC99888C852",
+    "main5.star": "4E64994C70532764",
+    "main5.reverse": "2363A1E784A3F4F8",
+    "main5.watch": "5A1101AD873037E4",
+    "main5.escape": "759D0A8F4197ABA4",
+    "main5.end_eye": "519DF7070E88DE85",
+    "main6.start": "12E6A4DF2376E62C",
+    "main6.the_end": "48EBEC5AF812291D",
+    "main6.void_crystal": "7A2A885074717359",
+    "main6.horizon_plate": "593352E29016A6DB",
+    "main6.day_producer": "4A478D5EBBF99664",
+    "main6.spindle": "5BED289946A7AB69",
+    "main6.spacetime_alloy": "625BC867B3B248BC",
+    "main6.rift_miner": "3B466557C733A90D",
+    "main6.work_rift_miner": "6B6A6D09E88631EB",
+    "main6.end": "1C106643F5CEA801",
+    "main6.workshop": "2E7BAAF5FD955A8D",
+    "main6.breath": "49CDB5057B9D5CCD",
+    "main6.prism": "560DEB4F9336435F",
+    "main6.mail": "01ADB2DCED527B60",
+    "main6.archive": "18865ADD2BBDB784",
+    "main6.starcore": "31335AC1CE3F67AB",
+    "main6.void_frame": "4461D9143AF7B75B",
+    "main6.wither": "71DBA766EA40C95F",
+    "main6.shell": "76311D9E32770EC7",
+    "main6.elytra": "5C7AEEAECD4DAC94",
+    "main7.start": "2AFC5AFBB090B307",
+    "main7.yesterday": "11DD89172B73A97B",
+    "main7.tomorrow": "5A9BF786B04BDAE5",
+    "main7.midnight": "3F160DD877CCC752",
+    "main7.abyss_seal": "50036F7E3B5F85A4",
+    "main7.abyss": "541C266C089C0AA0",
+    "main7.year_producer": "7494FB26B5026ECA",
+    "main7.eternity": "3D1E4BDC09DC72B1",
+    "main7.end": "3C84CD8F013C222B",
+    "main7.dial": "41CD1002388D7AB7",
+    "main7.echo_shard": "2355AB8D8C3D83E7",
+    "main7.binary": "15F038C81A633EC5",
+    "main7.wings_time": "4456676FD6E82E5E",
+    "main7.wings_space": "4524DEA9787E48E1",
+    "main7.horizon": "5BAFBABF8A437904",
+    "main7.tower": "62EEB2D5804F8B3F",
+    "main7.meridian": "41B5F35EB7FE78FD",
+    "main7.wings_final": "5FF38E24DE6B1B23",
+    "main8.start": "2FE6C84031712FEF",
+    "main8.box": "05C946FE50630425",
+    "main8.station": "696889B463708B5D",
+    "main8.foundation": "6E8F2D82D94C92CB",
+    "main8.clock": "1E9CAAC1AE7DA429",
+    "main8.phase1": "47EE9BA8C5C4B137",
+    "main8.phase2": "1D61C7763062E7E8",
+    "main8.phase3": "0B2631E410B2186A",
+    "main8.phase4": "5020A684CDF45A5C",
+    "main8.phase5": "349A74B1402996DA",
+    "main8.phase6": "58EAD0FAD5DEAF6B",
+    "main8.end": "5DACC93FDA329C76",
+    "main8.gifts": "45E0044200443E6A",
+    "main8.clock2": "6D1657ACF80D85B3",
+    "main8.fields": "65C16DB9026EE878",
+    "main8.core": "20CD441D5BE9B34C",
+    "main8.pass": "546247DEC3F43524",
+    "main8.one": "1F6F4570A67638C0",
+    "main8.six": "69C4B29ABF686B76",
+    "main8.five": "6AD765F4421F5AF4",
+    "main8.four": "38E5D2F884ED4AE5",
+    "main8.three": "6416BF0384003936",
+    "main8.two": "05F1E1B933741D07",
+    "main8.last": "4D901F1589F518EC",
+    "boiler.start": "3651EE6AFD7A6BD2",
+    "boiler.wire": "0C1BC17AF4E01080",
+    "boiler.coil": "47B49966F9C0A5D1",
+    "boiler.power": "11EBD44FBCA986FD",
+    "boiler.ash": "396EAB5FB7F95F7A",
+    "boiler.shell": "04CF6CA3AF4A37E2",
+    "boiler.frame": "0CF522A1A2915B93",
+    "boiler.grind": "790222184C3EC1B8",
+    "boiler.steel": "6D313E104F578E43",
+    "boiler.mix": "27027042CB2263E9",
+    "boiler.lum": "18D6DB53A131B3C1",
+    "boiler.end": "68E1D1CBB76B011A",
+    "boiler.extra": "2FFC77F04CBBAE7C",
+    "boiler.press": "018B656740BC306D",
+    "boiler.servo": "7B327F3D7A5CF7BD",
+    "boiler.pipe": "0B6294A710CC6575",
+    "boiler.cured": "378E97CDF322F3C1",
+    "boiler.seal": "4328D7869931DFAD",
+    "boiler.buffer": "270369789CA7686F",
+    "boiler.bottle": "144AF87906EF2588",
+    "boiler.ice": "082F67659BA87976",
+    "boiler.mag": "14310F9BC28F3E3D",
+    "boiler.augment": "336ADFF13199E42E",
+    "rotary.start": "0AEFD6415C08DDB3",
+    "rotary.axle": "2ED72AFB0BE88519",
+    "rotary.flow": "79879364AA4A9A73",
+    "rotary.case": "532220F493899E6C",
+    "rotary.press": "6D4570C4242F0FCA",
+    "rotary.basin": "4A14094A2EC9361C",
+    "rotary.mixer": "7753F2B59342A95E",
+    "rotary.burner": "13EA2F7F3E6C840C",
+    "rotary.brass": "0A5B5CDDBAA93714",
+    "rotary.hand": "397B66D81FCE375B",
+    "rotary.mech": "43E859B51AFDD792",
+    "rotary.end": "1A9B177BBC03A5E0",
+    "rotary.tools": "01C504D0247254F5",
+    "rotary.eyes": "150A9F6F048A782A",
+    "rotary.link": "7132CAF9BE9BD921",
+    "rotary.trim": "011FF6491D02B5E1",
+    "rotary.rod": "07655B8E84D30A7A",
+    "rotary.cast": "7D02BFE8B0431C23",
+    "rotary.rails": "070BC49B1D0CDD4B",
+    "rotary.stop": "194DD6E6F2C4E315",
+    "rotary.pilot": "5C7C34DA136CB585",
+    "rotary.clock": "6B9930BF15534D04",
+    "rotary.signal": "682DD66706068F99",
+    "rotary.proud": "75B4BE6AD355E4A9",
+    "electric.start": "543CB9404BFEB4FC",
+    "electric.heat": "1B0126223821A705",
+    "electric.cables": "45CB67098E25A4F5",
+    "electric.infuser": "4F3B709738A26E31",
+    "electric.infused": "726F78B897205811",
+    "electric.ingot": "48D3BBC673B52C13",
+    "electric.casing": "2CE17DFF4422FAE1",
+    "electric.enrich": "0315A52F50A13576",
+    "electric.reinforce": "56688ED030616EB2",
+    "electric.obsidian": "327104080B8AB4AF",
+    "electric.atomic": "63F1B605555D5364",
+    "electric.end": "7947FD8E73108B41",
+    "electric.wires": "5AED84BE092E84FE",
+    "electric.kiln": "6FF05BA43E0CDE7C",
+    "electric.blast": "064C9EC08943A450",
+    "electric.cut": "0641CA47BA98ECF6",
+    "electric.wheel": "258CD3970599A044",
+    "electric.motor": "353B4FF6C45159DE",
+    "electric.miner": "2E81CD8A12CEE036",
+    "electric.tele": "1E0B3D1C77EED4E9",
+    "electric.gas": "3BC771B3B2E97A4F",
+    "electric.sort": "701AB90372549E4A",
+    "electric.moving": "459DD5A645688DFD",
+    "electric.wind": "3742755CEEF53489",
+    "calibration.start": "7CA3A30F5BDA66D4",
+    "calibration.band": "030852FA32621225",
+    "calibration.pulse": "76B31B89944A2986",
+    "calibration.charged": "79B79DCC37E96C67",
+    "calibration.resonator": "2EDBB89D3BB9190E",
+    "calibration.processor": "503C4B0311389A48",
+    "calibration.matrix": "0C53B3FEF51E72A7",
+    "calibration.snapshot": "3B743380EDAFCAC1",
+    "calibration.prism": "76A3FA2BEF006959",
+    "calibration.magnet": "47ECD9A6F7EC81A6",
+    "calibration.bearing": "6CC33D870DD1D7C7",
+    "calibration.end": "1A6B537DAB510A41",
+    "calibration.glass": "2A420820028A973F",
+    "calibration.binder": "13020B33A10CC2B4",
+    "calibration.wire": "3CD64A00E1922485",
+    "calibration.ice": "08F3D544AFD6FBEF",
+    "calibration.index": "1BC6B684A3D2AEB6",
+    "calibration.year": "6C9BBB95C1A03D74",
+    "calibration.relay": "0469AC07E19A0137",
+    "calibration.echo": "0CE7024AF693EDCE",
+    "calibration.manual": "310EA98CBBAC53C5",
+    "calibration.box": "7F8FE7D9D3DD4EB2",
+    "calibration.power": "4DF06105EE550F4D",
+    "calibration.watch": "5C18639E1026C1DA",
+    "storage.start": "62F51B4725F3C994",
+    "storage.press": "5A0F933FD6B33A39",
+    "storage.quartz": "021DA8C66333FF35",
+    "storage.charger": "1A3BC5DC71860587",
+    "storage.fluix": "3FC6BAD8D8F7E777",
+    "storage.inscriber": "079BB76B9B4A3775",
+    "storage.logic": "16A4081EB8952C34",
+    "storage.channel": "27825A92155B4941",
+    "storage.glass": "556A96B0109012B3",
+    "storage.drive": "0E9099999594EF14",
+    "storage.cell": "0B1396454E92F92F",
+    "storage.end": "7101313D2DAD0260",
+    "storage.boots": "140AC42A806C0D62",
+    "storage.spare": "6F62CA8E406C3881",
+    "storage.roots": "1BCA0CA56C0B8DC8",
+    "storage.charged": "6185898EFDBC51F0",
+    "storage.time": "6CA0DB850E68DFED",
+    "storage.controller": "598144D4A15E0FFF",
+    "storage.outside": "46766194ED5AC44A",
+    "storage.filter": "6CA970F87C4570ED",
+    "storage.water": "50ACFE65C3E242E3",
+    "storage.meter": "055AF356AD4A5AE3",
+    "storage.cellpower": "30D79066935B1E3B",
+    "storage.copper": "6043CBDB9B6E7271",
+    "network.start": "34D54032E3DD25EF",
+    "network.write": "1083B6E583B6EB25",
+    "network.rack": "540628975C78D3F9",
+    "network.assemble": "54B1DB6E96DC7AF9",
+    "network.unit": "617729779D1806A5",
+    "network.small": "7B57BF20275740DE",
+    "network.medium": "6B061F42FADC47F1",
+    "network.large": "4347B0FB7CA6A52B",
+    "network.giant": "74A05CACE19B6178",
+    "network.sink": "76BC3DBD502B4EA8",
+    "network.one": "0221AE7DDC523CCF",
+    "network.end": "6DB5D9783270651E",
+    "network.speed": "0958BB6B2F12060D",
+    "network.monitor": "0DEC4DD4D2C38838",
+    "network.bus": "2B99B225CDF86A7B",
+    "network.expand": "231A554553F31BB1",
+    "network.arm": "1E9122D94FABE038",
+    "network.pocket": "697846C7685D5B06",
+    "network.pair": "23E033D4388BFD18",
+    "network.link": "19E2E45A327C3BD9",
+    "network.ring": "1D49C8DABBA681F6",
+    "network.space": "70873A320B541BC5",
+    "network.tunnel": "409FD26AA6CE8564",
+    "network.dense": "4600C17EF68BAF95",
+    "machinery.start": "7B20CDF7000C7833",
+    "machinery.supplies": "07438E3B53D73C97",
+    "machinery.governor": "098AB616762E929A",
+    "machinery.ports": "052562D57CD01FD5",
+    "machinery.assembly": "76D849675B64A13C",
+    "machinery.repair": "6A6D4C1BCA391113",
+    "machinery.rain_controller": "09A0469F62E41BB0",
+    "machinery.rain_build": "4059DD36F548E83B",
+    "machinery.rain_material": "134534553C202E9E",
+    "machinery.rain": "6BD114D7114E9885",
+    "machinery.rain_extra": "02945318C8372236",
+    "machinery.rain_service": "262C3C46379A465E",
+    "machinery.tide_controller": "2A4D69EA5DED55F9",
+    "machinery.tide_build": "1971078A8DC0B7A9",
+    "machinery.tide_material": "5ACBE0E541DEEC83",
+    "machinery.tide": "62D46A0AD7217245",
+    "machinery.tide_extra": "5DC9B123623D94FE",
+    "machinery.tide_service": "6537258900EA66AE",
+    "machinery.loom_controller": "10FA6BEAE6BCECFA",
+    "machinery.loom_build": "484F4309983E54AA",
+    "machinery.loom_material": "07F3C470248D0E1F",
+    "machinery.loom": "57151F973645D9C7",
+    "machinery.loom_extra": "430C5FB2485C3774",
+    "machinery.loom_service": "245B5C2DA54B974C",
+    "machinery.archive_controller": "6466286C8D66A292",
+    "machinery.archive_build": "39A3B040BCE2E9BD",
+    "machinery.archive_material": "640597ABEF7BE45B",
+    "machinery.archive": "77B6DB48BD3CE997",
+    "machinery.archive_extra": "28877973F09D704B",
+    "machinery.archive_service": "1AF61B449CB42EC2",
+    "machinery.binary_controller": "1792F461CF9C6985",
+    "machinery.binary_build": "62BE9A24C8B086DD",
+    "machinery.binary_material": "56CB550019505EED",
+    "machinery.binary": "4DBA13D69A225BCE",
+    "machinery.binary_extra": "6F45B778FB3C1184",
+    "machinery.binary_service": "3999A8CAF56A0006",
+    "machinery.horizon_controller": "0F674D71F8923616",
+    "machinery.horizon_build": "5FD178029D4DECB6",
+    "machinery.horizon_material": "7BB4FFCE5815E0F3",
+    "machinery.horizon": "67B5BF55CE5243C6",
+    "machinery.horizon_extra": "4DD17DBC82E81BCC",
+    "machinery.horizon_service": "74E3F9E5D27769A1",
+    "machinery.meridian_controller": "7422D9DDB7CB94F1",
+    "machinery.meridian_build": "4EF09731FAE97EB2",
+    "machinery.meridian_material": "3AC00F1042B7B5BF",
+    "machinery.meridian": "156677EBC97E5C6A",
+    "machinery.meridian_extra": "70777F3AE534E411",
+    "machinery.meridian_service": "0E9983D2DAC1A8B5",
+    "machinery.network": "4E0B7E5CFEDE353E",
+    "machinery.governors": "7A127D3BD9BA719F",
+    "machinery.observatory": "662BB26DA0B17264",
+    "astral_mana.start": "14CE672FD8023558",
+    "astral_mana.apothecary": "5317203A7772DA6E",
+    "astral_mana.daisy": "44A2DE80460D6C4F",
+    "astral_mana.wood": "7AC605A23ACB8D63",
+    "astral_mana.wand": "0D01A1F1DDF05D20",
+    "astral_mana.flame": "6B2C4075EF0B4882",
+    "astral_mana.chain": "6E8B5682F8620EE7",
+    "astral_mana.dew": "2845D583A0DAF063",
+    "astral_mana.pearl": "54FC3EC07D9D381E",
+    "astral_mana.altar": "1D200AB3D8CFAE39",
+    "astral_mana.water": "0613EBCF33EF30AA",
+    "astral_mana.tide": "5DEE1CB43B73D885",
+    "astral_mana.moon": "46597EA41756C7D9",
+    "astral_mana.ingot": "2C610F2C41489FD5",
+    "astral_mana.end": "28A4881DB8F848F9",
+    "astral_mana.chronostice": "6F3D44C3BCF2D173",
+    "astral_mana.spring": "1DF1A6E5527CB356",
+    "astral_mana.helper": "562D888EA1C890F6",
+    "astral_observatory.start": "6DC58010B9D8F9F5",
+    "astral_observatory.chamber": "584E9129820278CE",
+    "astral_observatory.gem": "27EF98602B517289",
+    "astral_observatory.source": "18DF315F4142A9D3",
+    "astral_observatory.stone": "79995DAD02442838",
+    "astral_observatory.pedestal": "68623AF3D42F4142",
+    "astral_observatory.earth": "7022C5A826092FDA",
+    "astral_observatory.apparatus": "7B9585280ECEA2F1",
+    "astral_observatory.bloom": "3C7608FBA12A8598",
+    "astral_observatory.thread": "274182599EBECA38",
+    "astral_observatory.core": "6A82919D5067EA8A",
+    "astral_observatory.manipulation": "448B82624371D68B",
+    "astral_observatory.star": "172EDA72CFC8721E",
+    "astral_observatory.end": "609A736BA6A559FF",
+    "astral_observatory.brazier": "7C161C4BE45245C2",
+    "astral_observatory.harvest": "754FC7ACE0F15A89",
+    "astral_observatory.overgrowth": "112F608F0B9FAD4F",
+    "astral_observatory.nightshift": "60D9A2DCEE73A5D0",
+    "gear.start": "7AB355BAB01F2D74",
+    "gear.overclock": "33CA08FA1283D26B",
+    "gear.inversion": "4EFE1FAFA7846105",
+    "gear.copy": "498A95BA23323CCC",
+    "gear.regrow": "7644F28A1C76AEBC",
+    "gear.loop": "3220D2E45CD1C835",
+    "gear.ring": "3C13857B46681D14",
+    "gear.orbit": "6B3DD03C2E8AA1DF",
+    "gear.amplify": "4A59C388E516D713",
+    "gear.income": "384B4E4AA5B86C18",
+    "gear.combo": "6BA83E6348B987C5",
+    "gear.juggle": "1C7D36F66A508F9E",
+    "gear.echo": "543ECBC14BC40B7E",
+    "gear.aura": "60374698CE078DEF",
+    "gear.bridge": "4F2921F4598EBC4C",
+    "gear.challenge": "364B10601F090B0D",
+    "gear.void": "0102288D5AB824F9",
+    "gear.rift_dagger": "7207DA8B116BD735",
+    "gear.crush": "0A8C396D6CF6FCB0",
+    "gear.heat": "6131FE085BEC8640",
+    "gear.quarry": "2A97BC885A3F0AAE",
+    "gear.width": "24D040083F5D732E",
+    "gear.deep": "4A0AD2CB840D03B0",
+    "gear.yield": "59477098319BEB5D",
+    "gear.mail": "318D459B084B7BEB",
+    "gear.mend": "4C8FC111D7E69B14",
+    "gear.mine_set": "67050AE511AF558F",
+    "gear.suit": "28957E8C35276814",
+    "gear.lamp": "0FDDAC4684A9CF50",
+    "gear.magnet": "1D13BAF8027E1A0E",
+    "gear.evade": "684D3675771FD8C6",
+    "gear.jump": "11D37D5FF8E38222",
+    "gear.study": "6C939EC0F0EBC2BE",
+    "gear.savings": "48916BD948D78431",
+    "gear.shield": "07E3A25783300AEB",
+    "gear.purge": "07F2804EFE64514D",
+    "freight.start": "0A461B63C79815D1",
+    "freight.bags": "4526A0D0EF54DC62",
+    "freight.pay": "55E51261BC1762AE",
+    "freight.port": "05E97C2975304B14",
+    "freight.terrace": "06A58AE8A57F6306",
+    "freight.orbit": "4A863756FEC6D9CC",
+    "freight.licence": "68144B047529032A",
+    "freight.first": "1432943F85A56FAD",
+    "freight.rations": "30ED38F955575985",
+    "freight.spores": "3E662C1D6E58C789",
+    "freight.quartz": "2184A3309F3A381E",
+    "freight.end": "5E88B04E0802EFD3",
+    "freight.sugar": "6041941361A427EE",
+    "freight.rail": "7559899DAD1EDB45",
+    "freight.lamp": "214F547C385464E5",
+    "freight.wild": "0AF106F951EE2D85",
+    "freight.typed": "2BF07A2F36BA1FF6",
+    "freight.sun": "3A3460448A79CC09",
+    "freight.all": "775BE2313AB58C71",
+    "freight.receipt": "118D7F019ADD2935",
+    "freight.metal": "7879335312FC4F7B",
+    "freight.steel": "123A3DFD3F3D4978",
+    "freight.room": "42324423E4C10819",
+    "freight.timer": "20EFC3CB2DD6721E",
+    "twilight.start": "14A247D84C6DC602",
+    "twilight.focus": "69E6E6016A69E2DB",
+    "twilight.chart": "61B37C0AAEFD2E2B",
+    "twilight.naga": "1692E7DD422EAA25",
+    "twilight.lich": "06C046F9942973A9",
+    "twilight.maze": "1568F6860A9DE16A",
+    "twilight.altar": "545EB111F8879240",
+    "twilight.yeti": "7916F05E7DE2386D",
+    "twilight.hydra": "3881469989EA2C3E",
+    "twilight.ghast": "499288BCFFF53352",
+    "twilight.queen": "353AA3CCB4085590",
+    "twilight.end": "2B877B4769146A83",
+    "twilight.wood": "3359E77FA85B05E9",
+    "twilight.roots": "02AB9FCB8184C339",
+    "twilight.berries": "4E3F4622467E612B",
+    "twilight.coat": "59A93345A9F9A557",
+    "twilight.wand": "13672C8A0E756017",
+    "twilight.wafer": "5435A75DF2BF90DB",
+    "twilight.gem": "6050272E2D4F9C1E",
+    "twilight.giant": "2E3B0B1332685E34",
+    "twilight.fire": "3253708FA2CDC14C",
+    "twilight.knights": "2021C30F3ED41B53",
+    "twilight.yarn": "4CBEE44B17E6AC3D",
+    "twilight.castle": "231BD1FC85EB8958",
+    "utility.start": "6AD2298761C86202",
+    "utility.sleep": "69E8CCD45F08F366",
+    "utility.plain": "2778A29E124C1F13",
+    "utility.building": "2EAF137A1F3DCD0A",
+    "utility.home": "0836519E2AD643C1",
+    "utility.pipe": "5BE4F4B2BE1DD923",
+    "utility.spanner": "34996F5876A72AF8",
+    "utility.upgrade": "01C02B036D4E1B26",
+    "utility.energy": "65AE6570BB616405",
+    "utility.fluid": "08C6BAEC34467AB4",
+    "utility.router": "38A1526BEC9929C0",
+    "utility.end": "4F3B715932F898AE",
+    "utility.iron": "07DA8D76A58D14AA",
+    "utility.food": "1DE8199C83020B78",
+    "utility.flare": "4832825D17BA9158",
+    "utility.wand": "05906E875F14D1C4",
+    "utility.lift": "7A014FCB17110C40",
+    "utility.cable": "3809D210BE8B33D3",
+    "utility.pot": "26B7D888DC251BA3",
+    "utility.cook": "54A97A7F16379D80",
+    "utility.fridge": "13D9A0BB3FEA48D2",
+    "utility.pull": "1CB7639C7D3702A4",
+    "utility.send": "12F0DE43A1EA48AA",
+    "utility.mgr": "6C8DF83A2B8ED81E",
+    "astral_garden.start": "419215F8ECCF83D2",
+    "astral_garden.rice": "72BBA59F51410758",
+    "astral_garden.moonrice": "1E8EF81BD06803A1",
+    "astral_garden.dust": "1D2291DF29678134",
+    "astral_garden.dawnflower": "2D8FCB61EB7FA75A",
+    "astral_garden.harvest": "0A94E9A5A6BA1306",
+    "astral_garden.grain": "38851339BFCFBB63",
+    "astral_garden.compost": "7F37B198A7181D38",
+    "astral_garden.soil": "61CC8E81A96E5DCF",
+    "astral_garden.pattern": "58365009FAB5FE37",
+    "astral_garden.pot": "5879855C11A11A75",
+    "astral_garden.counter": "7F278F5DA1CBB65B",
+    "astral_garden.roll": "23ADE4C6ED309792",
+    "astral_garden.end": "61FA4E0AF5202C2B",
+    "astral_garden.sign": "68F7E47B5BDE147F",
+    "astral_garden.pie": "5AA1A38BE546B951",
+    "astral_garden.diver": "3657A07C810D7549",
+    "astral_garden.supper": "1AA3DF541C9E1B94",
+    "legacy.start": "18929C5402DAA3F1",
+    "legacy.stone": "2F3802DB3CB460C0",
+    "legacy.logs": "426A4A363604ACEB",
+    "legacy.bone": "264AE0623D48ABE1",
+    "legacy.pearl": "6B93DFA0212DDA2A",
+    "legacy.gate": "06A855BAE6FA5DB3",
+    "legacy.old_plate": "1D27FFD96106FF41",
+    "legacy.old_station": "15091548BFEDF133",
+    "legacy.old_balloon": "7E760A918F4125C0",
+    "legacy.awaken": "0C4A02B1A32253F2",
+    "legacy.free_pass": "53908187C9700B47",
+    "legacy.insured": "153A46BC38E1A79C",
+    "legacy.reclaim": "3E6CBBEC9E94E553",
+    "legacy.rewind": "0E1306FD5DF28AB1",
+    "legacy.last_chance": "331C311DAF45827A",
+    "legacy.petal": "37961DC5D1353A43",
+    "legacy.lucky": "76C80111CAF3D5B5",
+    "legacy.rhythm": "01B060D18E257F06",
+    "legacy.binding": "3D272A4A6826E763",
+    "legacy.turbo": "190ADDE3B9B3C153",
+    "legacy.paradox_loss": "203B7566892CAEA7",
+    "legacy.field_0": "06CC669A8665A81E",
+    "legacy.parcel": "470EF1868E20CE8B",
+    "legacy.field_1": "3E460D92032DAE1C",
+    "legacy.soar": "4CB9817213D4B500",
+    "legacy.field_2": "4E951EFD58611674",
+    "legacy.survive1": "4BDB82E25B8195E0",
+    "legacy.survive2": "28BDA4A82E4BB2B6",
+    "legacy.survive3": "1AAFA26046BE9148",
+    "legacy.rich1": "59F17BA0E2C7765F",
+    "legacy.rich2": "50BCB180408666C8",
+    "legacy.rich3": "030E08EF615C8D91",
+    "legacy.stone1": "0268AEEF3B95904A",
+    "legacy.stone2": "09F52F167C149CB6",
+    "legacy.stone3": "6DBEA5A4504A4AD0"
+  },
+  "refs": {
+    "item": {
+      "ftbquests:book": [
+        "book",
+        "main1.book / task 0",
+        "main1.book"
+      ],
+      "underneathtime:liber": [
+        "main1.start",
+        "main1"
+      ],
+      "minecraft:torch": [
+        "main1.start / reward 1",
+        "main4.end / reward 1",
+        "storage.start / reward 0",
+        "machinery.assembly / reward 0",
+        "astral_observatory.start / reward 0",
+        "freight.start / reward 1",
+        "twilight.start / reward 0",
+        "twilight.altar / reward 0",
+        "utility.sleep / reward 0",
+        "astral_garden.moonrice / reward 0"
+      ],
+      "minecraft:baked_potato": [
+        "main1.start / reward 2"
+      ],
+      "minecraft:compass": [
+        "main1.city1",
+        "main1.reserve",
+        "line/compass"
+      ],
+      "minecraft:oak_log": [
+        "main1.sell",
+        "rotary.axle / reward 0",
+        "astral_mana.daisy / reward 1"
+      ],
+      "underneathtime:time_fragment": [
+        "main1.extend"
+      ],
+      "underneathtime:hourglass_1": [
+        "main1.hourglass_1",
+        "main1.store"
+      ],
+      "underneathtime:time_crystal": [
+        "main1.time_crystal"
+      ],
+      "underneathtime:brass_plate": [
+        "main1.end",
+        "boiler.start",
+        "rotary.press / reward 0",
+        "freight.port"
+      ],
+      "minecraft:stone_bricks": [
+        "main1.end / reward 1",
+        "main2.stone / task 0",
+        "main2.stone",
+        "utility.wand / reward 0",
+        "legacy.stone / reward 0"
+      ],
+      "minecraft:paper": [
+        "main1.book / reward 0",
+        "main2.ink / reward 0",
+        "main6.mail / reward 0",
+        "calibration.band / reward 0",
+        "freight.sugar",
+        "twilight.focus / reward 0",
+        "legacy.start / reward 0",
+        "legacy.start"
+      ],
+      "minecraft:oak_sign": [
+        "main1.pier / reward 0",
+        "main1.pier",
+        "main8.last",
+        "twilight.castle / reward 0",
+        "astral_garden.sign"
+      ],
+      "minecraft:barrel": [
+        "main1.barrel / task 0",
+        "main1.barrel"
+      ],
+      "minecraft:oak_planks": [
+        "main1.barrel / reward 0",
+        "network.write / reward 0",
+        "utility.home / reward 0"
+      ],
+      "minecraft:shield": [
+        "main1.shield / task 0",
+        "main1.shield"
+      ],
+      "minecraft:arrow": [
+        "main1.shield / reward 0",
+        "main4.range / task 1",
+        "main4.range / reward 0",
+        "twilight.lich / reward 0"
+      ],
+      "minecraft:glass": [
+        "main1.glass / task 0",
+        "main1.glass",
+        "main2.end / reward 1",
+        "main4.locker / reward 0",
+        "rotary.eyes / reward 0",
+        "storage.glass / reward 0",
+        "network.rack / reward 0",
+        "astral_mana.dew / reward 0"
+      ],
+      "minecraft:sand": [
+        "main1.glass / reward 0",
+        "main3.sieve / task 1"
+      ],
+      "minecraft:iron_ingot": [
+        "main1.safe",
+        "main3.end / reward 1",
+        "main3.double / task 0",
+        "boiler.power / reward 0",
+        "boiler.steel / reward 0",
+        "rotary.flow / reward 0",
+        "rotary.mixer / reward 0",
+        "electric.wires / reward 0",
+        "storage.press / reward 0",
+        "twilight.roots / reward 0",
+        "utility.pipe / reward 0",
+        "utility.end / reward 1"
+      ],
+      "minecraft:coal": [
+        "main1.safe / reward 0",
+        "main3.coal / task 0",
+        "main3.coal",
+        "boiler.coil / reward 0",
+        "rotary.burner / reward 0",
+        "electric.heat / reward 0",
+        "electric.ingot / reward 0",
+        "storage.boots / reward 0",
+        "astral_garden.pie / reward 0"
+      ],
+      "underneathtime:time_sand": [
+        "main1.sand / task 0",
+        "main1.sand",
+        "boiler.extra"
+      ],
+      "minecraft:redstone": [
+        "main1.reserve / reward 0",
+        "main3.tuning / reward 0",
+        "boiler.wire / reward 0",
+        "boiler.servo / reward 0",
+        "rotary.rod / reward 0",
+        "electric.start / reward 0",
+        "electric.infused / reward 0",
+        "calibration.charged / reward 0",
+        "storage.charger / reward 0",
+        "storage.fluix / reward 0",
+        "storage.drive / reward 0",
+        "network.start / reward 0",
+        "network.medium / reward 0",
+        "machinery.governor / reward 0",
+        "astral_mana.pearl / reward 0",
+        "astral_observatory.manipulation / reward 0",
+        "astral_observatory.brazier / reward 0",
+        "utility.spanner / reward 0"
+      ],
+      "underneathtime:astrolabe": [
+        "main2.start",
+        "main2"
+      ],
+      "underneathtime:dawn_dial": [
+        "main2.dawn",
+        "main2.dial",
+        "line/dawn_dial"
+      ],
+      "underneathtime:time_altar": [
+        "main2.time_altar"
+      ],
+      "underneathtime:pedestal": [
+        "main2.pedestal"
+      ],
+      "underneathtime:moon_lens": [
+        "main2.moon_lens",
+        "astral_mana.moon",
+        "freight.terrace"
+      ],
+      "minecraft:gold_nugget": [
+        "main2.moon_lens / reward 1",
+        "main2.timepiece / reward 0",
+        "astral_observatory.pedestal / reward 0",
+        "astral_observatory.apparatus / reward 0"
+      ],
+      "underneathtime:dusk_dial": [
+        "main2.dusk",
+        "main2.dusk_disc",
+        "line/dusk_dial"
+      ],
+      "underneathtime:quiet_dial": [
+        "main2.quiet",
+        "main2.quiet_disc",
+        "line/quiet_dial"
+      ],
+      "underneathtime:second_producer": [
+        "main2.end"
+      ],
+      "minecraft:clock": [
+        "main2.timepiece / task 0",
+        "main2.timepiece",
+        "freight.timer",
+        "legacy.free_pass"
+      ],
+      "minecraft:lantern": [
+        "main2.stone / reward 0",
+        "astral_garden.pattern / reward 0"
+      ],
+      "underneathtime:vigil_scroll": [
+        "main2.ink",
+        "line/vigil_scroll"
+      ],
+      "underneathtime:sundial": [
+        "main2.sun",
+        "line/sundial"
+      ],
+      "minecraft:copper_ingot": [
+        "main2.sun / reward 0",
+        "main3.wire / reward 0",
+        "boiler.start / reward 0",
+        "boiler.press / reward 0",
+        "electric.cables / reward 0",
+        "electric.cut / reward 0",
+        "storage.channel / reward 0",
+        "astral_mana.wand / reward 0"
+      ],
+      "minecraft:amethyst_shard": [
+        "main2.quiet_disc / reward 0",
+        "astral_mana.moon / reward 0",
+        "gear.amplify / reward 1",
+        "legacy.old_plate / reward 1",
+        "legacy.old_station / reward 1",
+        "legacy.old_balloon / reward 1"
+      ],
+      "underneathtime:conduit": [
+        "main2.duct / task 0",
+        "main2.duct",
+        "machinery.repair"
+      ],
+      "underneathtime:chronoplasm_bucket": [
+        "main3.start",
+        "main3.gauge / task 0",
+        "main3.gauge"
+      ],
+      "underneathtime:space_producer_0": [
+        "main3.space_producer_0"
+      ],
+      "underneathtime:space_coil": [
+        "main3.first_flux"
+      ],
+      "underneathtime:time_pulverizer": [
+        "main3.time_pulverizer"
+      ],
+      "underneathtime:space_dust": [
+        "main3.work_time_pulverizer",
+        "astral_garden.dust"
+      ],
+      "underneathtime:alloy_press": [
+        "main3.alloy_press",
+        "main3"
+      ],
+      "underneathtime:space_alloy": [
+        "main3.space_alloy"
+      ],
+      "underneathtime:minute_producer": [
+        "main3.end"
+      ],
+      "minecraft:bucket": [
+        "main3.gauge / reward 0",
+        "storage.water / reward 0",
+        "utility.fluid / reward 0"
+      ],
+      "underneathtime:metronome": [
+        "main3.tuning",
+        "legacy.rhythm",
+        "line/metronome"
+      ],
+      "minecraft:gravel": [
+        "main3.sieve / task 0",
+        "main3.sieve"
+      ],
+      "minecraft:flint": [
+        "main3.sieve / reward 0",
+        "boiler.frame / reward 0"
+      ],
+      "minecraft:raw_iron": [
+        "main3.double"
+      ],
+      "underneathtime:resonant_wire": [
+        "main3.wire / task 0",
+        "main3.wire",
+        "boiler.lum / reward 0"
+      ],
+      "underneathtime:orbital_gear": [
+        "main3.orbit",
+        "line/orbit"
+      ],
+      "kubejs:mm_hourglass": [
+        "main3.rain",
+        "calibration.glass",
+        "machinery.rain"
+      ],
+      "underneathtime:gear_socket": [
+        "main4.start",
+        "gear.start"
+      ],
+      "underneathtime:gear_sword": [
+        "main4.gear_sword",
+        "main4.pulse",
+        "main4",
+        "line/blade_pulse",
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/inlay_income",
+        "line/inlay_combo",
+        "line/inlay_juggle",
+        "line/inlay_echo",
+        "line/inlay_aura",
+        "line/inlay_bridge",
+        "line/inlay_challenge"
+      ],
+      "underneathtime:module_greed": [
+        "main4.socket",
+        "line/inlay_income",
+        "line/inlay_combo",
+        "line/inlay_challenge",
+        "line/inlay_void"
+      ],
+      "underneathtime:time_diamond": [
+        "main4.time_diamond",
+        "legacy.lucky"
+      ],
+      "underneathtime:rift_key": [
+        "main4.rift_key"
+      ],
+      "underneathtime:echo_seal": [
+        "main4.echo_seal",
+        "main4.echo"
+      ],
+      "minecraft:cooked_beef": [
+        "main4.echo / reward 1"
+      ],
+      "underneathtime:station_clock": [
+        "main4.end",
+        "main7.dial",
+        "main8.clock",
+        "freight.licence",
+        "line/clock"
+      ],
+      "underneathtime:gear_pickaxe": [
+        "main4.pick",
+        "legacy.stone1",
+        "legacy.stone2",
+        "legacy.stone3",
+        "line/pick",
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/inlay_crush",
+        "line/inlay_heat",
+        "line/inlay_quarry",
+        "line/inlay_width",
+        "line/inlay_deep",
+        "line/inlay_yield",
+        "line/inlay_mail",
+        "line/inlay_mend",
+        "line/inlay_mine_set"
+      ],
+      "minecraft:lapis_lazuli": [
+        "main4.pulse / reward 0",
+        "astral_observatory.chamber / reward 0",
+        "astral_observatory.gem / reward 0",
+        "gear.start / reward 1"
+      ],
+      "minecraft:rotten_flesh": [
+        "main4.spar"
+      ],
+      "underneathtime:hourglass_3": [
+        "main4.locker",
+        "line/locker"
+      ],
+      "underneathtime:anchor": [
+        "main4.bed",
+        "line/anchor"
+      ],
+      "minecraft:bow": [
+        "main4.range / task 0",
+        "main4.range"
+      ],
+      "underneathtime:dispatch": [
+        "main4.dispatch",
+        "line/dispatch"
+      ],
+      "minecraft:flower_pot": [
+        "main4.bazaar / reward 0"
+      ],
+      "minecraft:orange_terracotta": [
+        "main4.bazaar"
+      ],
+      "minecraft:netherrack": [
+        "main5.start",
+        "electric.blast / reward 0"
+      ],
+      "underneathtime:space_producer_1": [
+        "main5.space_producer_1",
+        "legacy.turbo"
+      ],
+      "underneathtime:star_loom": [
+        "main5.star_loom",
+        "main5"
+      ],
+      "underneathtime:light_spool": [
+        "main5.light_spool"
+      ],
+      "underneathtime:chrono_ingot": [
+        "main5.work_star_loom",
+        "astral_mana.ingot"
+      ],
+      "underneathtime:hour_producer": [
+        "main5.hour_producer"
+      ],
+      "underneathtime:paradox_furnace": [
+        "main5.paradox_furnace"
+      ],
+      "underneathtime:void_pearl": [
+        "main5.void_pearl"
+      ],
+      "underneathtime:umbra_seal": [
+        "main5.umbra_seal",
+        "main5.end"
+      ],
+      "minecraft:golden_carrot": [
+        "main5.end / reward 1",
+        "gear.rift_dagger / reward 1",
+        "gear.purge / reward 1"
+      ],
+      "minecraft:blaze_rod": [
+        "main5.rods / task 0",
+        "main5.rods"
+      ],
+      "kubejs:mm_anchor_ring": [
+        "main5.tide",
+        "machinery.tide"
+      ],
+      "kubejs:mm_phase_fiber": [
+        "main5.threads",
+        "machinery.loom"
+      ],
+      "underneathtime:memory_foil": [
+        "main5.supply",
+        "line/foil"
+      ],
+      "minecraft:gold_ingot": [
+        "main5.supply / reward 0",
+        "main7.dial / reward 0",
+        "rotary.mech / reward 0",
+        "storage.inscriber / reward 0"
+      ],
+      "underneathtime:time_capsule": [
+        "main5.capsule",
+        "line/capsule"
+      ],
+      "underneathtime:star_core": [
+        "main5.star",
+        "main6.start",
+        "astral_observatory.star",
+        "freight.orbit",
+        "line/core"
+      ],
+      "underneathtime:reverse_furnace": [
+        "main5.reverse",
+        "line/reverse"
+      ],
+      "minecraft:obsidian": [
+        "main5.reverse / reward 0",
+        "electric.obsidian / reward 0"
+      ],
+      "underneathtime:fate_pocket_watch": [
+        "main5.watch",
+        "legacy.rewind",
+        "line/watch"
+      ],
+      "underneathtime:backtrack_compass": [
+        "main5.escape",
+        "legacy.last_chance",
+        "line/escape"
+      ],
+      "minecraft:ender_eye": [
+        "main5.end_eye / task 0",
+        "main5.end_eye"
+      ],
+      "minecraft:ender_pearl": [
+        "main5.end_eye / reward 0",
+        "gear.mine_set / reward 1",
+        "legacy.pearl / reward 0",
+        "legacy.pearl"
+      ],
+      "minecraft:end_stone": [
+        "main6.the_end"
+      ],
+      "underneathtime:void_crystal": [
+        "main6.void_crystal"
+      ],
+      "underneathtime:horizon_plate": [
+        "main6.horizon_plate"
+      ],
+      "underneathtime:day_producer": [
+        "main6.day_producer"
+      ],
+      "underneathtime:spindle": [
+        "main6.spindle",
+        "main6",
+        "calibration.binder"
+      ],
+      "underneathtime:spacetime_alloy": [
+        "main6.spacetime_alloy"
+      ],
+      "underneathtime:rift_miner": [
+        "main6.rift_miner"
+      ],
+      "minecraft:diamond": [
+        "main6.work_rift_miner",
+        "electric.enrich / reward 0",
+        "astral_observatory.end / reward 0",
+        "legacy.rich1",
+        "legacy.rich2",
+        "legacy.rich3"
+      ],
+      "underneathtime:month_producer": [
+        "main6.end"
+      ],
+      "minecraft:glowstone_dust": [
+        "main6.end / reward 1",
+        "boiler.mix / reward 0",
+        "machinery.rain_extra / reward 0",
+        "machinery.tide_extra / reward 0",
+        "machinery.loom_extra / reward 0",
+        "machinery.archive_extra / reward 0",
+        "machinery.binary_extra / reward 0",
+        "machinery.horizon_extra / reward 0",
+        "machinery.meridian_extra / reward 0",
+        "astral_mana.end / reward 0"
+      ],
+      "minecraft:sea_lantern": [
+        "main6.workshop / reward 0",
+        "main6.workshop"
+      ],
+      "minecraft:dragon_breath": [
+        "main6.breath",
+        "line/breath"
+      ],
+      "underneathtime:zenith_prism": [
+        "main6.prism",
+        "line/prism"
+      ],
+      "underneathtime:relay_station": [
+        "main6.mail",
+        "legacy.parcel",
+        "line/mail"
+      ],
+      "kubejs:mm_memory_matrix": [
+        "main6.archive",
+        "machinery.archive"
+      ],
+      "minecraft:end_crystal": [
+        "main6.starcore",
+        "line/end_crystal"
+      ],
+      "underneathtime:void_frame": [
+        "main6.void_frame",
+        "line/void_frame"
+      ],
+      "minecraft:wither_skeleton_skull": [
+        "main6.wither",
+        "line/skull"
+      ],
+      "minecraft:shulker_shell": [
+        "main6.shell / task 0",
+        "main6.shell",
+        "freight.receipt"
+      ],
+      "minecraft:chest": [
+        "main6.shell / reward 0",
+        "machinery.ports / reward 0",
+        "astral_observatory.harvest / reward 0"
+      ],
+      "minecraft:elytra": [
+        "main6.elytra",
+        "line/elytra"
+      ],
+      "underneathtime:distiller": [
+        "main7.start"
+      ],
+      "underneathtime:yesterday": [
+        "main7.yesterday"
+      ],
+      "underneathtime:tomorrow": [
+        "main7.tomorrow"
+      ],
+      "underneathtime:midnight": [
+        "main7.midnight",
+        "main7"
+      ],
+      "underneathtime:abyss_seal": [
+        "main7.abyss_seal",
+        "main7.abyss"
+      ],
+      "minecraft:firework_rocket": [
+        "main7.abyss / reward 1",
+        "main7.end / reward 1",
+        "main7.wings_time / reward 0",
+        "main7.wings_space / reward 0",
+        "main8.end / reward 1"
+      ],
+      "underneathtime:year_producer": [
+        "main7.year_producer"
+      ],
+      "underneathtime:eternity": [
+        "main7.eternity"
+      ],
+      "underneathtime:eternal_watch": [
+        "main7.end"
+      ],
+      "minecraft:echo_shard": [
+        "main7.echo_shard",
+        "line/echo_shard"
+      ],
+      "kubejs:mm_parallax_lens": [
+        "main7.binary",
+        "calibration.year",
+        "machinery.binary"
+      ],
+      "underneathtime:time_wings": [
+        "main7.wings_time",
+        "line/time_wings"
+      ],
+      "underneathtime:space_wings": [
+        "main7.wings_space",
+        "line/space_wings"
+      ],
+      "kubejs:mm_horizon_core": [
+        "main7.horizon",
+        "machinery.horizon"
+      ],
+      "underneathtime:clock_tower": [
+        "main7.tower",
+        "line/tower"
+      ],
+      "kubejs:mm_meridian_heart": [
+        "main7.meridian",
+        "main8.core",
+        "machinery.meridian",
+        "machinery"
+      ],
+      "underneathtime:spacetime_wings": [
+        "main7.wings_final",
+        "legacy.soar",
+        "line/paired"
+      ],
+      "utline:timetable": [
+        "main8.start",
+        "freight.start",
+        "freight"
+      ],
+      "kubejs:line_blackbox": [
+        "main8.box",
+        "calibration.box"
+      ],
+      "utline:signal": [
+        "main8.station",
+        "main8"
+      ],
+      "underneathtime:obsidian_bricks": [
+        "main8.foundation"
+      ],
+      "kubejs:line_bogie": [
+        "main8.phase1",
+        "main8.one"
+      ],
+      "kubejs:line_tunnel": [
+        "main8.phase2",
+        "main8.two"
+      ],
+      "kubejs:line_ephemeron": [
+        "main8.phase3",
+        "main8.three"
+      ],
+      "kubejs:line_conductor": [
+        "main8.phase4",
+        "main8.four"
+      ],
+      "kubejs:line_singularity": [
+        "main8.phase5",
+        "main8.five"
+      ],
+      "kubejs:line_midnight": [
+        "main8.phase6",
+        "main8.six"
+      ],
+      "utline:commuter": [
+        "main8.end",
+        "main8.pass"
+      ],
+      "kubejs:mm_observatory": [
+        "main8.gifts",
+        "machinery.observatory"
+      ],
+      "kubejs:line_relay": [
+        "main8.clock2",
+        "calibration.relay"
+      ],
+      "kubejs:astral_orbit_weave": [
+        "main8.fields",
+        "astral_observatory.end",
+        "astral_observatory"
+      ],
+      "minecraft:glow_ink_sac": [
+        "main8.last / reward 0",
+        "astral_garden.sign / reward 0",
+        "legacy.gate / reward 0"
+      ],
+      "kubejs:line_strip": [
+        "boiler.wire",
+        "rotary.hand / reward 0"
+      ],
+      "thermal:rf_coil": [
+        "boiler.coil"
+      ],
+      "thermal:dynamo_stirling": [
+        "boiler.power"
+      ],
+      "kubejs:line_cinder": [
+        "boiler.ash"
+      ],
+      "minecraft:clay_ball": [
+        "boiler.ash / reward 0",
+        "electric.kiln / reward 0",
+        "machinery.supplies / reward 0"
+      ],
+      "kubejs:line_ceramic": [
+        "boiler.shell",
+        "electric.casing / reward 0"
+      ],
+      "thermal:tin_ingot": [
+        "boiler.shell / reward 0",
+        "freight.lamp"
+      ],
+      "thermal:machine_frame": [
+        "boiler.frame"
+      ],
+      "thermal:machine_pulverizer": [
+        "boiler.grind"
+      ],
+      "thermal:nickel_ingot": [
+        "boiler.grind / reward 0"
+      ],
+      "thermal:invar_ingot": [
+        "boiler.steel",
+        "boiler.end / reward 1",
+        "freight.metal"
+      ],
+      "thermal:machine_smelter": [
+        "boiler.mix",
+        "boiler"
+      ],
+      "thermal:lumium_ingot": [
+        "boiler.lum"
+      ],
+      "kubejs:line_filament": [
+        "boiler.end",
+        "calibration.wire"
+      ],
+      "minecraft:bread": [
+        "boiler.extra / reward 0",
+        "freight.start / reward 0",
+        "freight.bags",
+        "twilight.chart / reward 0",
+        "utility.start / reward 0"
+      ],
+      "thermal:machine_press": [
+        "boiler.press"
+      ],
+      "thermal:redstone_servo": [
+        "boiler.servo"
+      ],
+      "pipez:energy_pipe": [
+        "boiler.pipe",
+        "utility.energy"
+      ],
+      "kubejs:line_mica": [
+        "boiler.cured",
+        "rotary.trim / reward 0"
+      ],
+      "minecraft:brick": [
+        "boiler.cured / reward 0"
+      ],
+      "kubejs:line_seal": [
+        "boiler.seal"
+      ],
+      "minecraft:dried_kelp": [
+        "boiler.seal / reward 0",
+        "rotary.basin / reward 0",
+        "rotary.link / reward 0"
+      ],
+      "thermal:energy_cell": [
+        "boiler.buffer"
+      ],
+      "thermal:machine_bottler": [
+        "boiler.bottle"
+      ],
+      "kubejs:line_band": [
+        "boiler.bottle / reward 0",
+        "calibration.band"
+      ],
+      "thermal:machine_chiller": [
+        "boiler.ice"
+      ],
+      "thermal:machine_crucible": [
+        "boiler.mag"
+      ],
+      "minecraft:glass_bottle": [
+        "boiler.mag / reward 0",
+        "astral_garden.pot / reward 1"
+      ],
+      "thermal:upgrade_augment_1": [
+        "boiler.augment"
+      ],
+      "create:andesite_alloy": [
+        "rotary.start",
+        "rotary.case / reward 0"
+      ],
+      "minecraft:andesite": [
+        "rotary.start / reward 0",
+        "astral_observatory.stone / reward 0"
+      ],
+      "create:shaft": [
+        "rotary.axle"
+      ],
+      "create:water_wheel": [
+        "rotary.flow"
+      ],
+      "create:andesite_casing": [
+        "rotary.case"
+      ],
+      "create:mechanical_press": [
+        "rotary.press"
+      ],
+      "create:basin": [
+        "rotary.basin"
+      ],
+      "create:mechanical_mixer": [
+        "rotary.mixer"
+      ],
+      "create:blaze_burner": [
+        "rotary.burner"
+      ],
+      "create:brass_ingot": [
+        "rotary.brass"
+      ],
+      "create:zinc_ingot": [
+        "rotary.brass / reward 0"
+      ],
+      "create:deployer": [
+        "rotary.hand"
+      ],
+      "create:precision_mechanism": [
+        "rotary.mech"
+      ],
+      "kubejs:line_engine": [
+        "rotary.end",
+        "calibration.end"
+      ],
+      "create:track": [
+        "rotary.end / reward 1",
+        "rotary.rails"
+      ],
+      "create:wrench": [
+        "rotary.tools"
+      ],
+      "create:goggles": [
+        "rotary.eyes"
+      ],
+      "create:belt_connector": [
+        "rotary.link"
+      ],
+      "create:mechanical_saw": [
+        "rotary.trim"
+      ],
+      "kubejs:line_escapement": [
+        "rotary.rod"
+      ],
+      "create:mechanical_crafter": [
+        "rotary.cast"
+      ],
+      "create:track_station": [
+        "rotary.stop",
+        "rotary"
+      ],
+      "create:controls": [
+        "rotary.pilot"
+      ],
+      "create:schedule": [
+        "rotary.clock"
+      ],
+      "create:track_signal": [
+        "rotary.signal"
+      ],
+      "create:steam_engine": [
+        "rotary.proud"
+      ],
+      "mekanism:ingot_osmium": [
+        "electric.start",
+        "electric.infuser / reward 0",
+        "electric.gas / reward 0"
+      ],
+      "mekanismgenerators:heat_generator": [
+        "electric.heat"
+      ],
+      "mekanism:basic_universal_cable": [
+        "electric.cables"
+      ],
+      "mekanism:metallurgic_infuser": [
+        "electric.infuser",
+        "electric"
+      ],
+      "mekanism:alloy_infused": [
+        "electric.infused",
+        "electric.end / reward 1"
+      ],
+      "mekanism:ingot_steel": [
+        "electric.ingot",
+        "freight.steel"
+      ],
+      "mekanism:steel_casing": [
+        "electric.casing"
+      ],
+      "mekanism:enrichment_chamber": [
+        "electric.enrich"
+      ],
+      "mekanism:alloy_reinforced": [
+        "electric.reinforce"
+      ],
+      "mekanism:dust_refined_obsidian": [
+        "electric.obsidian"
+      ],
+      "mekanism:alloy_atomic": [
+        "electric.atomic"
+      ],
+      "mekanism:ultimate_control_circuit": [
+        "electric.end"
+      ],
+      "immersiveengineering:hammer": [
+        "electric.wires"
+      ],
+      "immersiveengineering:cokebrick": [
+        "electric.kiln"
+      ],
+      "immersiveengineering:blastbrick": [
+        "electric.blast"
+      ],
+      "immersiveengineering:plate_steel": [
+        "electric.cut"
+      ],
+      "immersiveengineering:component_steel": [
+        "electric.wheel"
+      ],
+      "immersiveengineering:capacitor_mv": [
+        "electric.motor"
+      ],
+      "mekanism:digital_miner": [
+        "electric.miner"
+      ],
+      "mekanism:teleportation_core": [
+        "electric.tele"
+      ],
+      "mekanism:osmium_compressor": [
+        "electric.gas"
+      ],
+      "mekanism:logistical_sorter": [
+        "electric.sort"
+      ],
+      "mekanism:basic_mechanical_pipe": [
+        "electric.moving"
+      ],
+      "mekanismgenerators:wind_generator": [
+        "electric.wind"
+      ],
+      "kubejs:line_scale": [
+        "calibration.start"
+      ],
+      "minecraft:quartz": [
+        "calibration.start / reward 0",
+        "storage.quartz / reward 0"
+      ],
+      "kubejs:line_pulse": [
+        "calibration.pulse"
+      ],
+      "kubejs:line_charged": [
+        "calibration.charged",
+        "storage.charged"
+      ],
+      "kubejs:line_resonator": [
+        "calibration.resonator"
+      ],
+      "kubejs:line_processor": [
+        "calibration.processor",
+        "storage.time"
+      ],
+      "kubejs:line_matrix": [
+        "calibration.matrix"
+      ],
+      "kubejs:line_snapshot": [
+        "calibration.snapshot"
+      ],
+      "minecraft:packed_ice": [
+        "calibration.snapshot / reward 0"
+      ],
+      "kubejs:line_prism": [
+        "calibration.prism"
+      ],
+      "kubejs:line_magnet": [
+        "calibration.magnet"
+      ],
+      "kubejs:line_bearing": [
+        "calibration.bearing"
+      ],
+      "kubejs:line_dark_ice": [
+        "calibration.ice"
+      ],
+      "kubejs:line_index": [
+        "calibration.index",
+        "calibration"
+      ],
+      "kubejs:line_echo": [
+        "calibration.echo"
+      ],
+      "kubejs:line_almanac": [
+        "calibration.manual"
+      ],
+      "fluxnetworks:flux_core": [
+        "calibration.power"
+      ],
+      "underneathtime:grand_watch": [
+        "calibration.watch",
+        "legacy.survive1",
+        "legacy.survive2",
+        "legacy.survive3"
+      ],
+      "ae2:meteorite_compass": [
+        "storage.start"
+      ],
+      "ae2:logic_processor_press": [
+        "storage.press"
+      ],
+      "ae2:certus_quartz_crystal": [
+        "storage.quartz",
+        "freight.quartz"
+      ],
+      "ae2:charger": [
+        "storage.charger"
+      ],
+      "ae2:fluix_crystal": [
+        "storage.fluix"
+      ],
+      "ae2:inscriber": [
+        "storage.inscriber"
+      ],
+      "ae2:logic_processor": [
+        "storage.logic",
+        "machinery.archive_service / task 0",
+        "machinery.archive_service",
+        "freight.typed"
+      ],
+      "ae2:silicon": [
+        "storage.logic / reward 0",
+        "network.assemble / reward 0"
+      ],
+      "ae2:energy_acceptor": [
+        "storage.channel"
+      ],
+      "ae2:fluix_glass_cable": [
+        "storage.glass"
+      ],
+      "ae2:drive": [
+        "storage.drive",
+        "storage"
+      ],
+      "ae2:item_storage_cell_1k": [
+        "storage.cell"
+      ],
+      "ae2:crafting_terminal": [
+        "storage.end"
+      ],
+      "ae2:quartz_glass": [
+        "storage.end / reward 1"
+      ],
+      "ae2:smooth_sky_stone_block": [
+        "storage.boots"
+      ],
+      "ae2:silicon_press": [
+        "storage.spare"
+      ],
+      "ae2:growth_accelerator": [
+        "storage.roots"
+      ],
+      "ae2:controller": [
+        "storage.controller"
+      ],
+      "ae2:storage_bus": [
+        "storage.outside"
+      ],
+      "ae2:cell_workbench": [
+        "storage.filter"
+      ],
+      "ae2:fluid_storage_cell_1k": [
+        "storage.water"
+      ],
+      "ae2:fluix_smart_cable": [
+        "storage.meter",
+        "machinery.loom_service / task 0",
+        "machinery.loom_service"
+      ],
+      "ae2:energy_cell": [
+        "storage.cellpower"
+      ],
+      "ae2:import_bus": [
+        "storage.copper"
+      ],
+      "ae2:blank_pattern": [
+        "network.start",
+        "network.small / reward 1",
+        "network.end / reward 1"
+      ],
+      "ae2:pattern_encoding_terminal": [
+        "network.write"
+      ],
+      "ae2:pattern_provider": [
+        "network.rack"
+      ],
+      "ae2:molecular_assembler": [
+        "network.assemble"
+      ],
+      "ae2:crafting_unit": [
+        "network.unit"
+      ],
+      "ae2:1k_crafting_storage": [
+        "network.small"
+      ],
+      "ae2:cell_component_4k": [
+        "network.medium"
+      ],
+      "ae2:cell_component_16k": [
+        "network.large",
+        "machinery.horizon_service / task 0",
+        "machinery.horizon_service"
+      ],
+      "ae2:cell_component_64k": [
+        "network.giant",
+        "machinery.meridian_service / task 0",
+        "machinery.meridian_service"
+      ],
+      "ae2:condenser": [
+        "network.sink"
+      ],
+      "minecraft:cobblestone": [
+        "network.sink / reward 0",
+        "legacy.stone"
+      ],
+      "ae2:singularity": [
+        "network.one",
+        "network.end",
+        "network"
+      ],
+      "ae2:speed_card": [
+        "network.speed"
+      ],
+      "ae2:pattern_access_terminal": [
+        "network.monitor"
+      ],
+      "ae2:export_bus": [
+        "network.bus"
+      ],
+      "ae2:crafting_accelerator": [
+        "network.expand"
+      ],
+      "ae2:wireless_access_point": [
+        "network.arm"
+      ],
+      "ae2:wireless_crafting_terminal": [
+        "network.pocket"
+      ],
+      "ae2:quantum_entangled_singularity": [
+        "network.pair"
+      ],
+      "ae2:quantum_link": [
+        "network.link"
+      ],
+      "ae2:quantum_ring": [
+        "network.ring"
+      ],
+      "ae2:spatial_cell_component_16": [
+        "network.space"
+      ],
+      "ae2:me_p2p_tunnel": [
+        "network.tunnel"
+      ],
+      "ae2:fluix_smart_dense_cable": [
+        "network.dense"
+      ],
+      "minecraft:stick": [
+        "machinery.start / reward 0",
+        "machinery.assembly"
+      ],
+      "minecraft:blue_dye": [
+        "machinery.start / reward 1"
+      ],
+      "kubejs:mm_regulator": [
+        "machinery.start",
+        "machinery.governor",
+        "machinery.rain_build",
+        "machinery.tide_build",
+        "machinery.loom_build",
+        "machinery.archive_build",
+        "machinery.binary_build",
+        "machinery.horizon_build",
+        "machinery.meridian_build"
+      ],
+      "kubejs:mm_casing": [
+        "machinery.supplies"
+      ],
+      "modularmachinery:blockinputbus": [
+        "machinery.ports"
+      ],
+      "modularmachinery:ut_rain_controller": [
+        "machinery.rain_controller"
+      ],
+      "kubejs:mm_dew_salt": [
+        "machinery.rain_material"
+      ],
+      "kubejs:mm_rain_lamp": [
+        "machinery.rain_extra"
+      ],
+      "modularmachinery:itemmodularium": [
+        "machinery.rain_service / task 0",
+        "machinery.rain_service"
+      ],
+      "modularmachinery:ut_tide_controller": [
+        "machinery.tide_controller"
+      ],
+      "kubejs:mm_tide_brass": [
+        "machinery.tide_material"
+      ],
+      "kubejs:mm_tide_lamp": [
+        "machinery.tide_extra"
+      ],
+      "thermal:signalum_ingot": [
+        "machinery.tide_service / task 0",
+        "machinery.tide_service"
+      ],
+      "modularmachinery:ut_loom_controller": [
+        "machinery.loom_controller"
+      ],
+      "kubejs:mm_phase_shuttle": [
+        "machinery.loom_material"
+      ],
+      "kubejs:mm_loom_lamp": [
+        "machinery.loom_extra"
+      ],
+      "modularmachinery:ut_archive_controller": [
+        "machinery.archive_controller"
+      ],
+      "kubejs:mm_punched_tape": [
+        "machinery.archive_material"
+      ],
+      "kubejs:mm_archive_lamp": [
+        "machinery.archive_extra"
+      ],
+      "modularmachinery:ut_binary_controller": [
+        "machinery.binary_controller"
+      ],
+      "kubejs:mm_splitter": [
+        "machinery.binary_material"
+      ],
+      "kubejs:mm_binary_lamp": [
+        "machinery.binary_extra"
+      ],
+      "kubejs:mm_reclaimer": [
+        "machinery.binary_service / task 0",
+        "machinery.binary_service"
+      ],
+      "modularmachinery:ut_horizon_controller": [
+        "machinery.horizon_controller"
+      ],
+      "kubejs:mm_event_ingot": [
+        "machinery.horizon_material"
+      ],
+      "kubejs:mm_horizon_lamp": [
+        "machinery.horizon_extra"
+      ],
+      "modularmachinery:ut_meridian_controller": [
+        "machinery.meridian_controller"
+      ],
+      "kubejs:mm_solstice": [
+        "machinery.meridian_material"
+      ],
+      "kubejs:mm_meridian_lamp": [
+        "machinery.meridian_extra"
+      ],
+      "modularmachinery:blockmeiteminputbus": [
+        "machinery.network"
+      ],
+      "kubejs:mm_accelerator": [
+        "machinery.governors"
+      ],
+      "botania:lexicon": [
+        "astral_mana.start"
+      ],
+      "minecraft:bone_meal": [
+        "astral_mana.start / reward 0",
+        "astral_mana.helper / reward 0",
+        "astral_garden.rice / reward 0",
+        "astral_garden.dust / reward 0",
+        "astral_garden.harvest / reward 0",
+        "astral_garden.soil / reward 0",
+        "legacy.bone / reward 0"
+      ],
+      "botania:apothecary_default": [
+        "astral_mana.apothecary"
+      ],
+      "minecraft:wheat_seeds": [
+        "astral_mana.apothecary / reward 0",
+        "astral_observatory.source / reward 0",
+        "utility.pot / reward 0",
+        "astral_garden.start / reward 0"
+      ],
+      "botania:pure_daisy": [
+        "astral_mana.daisy"
+      ],
+      "minecraft:stone": [
+        "astral_mana.daisy / reward 0",
+        "astral_mana.wood / reward 0",
+        "astral_mana.altar / reward 0"
+      ],
+      "botania:livingwood_log": [
+        "astral_mana.wood"
+      ],
+      "botania:twig_wand": [
+        "astral_mana.wand"
+      ],
+      "botania:endoflame": [
+        "astral_mana.flame"
+      ],
+      "minecraft:charcoal": [
+        "astral_mana.flame / reward 0",
+        "astral_mana.chain / reward 0"
+      ],
+      "botania:mana_pool": [
+        "astral_mana.chain"
+      ],
+      "kubejs:astral_dewdrop": [
+        "astral_mana.dew"
+      ],
+      "botania:mana_pearl": [
+        "astral_mana.pearl"
+      ],
+      "botania:runic_altar": [
+        "astral_mana.altar"
+      ],
+      "botania:rune_water": [
+        "astral_mana.water"
+      ],
+      "minecraft:string": [
+        "astral_mana.water / reward 0",
+        "astral_observatory.bloom / reward 0"
+      ],
+      "kubejs:astral_tide_rune": [
+        "astral_mana.tide"
+      ],
+      "minecraft:kelp": [
+        "astral_mana.tide / reward 0"
+      ],
+      "kubejs:astral_ephemeris": [
+        "astral_mana.end",
+        "astral_mana"
+      ],
+      "underneathtime:chronostice": [
+        "astral_mana.chronostice"
+      ],
+      "minecraft:dandelion": [
+        "astral_mana.chronostice / reward 0"
+      ],
+      "botania:rune_spring": [
+        "astral_mana.spring"
+      ],
+      "minecraft:oak_sapling": [
+        "astral_mana.spring / reward 0"
+      ],
+      "botania:agricarnation": [
+        "astral_mana.helper"
+      ],
+      "ars_nouveau:worn_notebook": [
+        "astral_observatory.start"
+      ],
+      "ars_nouveau:imbuement_chamber": [
+        "astral_observatory.chamber"
+      ],
+      "ars_nouveau:source_gem": [
+        "astral_observatory.gem"
+      ],
+      "ars_nouveau:agronomic_sourcelink": [
+        "astral_observatory.source"
+      ],
+      "ars_nouveau:sourcestone": [
+        "astral_observatory.stone"
+      ],
+      "ars_nouveau:arcane_pedestal": [
+        "astral_observatory.pedestal"
+      ],
+      "ars_nouveau:earth_essence": [
+        "astral_observatory.earth"
+      ],
+      "minecraft:iron_nugget": [
+        "astral_observatory.earth / reward 0",
+        "astral_garden.grain / reward 0",
+        "legacy.paradox_loss"
+      ],
+      "ars_nouveau:enchanting_apparatus": [
+        "astral_observatory.apparatus"
+      ],
+      "ars_nouveau:magebloom_crop": [
+        "astral_observatory.bloom"
+      ],
+      "kubejs:astral_dawn_thread": [
+        "astral_observatory.thread"
+      ],
+      "minecraft:honeycomb": [
+        "astral_observatory.thread / reward 0"
+      ],
+      "kubejs:astral_verdant_core": [
+        "astral_observatory.core"
+      ],
+      "ars_nouveau:manipulation_essence": [
+        "astral_observatory.manipulation"
+      ],
+      "ars_nouveau:ritual_brazier": [
+        "astral_observatory.brazier"
+      ],
+      "ars_nouveau:ritual_harvest": [
+        "astral_observatory.harvest"
+      ],
+      "ars_nouveau:ritual_overgrowth": [
+        "astral_observatory.overgrowth"
+      ],
+      "minecraft:comparator": [
+        "astral_observatory.overgrowth / reward 0"
+      ],
+      "kubejs:astral_watch_supper": [
+        "astral_observatory.nightshift",
+        "astral_garden.supper"
+      ],
+      "minecraft:glow_item_frame": [
+        "astral_observatory.nightshift / reward 0"
+      ],
+      "underneathtime:module_overclock": [
+        "gear.overclock",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/inlay_amplify",
+        "line/inlay_mine_set"
+      ],
+      "underneathtime:module_inversion": [
+        "gear.inversion",
+        "gear.aura",
+        "gear.mend",
+        "gear.mine_set",
+        "line/inlay_inversion",
+        "line/inlay_loop",
+        "line/inlay_amplify",
+        "line/inlay_aura",
+        "line/inlay_mend",
+        "line/inlay_mine_set"
+      ],
+      "underneathtime:module_copy": [
+        "gear.copy",
+        "gear.echo",
+        "gear.width",
+        "line/inlay_copy",
+        "line/inlay_echo",
+        "line/inlay_width",
+        "line/inlay_deep",
+        "line/inlay_mine_set"
+      ],
+      "underneathtime:module_regrow": [
+        "gear.regrow",
+        "line/inlay_regrow"
+      ],
+      "underneathtime:module_loop": [
+        "gear.loop",
+        "gear.deep",
+        "line/inlay_loop",
+        "line/inlay_deep"
+      ],
+      "underneathtime:gear_extension": [
+        "gear.ring",
+        "line/extender"
+      ],
+      "underneathtime:gear_ascension": [
+        "gear.orbit",
+        "gear"
+      ],
+      "underneathtime:module_amplify": [
+        "gear.amplify",
+        "line/inlay_amplify"
+      ],
+      "underneathtime:module_execution": [
+        "gear.income",
+        "line/inlay_income",
+        "line/inlay_rift_dagger"
+      ],
+      "underneathtime:module_combo": [
+        "gear.combo",
+        "line/inlay_combo",
+        "line/inlay_void"
+      ],
+      "underneathtime:module_corrosion": [
+        "gear.juggle",
+        "line/inlay_juggle",
+        "line/inlay_rift_dagger"
+      ],
+      "underneathtime:module_aura": [
+        "gear.bridge",
+        "line/inlay_aura",
+        "line/inlay_bridge"
+      ],
+      "underneathtime:module_challenge": [
+        "gear.challenge",
+        "line/inlay_challenge"
+      ],
+      "underneathtime:gear_void_dagger": [
+        "gear.void",
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/inlay_income",
+        "line/inlay_combo",
+        "line/inlay_juggle",
+        "line/inlay_echo",
+        "line/inlay_aura",
+        "line/inlay_bridge",
+        "line/inlay_challenge",
+        "line/inlay_void"
+      ],
+      "underneathtime:gear_rift_dagger": [
+        "gear.rift_dagger",
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/inlay_income",
+        "line/inlay_combo",
+        "line/inlay_juggle",
+        "line/inlay_echo",
+        "line/inlay_aura",
+        "line/inlay_bridge",
+        "line/inlay_challenge",
+        "line/inlay_rift_dagger"
+      ],
+      "underneathtime:module_crush": [
+        "gear.crush",
+        "line/inlay_crush",
+        "line/inlay_quarry",
+        "line/inlay_mine_set"
+      ],
+      "underneathtime:module_heat": [
+        "gear.heat",
+        "gear.quarry",
+        "line/inlay_heat",
+        "line/inlay_quarry",
+        "line/inlay_mail",
+        "line/inlay_mine_set"
+      ],
+      "underneathtime:module_byproduct": [
+        "gear.yield",
+        "line/inlay_yield"
+      ],
+      "underneathtime:module_transport": [
+        "gear.mail",
+        "line/inlay_mail",
+        "line/inlay_mine_set"
+      ],
+      "underneathtime:gear_chestplate": [
+        "gear.suit",
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/suit",
+        "line/inlay_magnet",
+        "line/inlay_study",
+        "line/inlay_savings",
+        "line/inlay_shield",
+        "line/inlay_purge"
+      ],
+      "underneathtime:module_haste": [
+        "gear.lamp",
+        "line/inlay_lamp"
+      ],
+      "underneathtime:module_repair": [
+        "gear.magnet",
+        "gear.purge",
+        "line/inlay_mend",
+        "line/inlay_magnet",
+        "line/inlay_purge"
+      ],
+      "underneathtime:module_speed": [
+        "gear.evade",
+        "gear.jump",
+        "line/inlay_evade",
+        "line/inlay_jump"
+      ],
+      "underneathtime:module_knowledge": [
+        "gear.study",
+        "line/inlay_study"
+      ],
+      "underneathtime:module_static_time": [
+        "gear.savings",
+        "line/inlay_savings"
+      ],
+      "underneathtime:module_shield": [
+        "gear.shield",
+        "line/inlay_shield",
+        "line/inlay_purge"
+      ],
+      "minecraft:wheat": [
+        "freight.bags / reward 0",
+        "legacy.field_0"
+      ],
+      "utline:punch": [
+        "freight.pay",
+        "freight.port / reward 1",
+        "freight.terrace / reward 1",
+        "freight.orbit / reward 1",
+        "freight.first",
+        "freight.end",
+        "freight.end / reward 1",
+        "freight.all",
+        "freight.all / reward 2",
+        "freight.room",
+        "twilight.end / reward 1"
+      ],
+      "farmersdelight:chicken_sandwich": [
+        "freight.rations"
+      ],
+      "minecraft:slime_ball": [
+        "freight.spores"
+      ],
+      "minecraft:rail": [
+        "freight.rail"
+      ],
+      "twilightforest:ironwood_ingot": [
+        "freight.wild",
+        "twilight.wood"
+      ],
+      "thermal:signalum_gear": [
+        "freight.sun"
+      ],
+      "minecraft:gold_block": [
+        "freight.all / reward 1"
+      ],
+      "twilightforest:torchberries": [
+        "twilight.start",
+        "twilight.berries"
+      ],
+      "twilightforest:magic_map_focus": [
+        "twilight.focus"
+      ],
+      "twilightforest:filled_magic_map": [
+        "twilight.chart"
+      ],
+      "twilightforest:naga_trophy": [
+        "twilight.naga"
+      ],
+      "minecraft:golden_apple": [
+        "twilight.naga / reward 0",
+        "legacy.insured"
+      ],
+      "twilightforest:lich_trophy": [
+        "twilight.lich"
+      ],
+      "twilightforest:meef_stroganoff": [
+        "twilight.maze"
+      ],
+      "twilightforest:trophy_pedestal": [
+        "twilight.altar"
+      ],
+      "twilightforest:alpha_yeti_fur": [
+        "twilight.yeti"
+      ],
+      "twilightforest:hydra_trophy": [
+        "twilight.hydra"
+      ],
+      "twilightforest:ur_ghast_trophy": [
+        "twilight.ghast"
+      ],
+      "twilightforest:snow_queen_trophy": [
+        "twilight.queen"
+      ],
+      "twilightforest:lamp_of_cinders": [
+        "twilight.end",
+        "twilight.castle"
+      ],
+      "twilightforest:liveroot": [
+        "twilight.roots"
+      ],
+      "twilightforest:naga_scale": [
+        "twilight.coat"
+      ],
+      "twilightforest:twilight_scepter": [
+        "twilight.wand"
+      ],
+      "twilightforest:maze_wafer": [
+        "twilight.wafer"
+      ],
+      "twilightforest:magic_beans": [
+        "twilight.gem"
+      ],
+      "twilightforest:giant_pickaxe": [
+        "twilight.giant"
+      ],
+      "twilightforest:fiery_ingot": [
+        "twilight.fire"
+      ],
+      "twilightforest:knight_phantom_trophy": [
+        "twilight.knights"
+      ],
+      "twilightforest:quest_ram_trophy": [
+        "twilight.yarn"
+      ],
+      "twilightforest:magic_map": [
+        "twilight"
+      ],
+      "sophisticatedbackpacks:backpack": [
+        "utility.start",
+        "utility"
+      ],
+      "comforts:sleeping_bag_white": [
+        "utility.sleep"
+      ],
+      "naturescompass:naturescompass": [
+        "utility.plain"
+      ],
+      "minecraft:sugar_cane": [
+        "utility.plain / reward 0",
+        "astral_garden.dawnflower / reward 0"
+      ],
+      "structurecompass:structure_compass": [
+        "utility.building"
+      ],
+      "sophisticatedstorage:barrel": [
+        "utility.home"
+      ],
+      "pipez:item_pipe": [
+        "utility.pipe"
+      ],
+      "pipez:wrench": [
+        "utility.spanner"
+      ],
+      "pipez:basic_upgrade": [
+        "utility.upgrade"
+      ],
+      "pipez:fluid_pipe": [
+        "utility.fluid"
+      ],
+      "modularrouters:modular_router": [
+        "utility.router"
+      ],
+      "sophisticatedstorage:controller": [
+        "utility.end"
+      ],
+      "sophisticatedbackpacks:iron_backpack": [
+        "utility.iron"
+      ],
+      "sophisticatedbackpacks:feeding_upgrade": [
+        "utility.food"
+      ],
+      "torchmaster:megatorch": [
+        "utility.flare"
+      ],
+      "constructionwand:iron_wand": [
+        "utility.wand"
+      ],
+      "elevatorid:elevator_white": [
+        "utility.lift"
+      ],
+      "sfm:cable": [
+        "utility.cable"
+      ],
+      "botanypots:terracotta_botany_pot": [
+        "utility.pot"
+      ],
+      "cookingforblockheads:cooking_table": [
+        "utility.cook"
+      ],
+      "minecraft:carrot": [
+        "utility.cook / reward 0"
+      ],
+      "cookingforblockheads:fridge": [
+        "utility.fridge"
+      ],
+      "modularrouters:puller_module_1": [
+        "utility.pull"
+      ],
+      "modularrouters:sender_module_1": [
+        "utility.send"
+      ],
+      "sfm:manager": [
+        "utility.mgr"
+      ],
+      "farmersdelight:cutting_board": [
+        "astral_garden.start"
+      ],
+      "farmersdelight:rice": [
+        "astral_garden.rice"
+      ],
+      "kubejs:astral_moonrice_seed": [
+        "astral_garden.moonrice"
+      ],
+      "kubejs:astral_dawnflower_seed": [
+        "astral_garden.dawnflower"
+      ],
+      "kubejs:astral_moonrice_head": [
+        "astral_garden.harvest"
+      ],
+      "kubejs:astral_pearl_rice": [
+        "astral_garden.grain"
+      ],
+      "farmersdelight:organic_compost": [
+        "astral_garden.compost"
+      ],
+      "minecraft:brown_mushroom": [
+        "astral_garden.compost / reward 0"
+      ],
+      "farmersdelight:rich_soil": [
+        "astral_garden.soil"
+      ],
+      "kubejs:astral_dew_blossom": [
+        "astral_garden.pattern"
+      ],
+      "farmersdelight:cooking_pot": [
+        "astral_garden.pot"
+      ],
+      "minecraft:bowl": [
+        "astral_garden.pot / reward 0"
+      ],
+      "farmersdelight:apple_cider": [
+        "astral_garden.counter"
+      ],
+      "minecraft:apple": [
+        "astral_garden.counter / reward 0"
+      ],
+      "kubejs:astral_field_roll": [
+        "astral_garden.roll",
+        "astral_garden"
+      ],
+      "farmersdelight:cabbage_seeds": [
+        "astral_garden.roll / reward 0"
+      ],
+      "farmersdelight:dumplings": [
+        "astral_garden.end"
+      ],
+      "minecraft:emerald": [
+        "astral_garden.end / reward 0"
+      ],
+      "kubejs:astral_surveyor_pie": [
+        "astral_garden.pie"
+      ],
+      "kubejs:astral_diver_ration": [
+        "astral_garden.diver"
+      ],
+      "minecraft:prismarine_shard": [
+        "astral_garden.diver / reward 0"
+      ],
+      "minecraft:fire_charge": [
+        "astral_garden.supper / reward 0"
+      ],
+      "minecraft:acacia_sapling": [
+        "legacy.logs / reward 0"
+      ],
+      "minecraft:acacia_log": [
+        "legacy.logs"
+      ],
+      "minecraft:bone": [
+        "legacy.bone"
+      ],
+      "minecraft:blue_concrete": [
+        "legacy.gate"
+      ],
+      "minecraft:light_weighted_pressure_plate": [
+        "legacy.old_plate"
+      ],
+      "minecraft:oak_stairs": [
+        "legacy.old_station"
+      ],
+      "minecraft:minecart": [
+        "legacy.old_balloon"
+      ],
+      "minecraft:stone_pickaxe": [
+        "legacy.awaken"
+      ],
+      "underneathtime:memory_locket": [
+        "legacy.reclaim"
+      ],
+      "underneathtime:chronostice_petals": [
+        "legacy.petal"
+      ],
+      "underneathtime:time_binder": [
+        "legacy.binding"
+      ],
+      "minecraft:powder_snow_bucket": [
+        "legacy.field_1"
+      ],
+      "minecraft:beacon": [
+        "legacy.field_2"
+      ],
+      "minecraft:filled_map": [
+        "legacy"
+      ],
+      "underneathtime:gear_helmet": [
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/suit",
+        "line/inlay_lamp",
+        "line/inlay_study",
+        "line/inlay_savings",
+        "line/inlay_shield",
+        "line/inlay_purge"
+      ],
+      "underneathtime:gear_leggings": [
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/suit",
+        "line/inlay_evade",
+        "line/inlay_study",
+        "line/inlay_savings",
+        "line/inlay_shield",
+        "line/inlay_purge"
+      ],
+      "underneathtime:gear_boots": [
+        "line/device",
+        "line/inlay_overclock",
+        "line/inlay_inversion",
+        "line/inlay_copy",
+        "line/inlay_regrow",
+        "line/inlay_loop",
+        "line/orbit_gear",
+        "line/inlay_amplify",
+        "line/suit",
+        "line/inlay_jump",
+        "line/inlay_study",
+        "line/inlay_savings",
+        "line/inlay_shield",
+        "line/inlay_purge"
+      ],
+      "underneathtime:module_launch": [
+        "line/inlay_juggle"
+      ],
+      "underneathtime:module_rift": [
+        "line/inlay_echo",
+        "line/inlay_bridge"
+      ],
+      "underneathtime:module_stability": [
+        "line/inlay_bridge",
+        "line/inlay_challenge",
+        "line/inlay_quarry",
+        "line/inlay_mine_set",
+        "line/inlay_shield"
+      ],
+      "underneathtime:module_width": [
+        "line/inlay_width",
+        "line/inlay_deep",
+        "line/inlay_mine_set"
+      ],
+      "underneathtime:module_reversal": [
+        "line/inlay_yield"
+      ],
+      "underneathtime:module_lantern": [
+        "line/inlay_lamp"
+      ],
+      "underneathtime:module_magnet": [
+        "line/inlay_magnet"
+      ],
+      "underneathtime:module_evade": [
+        "line/inlay_evade"
+      ],
+      "underneathtime:module_jump": [
+        "line/inlay_jump"
+      ],
+      "underneathtime:module_convert": [
+        "line/inlay_study",
+        "line/inlay_shield"
+      ],
+      "underneathtime:module_preservation": [
+        "line/inlay_savings"
+      ],
+      "underneathtime:module_purge": [
+        "line/inlay_purge"
+      ]
+    },
+    "advancement": {
+      "underneathtime:story/sign": [
+        "main1.start / task 0"
+      ],
+      "underneathtime:story/city1": [
+        "main1.city1 / task 0"
+      ],
+      "underneathtime:story/sell": [
+        "main1.sell / task 0"
+      ],
+      "underneathtime:story/extend": [
+        "main1.extend / task 0"
+      ],
+      "underneathtime:story/hourglass_1": [
+        "main1.hourglass_1 / task 0"
+      ],
+      "underneathtime:story/store": [
+        "main1.store / task 0"
+      ],
+      "underneathtime:story/time_crystal": [
+        "main1.time_crystal / task 0"
+      ],
+      "underneathtime:story/brass_plate": [
+        "main1.end / task 0"
+      ],
+      "minecraft:story/smelt_iron": [
+        "main1.safe / task 0"
+      ],
+      "underneathtime:line/compass": [
+        "main1.reserve / task 0"
+      ],
+      "underneathtime:story/astrolabe": [
+        "main2.start / task 0"
+      ],
+      "underneathtime:story/dawn": [
+        "main2.dawn / task 0"
+      ],
+      "underneathtime:story/time_altar": [
+        "main2.time_altar / task 0"
+      ],
+      "underneathtime:story/pedestal": [
+        "main2.pedestal / task 0"
+      ],
+      "underneathtime:story/moon_lens": [
+        "main2.moon_lens / task 0"
+      ],
+      "underneathtime:story/dusk": [
+        "main2.dusk / task 0"
+      ],
+      "underneathtime:story/quiet": [
+        "main2.quiet / task 0"
+      ],
+      "underneathtime:story/second_producer": [
+        "main2.end / task 0"
+      ],
+      "underneathtime:line/dawn_dial": [
+        "main2.dial / task 0"
+      ],
+      "underneathtime:line/vigil_scroll": [
+        "main2.ink / task 0"
+      ],
+      "underneathtime:line/sundial": [
+        "main2.sun / task 0"
+      ],
+      "underneathtime:line/dusk_dial": [
+        "main2.dusk_disc / task 0"
+      ],
+      "underneathtime:line/quiet_dial": [
+        "main2.quiet_disc / task 0"
+      ],
+      "underneathtime:story/first_drop": [
+        "main3.start / task 0"
+      ],
+      "underneathtime:story/space_producer_0": [
+        "main3.space_producer_0 / task 0"
+      ],
+      "underneathtime:story/first_flux": [
+        "main3.first_flux / task 0"
+      ],
+      "underneathtime:story/time_pulverizer": [
+        "main3.time_pulverizer / task 0"
+      ],
+      "underneathtime:story/work_time_pulverizer": [
+        "main3.work_time_pulverizer / task 0"
+      ],
+      "underneathtime:story/alloy_press": [
+        "main3.alloy_press / task 0"
+      ],
+      "underneathtime:story/space_alloy": [
+        "main3.space_alloy / task 0"
+      ],
+      "underneathtime:story/minute_producer": [
+        "main3.end / task 0"
+      ],
+      "underneathtime:line/metronome": [
+        "main3.tuning / task 0"
+      ],
+      "underneathtime:line/orbit": [
+        "main3.orbit / task 0"
+      ],
+      "underneathtime:mm/rain": [
+        "main3.rain / task 0",
+        "machinery.rain / task 0"
+      ],
+      "underneathtime:story/gear_socket": [
+        "main4.start / task 0"
+      ],
+      "underneathtime:story/gear_sword": [
+        "main4.gear_sword / task 0"
+      ],
+      "underneathtime:story/socket": [
+        "main4.socket / task 0"
+      ],
+      "underneathtime:story/time_diamond": [
+        "main4.time_diamond / task 0"
+      ],
+      "underneathtime:story/rift_key": [
+        "main4.rift_key / task 0"
+      ],
+      "underneathtime:story/echo_seal": [
+        "main4.echo_seal / task 0"
+      ],
+      "underneathtime:story/echo": [
+        "main4.echo / task 0"
+      ],
+      "underneathtime:story/city2": [
+        "main4.end / task 0"
+      ],
+      "underneathtime:line/pick": [
+        "main4.pick / task 0"
+      ],
+      "underneathtime:line/blade_pulse": [
+        "main4.pulse / task 0"
+      ],
+      "underneathtime:line/locker": [
+        "main4.locker / task 0"
+      ],
+      "underneathtime:line/anchor": [
+        "main4.bed / task 0"
+      ],
+      "underneathtime:line/dispatch": [
+        "main4.dispatch / task 0"
+      ],
+      "underneathtime:story/nether": [
+        "main5.start / task 0"
+      ],
+      "underneathtime:story/space_producer_1": [
+        "main5.space_producer_1 / task 0"
+      ],
+      "underneathtime:story/star_loom": [
+        "main5.star_loom / task 0"
+      ],
+      "underneathtime:story/light_spool": [
+        "main5.light_spool / task 0"
+      ],
+      "underneathtime:story/work_star_loom": [
+        "main5.work_star_loom / task 0"
+      ],
+      "underneathtime:story/hour_producer": [
+        "main5.hour_producer / task 0"
+      ],
+      "underneathtime:story/paradox_furnace": [
+        "main5.paradox_furnace / task 0"
+      ],
+      "underneathtime:story/void_pearl": [
+        "main5.void_pearl / task 0"
+      ],
+      "underneathtime:story/umbra_seal": [
+        "main5.umbra_seal / task 0"
+      ],
+      "underneathtime:story/umbra": [
+        "main5.end / task 0"
+      ],
+      "underneathtime:mm/tide": [
+        "main5.tide / task 0",
+        "machinery.tide / task 0"
+      ],
+      "underneathtime:mm/loom": [
+        "main5.threads / task 0",
+        "machinery.loom / task 0"
+      ],
+      "underneathtime:line/foil": [
+        "main5.supply / task 0"
+      ],
+      "underneathtime:line/capsule": [
+        "main5.capsule / task 0"
+      ],
+      "underneathtime:line/core": [
+        "main5.star / task 0"
+      ],
+      "underneathtime:line/reverse": [
+        "main5.reverse / task 0"
+      ],
+      "underneathtime:line/watch": [
+        "main5.watch / task 0"
+      ],
+      "underneathtime:line/escape": [
+        "main5.escape / task 0"
+      ],
+      "underneathtime:story/city3": [
+        "main6.start / task 0"
+      ],
+      "underneathtime:story/end": [
+        "main6.the_end / task 0"
+      ],
+      "underneathtime:story/void_crystal": [
+        "main6.void_crystal / task 0"
+      ],
+      "underneathtime:story/horizon_plate": [
+        "main6.horizon_plate / task 0"
+      ],
+      "underneathtime:story/day_producer": [
+        "main6.day_producer / task 0"
+      ],
+      "underneathtime:story/spindle": [
+        "main6.spindle / task 0"
+      ],
+      "underneathtime:story/spacetime_alloy": [
+        "main6.spacetime_alloy / task 0"
+      ],
+      "underneathtime:story/rift_miner": [
+        "main6.rift_miner / task 0"
+      ],
+      "underneathtime:story/work_rift_miner": [
+        "main6.work_rift_miner / task 0"
+      ],
+      "underneathtime:story/month_producer": [
+        "main6.end / task 0"
+      ],
+      "underneathtime:line/breath": [
+        "main6.breath / task 0"
+      ],
+      "underneathtime:line/prism": [
+        "main6.prism / task 0"
+      ],
+      "underneathtime:line/mail": [
+        "main6.mail / task 0"
+      ],
+      "underneathtime:mm/archive": [
+        "main6.archive / task 0",
+        "machinery.archive / task 0"
+      ],
+      "underneathtime:line/end_crystal": [
+        "main6.starcore / task 0"
+      ],
+      "underneathtime:line/void_frame": [
+        "main6.void_frame / task 0"
+      ],
+      "underneathtime:line/skull": [
+        "main6.wither / task 0"
+      ],
+      "underneathtime:line/elytra": [
+        "main6.elytra / task 0"
+      ],
+      "underneathtime:story/distiller": [
+        "main7.start / task 0"
+      ],
+      "underneathtime:story/yesterday": [
+        "main7.yesterday / task 0"
+      ],
+      "underneathtime:story/tomorrow": [
+        "main7.tomorrow / task 0"
+      ],
+      "underneathtime:story/midnight": [
+        "main7.midnight / task 0"
+      ],
+      "underneathtime:story/abyss_seal": [
+        "main7.abyss_seal / task 0"
+      ],
+      "underneathtime:story/abyss": [
+        "main7.abyss / task 0"
+      ],
+      "underneathtime:story/year_producer": [
+        "main7.year_producer / task 0"
+      ],
+      "underneathtime:story/eternity": [
+        "main7.eternity / task 0"
+      ],
+      "underneathtime:story/ending": [
+        "main7.end / task 0"
+      ],
+      "underneathtime:line/clock": [
+        "main7.dial / task 0"
+      ],
+      "underneathtime:line/echo_shard": [
+        "main7.echo_shard / task 0"
+      ],
+      "underneathtime:mm/binary": [
+        "main7.binary / task 0",
+        "machinery.binary / task 0"
+      ],
+      "underneathtime:line/time_wings": [
+        "main7.wings_time / task 0"
+      ],
+      "underneathtime:line/space_wings": [
+        "main7.wings_space / task 0"
+      ],
+      "underneathtime:mm/horizon": [
+        "main7.horizon / task 0",
+        "machinery.horizon / task 0"
+      ],
+      "underneathtime:line/tower": [
+        "main7.tower / task 0"
+      ],
+      "underneathtime:mm/meridian": [
+        "main7.meridian / task 0",
+        "machinery.meridian / task 0"
+      ],
+      "underneathtime:line/paired": [
+        "main7.wings_final / task 0"
+      ],
+      "utline:line/licensed": [
+        "main8.start / task 0",
+        "freight.end / task 0"
+      ],
+      "utline:practice/main8_box": [
+        "main8.box / task 0"
+      ],
+      "utline:practice/main8_station": [
+        "main8.station / task 0"
+      ],
+      "utline:practice/main8_foundation": [
+        "main8.foundation / task 0"
+      ],
+      "utline:practice/main8_clock": [
+        "main8.clock / task 0"
+      ],
+      "utline:line/phase1": [
+        "main8.phase1 / task 0"
+      ],
+      "utline:line/phase2": [
+        "main8.phase2 / task 0"
+      ],
+      "utline:line/phase3": [
+        "main8.phase3 / task 0"
+      ],
+      "utline:line/phase4": [
+        "main8.phase4 / task 0"
+      ],
+      "utline:line/phase5": [
+        "main8.phase5 / task 0"
+      ],
+      "utline:line/phase6": [
+        "main8.phase6 / task 0"
+      ],
+      "utline:line/last": [
+        "main8.end / task 0"
+      ],
+      "utline:practice/main8_gifts": [
+        "main8.gifts / task 0"
+      ],
+      "utline:practice/main8_clock2": [
+        "main8.clock2 / task 0"
+      ],
+      "utline:practice/main8_fields": [
+        "main8.fields / task 0"
+      ],
+      "utline:practice/main8_core": [
+        "main8.core / task 0"
+      ],
+      "utline:practice/main8_pass": [
+        "main8.pass / task 0"
+      ],
+      "utline:practice/main8_one": [
+        "main8.one / task 0"
+      ],
+      "utline:practice/main8_six": [
+        "main8.six / task 0"
+      ],
+      "utline:practice/main8_five": [
+        "main8.five / task 0"
+      ],
+      "utline:practice/main8_four": [
+        "main8.four / task 0"
+      ],
+      "utline:practice/main8_three": [
+        "main8.three / task 0"
+      ],
+      "utline:practice/main8_two": [
+        "main8.two / task 0"
+      ],
+      "utline:practice/boiler_start": [
+        "boiler.start / task 0"
+      ],
+      "utline:practice/boiler_wire": [
+        "boiler.wire / task 0"
+      ],
+      "utline:practice/boiler_coil": [
+        "boiler.coil / task 0"
+      ],
+      "utline:practice/boiler_power": [
+        "boiler.power / task 0"
+      ],
+      "utline:practice/boiler_ash": [
+        "boiler.ash / task 0"
+      ],
+      "utline:practice/boiler_shell": [
+        "boiler.shell / task 0"
+      ],
+      "utline:practice/boiler_frame": [
+        "boiler.frame / task 0"
+      ],
+      "utline:practice/boiler_grind": [
+        "boiler.grind / task 0"
+      ],
+      "utline:practice/boiler_steel": [
+        "boiler.steel / task 0"
+      ],
+      "utline:practice/boiler_mix": [
+        "boiler.mix / task 0"
+      ],
+      "utline:practice/boiler_lum": [
+        "boiler.lum / task 0"
+      ],
+      "utline:practice/boiler_end": [
+        "boiler.end / task 0"
+      ],
+      "utline:practice/boiler_extra": [
+        "boiler.extra / task 0"
+      ],
+      "utline:practice/boiler_press": [
+        "boiler.press / task 0"
+      ],
+      "utline:practice/boiler_servo": [
+        "boiler.servo / task 0"
+      ],
+      "utline:practice/boiler_pipe": [
+        "boiler.pipe / task 0"
+      ],
+      "utline:practice/boiler_cured": [
+        "boiler.cured / task 0"
+      ],
+      "utline:practice/boiler_seal": [
+        "boiler.seal / task 0"
+      ],
+      "utline:practice/boiler_buffer": [
+        "boiler.buffer / task 0"
+      ],
+      "utline:practice/boiler_bottle": [
+        "boiler.bottle / task 0"
+      ],
+      "utline:practice/boiler_ice": [
+        "boiler.ice / task 0"
+      ],
+      "utline:practice/boiler_mag": [
+        "boiler.mag / task 0"
+      ],
+      "utline:practice/boiler_augment": [
+        "boiler.augment / task 0"
+      ],
+      "utline:practice/rotary_start": [
+        "rotary.start / task 0"
+      ],
+      "utline:practice/rotary_axle": [
+        "rotary.axle / task 0"
+      ],
+      "utline:practice/rotary_flow": [
+        "rotary.flow / task 0"
+      ],
+      "utline:practice/rotary_case": [
+        "rotary.case / task 0"
+      ],
+      "utline:practice/rotary_press": [
+        "rotary.press / task 0"
+      ],
+      "utline:practice/rotary_basin": [
+        "rotary.basin / task 0"
+      ],
+      "utline:practice/rotary_mixer": [
+        "rotary.mixer / task 0"
+      ],
+      "utline:practice/rotary_burner": [
+        "rotary.burner / task 0"
+      ],
+      "utline:practice/rotary_brass": [
+        "rotary.brass / task 0"
+      ],
+      "utline:practice/rotary_hand": [
+        "rotary.hand / task 0"
+      ],
+      "utline:practice/rotary_mech": [
+        "rotary.mech / task 0"
+      ],
+      "utline:practice/rotary_end": [
+        "rotary.end / task 0"
+      ],
+      "utline:practice/rotary_tools": [
+        "rotary.tools / task 0"
+      ],
+      "utline:practice/rotary_eyes": [
+        "rotary.eyes / task 0"
+      ],
+      "utline:practice/rotary_link": [
+        "rotary.link / task 0"
+      ],
+      "utline:practice/rotary_trim": [
+        "rotary.trim / task 0"
+      ],
+      "utline:practice/rotary_rod": [
+        "rotary.rod / task 0"
+      ],
+      "utline:practice/rotary_cast": [
+        "rotary.cast / task 0"
+      ],
+      "utline:practice/rotary_rails": [
+        "rotary.rails / task 0"
+      ],
+      "utline:practice/rotary_stop": [
+        "rotary.stop / task 0"
+      ],
+      "utline:practice/rotary_pilot": [
+        "rotary.pilot / task 0"
+      ],
+      "utline:practice/rotary_clock": [
+        "rotary.clock / task 0"
+      ],
+      "utline:practice/rotary_signal": [
+        "rotary.signal / task 0"
+      ],
+      "utline:practice/rotary_proud": [
+        "rotary.proud / task 0"
+      ],
+      "utline:practice/electric_start": [
+        "electric.start / task 0"
+      ],
+      "utline:practice/electric_heat": [
+        "electric.heat / task 0"
+      ],
+      "utline:practice/electric_cables": [
+        "electric.cables / task 0"
+      ],
+      "utline:practice/electric_infuser": [
+        "electric.infuser / task 0"
+      ],
+      "utline:practice/electric_infused": [
+        "electric.infused / task 0"
+      ],
+      "utline:practice/electric_ingot": [
+        "electric.ingot / task 0"
+      ],
+      "utline:practice/electric_casing": [
+        "electric.casing / task 0"
+      ],
+      "utline:practice/electric_enrich": [
+        "electric.enrich / task 0"
+      ],
+      "utline:practice/electric_reinforce": [
+        "electric.reinforce / task 0"
+      ],
+      "utline:practice/electric_obsidian": [
+        "electric.obsidian / task 0"
+      ],
+      "utline:practice/electric_atomic": [
+        "electric.atomic / task 0"
+      ],
+      "utline:practice/electric_end": [
+        "electric.end / task 0"
+      ],
+      "utline:practice/electric_wires": [
+        "electric.wires / task 0"
+      ],
+      "utline:practice/electric_kiln": [
+        "electric.kiln / task 0"
+      ],
+      "utline:practice/electric_blast": [
+        "electric.blast / task 0"
+      ],
+      "utline:practice/electric_cut": [
+        "electric.cut / task 0"
+      ],
+      "utline:practice/electric_wheel": [
+        "electric.wheel / task 0"
+      ],
+      "utline:practice/electric_motor": [
+        "electric.motor / task 0"
+      ],
+      "utline:practice/electric_miner": [
+        "electric.miner / task 0"
+      ],
+      "utline:practice/electric_tele": [
+        "electric.tele / task 0"
+      ],
+      "utline:practice/electric_gas": [
+        "electric.gas / task 0"
+      ],
+      "utline:practice/electric_sort": [
+        "electric.sort / task 0"
+      ],
+      "utline:practice/electric_moving": [
+        "electric.moving / task 0"
+      ],
+      "utline:practice/electric_wind": [
+        "electric.wind / task 0"
+      ],
+      "utline:practice/calibration_start": [
+        "calibration.start / task 0"
+      ],
+      "utline:practice/calibration_band": [
+        "calibration.band / task 0"
+      ],
+      "utline:practice/calibration_pulse": [
+        "calibration.pulse / task 0"
+      ],
+      "utline:practice/calibration_charged": [
+        "calibration.charged / task 0"
+      ],
+      "utline:practice/calibration_resonator": [
+        "calibration.resonator / task 0"
+      ],
+      "utline:practice/calibration_processor": [
+        "calibration.processor / task 0"
+      ],
+      "utline:practice/calibration_matrix": [
+        "calibration.matrix / task 0"
+      ],
+      "utline:practice/calibration_snapshot": [
+        "calibration.snapshot / task 0"
+      ],
+      "utline:practice/calibration_prism": [
+        "calibration.prism / task 0"
+      ],
+      "utline:practice/calibration_magnet": [
+        "calibration.magnet / task 0"
+      ],
+      "utline:practice/calibration_bearing": [
+        "calibration.bearing / task 0"
+      ],
+      "utline:practice/calibration_end": [
+        "calibration.end / task 0"
+      ],
+      "utline:practice/calibration_glass": [
+        "calibration.glass / task 0"
+      ],
+      "utline:practice/calibration_binder": [
+        "calibration.binder / task 0"
+      ],
+      "utline:practice/calibration_wire": [
+        "calibration.wire / task 0"
+      ],
+      "utline:practice/calibration_ice": [
+        "calibration.ice / task 0"
+      ],
+      "utline:practice/calibration_index": [
+        "calibration.index / task 0"
+      ],
+      "utline:practice/calibration_year": [
+        "calibration.year / task 0"
+      ],
+      "utline:practice/calibration_relay": [
+        "calibration.relay / task 0"
+      ],
+      "utline:practice/calibration_echo": [
+        "calibration.echo / task 0"
+      ],
+      "utline:practice/calibration_manual": [
+        "calibration.manual / task 0"
+      ],
+      "utline:practice/calibration_box": [
+        "calibration.box / task 0"
+      ],
+      "utline:practice/calibration_power": [
+        "calibration.power / task 0"
+      ],
+      "utline:practice/calibration_watch": [
+        "calibration.watch / task 0"
+      ],
+      "utline:practice/storage_start": [
+        "storage.start / task 0"
+      ],
+      "utline:practice/storage_press": [
+        "storage.press / task 0"
+      ],
+      "utline:practice/storage_quartz": [
+        "storage.quartz / task 0"
+      ],
+      "utline:practice/storage_charger": [
+        "storage.charger / task 0"
+      ],
+      "utline:practice/storage_fluix": [
+        "storage.fluix / task 0"
+      ],
+      "utline:practice/storage_inscriber": [
+        "storage.inscriber / task 0"
+      ],
+      "utline:practice/storage_logic": [
+        "storage.logic / task 0"
+      ],
+      "utline:practice/storage_channel": [
+        "storage.channel / task 0"
+      ],
+      "utline:practice/storage_glass": [
+        "storage.glass / task 0"
+      ],
+      "utline:practice/storage_drive": [
+        "storage.drive / task 0"
+      ],
+      "utline:practice/storage_cell": [
+        "storage.cell / task 0"
+      ],
+      "utline:practice/storage_end": [
+        "storage.end / task 0"
+      ],
+      "utline:practice/storage_boots": [
+        "storage.boots / task 0"
+      ],
+      "utline:practice/storage_spare": [
+        "storage.spare / task 0"
+      ],
+      "utline:practice/storage_roots": [
+        "storage.roots / task 0"
+      ],
+      "utline:practice/storage_charged": [
+        "storage.charged / task 0"
+      ],
+      "utline:practice/storage_time": [
+        "storage.time / task 0"
+      ],
+      "utline:practice/storage_controller": [
+        "storage.controller / task 0"
+      ],
+      "utline:practice/storage_outside": [
+        "storage.outside / task 0"
+      ],
+      "utline:practice/storage_filter": [
+        "storage.filter / task 0"
+      ],
+      "utline:practice/storage_water": [
+        "storage.water / task 0"
+      ],
+      "utline:practice/storage_meter": [
+        "storage.meter / task 0"
+      ],
+      "utline:practice/storage_cellpower": [
+        "storage.cellpower / task 0"
+      ],
+      "utline:practice/storage_copper": [
+        "storage.copper / task 0"
+      ],
+      "utline:practice/network_start": [
+        "network.start / task 0"
+      ],
+      "utline:practice/network_write": [
+        "network.write / task 0"
+      ],
+      "utline:practice/network_rack": [
+        "network.rack / task 0"
+      ],
+      "utline:practice/network_assemble": [
+        "network.assemble / task 0"
+      ],
+      "utline:practice/network_unit": [
+        "network.unit / task 0"
+      ],
+      "utline:practice/network_small": [
+        "network.small / task 0"
+      ],
+      "utline:practice/network_medium": [
+        "network.medium / task 0"
+      ],
+      "utline:practice/network_large": [
+        "network.large / task 0"
+      ],
+      "utline:practice/network_giant": [
+        "network.giant / task 0"
+      ],
+      "utline:practice/network_sink": [
+        "network.sink / task 0"
+      ],
+      "utline:practice/network_one": [
+        "network.one / task 0"
+      ],
+      "utline:practice/network_end": [
+        "network.end / task 0"
+      ],
+      "utline:practice/network_speed": [
+        "network.speed / task 0"
+      ],
+      "utline:practice/network_monitor": [
+        "network.monitor / task 0"
+      ],
+      "utline:practice/network_bus": [
+        "network.bus / task 0"
+      ],
+      "utline:practice/network_expand": [
+        "network.expand / task 0"
+      ],
+      "utline:practice/network_arm": [
+        "network.arm / task 0"
+      ],
+      "utline:practice/network_pocket": [
+        "network.pocket / task 0"
+      ],
+      "utline:practice/network_pair": [
+        "network.pair / task 0"
+      ],
+      "utline:practice/network_link": [
+        "network.link / task 0"
+      ],
+      "utline:practice/network_ring": [
+        "network.ring / task 0"
+      ],
+      "utline:practice/network_space": [
+        "network.space / task 0"
+      ],
+      "utline:practice/network_tunnel": [
+        "network.tunnel / task 0"
+      ],
+      "utline:practice/network_dense": [
+        "network.dense / task 0"
+      ],
+      "underneathtime:mm/casing": [
+        "machinery.supplies / task 0"
+      ],
+      "underneathtime:mm/regulator": [
+        "machinery.governor / task 0"
+      ],
+      "underneathtime:mm/rain_controller": [
+        "machinery.rain_controller / task 0"
+      ],
+      "underneathtime:mm/rain_material": [
+        "machinery.rain_material / task 0"
+      ],
+      "underneathtime:mm/rain_lamp": [
+        "machinery.rain_extra / task 0"
+      ],
+      "underneathtime:mm/tide_controller": [
+        "machinery.tide_controller / task 0"
+      ],
+      "underneathtime:mm/tide_material": [
+        "machinery.tide_material / task 0"
+      ],
+      "underneathtime:mm/tide_lamp": [
+        "machinery.tide_extra / task 0"
+      ],
+      "underneathtime:mm/loom_controller": [
+        "machinery.loom_controller / task 0"
+      ],
+      "underneathtime:mm/loom_material": [
+        "machinery.loom_material / task 0"
+      ],
+      "underneathtime:mm/loom_lamp": [
+        "machinery.loom_extra / task 0"
+      ],
+      "underneathtime:mm/archive_controller": [
+        "machinery.archive_controller / task 0"
+      ],
+      "underneathtime:mm/archive_material": [
+        "machinery.archive_material / task 0"
+      ],
+      "underneathtime:mm/archive_lamp": [
+        "machinery.archive_extra / task 0"
+      ],
+      "underneathtime:mm/binary_controller": [
+        "machinery.binary_controller / task 0"
+      ],
+      "underneathtime:mm/binary_material": [
+        "machinery.binary_material / task 0"
+      ],
+      "underneathtime:mm/binary_lamp": [
+        "machinery.binary_extra / task 0"
+      ],
+      "underneathtime:mm/horizon_controller": [
+        "machinery.horizon_controller / task 0"
+      ],
+      "underneathtime:mm/horizon_material": [
+        "machinery.horizon_material / task 0"
+      ],
+      "underneathtime:mm/horizon_lamp": [
+        "machinery.horizon_extra / task 0"
+      ],
+      "underneathtime:mm/meridian_controller": [
+        "machinery.meridian_controller / task 0"
+      ],
+      "underneathtime:mm/meridian_material": [
+        "machinery.meridian_material / task 0"
+      ],
+      "underneathtime:mm/meridian_lamp": [
+        "machinery.meridian_extra / task 0"
+      ],
+      "underneathtime:mm/me_item_input": [
+        "machinery.network / task 0"
+      ],
+      "underneathtime:mm/reclaimer": [
+        "machinery.governors / task 0"
+      ],
+      "underneathtime:mm/accelerator": [
+        "machinery.governors / task 1"
+      ],
+      "underneathtime:mm/observatory": [
+        "machinery.observatory / task 0"
+      ],
+      "underneathtime:astral/lexicon": [
+        "astral_mana.start / task 0"
+      ],
+      "underneathtime:astral/apothecary_default": [
+        "astral_mana.apothecary / task 0"
+      ],
+      "underneathtime:astral/pure_daisy": [
+        "astral_mana.daisy / task 0"
+      ],
+      "underneathtime:astral/livingwood_log": [
+        "astral_mana.wood / task 0"
+      ],
+      "underneathtime:astral/livingrock": [
+        "astral_mana.wood / task 1"
+      ],
+      "underneathtime:astral/twig_wand": [
+        "astral_mana.wand / task 0"
+      ],
+      "underneathtime:astral/endoflame": [
+        "astral_mana.flame / task 0"
+      ],
+      "underneathtime:astral/mana_spreader": [
+        "astral_mana.chain / task 0"
+      ],
+      "underneathtime:astral/mana_pool": [
+        "astral_mana.chain / task 1"
+      ],
+      "underneathtime:astral/dewdrop": [
+        "astral_mana.dew / task 0"
+      ],
+      "underneathtime:astral/mana_pearl": [
+        "astral_mana.pearl / task 0"
+      ],
+      "underneathtime:astral/runic_altar": [
+        "astral_mana.altar / task 0"
+      ],
+      "underneathtime:astral/rune_water": [
+        "astral_mana.water / task 0"
+      ],
+      "underneathtime:astral/tide_rune": [
+        "astral_mana.tide / task 0"
+      ],
+      "underneathtime:astral/moon_lens": [
+        "astral_mana.moon / task 0"
+      ],
+      "underneathtime:astral/chrono_ingot": [
+        "astral_mana.ingot / task 0"
+      ],
+      "underneathtime:astral/ephemeris": [
+        "astral_mana.end / task 0"
+      ],
+      "underneathtime:astral/chronostice_petals": [
+        "astral_mana.chronostice / task 0"
+      ],
+      "underneathtime:astral/rune_spring": [
+        "astral_mana.spring / task 0"
+      ],
+      "underneathtime:astral/agricarnation": [
+        "astral_mana.helper / task 0"
+      ],
+      "underneathtime:astral/worn_notebook": [
+        "astral_observatory.start / task 0"
+      ],
+      "underneathtime:astral/imbuement_chamber": [
+        "astral_observatory.chamber / task 0"
+      ],
+      "underneathtime:astral/source_gem": [
+        "astral_observatory.gem / task 0"
+      ],
+      "underneathtime:astral/agronomic_sourcelink": [
+        "astral_observatory.source / task 0"
+      ],
+      "underneathtime:astral/source_jar": [
+        "astral_observatory.source / task 1"
+      ],
+      "underneathtime:astral/sourcestone": [
+        "astral_observatory.stone / task 0"
+      ],
+      "underneathtime:astral/arcane_pedestal": [
+        "astral_observatory.pedestal / task 0"
+      ],
+      "underneathtime:astral/earth_essence": [
+        "astral_observatory.earth / task 0"
+      ],
+      "underneathtime:astral/arcane_core": [
+        "astral_observatory.apparatus / task 0"
+      ],
+      "underneathtime:astral/enchanting_apparatus": [
+        "astral_observatory.apparatus / task 1"
+      ],
+      "underneathtime:astral/magebloom_crop": [
+        "astral_observatory.bloom / task 0"
+      ],
+      "underneathtime:astral/magebloom_fiber": [
+        "astral_observatory.bloom / task 1"
+      ],
+      "underneathtime:astral/dawn_thread": [
+        "astral_observatory.thread / task 0"
+      ],
+      "underneathtime:astral/verdant_core": [
+        "astral_observatory.core / task 0"
+      ],
+      "underneathtime:astral/manipulation_essence": [
+        "astral_observatory.manipulation / task 0"
+      ],
+      "underneathtime:astral/star_core": [
+        "astral_observatory.star / task 0"
+      ],
+      "underneathtime:astral/orbit_weave": [
+        "astral_observatory.end / task 0"
+      ],
+      "underneathtime:astral/ritual_brazier": [
+        "astral_observatory.brazier / task 0"
+      ],
+      "underneathtime:astral/ritual_harvest": [
+        "astral_observatory.harvest / task 0"
+      ],
+      "underneathtime:astral/ritual_overgrowth": [
+        "astral_observatory.overgrowth / task 0"
+      ],
+      "underneathtime:memory/old_station": [
+        "astral_observatory.nightshift / task 0",
+        "legacy.old_station / task 0"
+      ],
+      "underneathtime:astral/watch_supper": [
+        "astral_observatory.nightshift / task 1",
+        "astral_garden.supper / task 0"
+      ],
+      "underneathtime:line/device": [
+        "gear.start / task 0"
+      ],
+      "underneathtime:line/inlay_overclock": [
+        "gear.overclock / task 0"
+      ],
+      "underneathtime:line/inlay_inversion": [
+        "gear.inversion / task 0"
+      ],
+      "underneathtime:line/inlay_copy": [
+        "gear.copy / task 0"
+      ],
+      "underneathtime:line/inlay_regrow": [
+        "gear.regrow / task 0"
+      ],
+      "underneathtime:line/inlay_loop": [
+        "gear.loop / task 0"
+      ],
+      "underneathtime:line/extender": [
+        "gear.ring / task 0"
+      ],
+      "underneathtime:line/orbit_gear": [
+        "gear.orbit / task 0"
+      ],
+      "underneathtime:line/inlay_amplify": [
+        "gear.amplify / task 0"
+      ],
+      "underneathtime:line/inlay_income": [
+        "gear.income / task 0"
+      ],
+      "underneathtime:line/inlay_combo": [
+        "gear.combo / task 0"
+      ],
+      "underneathtime:line/inlay_juggle": [
+        "gear.juggle / task 0"
+      ],
+      "underneathtime:line/inlay_echo": [
+        "gear.echo / task 0"
+      ],
+      "underneathtime:line/inlay_aura": [
+        "gear.aura / task 0"
+      ],
+      "underneathtime:line/inlay_bridge": [
+        "gear.bridge / task 0"
+      ],
+      "underneathtime:line/inlay_challenge": [
+        "gear.challenge / task 0"
+      ],
+      "underneathtime:line/inlay_void": [
+        "gear.void / task 0"
+      ],
+      "underneathtime:line/inlay_rift_dagger": [
+        "gear.rift_dagger / task 0"
+      ],
+      "underneathtime:line/inlay_crush": [
+        "gear.crush / task 0"
+      ],
+      "underneathtime:line/inlay_heat": [
+        "gear.heat / task 0"
+      ],
+      "underneathtime:line/inlay_quarry": [
+        "gear.quarry / task 0"
+      ],
+      "underneathtime:line/inlay_width": [
+        "gear.width / task 0"
+      ],
+      "underneathtime:line/inlay_deep": [
+        "gear.deep / task 0"
+      ],
+      "underneathtime:line/inlay_yield": [
+        "gear.yield / task 0"
+      ],
+      "underneathtime:line/inlay_mail": [
+        "gear.mail / task 0"
+      ],
+      "underneathtime:line/inlay_mend": [
+        "gear.mend / task 0"
+      ],
+      "underneathtime:line/inlay_mine_set": [
+        "gear.mine_set / task 0"
+      ],
+      "underneathtime:line/suit": [
+        "gear.suit / task 0"
+      ],
+      "underneathtime:line/inlay_lamp": [
+        "gear.lamp / task 0"
+      ],
+      "underneathtime:line/inlay_magnet": [
+        "gear.magnet / task 0"
+      ],
+      "underneathtime:line/inlay_evade": [
+        "gear.evade / task 0"
+      ],
+      "underneathtime:line/inlay_jump": [
+        "gear.jump / task 0"
+      ],
+      "underneathtime:line/inlay_study": [
+        "gear.study / task 0"
+      ],
+      "underneathtime:line/inlay_savings": [
+        "gear.savings / task 0"
+      ],
+      "underneathtime:line/inlay_shield": [
+        "gear.shield / task 0"
+      ],
+      "underneathtime:line/inlay_purge": [
+        "gear.purge / task 0"
+      ],
+      "utline:practice/freight_start": [
+        "freight.start / task 0"
+      ],
+      "utline:practice/freight_bags": [
+        "freight.bags / task 0"
+      ],
+      "utline:line/first": [
+        "freight.pay / task 0"
+      ],
+      "utline:line/mine": [
+        "freight.port / task 0"
+      ],
+      "utline:line/garden": [
+        "freight.terrace / task 0"
+      ],
+      "utline:line/orbit": [
+        "freight.orbit / task 0"
+      ],
+      "utline:practice/freight_licence": [
+        "freight.licence / task 0"
+      ],
+      "utline:practice/freight_first": [
+        "freight.first / task 0"
+      ],
+      "utline:practice/freight_rations": [
+        "freight.rations / task 0"
+      ],
+      "utline:practice/freight_spores": [
+        "freight.spores / task 0"
+      ],
+      "utline:practice/freight_quartz": [
+        "freight.quartz / task 0"
+      ],
+      "utline:practice/freight_sugar": [
+        "freight.sugar / task 0"
+      ],
+      "utline:practice/freight_rail": [
+        "freight.rail / task 0"
+      ],
+      "utline:practice/freight_lamp": [
+        "freight.lamp / task 0"
+      ],
+      "utline:practice/freight_wild": [
+        "freight.wild / task 0"
+      ],
+      "utline:practice/freight_typed": [
+        "freight.typed / task 0"
+      ],
+      "utline:practice/freight_sun": [
+        "freight.sun / task 0"
+      ],
+      "utline:line/all": [
+        "freight.all / task 0"
+      ],
+      "utline:practice/freight_receipt": [
+        "freight.receipt / task 0"
+      ],
+      "utline:practice/freight_metal": [
+        "freight.metal / task 0"
+      ],
+      "utline:practice/freight_steel": [
+        "freight.steel / task 0"
+      ],
+      "utline:practice/freight_room": [
+        "freight.room / task 0"
+      ],
+      "utline:practice/freight_timer": [
+        "freight.timer / task 0"
+      ],
+      "utline:practice/twilight_start": [
+        "twilight.start / task 0"
+      ],
+      "utline:practice/twilight_focus": [
+        "twilight.focus / task 0"
+      ],
+      "utline:practice/twilight_chart": [
+        "twilight.chart / task 0"
+      ],
+      "twilightforest:progress_naga": [
+        "twilight.naga / task 0"
+      ],
+      "twilightforest:progress_lich": [
+        "twilight.lich / task 0"
+      ],
+      "twilightforest:progress_labyrinth": [
+        "twilight.maze / task 0"
+      ],
+      "twilightforest:progress_trophy_pedestal": [
+        "twilight.altar / task 0"
+      ],
+      "twilightforest:progress_yeti": [
+        "twilight.yeti / task 0"
+      ],
+      "twilightforest:progress_hydra": [
+        "twilight.hydra / task 0"
+      ],
+      "twilightforest:progress_ur_ghast": [
+        "twilight.ghast / task 0"
+      ],
+      "twilightforest:progress_glacier": [
+        "twilight.queen / task 0"
+      ],
+      "twilightforest:progress_troll": [
+        "twilight.end / task 0"
+      ],
+      "utline:practice/twilight_wood": [
+        "twilight.wood / task 0"
+      ],
+      "utline:practice/twilight_roots": [
+        "twilight.roots / task 0"
+      ],
+      "utline:practice/twilight_berries": [
+        "twilight.berries / task 0"
+      ],
+      "utline:practice/twilight_coat": [
+        "twilight.coat / task 0"
+      ],
+      "utline:practice/twilight_wand": [
+        "twilight.wand / task 0"
+      ],
+      "utline:practice/twilight_wafer": [
+        "twilight.wafer / task 0"
+      ],
+      "utline:practice/twilight_gem": [
+        "twilight.gem / task 0"
+      ],
+      "utline:practice/twilight_giant": [
+        "twilight.giant / task 0"
+      ],
+      "utline:practice/twilight_fire": [
+        "twilight.fire / task 0"
+      ],
+      "twilightforest:progress_knights": [
+        "twilight.knights / task 0"
+      ],
+      "utline:practice/twilight_yarn": [
+        "twilight.yarn / task 0"
+      ],
+      "utline:practice/utility_start": [
+        "utility.start / task 0"
+      ],
+      "utline:practice/utility_sleep": [
+        "utility.sleep / task 0"
+      ],
+      "utline:practice/utility_plain": [
+        "utility.plain / task 0"
+      ],
+      "utline:practice/utility_building": [
+        "utility.building / task 0"
+      ],
+      "utline:practice/utility_home": [
+        "utility.home / task 0"
+      ],
+      "utline:practice/utility_pipe": [
+        "utility.pipe / task 0"
+      ],
+      "utline:practice/utility_spanner": [
+        "utility.spanner / task 0"
+      ],
+      "utline:practice/utility_upgrade": [
+        "utility.upgrade / task 0"
+      ],
+      "utline:practice/utility_energy": [
+        "utility.energy / task 0"
+      ],
+      "utline:practice/utility_fluid": [
+        "utility.fluid / task 0"
+      ],
+      "utline:practice/utility_router": [
+        "utility.router / task 0"
+      ],
+      "utline:practice/utility_end": [
+        "utility.end / task 0"
+      ],
+      "utline:practice/utility_iron": [
+        "utility.iron / task 0"
+      ],
+      "utline:practice/utility_food": [
+        "utility.food / task 0"
+      ],
+      "utline:practice/utility_flare": [
+        "utility.flare / task 0"
+      ],
+      "utline:practice/utility_wand": [
+        "utility.wand / task 0"
+      ],
+      "utline:practice/utility_lift": [
+        "utility.lift / task 0"
+      ],
+      "utline:practice/utility_cable": [
+        "utility.cable / task 0"
+      ],
+      "utline:practice/utility_pot": [
+        "utility.pot / task 0"
+      ],
+      "utline:practice/utility_cook": [
+        "utility.cook / task 0"
+      ],
+      "utline:practice/utility_fridge": [
+        "utility.fridge / task 0"
+      ],
+      "utline:practice/utility_pull": [
+        "utility.pull / task 0"
+      ],
+      "utline:practice/utility_send": [
+        "utility.send / task 0"
+      ],
+      "utline:practice/utility_mgr": [
+        "utility.mgr / task 0"
+      ],
+      "underneathtime:astral/cutting_board": [
+        "astral_garden.start / task 0"
+      ],
+      "underneathtime:astral/rice": [
+        "astral_garden.rice / task 0"
+      ],
+      "underneathtime:astral/moonrice_seed": [
+        "astral_garden.moonrice / task 0"
+      ],
+      "underneathtime:astral/space_dust": [
+        "astral_garden.dust / task 0"
+      ],
+      "underneathtime:astral/dawnflower_seed": [
+        "astral_garden.dawnflower / task 0"
+      ],
+      "underneathtime:astral/moonrice_head": [
+        "astral_garden.harvest / task 0"
+      ],
+      "underneathtime:astral/dew_blossom": [
+        "astral_garden.harvest / task 1"
+      ],
+      "underneathtime:astral/pearl_rice": [
+        "astral_garden.grain / task 0"
+      ],
+      "underneathtime:astral/pollen": [
+        "astral_garden.grain / task 1"
+      ],
+      "underneathtime:astral/organic_compost": [
+        "astral_garden.compost / task 0"
+      ],
+      "underneathtime:astral/rich_soil": [
+        "astral_garden.soil / task 0"
+      ],
+      "underneathtime:astral/cooking_pot": [
+        "astral_garden.pot / task 0"
+      ],
+      "underneathtime:astral/cooked_rice": [
+        "astral_garden.counter / task 0"
+      ],
+      "underneathtime:astral/apple_cider": [
+        "astral_garden.counter / task 1"
+      ],
+      "underneathtime:astral/field_roll": [
+        "astral_garden.roll / task 0"
+      ],
+      "underneathtime:astral/dumplings": [
+        "astral_garden.end / task 0"
+      ],
+      "underneathtime:astral/surveyor_pie": [
+        "astral_garden.pie / task 0"
+      ],
+      "underneathtime:astral/diver_ration": [
+        "astral_garden.diver / task 0"
+      ],
+      "underneathtime:memory/old_plate": [
+        "legacy.old_plate / task 0"
+      ],
+      "underneathtime:memory/old_balloon": [
+        "legacy.old_balloon / task 0"
+      ],
+      "underneathtime:memory/awaken": [
+        "legacy.awaken / task 0"
+      ],
+      "underneathtime:memory/free_pass": [
+        "legacy.free_pass / task 0"
+      ],
+      "underneathtime:memory/insured": [
+        "legacy.insured / task 0"
+      ],
+      "underneathtime:memory/reclaim": [
+        "legacy.reclaim / task 0"
+      ],
+      "underneathtime:memory/rewind": [
+        "legacy.rewind / task 0"
+      ],
+      "underneathtime:memory/last_chance": [
+        "legacy.last_chance / task 0"
+      ],
+      "underneathtime:memory/petal": [
+        "legacy.petal / task 0"
+      ],
+      "underneathtime:memory/lucky": [
+        "legacy.lucky / task 0"
+      ],
+      "underneathtime:memory/rhythm": [
+        "legacy.rhythm / task 0"
+      ],
+      "underneathtime:memory/binding": [
+        "legacy.binding / task 0"
+      ],
+      "underneathtime:memory/turbo": [
+        "legacy.turbo / task 0"
+      ],
+      "underneathtime:memory/paradox_loss": [
+        "legacy.paradox_loss / task 0"
+      ],
+      "underneathtime:memory/field_0": [
+        "legacy.field_0 / task 0"
+      ],
+      "underneathtime:memory/parcel": [
+        "legacy.parcel / task 0"
+      ],
+      "underneathtime:memory/field_1": [
+        "legacy.field_1 / task 0"
+      ],
+      "underneathtime:memory/soar": [
+        "legacy.soar / task 0"
+      ],
+      "underneathtime:memory/field_2": [
+        "legacy.field_2 / task 0"
+      ],
+      "underneathtime:challenge/survive1": [
+        "legacy.survive1 / task 0"
+      ],
+      "underneathtime:challenge/survive2": [
+        "legacy.survive2 / task 0"
+      ],
+      "underneathtime:challenge/survive3": [
+        "legacy.survive3 / task 0"
+      ],
+      "underneathtime:challenge/rich1": [
+        "legacy.rich1 / task 0"
+      ],
+      "underneathtime:challenge/rich2": [
+        "legacy.rich2 / task 0"
+      ],
+      "underneathtime:challenge/rich3": [
+        "legacy.rich3 / task 0"
+      ],
+      "underneathtime:challenge/stone1": [
+        "legacy.stone1 / task 0"
+      ],
+      "underneathtime:challenge/stone2": [
+        "legacy.stone2 / task 0"
+      ],
+      "underneathtime:challenge/stone3": [
+        "legacy.stone3 / task 0"
+      ]
+    },
+    "dimension": {
+      "underneathtime:world": [
+        "main1.pier / task 0",
+        "legacy.start / task 0",
+        "legacy.stone / task 0"
+      ],
+      "underneathtime:world_normal": [
+        "main4.bazaar / task 0",
+        "legacy.logs / task 0",
+        "legacy.bone / task 0"
+      ],
+      "underneathtime:world_dev": [
+        "main6.workshop / task 0",
+        "legacy.pearl / task 0",
+        "legacy.gate / task 0"
+      ]
+    },
+    "entity": {
+      "minecraft:zombie": [
+        "main4.spar / task 0"
+      ]
+    }
+  },
+  "warnings": [],
+  "links": 13,
+  "uniqueIds": 1743
+}

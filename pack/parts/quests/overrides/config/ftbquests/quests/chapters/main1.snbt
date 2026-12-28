@@ -1,0 +1,589 @@
+{
+	id: "5E9FAF07301292D3"
+	filename: "main1"
+	group: "3CB78FCC8B2610CC"
+	order_index: 1
+	title: "&6Ⅰ &r灰烬里的人"
+	subtitle: [
+		"&7第一站  零世界 → 时砂矿港。签约、第一次交易，以及存在沙漏里的一分钟。"
+		"&6菱形 &7始末站  &b六边形 &7行程  &a外侧 &7自选实践"
+	]
+	icon: "underneathtime:liber"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.25d
+			height: 1.125d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/main1.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "704C7DF88E98CFEA"
+			title: "检票口还亮着"
+			subtitle: "&61-01  &7欢迎光临"
+			icon: "underneathtime:liber"
+			x: -3.375d
+			y: -1.25d
+			shape: "diamond"
+			size: 1.5d
+			description: [
+				"先分清这两本书。你正在读的是&6任务书&r，负责指路和补给。右击&b时之书&r，或输入 &e/ut&r，在第一页登记身份。签约之前，生命时钟不会走。"
+				""
+				"初次旅行建议选&a生存者&r，开局 8 小时、3 小时保护和铁制套装。挑战者带 1 小时和石器在野外落地。觉醒者带 20 分钟留在零世界。每人只能登记一次，选定后再领这里的补给。"
+				""
+				"&7时之书自动发放  时间碎片 ×2"
+			]
+			tasks: [
+				{
+					id: "4616A90DDBF6BB7E"
+					type: "advancement"
+					title: "时之书 · 欢迎光临"
+					advancement: "underneathtime:story/sign"
+					icon: "underneathtime:liber"
+				}
+			]
+			rewards: [
+				{
+					id: "3679664089E5EDEE"
+					type: "xp"
+					xp: 22
+				}
+				{
+					id: "66E9C61BF83FCE59"
+					type: "item"
+					item: "minecraft:torch"
+					count: 12
+				}
+				{
+					id: "55BA888A4B2A5555"
+					type: "item"
+					item: "minecraft:baked_potato"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "4D95622027D9DAE4"
+			title: "第一张空白票"
+			subtitle: "&61-02  &7空白的船票"
+			icon: "minecraft:compass"
+			x: -1.125d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"生存者会被送到&b一世界 · 时砂矿港&r。挑战者已在同一世界的野外。觉醒者先挖石 32 次，或击败 3 只敌怪，再从时之书的航线页前往一世界。"
+				""
+				"落点是 &e13 109 364&r。城内的建筑受保护，在 &e19 110 367&r 找「出城」木牌，免费抵达可采集的野外。离开前记下落点。"
+				""
+				"&7时之书自动发放  &b5分 &7· 面包 ×6"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "01C2AD9C5E7837EC"
+					type: "advancement"
+					title: "时之书 · 空白的船票"
+					advancement: "underneathtime:story/city1"
+					icon: "minecraft:compass"
+				}
+			]
+			rewards: [
+				{
+					id: "46FBCE70E49B59BC"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "693C1ABE706CC055"
+			title: "开门前的第一笔买卖"
+			subtitle: "&61-03  &7把明天卖给昨天"
+			icon: "minecraft:oak_log"
+			x: 1.125d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"木材够做工具以后，留出 &68 根普通原木&r，或挖 &632 块圆石&r。打开时之书的回收页，选中拥有的那批再售出。也能从城中蓝色收购牌交货。"
+				""
+				"原木一批换 8 分钟，圆石一批换 4 分钟。改名或带有特殊数据的物品不会被收走。额度会随着在线生存逐秒恢复。交易需要生存模式。"
+				""
+				"&7时之书自动发放  &b5分 &7· 玻璃 ×6"
+			]
+			dependencies: ["4D95622027D9DAE4"]
+			tasks: [
+				{
+					id: "65342317E68EF801"
+					type: "advancement"
+					title: "时之书 · 把明天卖给昨天"
+					advancement: "underneathtime:story/sell"
+					icon: "minecraft:oak_log"
+				}
+			]
+			rewards: [
+				{
+					id: "009ECAA7AA498A3B"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "2F0385B3D3681E38"
+			title: "把五分钟放进口袋"
+			subtitle: "&61-04  &7吃掉五分钟"
+			icon: "underneathtime:time_fragment"
+			x: 3.375d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"主手拿登记时收到的时间碎片，&a普通右击一次&r，观察左上角余额。每片增加 5 分钟。潜行会消耗整叠，给接下来的配方留几片。"
+				""
+				"时间钻石值 1 小时，密封时匣值 6 小时。材料紧缺时，先交原木再续命。生命时间、容器里的时间和机器里的 mB 各有用途。"
+				""
+				"&7时之书自动发放  &b1分 &7· 时之砂 ×4"
+			]
+			dependencies: ["693C1ABE706CC055"]
+			tasks: [
+				{
+					id: "5800A2B3D0CB3305"
+					type: "advancement"
+					title: "时之书 · 吃掉五分钟"
+					advancement: "underneathtime:story/extend"
+					icon: "underneathtime:time_fragment"
+				}
+			]
+			rewards: [
+				{
+					id: "3A2509405CF6D23F"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "7428CF33FD5538F6"
+			title: "最小的一间银行"
+			subtitle: "&61-05  &7容器的底部"
+			icon: "underneathtime:hourglass_1"
+			x: 3.375d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"把沙子夹在两块玻璃之间，用六根木棍围成简易沙漏。在 JEI 的物品栏上按 &eR&r 查生产方法，按 &eU&r 查用途。"
+				""
+				"这只沙漏只装 60 秒，刚好够做一次安全演练。你可以提前开采、提前合成。核心进度会追认已经记录的步骤，每秒依次发放。"
+				""
+				"&7时之书自动发放  &b2分 &7· 沙子 ×4"
+			]
+			dependencies: ["2F0385B3D3681E38"]
+			tasks: [
+				{
+					id: "483CA2AAC08870D1"
+					type: "advancement"
+					title: "时之书 · 容器的底部"
+					advancement: "underneathtime:story/hourglass_1"
+					icon: "underneathtime:hourglass_1"
+				}
+			]
+			rewards: [
+				{
+					id: "2DB47E72DED16855"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "619EEE6DA9C2F249"
+			title: "借给明天一分钟"
+			subtitle: "&61-06  &7替未来的自己保管"
+			icon: "underneathtime:hourglass_1"
+			x: 1.125d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"手持沙漏，&b潜行右击&r存入最多 60 秒。等任务记录后，&b普通右击&r可一次取回。账户至少要保留一秒。"
+				""
+				"器内的时间不计入死亡扣款。沙漏本身可能掉落，长期积蓄可以放在时之书的银行里。余额很低时先取钱，别等警报替你决定。"
+				""
+				"&7时之书自动发放  &b5分 &7· 紫水晶碎片 ×4"
+			]
+			dependencies: ["7428CF33FD5538F6"]
+			tasks: [
+				{
+					id: "0041F2AC292216FF"
+					type: "advancement"
+					title: "时之书 · 替未来的自己保管"
+					advancement: "underneathtime:story/store"
+					icon: "underneathtime:hourglass_1"
+				}
+			]
+			rewards: [
+				{
+					id: "6E6103A8FAD4E918"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "15842D65D8F08B29"
+			title: "第一声来自地下的钟"
+			subtitle: "&61-07  &7石英里的钟声"
+			icon: "underneathtime:time_crystal"
+			x: -1.125d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"备好 &64 份时之砂和 1 枚紫水晶碎片&r，合成时之晶体。前面已收到一份试料。以后开采时砂矿，或用紫水晶碎片与红石粉补做。"
+				""
+				"先把第一批做成晶体。祭坛也会用散砂，至少另留两份。箱子分成「砂」「晶」「备用」三格，夜班的自己会感谢你。"
+				""
+				"&7时之书自动发放  &b10分 &7· 红石粉 ×8"
+			]
+			dependencies: ["619EEE6DA9C2F249"]
+			tasks: [
+				{
+					id: "4E139D4A97742D71"
+					type: "advancement"
+					title: "时之书 · 石英里的钟声"
+					advancement: "underneathtime:story/time_crystal"
+					icon: "underneathtime:time_crystal"
+				}
+			]
+			rewards: [
+				{
+					id: "58DB75FA6A124265"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "6ADB824DB5EA5E84"
+			title: "给第一站盖章"
+			subtitle: "&61-08  &7学徒的第一块黄铜"
+			icon: "underneathtime:brass_plate"
+			x: -3.375d
+			y: 1.25d
+			shape: "diamond"
+			size: 1.5d
+			description: [
+				"在工作台把铜锭和金粒制成黄铜压板。金锭可拆成金粒，先留四锭黄金做原版时钟。黄铜压板、石砖和时钟很快就会一起用到。"
+				""
+				"后面改用空间辊压机，2 铜锭配 1 金粒可出 4 块板。收好这批手工作品，下一站我们要在露天搭一座观测台。"
+				""
+				"&7时之书自动发放  &b5分 &7· 铜锭 ×6"
+			]
+			dependencies: ["15842D65D8F08B29"]
+			tasks: [
+				{
+					id: "38A07C7295DBBBE7"
+					type: "advancement"
+					title: "时之书 · 学徒的第一块黄铜"
+					advancement: "underneathtime:story/brass_plate"
+					icon: "underneathtime:brass_plate"
+				}
+			]
+			rewards: [
+				{
+					id: "4F6A9C70A45B0047"
+					type: "xp"
+					xp: 22
+				}
+				{
+					id: "023A0C90B4EC044D"
+					type: "item"
+					item: "minecraft:stone_bricks"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "53A23393CCC4445A"
+			title: "别把两本书弄混了"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "ftbquests:book"
+			x: -3.375d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"检查随车行李，确认有一本 FTB 任务书。默认按 &eM&r 也能打开。丢失后用普通书和石头无序合成，也可以从背包左上角的任务按钮进入。"
+				""
+				"核心的时之书可用 &e/ut&r 直接打开。组队会分享 FTB 进度，每个人仍需自己签约、记录星象并完成时之书的行程。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "68335EAF6D519095"
+					type: "item"
+					item: "ftbquests:book"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			rewards: [
+				{
+					id: "1F6522060B6C9FC1"
+					type: "item"
+					item: "minecraft:paper"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "163AD0669FAAFE0D"
+			title: "渡口的另一面"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:oak_sign"
+			x: -1.125d
+			y: -3.45d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"从矿港落点向北走到 &e13 110 357&r，看一眼通往白陶城的旧渡口。你站在牌子附近就能完成。"
+				""
+				"旧价六小时。这里不要求买票。想去野外，请回头找免费的出城牌。"
+			]
+			dependencies: ["4D95622027D9DAE4"]
+			tasks: [
+				{
+					id: "531281A5D8559E05"
+					type: "location"
+					title: "走近旧渡口"
+					dimension: "underneathtime:world"
+					ignore_dimension: false
+					position: [I; 9, 106, 353]
+					size: [I; 9, 7, 9]
+				}
+			]
+			rewards: [
+				{
+					id: "1583D89356194AED"
+					type: "item"
+					item: "minecraft:oak_sign"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "72A302036F21CF94"
+			title: "一只不能卖的桶"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:barrel"
+			x: 1.125d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"做一只木桶把工具和建材分开。回收系统只会从普通背包里凑单，桶里的材料会留下。"
+				""
+				"给木桶贴一张「下一班车」的牌子。每次交货前先留一批木材和圆石，省去回头补货。"
+			]
+			dependencies: ["693C1ABE706CC055"]
+			tasks: [
+				{
+					id: "1B95CDC92BD2267A"
+					type: "item"
+					item: "minecraft:barrel"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			rewards: [
+				{
+					id: "70BEF2C8124245E7"
+					type: "item"
+					item: "minecraft:oak_planks"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "638BA9C8767A718B"
+			title: "在警报响起之前"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:shield"
+			x: 3.375d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"用木板和一块铁锭制作盾牌。保护期结束后，跌入洞穴比少挖一块矿更昂贵。"
+				""
+				"普通死亡会按比例失去部分余额。死亡地点有回声时，靠近可取回损失的一部分。先遮住箭，再看坐标。"
+			]
+			dependencies: ["2F0385B3D3681E38"]
+			tasks: [
+				{
+					id: "1971E1711D6795A0"
+					type: "item"
+					item: "minecraft:shield"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			rewards: [
+				{
+					id: "30704057C0D60978"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "5BF6C747ED69A594"
+			title: "炉前留一个空位"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:glass"
+			x: 3.375d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"收集 12 块玻璃，包含祭坛供物、容器和导管的试制用量。不必交出它们。"
+				""
+				"做成玻璃板后不能直接当祭坛供物。留一格装整块玻璃，尤其别把最后两块都拿去装窗。"
+			]
+			dependencies: ["7428CF33FD5538F6"]
+			tasks: [
+				{
+					id: "61436CA90822CEB5"
+					type: "item"
+					item: "minecraft:glass"
+					count: 12L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			rewards: [
+				{
+					id: "074A496E7EA0EB05"
+					type: "item"
+					item: "minecraft:sand"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "317AF7D312FA5160"
+			title: "石头里的保险箱"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:iron_ingot"
+			x: 1.125d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"把粗铁烧成铁锭，拿在手里触发原版冶炼进度。别急着把铁都做成工具。"
+				""
+				"时之书银行按 10 分钟、1 小时、6 小时和 1 天存取。存款不会自动填进余额。开矿前估一估回程需要多少时间。"
+			]
+			dependencies: ["619EEE6DA9C2F249"]
+			tasks: [
+				{
+					id: "73CEB6A20A7E469C"
+					type: "advancement"
+					title: "完成原版进度「来硬的」"
+					advancement: "minecraft:story/smelt_iron"
+					icon: "minecraft:iron_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "12A53F2EDE458E91"
+					type: "item"
+					item: "minecraft:coal"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "20D760FAD8578913"
+			title: "砂与矿脉"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:time_sand"
+			x: -1.125d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"攒起 6 份未结晶的时之砂。前两份给第一束光，余下四份留给晶体。"
+				""
+				"遇到紫水晶洞，只取成熟晶簇，保留母岩继续生长。以后用磨粉机还能把一片碎片磨成三份时之砂。"
+			]
+			dependencies: ["15842D65D8F08B29"]
+			tasks: [
+				{
+					id: "1BD5DEF75EBD2F0E"
+					type: "item"
+					item: "underneathtime:time_sand"
+					count: 6L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			rewards: [
+				{
+					id: "6F1B510646DB1DCA"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "50FFC78ED59F56ED"
+			title: "一只会走的指南针"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:compass"
+			x: -3.375d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"留 4 块铁锭与一撮红石粉做指南针。它是星盘的心轴，在非主世界不必靠它辨方向。"
+				""
+				"完成后直接拿去做星盘即可。短暂拿过的材料会留下这条进度。"
+			]
+			dependencies: ["6ADB824DB5EA5E84"]
+			tasks: [
+				{
+					id: "20F5F6B43A483C0A"
+					type: "advancement"
+					title: "取得过指南针"
+					advancement: "underneathtime:line/compass"
+					icon: "minecraft:compass"
+				}
+			]
+			rewards: [
+				{
+					id: "0370734BD221DADD"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 3
+				}
+			]
+		}
+	]
+}

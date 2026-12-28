@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "entry_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_boots"
+            ],
+            "nbt": "{UTAbyssDial:{Inlays:[{id:\"underneathtime:module_jump\"},{id:\"underneathtime:module_speed\"}]}}"
+          }
+        ]
+      }
+    }
+  }
+}

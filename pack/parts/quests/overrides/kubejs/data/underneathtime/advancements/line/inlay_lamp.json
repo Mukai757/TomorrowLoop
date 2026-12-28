@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "entry_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_helmet"
+            ],
+            "nbt": "{UTAbyssDial:{Inlays:[{id:\"underneathtime:module_lantern\"},{id:\"underneathtime:module_haste\"}]}}"
+          }
+        ]
+      }
+    }
+  }
+}

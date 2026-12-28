@@ -1,0 +1,669 @@
+{
+	id: "448CAB36E237B9A5"
+	filename: "astral_mana"
+	group: "1D2C5A1FE1415435"
+	order_index: 40
+	title: "池边星历"
+	subtitle: ["从一朵白雏菊起步，把魔力送到祭坛。让星盘记录的第一束光落在稻穗上。"]
+	icon: "kubejs:astral_ephemeris"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: -6.0d
+			y: -2.2d
+			width: 3.0d
+			height: 1.25d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/astral_mana.png"
+			alpha: 228
+		}
+	]
+	quest_links: [
+		{
+			id: "75D91D6CCBB1CF43"
+			linked_quest: "38851339BFCFBB63"
+			x: 0.0d
+			y: 3.8d
+			size: 1.05d
+			shape: "rsquare"
+		}
+		{
+			id: "041375D35C0E01DA"
+			linked_quest: "27EF98602B517289"
+			x: 8.0d
+			y: 2.2d
+			size: 1.05d
+			shape: "rsquare"
+		}
+	]
+	quests: [
+		{
+			id: "14CE672FD8023558"
+			title: "夹着树叶的辞典"
+			icon: "botania:lexicon"
+			x: -8.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.25d
+			description: [
+				"一本书和一株树苗合出植物魔法辞典。挑一块离农田不远的空地，中间留水，旁边给发射器留条没有遮挡的直线。"
+				"一路捡白色、棕色、红色、淡灰色的神秘花。花放进合成格能拆出花瓣。颜色不够就去翻辞典里的花肥条目。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "7DF9E9BDE8E1D513"
+					type: "advancement"
+					title: "曾取得植物魔法辞典"
+					advancement: "underneathtime:astral/lexicon"
+					icon: "botania:lexicon"
+				}
+			]
+			rewards: [
+				{
+					id: "5440DB4713EDC5C8"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 4
+				}
+				{
+					id: "29F185E73F29B19C"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "5317203A7772DA6E"
+			title: "六块圆石围一片花瓣"
+			icon: "botania:apothecary_default"
+			x: -6.0d
+			y: 0.0d
+			description: [
+				"合出普通圆石花药台，放在水源旁。用水桶给它灌满，再把配方要求的花瓣和材料一件件丢进去。"
+				"等台上显示配方已齐，再投一粒小麦种子收尾。每做完一份，记得补水。"
+			]
+			dependencies: ["14CE672FD8023558"]
+			tasks: [
+				{
+					id: "7A630189FC13C3A7"
+					type: "advancement"
+					title: "曾取得花药台"
+					advancement: "underneathtime:astral/apothecary_default"
+					icon: "botania:apothecary_default"
+				}
+			]
+			rewards: [
+				{
+					id: "679E448E4B2E279E"
+					type: "item"
+					item: "minecraft:wheat_seeds"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "44A2DE80460D6C4F"
+			title: "白雏菊的八个座位"
+			icon: "botania:pure_daisy"
+			x: -4.0d
+			y: 0.0d
+			description: [
+				"四片白色神秘花瓣，最后一粒种子。把白雏菊栽到能种花的地面，花的同一高度留出一圈八个空位。"
+				"四块石头、四段原木先试一圈。圆石需要先烧成石头。想一次多做些，就并排摆两朵，别让加工区重叠。"
+			]
+			dependencies: ["5317203A7772DA6E"]
+			tasks: [
+				{
+					id: "3FBE6B2961393EA7"
+					type: "advancement"
+					title: "曾取得白雏菊"
+					advancement: "underneathtime:astral/pure_daisy"
+					icon: "botania:pure_daisy"
+				}
+			]
+			rewards: [
+				{
+					id: "0FECE9D1C96898AE"
+					type: "item"
+					item: "minecraft:stone"
+					count: 4
+				}
+				{
+					id: "580909BCCAF2EC53"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7AC605A23ACB8D63"
+			title: "第一分钟的收成"
+			icon: "botania:livingwood_log"
+			x: -2.0d
+			y: 0.0d
+			description: [
+				"待在白雏菊附近约一分钟，看到材质变了再收。活木留给法杖和发射器，活石用来砌池、修祭坛和完成每一轮符文。"
+				"第一圈只够试手。建议把原木和石头各加工十几块，按箱分开。"
+			]
+			dependencies: ["44A2DE80460D6C4F"]
+			tasks: [
+				{
+					id: "72CB93D48C70DA4C"
+					type: "advancement"
+					title: "曾取得活木原木"
+					advancement: "underneathtime:astral/livingwood_log"
+					icon: "botania:livingwood_log"
+				}
+				{
+					id: "21B54B7639DFA286"
+					type: "advancement"
+					title: "曾取得活石"
+					advancement: "underneathtime:astral/livingrock"
+					icon: "botania:livingwood_log"
+				}
+			]
+			rewards: [
+				{
+					id: "02E5486FDF3A714E"
+					type: "item"
+					item: "minecraft:stone"
+					count: 8
+				}
+				{
+					id: "60F1F983E8375C4B"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "0D01A1F1DDF05D20"
+			title: "把光束调直"
+			icon: "botania:twig_wand"
+			x: -2.0d
+			y: -2.2d
+			description: [
+				"两段活木原木斜放，做出活木枝。三枝加两片任意颜色的神秘花瓣即可组装森林法杖。"
+				"手持时看向魔力设备读储量。绑定模式下潜行右击发射器，再潜行右击目标池，让两者之间的光路畅通。"
+			]
+			dependencies: ["7AC605A23ACB8D63"]
+			tasks: [
+				{
+					id: "6BBB781820A96023"
+					type: "advancement"
+					title: "曾取得森林法杖"
+					advancement: "underneathtime:astral/twig_wand"
+					icon: "botania:twig_wand"
+				}
+			]
+			rewards: [
+				{
+					id: "6B0B0E0DA87B4C55"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "6B2C4075EF0B4882"
+			title: "锅炉开出一朵花"
+			icon: "botania:endoflame"
+			x: -4.0d
+			y: 2.1d
+			description: [
+				"给花药台补水，投两片棕色、一片红色和一片淡灰色神秘花瓣，最后加种子。把火红莲种在发射器旁。"
+				"先丢一块木炭就好。它一次只吃一件燃料，烧完才吃下一件。用漏斗花自动收货时，把燃料投放区和收货区隔开。"
+			]
+			dependencies: ["5317203A7772DA6E"]
+			tasks: [
+				{
+					id: "47236FD8D252F1B4"
+					type: "advancement"
+					title: "曾取得火红莲"
+					advancement: "underneathtime:astral/endoflame"
+					icon: "botania:endoflame"
+				}
+			]
+			rewards: [
+				{
+					id: "2578CE20CEB64677"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "6E8B5682F8620EE7"
+			title: "从火红莲到魔力池"
+			icon: "botania:mana_pool"
+			x: 0.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"用五块活石拼出魔力池。六段活木原木、一块铜锭与一片神秘花瓣做发射器。排成&b火红莲 → 发射器 → 魔力池&r。"
+				"用森林法杖查看绑定和池内储量。看见光束飞出，池底仍不涨？站到发射器侧面，看看光束是否撞在栏杆上。"
+			]
+			dependencies: [
+				"0D01A1F1DDF05D20"
+				"6B2C4075EF0B4882"
+			]
+			tasks: [
+				{
+					id: "0D5ABFA7431C14F2"
+					type: "advancement"
+					title: "曾取得魔力发射器"
+					advancement: "underneathtime:astral/mana_spreader"
+					icon: "botania:mana_pool"
+				}
+				{
+					id: "191B5978F08D3287"
+					type: "advancement"
+					title: "曾取得魔力池"
+					advancement: "underneathtime:astral/mana_pool"
+					icon: "botania:mana_pool"
+				}
+			]
+			rewards: [
+				{
+					id: "695F4C5084EE9515"
+					type: "item"
+					item: "minecraft:charcoal"
+					count: 6
+				}
+				{
+					id: "7E46EF66D0BC2478"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "2845D583A0DAF063"
+			title: "雨水凝在池底"
+			icon: "kubejs:astral_dewdrop"
+			x: 2.0d
+			y: 1.8d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"把一撮星露粉丢进储量足够的魔力池，消耗&b 900 魔力&r，捞起一枚星露晶滴。拿整朵晨露花试，会得到花肥。"
+				"饭卷、潮息粽、守夜团子、晨光纱和潮汐符印都能用到它。再往前，灌注室里也能做出晶滴。"
+			]
+			dependencies: [
+				"6E8B5682F8620EE7"
+				"38851339BFCFBB63"
+			]
+			tasks: [
+				{
+					id: "371CEC98DC442270"
+					type: "advancement"
+					title: "曾取得星露晶滴"
+					advancement: "underneathtime:astral/dewdrop"
+					icon: "kubejs:astral_dewdrop"
+				}
+			]
+			rewards: [
+				{
+					id: "6848FBEDBF94DD30"
+					type: "item"
+					item: "minecraft:glass"
+					count: 5
+				}
+				{
+					id: "6267E4D65A1CD94F"
+					type: "xp"
+					xp: 22
+				}
+			]
+		}
+		{
+			id: "54FC3EC07D9D381E"
+			title: "第二枚珍珠给魔力池"
+			icon: "botania:mana_pearl"
+			x: 0.0d
+			y: -2.2d
+			description: [
+				"先备六千魔力，往池里投入末影珍珠。还有余力就再放铁锭、红石粉，做魔力钢锭与魔力尘。"
+				"如果手里只有月晷稻穗，把整穗投入池子也能变成魔力尘。先看投影，再扔整组。"
+			]
+			dependencies: ["6E8B5682F8620EE7"]
+			tasks: [
+				{
+					id: "266C2384CEDBA84C"
+					type: "advancement"
+					title: "曾取得魔力珍珠"
+					advancement: "underneathtime:astral/mana_pearl"
+					icon: "botania:mana_pearl"
+				}
+			]
+			rewards: [
+				{
+					id: "44DF47A3FFBFC993"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1D200AB3D8CFAE39"
+			title: "闪电亮起再放活石"
+			icon: "botania:runic_altar"
+			x: 2.0d
+			y: -2.2d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"五块活石与魔力珍珠合成符文祭坛。另做一台发射器贴着魔力池，朝准祭坛。别把负责给池子充能的那台拆走。"
+				"手持材料逐项右击祭坛。集齐配方后等待它吸足魔力，见到闪电，朝顶上投一块活石，再用森林法杖右击完成。"
+				"&7未开始吸收魔力时，潜行空手右击可取回最后放入的一件。"
+			]
+			dependencies: ["54FC3EC07D9D381E"]
+			tasks: [
+				{
+					id: "3C4957FDE5C12559"
+					type: "advancement"
+					title: "曾取得符文祭坛"
+					advancement: "underneathtime:astral/runic_altar"
+					icon: "botania:runic_altar"
+				}
+			]
+			rewards: [
+				{
+					id: "01B8382A2C19CFBC"
+					type: "item"
+					item: "minecraft:stone"
+					count: 6
+				}
+				{
+					id: "6075D948F827C963"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "0613EBCF33EF30AA"
+			title: "一支钓竿换两道潮"
+			icon: "botania:rune_water"
+			x: 4.0d
+			y: -2.2d
+			description: [
+				"魔力尘、魔力钢锭、骨粉、甘蔗和一根钓鱼竿上坛。让发射器送入 5200 魔力，再走一遍活石和法杖的收尾步骤。"
+				"一批得到两枚水之符文。需要连续开炉时，先备齐背包里的材料，再尝试完工后立即空手右击祭坛复用上次配料。"
+			]
+			dependencies: ["1D200AB3D8CFAE39"]
+			tasks: [
+				{
+					id: "5B19D89217567D84"
+					type: "advancement"
+					title: "曾取得水之符文"
+					advancement: "underneathtime:astral/rune_water"
+					icon: "botania:rune_water"
+				}
+			]
+			rewards: [
+				{
+					id: "41FEC2EC7159EBD2"
+					type: "item"
+					item: "minecraft:string"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "5DEE1CB43B73D885"
+			title: "海岛和内陆的两张单子"
+			icon: "kubejs:astral_tide_rune"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"水之符文、星露晶滴、魔力尘、月珠米、空之尘上坛。最后一格二选一，海晶砂粒走海路，新生魔艺的水之精华走内陆路线。"
+				"两条路线分别需 7600 和 8400 魔力，每批都是两枚。&6符印是耗材&r，星历算片、四季种核、天幕织网各要一枚。"
+			]
+			dependencies: [
+				"0613EBCF33EF30AA"
+				"2845D583A0DAF063"
+			]
+			tasks: [
+				{
+					id: "5C1817D77D38425F"
+					type: "advancement"
+					title: "曾取得潮汐符印"
+					advancement: "underneathtime:astral/tide_rune"
+					icon: "kubejs:astral_tide_rune"
+				}
+			]
+			rewards: [
+				{
+					id: "2E178A6EDE2C7C4E"
+					type: "item"
+					item: "minecraft:kelp"
+					count: 6
+				}
+				{
+					id: "7ADF851B6805EE77"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "46597EA41756C7D9"
+			title: "回主线借一束光"
+			icon: "underneathtime:moon_lens"
+			x: 4.0d
+			y: 2.2d
+			description: [
+				"白天在露天处手持星盘，校准三环，记录&6曙光&r。把时流祭坛放在露天下，东南西北各隔一个空格放时砂基座。"
+				"四座分别放两份时之砂、两块玻璃，一座一件，顺序不限。最后手持钟右击中心，完成“第一束光”。这一炉出两枚月相透镜。"
+				"在时之书里核对余额，给仪式成本再多留一秒。"
+			]
+			dependencies: ["2845D583A0DAF063"]
+			tasks: [
+				{
+					id: "6E107F6B27ED2A24"
+					type: "advancement"
+					title: "曾取得月相透镜"
+					advancement: "underneathtime:astral/moon_lens"
+					icon: "underneathtime:moon_lens"
+				}
+			]
+			rewards: [
+				{
+					id: "65D758F31CB925B5"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 3
+				}
+				{
+					id: "1C249E7EF239326E"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "2C610F2C41489FD5"
+			title: "织星机里的金属"
+			icon: "underneathtime:chrono_ingot"
+			x: 6.0d
+			y: 2.2d
+			description: [
+				"把一枚时间钻石和两份空间合金送入织星机。先让机器具备电力和所需时间，等这轮完成收两块时锭。"
+				"旁边预留一条通往符文祭坛的路。这里拿一块做算片，第二块留给“长夜星核”。"
+			]
+			dependencies: ["46597EA41756C7D9"]
+			tasks: [
+				{
+					id: "6EC3DBDCCE7D00E8"
+					type: "advancement"
+					title: "曾取得时锭"
+					advancement: "underneathtime:astral/chrono_ingot"
+					icon: "underneathtime:chrono_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "250742A54650F49A"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "28A4881DB8F848F9"
+			title: "星历恰好翻到今天"
+			icon: "kubejs:astral_ephemeris"
+			x: 8.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.45d
+			description: [
+				"回到植物魔法的符文祭坛。放时锭、月相透镜、潮汐符印、魔力钻石、魔源宝石和魔力玻璃。充入&b 16000 魔力&r，补活石，敲法杖，一次出两片。"
+				"手持一片右击月晷稻或晨露花丛，可以读到成熟度、光照、土壤和间作状态。用它找出缺光的一格，读数不会消耗算片。"
+				"另一片留给“八座天幕”。多出来的算片可以在附魔装置里批量刻录升阳或落月的仪式之板。"
+			]
+			dependencies: [
+				"5DEE1CB43B73D885"
+				"2C610F2C41489FD5"
+				"27EF98602B517289"
+			]
+			tasks: [
+				{
+					id: "61E050A116AA8688"
+					type: "advancement"
+					title: "曾取得星历算片"
+					advancement: "underneathtime:astral/ephemeris"
+					icon: "kubejs:astral_ephemeris"
+				}
+			]
+			rewards: [
+				{
+					id: "133CDBA90413508A"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 4
+				}
+				{
+					id: "631C7E748CA1A7AF"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "6F3D44C3BCF2D173"
+			title: "另有一种花偏爱夜色"
+			icon: "underneathtime:chronostice"
+			x: -4.0d
+			y: 4.2d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"一份时间碎片、一份时之砂和一朵蒲公英能合出时隙花。把它栽在泥土上，夜里更容易成熟。亮起来后空手右击采一到两片花瓣，植株留下再长。"
+				"将花瓣加进花药台，跟着 JEI 的星圃育种配方，能一次拿四粒月晷稻种或晨露花种。记得用普通种子收尾。"
+			]
+			dependencies: ["6B2C4075EF0B4882"]
+			tasks: [
+				{
+					id: "5A1EC4C4199FDD5E"
+					type: "advancement"
+					title: "曾取得时隙花瓣"
+					advancement: "underneathtime:astral/chronostice_petals"
+					icon: "underneathtime:chronostice"
+				}
+			]
+			rewards: [
+				{
+					id: "6403E157BF22E3F8"
+					type: "item"
+					item: "minecraft:dandelion"
+					count: 3
+				}
+				{
+					id: "38354B6C0B54B5ED"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "1DF1A6E5527CB356"
+			title: "春天在祭坛多留一刻"
+			icon: "botania:rune_spring"
+			x: 6.0d
+			y: -2.2d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"按 JEI 另做火之符文。水、火两枚符文加树苗、月晷稻穗、晨露花和时隙花瓣，祭坛吸收 8500 魔力后，收尾换来春之符文。"
+				"也可以沿用三株树苗加小麦的老方子。别把最后一株至高木树苗用掉，魔艺工坊还需要木料。"
+			]
+			dependencies: ["0613EBCF33EF30AA"]
+			tasks: [
+				{
+					id: "0061AC159FD9010A"
+					type: "advancement"
+					title: "曾取得春之符文"
+					advancement: "underneathtime:astral/rune_spring"
+					icon: "botania:rune_spring"
+				}
+			]
+			rewards: [
+				{
+					id: "621023C6B4528081"
+					type: "item"
+					item: "minecraft:oak_sapling"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "562D888EA1C890F6"
+			title: "让花照顾花"
+			icon: "botania:agricarnation"
+			x: 8.0d
+			y: -2.2d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"红石粉加剪下来的草或蕨做红石根。花药台里放红石根、春之符文、黄绿色与绿色神秘花瓣、晨露花和星露晶滴，用种子收尾。"
+				"把康乃馨栽在试验田边，绑定有储量的魔力池。它消耗魔力帮附近植物生长，先观察几轮，再决定要不要扩建。"
+			]
+			dependencies: ["1DF1A6E5527CB356"]
+			tasks: [
+				{
+					id: "32439AB97379B372"
+					type: "advancement"
+					title: "曾取得田园康乃馨"
+					advancement: "underneathtime:astral/agricarnation"
+					icon: "botania:agricarnation"
+				}
+			]
+			rewards: [
+				{
+					id: "032AC3F1FD40F26F"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 6
+				}
+				{
+					id: "2B751E4167E7DD10"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+	]
+}

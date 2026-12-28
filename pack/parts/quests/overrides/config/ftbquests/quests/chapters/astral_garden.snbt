@@ -1,0 +1,675 @@
+{
+	id: "6D387C9C95F8B56E"
+	filename: "astral_garden"
+	group: "4B25260C5073F0F1"
+	order_index: 40
+	title: "星圃食堂"
+	subtitle: ["在同一条田埂两侧种下月晷稻和晨露花。把收成留一半给远行，一半给魔法工坊。"]
+	icon: "kubejs:astral_field_roll"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: -5.0d
+			y: -4.0d
+			width: 3.0d
+			height: 1.25d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/astral_garden.png"
+			alpha: 228
+		}
+	]
+	quest_links: [
+		{
+			id: "36A3F212B6A26F1A"
+			linked_quest: "2845D583A0DAF063"
+			x: 6.0d
+			y: 5.5d
+			size: 1.05d
+			shape: "rsquare"
+		}
+		{
+			id: "15856188ABC5CC50"
+			linked_quest: "274182599EBECA38"
+			x: 8.0d
+			y: 5.5d
+			size: 1.05d
+			shape: "rsquare"
+		}
+	]
+	quests: [
+		{
+			id: "419215F8ECCF83D2"
+			title: "我把灶台搬到了田边"
+			icon: "farmersdelight:cutting_board"
+			x: -8.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.25d
+			description: [
+				"两根木棍、四块木板做一块砧板。把它放在露天，手持食材右击放下，再用刀右击切开。铁锭和木棍能做一把铁刀。"
+				"&e先别急着烧掉背包里的草秆。&r它既能堆肥，后面也能用来压纸。"
+				"这一章会记住你拿到过的材料。先下地，再翻任务书，照样能交差。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "5F323983E78EB889"
+					type: "advancement"
+					title: "曾取得砧板"
+					advancement: "underneathtime:astral/cutting_board"
+					icon: "farmersdelight:cutting_board"
+				}
+			]
+			rewards: [
+				{
+					id: "4EED8ECB5D0264AD"
+					type: "item"
+					item: "minecraft:wheat_seeds"
+					count: 4
+				}
+				{
+					id: "2809DD98B2711677"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "72BBA59F51410758"
+			title: "水里捞回第一把稻"
+			icon: "farmersdelight:rice"
+			x: -6.0d
+			y: -1.8d
+			description: [
+				"到水边找野生稻米。收来的稻米穗放上砧板，用刀脱粒，能同时得到稻米和草秆。"
+				"普通稻米留一份作水田种源。月晷稻另有自己的种子，生长在锄好的耕地上。"
+			]
+			dependencies: ["419215F8ECCF83D2"]
+			tasks: [
+				{
+					id: "67C6B227F06AFE43"
+					type: "advancement"
+					title: "曾取得稻米"
+					advancement: "underneathtime:astral/rice"
+					icon: "farmersdelight:rice"
+				}
+			]
+			rewards: [
+				{
+					id: "27F0A887536BC8A7"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1E8EF81BD06803A1"
+			title: "月光落在旱地上"
+			icon: "kubejs:astral_moonrice_seed"
+			x: -4.0d
+			y: -1.8d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"紫水晶碎片和红石粉合出两份&b时之砂&r。取一份，与稻米、小麦种子和另一枚紫水晶碎片一起合成两颗稻种。"
+				"在水源旁锄地，种下第一行。留出隔壁一行，与晨露花共用。夜里也想让稻子长，就在田边补光。"
+			]
+			dependencies: ["72BBA59F51410758"]
+			tasks: [
+				{
+					id: "326D2D48E7C74FFB"
+					type: "advancement"
+					title: "曾取得月晷稻种"
+					advancement: "underneathtime:astral/moonrice_seed"
+					icon: "kubejs:astral_moonrice_seed"
+				}
+			]
+			rewards: [
+				{
+					id: "076927AE2409DC49"
+					type: "item"
+					item: "minecraft:torch"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "1D2291DF29678134"
+			title: "两把红石夹一颗珍珠"
+			icon: "underneathtime:space_dust"
+			x: -6.0d
+			y: 1.8d
+			description: [
+				"把一颗末影珍珠和两份红石粉摆在工作台里，换回两份空之尘。留一份育种，另一份能在符文祭坛里唤潮。"
+				"先攒齐蒲公英和矢车菊。草地上撒骨粉可以试试当地的花种。"
+			]
+			dependencies: ["419215F8ECCF83D2"]
+			tasks: [
+				{
+					id: "50321838CBE67339"
+					type: "advancement"
+					title: "曾取得空之尘"
+					advancement: "underneathtime:astral/space_dust"
+					icon: "underneathtime:space_dust"
+				}
+			]
+			rewards: [
+				{
+					id: "5514A764F7E44F84"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "2D8FCB61EB7FA75A"
+			title: "太阳醒来前的花"
+			icon: "kubejs:astral_dawnflower_seed"
+			x: -4.0d
+			y: 1.8d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"把空之尘、蒲公英、矢车菊和小麦种子混合，得到两枚晨露花种。种到月晷稻正旁边，斜对角的植株够不着彼此。"
+				"你会看到两条田垄一起提速。给两种作物的生长格都留出&6至少 9 级光照&r。"
+			]
+			dependencies: ["1D2291DF29678134"]
+			tasks: [
+				{
+					id: "56D0DD1E0C0BD51A"
+					type: "advancement"
+					title: "曾取得晨露花种"
+					advancement: "underneathtime:astral/dawnflower_seed"
+					icon: "kubejs:astral_dawnflower_seed"
+				}
+			]
+			rewards: [
+				{
+					id: "62800E51C2616B35"
+					type: "item"
+					item: "minecraft:sugar_cane"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "0A94E9A5A6BA1306"
+			title: "稻子低头，花开三朵"
+			icon: "kubejs:astral_moonrice_head"
+			x: -2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"稻穗泛白、晨露花丛开出三朵金粉色的花，就是成熟的信号。&e空手右击可收割留苗&r，想移栽也能打掉成熟植株，捡回种子再种。"
+				"两种作物成熟后各自保底有一份收成，另有 35% 机会再出一份。单独把穗或花放进合成格，能换回对应种子。"
+			]
+			dependencies: [
+				"1E8EF81BD06803A1"
+				"2D8FCB61EB7FA75A"
+			]
+			tasks: [
+				{
+					id: "114B820776015390"
+					type: "advancement"
+					title: "曾取得月晷稻穗"
+					advancement: "underneathtime:astral/moonrice_head"
+					icon: "kubejs:astral_moonrice_head"
+				}
+				{
+					id: "7FCA5C507C71DFB7"
+					type: "advancement"
+					title: "曾取得晨露花"
+					advancement: "underneathtime:astral/dew_blossom"
+					icon: "kubejs:astral_moonrice_head"
+				}
+			]
+			rewards: [
+				{
+					id: "74240FB70C6E7E82"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 4
+				}
+				{
+					id: "4586C1CCF7DD5862"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "38851339BFCFBB63"
+			title: "砧板的两头"
+			icon: "kubejs:astral_pearl_rice"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"砧板上，一穗得两粒月珠米和一根草秆，一朵花得两份星露粉。这里最值钱的是那把刀，尽量别磨坏。"
+				"已经学会新生魔艺的&d粉碎&r了？把穗或花丢在地上，朝掉落物施法，主产物能出三份，代价是没有草秆。"
+			]
+			dependencies: ["0A94E9A5A6BA1306"]
+			tasks: [
+				{
+					id: "5D48258A8A9439CE"
+					type: "advancement"
+					title: "曾取得月珠米"
+					advancement: "underneathtime:astral/pearl_rice"
+					icon: "kubejs:astral_pearl_rice"
+				}
+				{
+					id: "6E2CDF6074CB5259"
+					type: "advancement"
+					title: "曾取得星露粉"
+					advancement: "underneathtime:astral/pollen"
+					icon: "kubejs:astral_pearl_rice"
+				}
+			]
+			rewards: [
+				{
+					id: "69A1F056A19A125C"
+					type: "item"
+					item: "minecraft:iron_nugget"
+					count: 5
+				}
+				{
+					id: "058459DF889A6C25"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7F37B198A7181D38"
+			title: "给田地也备一餐"
+			icon: "farmersdelight:organic_compost"
+			x: 0.0d
+			y: -2.2d
+			description: [
+				"取泥土、两根草秆、两份骨粉、稻穗、晨露花、星露粉和树皮各就各位。树皮可以在砧板上用斧头处理原木取得。"
+				"将有机肥料作为方块放在水边，留出日照。旁边有蘑菇也能帮上忙。去忙一顿饭的工夫，再回来看看。"
+			]
+			dependencies: ["38851339BFCFBB63"]
+			tasks: [
+				{
+					id: "46DA14F152F10EE6"
+					type: "advancement"
+					title: "曾取得有机肥料"
+					advancement: "underneathtime:astral/organic_compost"
+					icon: "farmersdelight:organic_compost"
+				}
+			]
+			rewards: [
+				{
+					id: "5FD26D4497F926E5"
+					type: "item"
+					item: "minecraft:brown_mushroom"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "61CC8E81A96E5DCF"
+			title: "沃土有两种去处"
+			icon: "farmersdelight:rich_soil"
+			x: 2.0d
+			y: -2.2d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"等有机肥料自然转化，再挖起一块沃土。先把一块原样收进仓库，后面附魔装置的中央就要用它。"
+				"其余沃土用锄头翻成沃土耕地。光照充足时，每次自身随机刻的生长概率为 1/6。间作或沃土任选其一是 1/3，两者兼具为 1/2。"
+			]
+			dependencies: ["7F37B198A7181D38"]
+			tasks: [
+				{
+					id: "5BF869F0713F0DAF"
+					type: "advancement"
+					title: "曾取得沃土"
+					advancement: "underneathtime:astral/rich_soil"
+					icon: "farmersdelight:rich_soil"
+				}
+			]
+			rewards: [
+				{
+					id: "4BFC59E9610C8865"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 5
+				}
+				{
+					id: "32E277402EBC58F9"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "58365009FAB5FE37"
+			title: "只需八株的田间试验"
+			icon: "kubejs:astral_dew_blossom"
+			x: 4.0d
+			y: -3.4d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"挖一个 3×3 的小方田，中心留给水。四个角落种月晷稻，四条边的中点种晨露花。试试看，任意一株都正好邻着两株搭档。"
+				"改造时尽量让四角用沃土、四边用常土，留着做对照。以后拿到星历算片，再回来右击两格核对读数。"
+				"&7亲手摆完这块小田后，勾选本项。"
+			]
+			dependencies: ["61CC8E81A96E5DCF"]
+			tasks: [
+				{
+					id: "50565FBD3FCAA978"
+					type: "checkmark"
+					title: "已完成这项实践"
+				}
+			]
+			rewards: [
+				{
+					id: "5AF3F48A40483D92"
+					type: "item"
+					item: "minecraft:lantern"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "5879855C11A11A75"
+			title: "锅底要有火"
+			icon: "farmersdelight:cooking_pot"
+			x: 2.0d
+			y: 0.0d
+			description: [
+				"备好五个铁锭、两块红砖、水桶和木锹，按 JEI 做出厨锅。锅下放燃烧的营火或炉灶，界面里亮起火苗才会工作。"
+				"六个食材格各认一项配料。遇到两份月珠米的配方，分成两个格子放。碗和玻璃瓶留给容器格。"
+			]
+			dependencies: ["38851339BFCFBB63"]
+			tasks: [
+				{
+					id: "1F3BF7E912B41CF4"
+					type: "advancement"
+					title: "曾取得厨锅"
+					advancement: "underneathtime:astral/cooking_pot"
+					icon: "farmersdelight:cooking_pot"
+				}
+			]
+			rewards: [
+				{
+					id: "6D4264957E95B4D2"
+					type: "item"
+					item: "minecraft:bowl"
+					count: 3
+				}
+				{
+					id: "774CD7E93A6A2D59"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "7F278F5DA1CBB65B"
+			title: "一碗热饭，一杯花酿"
+			icon: "farmersdelight:apple_cider"
+			x: 4.0d
+			y: -1.2d
+			description: [
+				"先单煮月珠米，备一只碗接米饭。接着把两个苹果分两格摆好，再加一撮星露粉，拿玻璃瓶收苹果酒。"
+				"热锅还有余温。多出来的米加鸡蛋、胡萝卜、洋葱做炒饭，或是换成两色蘑菇和马铃薯做蘑菇饭。"
+			]
+			dependencies: ["5879855C11A11A75"]
+			tasks: [
+				{
+					id: "045577F517E25A5B"
+					type: "advancement"
+					title: "曾取得米饭"
+					advancement: "underneathtime:astral/cooked_rice"
+					icon: "farmersdelight:apple_cider"
+				}
+				{
+					id: "49E21955EE201899"
+					type: "advancement"
+					title: "曾取得苹果酒"
+					advancement: "underneathtime:astral/apple_cider"
+					icon: "farmersdelight:apple_cider"
+				}
+			]
+			rewards: [
+				{
+					id: "3F96B3DBF97B6C1B"
+					type: "item"
+					item: "minecraft:apple"
+					count: 3
+				}
+				{
+					id: "10207D7199C35E75"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "23ADE4C6ED309792"
+			title: "两站之间吃完"
+			icon: "kubejs:astral_field_roll"
+			x: 4.0d
+			y: 1.2d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"月珠米、星露粉、卷心菜叶和胡萝卜各一份，出锅两个饭卷。砧板切一颗卷心菜能得到两片叶。"
+				"饿了再吃。饭卷咽得快，速度维持&b 90 秒&r，适合下车后最后一段赶路。星露晶滴那条配方还能一次做四个。"
+			]
+			dependencies: ["5879855C11A11A75"]
+			tasks: [
+				{
+					id: "7461FB5A641575BD"
+					type: "advancement"
+					title: "曾取得风行饭卷"
+					advancement: "underneathtime:astral/field_roll"
+					icon: "kubejs:astral_field_roll"
+				}
+			]
+			rewards: [
+				{
+					id: "579EDA94304BCCEF"
+					type: "item"
+					item: "farmersdelight:cabbage_seeds"
+					count: 2
+				}
+				{
+					id: "66D900D071FAFD72"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "61FA4E0AF5202C2B"
+			title: "星圃食堂开张"
+			icon: "farmersdelight:dumplings"
+			x: 6.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.45d
+			description: [
+				"两份月珠米、一捆小麦和一枚鸡蛋揉成三份面团。取一份，与整朵晨露花、洋葱、棕色蘑菇下锅，包出两只素饺子。"
+				"现在田边有主食、饮料和赶路的便当。想继续摆摊就看右边的告示牌，想去深海和下界，沿下方的夜班菜单走。"
+			]
+			dependencies: [
+				"7F278F5DA1CBB65B"
+				"23ADE4C6ED309792"
+			]
+			tasks: [
+				{
+					id: "6B2E01F9BD357637"
+					type: "advancement"
+					title: "曾取得饺子"
+					advancement: "underneathtime:astral/dumplings"
+					icon: "farmersdelight:dumplings"
+				}
+			]
+			rewards: [
+				{
+					id: "7CA22E4DC17C3569"
+					type: "item"
+					item: "minecraft:emerald"
+					count: 2
+				}
+				{
+					id: "4AFE08874EB6815F"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "68F7E47B5BDE147F"
+			title: "东门那块木牌"
+			icon: "minecraft:oak_sign"
+			x: 8.0d
+			y: 0.0d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"&62018 年 7 月 9 日，14:24:45。&r旧影里有人站在东门的踏板上，手里攥着一块木牌。今天轮到你写它。"
+				"在食堂口挂一块告示牌，写上本店的菜和一份你愿意收的价。留给下一位过路人一只饭卷。单人也可以寄给下一次远行的自己。"
+				"&7这块牌只记菜单。实际回收要看战忽局商店的品种、份量和余额。写好后勾选。"
+			]
+			dependencies: ["61FA4E0AF5202C2B"]
+			tasks: [
+				{
+					id: "7CC07276CD172FA6"
+					type: "checkmark"
+					title: "已完成这项实践"
+				}
+			]
+			rewards: [
+				{
+					id: "7E4218709602CCA3"
+					type: "item"
+					item: "minecraft:glow_ink_sac"
+					count: 1
+				}
+				{
+					id: "5C2FF5A5C9182F87"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "5AA1A38BE546B951"
+			title: "井下也能看清星图"
+			icon: "kubejs:astral_surveyor_pie"
+			x: 4.0d
+			y: 3.4d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"一份面团、一丛魔源浆果、一撮星露粉和一根金胡萝卜，下锅出两枚星莓酥。采浆果时多留几颗回家栽。"
+				"即使饱了也能吃，夜视持续&b两分钟&r。进矿洞前吃一块，仍记得照亮要住人的地方。"
+			]
+			dependencies: ["23ADE4C6ED309792"]
+			tasks: [
+				{
+					id: "17A0BEDF013F0F35"
+					type: "advancement"
+					title: "曾取得星莓酥"
+					advancement: "underneathtime:astral/surveyor_pie"
+					icon: "kubejs:astral_surveyor_pie"
+				}
+			]
+			rewards: [
+				{
+					id: "52AAD92C1234FC51"
+					type: "item"
+					item: "minecraft:coal"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3657A07C810D7549"
+			title: "河豚的第二份工作"
+			icon: "kubejs:astral_diver_ration"
+			x: 6.0d
+			y: 3.4d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"用刀把鳕鱼切片。厨锅里放月珠米、星露晶滴、海带、河豚和生鳕鱼片，得到两只潮息粽。拿到潮汐符印以后，换生鲑鱼片走五只一锅的船队配方。"
+				"下水前就能吃，水下呼吸持续&b三分钟&r。留一半时间返程，尤其是在沉船的舱底。"
+			]
+			dependencies: [
+				"5AA1A38BE546B951"
+				"2845D583A0DAF063"
+			]
+			tasks: [
+				{
+					id: "702F57B8D6266E6E"
+					type: "advancement"
+					title: "曾取得潮息粽"
+					advancement: "underneathtime:astral/diver_ration"
+					icon: "kubejs:astral_diver_ration"
+				}
+			]
+			rewards: [
+				{
+					id: "5B884A85A035374D"
+					type: "item"
+					item: "minecraft:prismarine_shard"
+					count: 2
+				}
+				{
+					id: "78FCE17E206F2E42"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "1AA3DF541C9E1B94"
+			title: "守夜人串起三个月亮"
+			icon: "kubejs:astral_watch_supper"
+			x: 8.0d
+			y: 3.4d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"月珠米、星露晶滴、岩浆膏、幻翼膜和洋葱下锅。手里有荒野膜翼、晨光纱和烈焰粉时，查 JEI 走四份的巡逻队配方。"
+				"&6抗火三分钟，缓降九十秒。&r走到一半就可能失去缓降。搭桥前先看效果栏，别把两只钟记成同一个。"
+			]
+			dependencies: ["3657A07C810D7549"]
+			tasks: [
+				{
+					id: "624A362546313296"
+					type: "advancement"
+					title: "曾取得守夜团子"
+					advancement: "underneathtime:astral/watch_supper"
+					icon: "kubejs:astral_watch_supper"
+				}
+			]
+			rewards: [
+				{
+					id: "7542697D8B96776E"
+					type: "item"
+					item: "minecraft:fire_charge"
+					count: 2
+				}
+				{
+					id: "5D7BB6C517C3D4B4"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+	]
+}

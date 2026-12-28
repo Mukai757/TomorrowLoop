@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "entry_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_pickaxe"
+            ],
+            "nbt": "{UTAbyssDial:{Inlays:[{id:\"underneathtime:module_width\"},{id:\"underneathtime:module_copy\"},{id:\"underneathtime:module_loop\"}]}}"
+          }
+        ]
+      }
+    }
+  }
+}

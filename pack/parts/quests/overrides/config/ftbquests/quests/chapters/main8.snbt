@@ -1,0 +1,762 @@
+{
+	id: "63AC36B9ACC0E61D"
+	filename: "main8"
+	group: "3CB78FCC8B2610CC"
+	order_index: 8
+	title: "第八章 · 开往所有明天"
+	subtitle: ["三城发来同一封电报。请在明天之前，造出一条能送昨天回家的环线。"]
+	icon: "utline:signal"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/main8.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2FE6C84031712FEF"
+			title: "凌晨零点，六张回执"
+			icon: "utline:timetable"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"你已写下第十三刻的结局。清晨，柜台上却出现了六张空白回执。背面有一行旧笔迹。"
+				"“每城送两趟货，回来找我。若我已下班，就让下一班车带你回家。”"
+				"打开&6/ring&r。每城交两种不同货单，拿齐三枚站印。具体坐标和选单在探索篇的三城联运局。本人需有站印和结局。"
+			]
+			dependencies: ["3C84CD8F013C222B"]
+			tasks: [
+				{
+					id: "30D1835598B79CBF"
+					type: "advancement"
+					title: "凌晨零点，六张回执"
+					advancement: "utline:line/licensed"
+					icon: "utline:timetable"
+				}
+			]
+			rewards: [
+				{
+					id: "1AC4E6F90529983C"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "05C946FE50630425"
+			title: "一份留在站里，一份随车"
+			icon: "kubejs:line_blackbox"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"制作旧车黑匣。每只要一个站点索引、一个 16k 存储组件、两个换线背板和一枚工程处理器，再装合金。第一只留给车站，第二只留给五号阵列。"
+				"&6现在就开机&r物质聚合器装入 64k 存储组件，设为奇点模式，提前做两枚普通奇点。仓储篇有产量估算。"
+			]
+			dependencies: ["2FE6C84031712FEF"]
+			tasks: [
+				{
+					id: "48FB0029C46AE205"
+					type: "advancement"
+					title: "曾获得 · 一份留在站里，一份随车"
+					advancement: "utline:practice/main8_box"
+					icon: "kubejs:line_blackbox"
+				}
+			]
+			rewards: [
+				{
+					id: "71BC5CCA27F2C416"
+					type: "xp"
+					xp: 110
+				}
+			]
+		}
+		{
+			id: "696889B463708B5D"
+			title: "第十三号始发站"
+			icon: "utline:signal"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"两枚报时钟夹站点索引。旧车黑匣左右是潮生铜锭。底排两个虚空框架夹一颗永恒之心。"
+				"在自己能建设的地方留七乘七平地。中心方块放在地面上，周围留路给电缆与时流。输入&6/ring signal&r随时重看俯视图。"
+			]
+			dependencies: ["05C946FE50630425"]
+			tasks: [
+				{
+					id: "22EBCCA0D2FFA761"
+					type: "advancement"
+					title: "曾获得 · 第十三号始发站"
+					advancement: "utline:practice/main8_station"
+					icon: "utline:signal"
+				}
+			]
+			rewards: [
+				{
+					id: "1D04B9D623977943"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "6E8F2D82D94C92CB"
+			title: "地面上的圆"
+			icon: "underneathtime:obsidian_bricks"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"以控制器为中心，向四边各数三格，圈出七乘七的中空方框。地基比控制器低一格，外圈四条边的中点各一块星砂嵌板，另二十格全用黑曜砖。"
+				"本项记录拿过这两种材料。实际摆放错误时空手右击控制器，它会标出第一个缺口。"
+			]
+			dependencies: ["696889B463708B5D"]
+			tasks: [
+				{
+					id: "488D8575124A2954"
+					type: "advancement"
+					title: "曾获得 · 地面上的圆"
+					advancement: "utline:practice/main8_foundation"
+					icon: "underneathtime:obsidian_bricks"
+				}
+			]
+			rewards: [
+				{
+					id: "6120982311E04B99"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "1E9CAAC1AE7DA429"
+			title: "四个角同时报时"
+			icon: "underneathtime:station_clock"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"四角的黑曜砖上各叠三层。从下到上为黄铜机壳、裂隙玻璃、报时钟，每种共四块。控制器放在第一层机壳的高度。"
+				"&6合计&r188400000 FE 和 457272000 mB 时流。容量放不下全部六段，边建边补。任意面可输入，长接电和时流两路。"
+				"&7自动化工厂可跳过中间件检测。首段试行完成会补记车站、黑匣和两层结构。"
+			]
+			dependencies: ["6E8F2D82D94C92CB"]
+			tasks: [
+				{
+					id: "20F6F04690F54168"
+					type: "advancement"
+					title: "曾获得 · 四个角同时报时"
+					advancement: "utline:practice/main8_clock"
+					icon: "underneathtime:station_clock"
+				}
+			]
+			rewards: [
+				{
+					id: "5A55942C887F0F9F"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "47EE9BA8C5C4B137"
+			title: "Ⅰ  ·  鸣笛试行"
+			icon: "kubejs:line_bogie"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"手持浮轨转向架，右击中央控制器。备好&62400000 FE，1080000 mB 时流&r。点火后等 20 秒，听矿港答复。"
+				"每段开工先扣资源。操作者要留在同维度 48 格内。中途离开或框架缺损会暂停，回来并修好即可续建。拆掉会退回在制部件，能量和时流不退。"
+			]
+			dependencies: ["1E9CAAC1AE7DA429"]
+			tasks: [
+				{
+					id: "782EC7F5707E29BD"
+					type: "advancement"
+					title: "Ⅰ  ·  鸣笛试行"
+					advancement: "utline:line/phase1"
+					icon: "kubejs:line_bogie"
+				}
+			]
+			rewards: [
+				{
+					id: "718D650FFA951C2B"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "1D61C7763062E7E8"
+			title: "Ⅱ  ·  贯通隧道"
+			icon: "kubejs:line_tunnel"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"白陶城有两条街连名字都一样，只隔着六个小时。今天，隧道会把那根线接起来。"
+				"递交折叠隧道锚，备好&66000000 FE，5184000 mB 时流&r。25 秒后检查记录。缺资源时手中部件会保留。"
+			]
+			dependencies: ["47EE9BA8C5C4B137"]
+			tasks: [
+				{
+					id: "714FA8B0063CE170"
+					type: "advancement"
+					title: "Ⅱ  ·  贯通隧道"
+					advancement: "utline:line/phase2"
+					icon: "kubejs:line_tunnel"
+				}
+			]
+			rewards: [
+				{
+					id: "7982A4267884D2A4"
+					type: "xp"
+					xp: 130
+				}
+			]
+		}
+		{
+			id: "0B2631E410B2186A"
+			title: "Ⅲ  ·  校准星图"
+			icon: "kubejs:line_ephemeron"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"昨夜星星比以往多了一颗。你把长满庄稼的夜空铺在掌心，发现它正向这里移动。"
+				"递交全天星历盘，备好&612000000 FE，15552000 mB 时流&r。30 秒后四相环城回电。"
+			]
+			dependencies: ["1D61C7763062E7E8"]
+			tasks: [
+				{
+					id: "6F180FCCA4DD9F7C"
+					type: "advancement"
+					title: "Ⅲ  ·  校准星图"
+					advancement: "utline:line/phase3"
+					icon: "kubejs:line_ephemeron"
+				}
+			]
+			rewards: [
+				{
+					id: "2D16E0693DF13734"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "5020A684CDF45A5C"
+			title: "Ⅳ  ·  列车长就位"
+			icon: "kubejs:line_conductor"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"把胸针别到旧制服上。衣袋里藏着一张边角泛白的纸，背后画了三座城。"
+				"备好&624000000 FE，31104000 mB 时流&r。36 秒后列车长接过控制台。缺铁木只需从暮色带回火炬浆果，按配方用联运戳换。"
+			]
+			dependencies: ["0B2631E410B2186A"]
+			tasks: [
+				{
+					id: "1FE42336ACEB198C"
+					type: "advancement"
+					title: "Ⅳ  ·  列车长就位"
+					advancement: "utline:line/phase4"
+					icon: "kubejs:line_conductor"
+				}
+			]
+			rewards: [
+				{
+					id: "42EBCA12F69516D0"
+					type: "xp"
+					xp: 180
+				}
+			]
+		}
+		{
+			id: "349A74B1402996DA"
+			title: "Ⅴ  ·  接通子午线"
+			icon: "kubejs:line_singularity"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"将子午线阵列放入等待了太久的接口。两枚普通奇点会在此消耗。别带量子缠绕态。"
+				"备好&648000000 FE，93312000 mB 时流&r。45 秒后，所有人都数到了十二。"
+			]
+			dependencies: ["5020A684CDF45A5C"]
+			tasks: [
+				{
+					id: "26DCB586FC789442"
+					type: "advancement"
+					title: "Ⅴ  ·  接通子午线"
+					advancement: "utline:line/phase5"
+					icon: "kubejs:line_singularity"
+				}
+			]
+			rewards: [
+				{
+					id: "4472E2C37B35DD28"
+					type: "xp"
+					xp: 210
+				}
+			]
+		}
+		{
+			id: "58EAD0FAD5DEAF6B"
+			title: "Ⅵ  ·  谁来喊出十三"
+			icon: "kubejs:line_midnight"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"最后一张回执是发车令。把昨日、午夜、明日留给同一个人。"
+				"备好&696000000 FE，311040000 mB 时流&r。右击装入，保持框架和距离 60 秒。想一起听这声汽笛的朋友，现在就请他们回来。"
+			]
+			dependencies: ["349A74B1402996DA"]
+			tasks: [
+				{
+					id: "60DE32C62992915D"
+					type: "advancement"
+					title: "Ⅵ  ·  谁来喊出十三"
+					advancement: "utline:line/phase6"
+					icon: "kubejs:line_midnight"
+				}
+			]
+			rewards: [
+				{
+					id: "4FA03D9C2738EB31"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "5DACC93FDA329C76"
+			title: "有人在下一站等你"
+			icon: "utline:commuter"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"首班车已离站。核对多出的一年与手里的明日通票，看看车窗里有没有你熟悉的人。"
+				"右击通票，给附近 18 格的旅客提供三分钟的急迫、速度与暂停倒数，冷却五分钟。带着通票再点车站，能让列车再次进站。丢失通票可持十二枚联运戳到站补办。"
+				"“下一趟开往哪里？” “看你。”"
+			]
+			dependencies: ["58EAD0FAD5DEAF6B"]
+			tasks: [
+				{
+					id: "53E57A624C74CF9A"
+					type: "advancement"
+					title: "有人在下一站等你"
+					advancement: "utline:line/last"
+					icon: "utline:commuter"
+				}
+			]
+			rewards: [
+				{
+					id: "6B1A1378762435BD"
+					type: "xp"
+					xp: 365
+				}
+				{
+					id: "517D15E540E41765"
+					type: "item"
+					item: "minecraft:firework_rocket"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "45E0044200443E6A"
+			title: "修一座不报时的碑"
+			icon: "kubejs:mm_observatory"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在七座观测站的支线中完成环线纪念碑。把它摆在最先看得见日出的地方，纪念那些送过你一程的旅客。"]
+			dependencies: ["2FE6C84031712FEF"]
+			tasks: [
+				{
+					id: "189BEEFF52501566"
+					type: "advancement"
+					title: "曾获得 · 修一座不报时的碑"
+					advancement: "utline:practice/main8_gifts"
+					icon: "kubejs:mm_observatory"
+				}
+			]
+			rewards: [
+				{
+					id: "2D0008D401BE29AE"
+					type: "xp"
+					xp: 130
+				}
+			]
+		}
+		{
+			id: "6D1657ACF80D85B3"
+			title: "两只换向器"
+			icon: "kubejs:line_relay"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"让一只子午换向器经过你的物品栏。它需要视界核、折跃梭、时差引擎和传送核心等材料。"
+				"五、六号部件各消耗一只。可以同时备齐材料，避免工厂刚停又要重新点火。"
+			]
+			dependencies: ["05C946FE50630425"]
+			tasks: [
+				{
+					id: "7F4C97F65CD3FF52"
+					type: "advancement"
+					title: "曾获得 · 两只换向器"
+					advancement: "utline:practice/main8_clock2"
+					icon: "kubejs:line_relay"
+				}
+			]
+			rewards: [
+				{
+					id: "3F3B66FD12CB2F76"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			id: "65C16DB9026EE878"
+			title: "稻田里的第三张夜空"
+			icon: "kubejs:astral_orbit_weave"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"全天星历盘要一张天幕织网，发车令还要两张。先做一张，接着把种植区分成作物、留种和储备三份。"
+				"若缺星历算片，不要先接三世界的雾灯单。"
+			]
+			dependencies: ["696889B463708B5D"]
+			tasks: [
+				{
+					id: "31D385977D8BA333"
+					type: "advancement"
+					title: "曾获得 · 稻田里的第三张夜空"
+					advancement: "utline:practice/main8_fields"
+					icon: "kubejs:astral_orbit_weave"
+				}
+			]
+			rewards: [
+				{
+					id: "5C99F4D2D699DB39"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "20CD441D5BE9B34C"
+			title: "第七站的心跳"
+			icon: "kubejs:mm_meridian_heart"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"从最后一座观测站取得子午天枢。拿在手里再进合成网络。"
+				"检查机器端口、能量等级和储罐容量。游戏外的七站蓝图可逐层查任何一个方块。"
+			]
+			dependencies: ["6E8F2D82D94C92CB"]
+			tasks: [
+				{
+					id: "4D4D6C8EDA5D5A7F"
+					type: "advancement"
+					title: "曾获得 · 第七站的心跳"
+					advancement: "utline:practice/main8_core"
+					icon: "kubejs:mm_meridian_heart"
+				}
+			]
+			rewards: [
+				{
+					id: "2307D008B84C1A1E"
+					type: "xp"
+					xp: 140
+				}
+			]
+		}
+		{
+			id: "546247DEC3F43524"
+			title: "车票的背面"
+			icon: "utline:commuter"
+			x: -3.375d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["让通票经过你自己的背包。手持它离开车站，找一位还在挖第一条巷道的朋友，分享那些终于可以不用倒数的时光。"]
+			dependencies: ["58EAD0FAD5DEAF6B"]
+			tasks: [
+				{
+					id: "48C90F124295717B"
+					type: "advancement"
+					title: "曾获得 · 车票的背面"
+					advancement: "utline:practice/main8_pass"
+					icon: "utline:commuter"
+				}
+			]
+			rewards: [
+				{
+					id: "5C8A791DB38004D0"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			id: "1F6F4570A67638C0"
+			title: "检件 01 · 转向架"
+			icon: "kubejs:line_bogie"
+			x: 3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"两套铁路机壳、两条列车轨道、两只钢机械零件，配双相轴承、时差引擎和一份原子合金。"
+				"轨道可以用机械锯切叠片铜柱获得。完成这一项无需交货，拿到再送站台。"
+			]
+			dependencies: ["1E9CAAC1AE7DA429"]
+			tasks: [
+				{
+					id: "3B73A7368706268E"
+					type: "advancement"
+					title: "曾获得 · 检件 01 · 转向架"
+					advancement: "utline:practice/main8_one"
+					icon: "kubejs:line_bogie"
+				}
+			]
+			rewards: [
+				{
+					id: "730BAF139F8F553B"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "69C4B29ABF686B76"
+			title: "检件 06 · 发车令"
+			icon: "kubejs:line_midnight"
+			x: -1.125d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"第一排从左到右排昨日、午夜、明日。第二排两张天幕织网夹永恒之心，最下一排两本白昼底本夹子午换向器。"
+				"你给这个世界写下的结局会改变首班车最后的答复。"
+			]
+			dependencies: ["349A74B1402996DA"]
+			tasks: [
+				{
+					id: "481CC47B4B3F74BF"
+					type: "advancement"
+					title: "曾获得 · 检件 06 · 发车令"
+					advancement: "utline:practice/main8_six"
+					icon: "kubejs:line_midnight"
+				}
+			]
+			rewards: [
+				{
+					id: "1BF2BDE84A9CA1F4"
+					type: "xp"
+					xp: 135
+				}
+			]
+		}
+		{
+			id: "6AD765F4421F5AF4"
+			title: "检件 05 · 阵列"
+			icon: "kubejs:line_singularity"
+			x: 1.125d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"两枚终极控制电路夹旧车黑匣，两个 64k 存储组件夹子午天枢，两枚普通奇点夹子午换向器。"
+				"聚合器里的存储组件可以在出货后拿回。"
+			]
+			dependencies: ["5020A684CDF45A5C"]
+			tasks: [
+				{
+					id: "0CBCCDDAF3F617EB"
+					type: "advancement"
+					title: "曾获得 · 检件 05 · 阵列"
+					advancement: "utline:practice/main8_five"
+					icon: "kubejs:line_singularity"
+				}
+			]
+			rewards: [
+				{
+					id: "0C51DB9918CC1D5C"
+					type: "xp"
+					xp: 130
+				}
+			]
+		}
+		{
+			id: "38E5D2F884ED4AE5"
+			title: "检件 04 · 胸针"
+			icon: "kubejs:line_conductor"
+			x: 3.375d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"两束相位丝夹铁木锭，两枚四季种核夹渡口钟鸣，两块时空合金夹泰拉钢锭。"
+				"渡口钟鸣需要原版的钟，去看看村庄里的钟声来自哪。"
+			]
+			dependencies: ["0B2631E410B2186A"]
+			tasks: [
+				{
+					id: "2F5C342CCF279243"
+					type: "advancement"
+					title: "曾获得 · 检件 04 · 胸针"
+					advancement: "utline:practice/main8_four"
+					icon: "kubejs:line_conductor"
+				}
+			]
+			rewards: [
+				{
+					id: "5A6E545D828B8690"
+					type: "xp"
+					xp: 105
+				}
+			]
+		}
+		{
+			id: "6416BF0384003936"
+			title: "检件 03 · 星历盘"
+			icon: "kubejs:line_ephemeron"
+			x: 5.625d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"两枚视差透镜夹天顶棱镜，两册白昼底本夹天幕织网，两颗星核夹一枚运算处理器。"
+				"别把最后两本白昼底本也拿去做别的东西。"
+			]
+			dependencies: ["1D61C7763062E7E8"]
+			tasks: [
+				{
+					id: "5262FA23F09284C9"
+					type: "advancement"
+					title: "曾获得 · 检件 03 · 星历盘"
+					advancement: "utline:practice/main8_three"
+					icon: "kubejs:line_ephemeron"
+				}
+			]
+			rewards: [
+				{
+					id: "6E33995DE0CB10FC"
+					type: "xp"
+					xp: 95
+				}
+			]
+		}
+		{
+			id: "05F1E1B933741D07"
+			title: "检件 02 · 隧道锚"
+			icon: "kubejs:line_tunnel"
+			x: 5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"两块量子环、两只锚定环、两块无影磁极守在两侧，中央一列是视界核、虚空框架和 16³ 空间存储组件。"
+				"空间盘要拿未封壳的组件。"
+			]
+			dependencies: ["47EE9BA8C5C4B137"]
+			tasks: [
+				{
+					id: "0CB1AAE6D6771524"
+					type: "advancement"
+					title: "曾获得 · 检件 02 · 隧道锚"
+					advancement: "utline:practice/main8_two"
+					icon: "kubejs:line_tunnel"
+				}
+			]
+			rewards: [
+				{
+					id: "2BCA4CF7CAB16251"
+					type: "xp"
+					xp: 85
+				}
+			]
+		}
+		{
+			id: "4D901F1589F518EC"
+			title: "站台尽头的留言"
+			icon: "minecraft:oak_sign"
+			x: -5.625d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"给你的基地定一个站名，在出口旁留一块牌。写下第一次抵达这里的日期和那时你最缺的东西。"
+				"以后哪怕只剩这张地图，你也知道这是一座谁修的车站。"
+				"&7完成这项练习后手动确认。"
+			]
+			dependencies: ["5DACC93FDA329C76"]
+			tasks: [
+				{
+					id: "18DC92A036C5071A"
+					type: "checkmark"
+					title: "已完成这项实践"
+				}
+			]
+			rewards: [
+				{
+					id: "1624F7E453F96968"
+					type: "item"
+					item: "minecraft:glow_ink_sac"
+					count: 3
+				}
+			]
+		}
+	]
+}

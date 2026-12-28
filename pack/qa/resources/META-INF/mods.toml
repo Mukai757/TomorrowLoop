@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="Development only"
+[[mods]]
+modId="utpackaudit"
+version="0.1"
+displayName="UT Private Client Audit"
+[[dependencies.utpackaudit]]
+modId="underneathtime"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="BOTH"

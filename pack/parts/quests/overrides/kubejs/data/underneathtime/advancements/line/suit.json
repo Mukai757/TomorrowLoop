@@ -1,0 +1,52 @@
+{
+  "criteria": {
+    "entry_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_helmet"
+            ]
+          }
+        ]
+      }
+    },
+    "entry_1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_chestplate"
+            ]
+          }
+        ]
+      }
+    },
+    "entry_2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_leggings"
+            ]
+          }
+        ]
+      }
+    },
+    "entry_3": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_boots"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

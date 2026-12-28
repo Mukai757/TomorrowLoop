@@ -1,0 +1,701 @@
+{
+	id: "243E64097236E91D"
+	filename: "astral_observatory"
+	group: "1D2C5A1FE1415435"
+	order_index: 41
+	title: "八座天幕"
+	subtitle: ["让田里的生长为工坊供能。把算片、种核和一颗长夜星核织成巡田用的天幕。"]
+	icon: "kubejs:astral_orbit_weave"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: -5.0d
+			y: -2.5d
+			width: 3.0d
+			height: 1.25d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/astral_observatory.png"
+			alpha: 228
+		}
+	]
+	quest_links: [
+		{
+			id: "1A87ED1FE1D88A6F"
+			linked_quest: "5DEE1CB43B73D885"
+			x: 6.0d
+			y: -2.0d
+			size: 1.05d
+			shape: "rsquare"
+		}
+		{
+			id: "32F40A2A12891430"
+			linked_quest: "61CC8E81A96E5DCF"
+			x: 6.0d
+			y: 2.0d
+			size: 1.05d
+			shape: "rsquare"
+		}
+		{
+			id: "1A23F91D765EC4A6"
+			linked_quest: "28A4881DB8F848F9"
+			x: 8.0d
+			y: -4.2d
+			size: 1.05d
+			shape: "rsquare"
+		}
+	]
+	quests: [
+		{
+			id: "6DC58010B9D8F9F5"
+			title: "翻到沾着泥的那页"
+			icon: "ars_nouveau:worn_notebook"
+			x: -8.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.25d
+			description: [
+				"一本书加青金石，做出《破旧的笔记本》，翻到新生魔艺的入门页。沿途找至高木，收木头也收树苗，回家在田边种上一排。"
+				"在工坊留出两块互相隔开的地面。一块搭灌注室，另一块给附魔装置。两边都用奥术基座，离得太近容易串料。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "39F56D9CCDD5998E"
+					type: "advancement"
+					title: "曾取得破旧的笔记本"
+					advancement: "underneathtime:astral/worn_notebook"
+					icon: "ars_nouveau:worn_notebook"
+				}
+			]
+			rewards: [
+				{
+					id: "627A1E87EC23BFA9"
+					type: "item"
+					item: "minecraft:torch"
+					count: 5
+				}
+				{
+					id: "0F32E158AB1D5C51"
+					type: "xp"
+					xp: 12
+				}
+			]
+		}
+		{
+			id: "584E9129820278CE"
+			title: "给木头镶两颗金牙"
+			icon: "ars_nouveau:imbuement_chamber"
+			x: -6.0d
+			y: 0.0d
+			description: [
+				"灌注室的左右两列各摆三块至高木木板，上下中点各放一块金锭，中心留空。把做好的灌注室放到地面。"
+				"它自己就会缓慢积累魔源。附近有储量的魔源罐可以提速，先把两格以内的位置空出来。"
+			]
+			dependencies: ["6DC58010B9D8F9F5"]
+			tasks: [
+				{
+					id: "1B88BF00381E32D7"
+					type: "advancement"
+					title: "曾取得灌注室"
+					advancement: "underneathtime:astral/imbuement_chamber"
+					icon: "ars_nouveau:imbuement_chamber"
+				}
+			]
+			rewards: [
+				{
+					id: "5D7636D3D9DAE867"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "27EF98602B517289"
+			title: "宝石不用下矿碰运气"
+			icon: "ars_nouveau:source_gem"
+			x: -4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"手持青金石或紫水晶碎片右击空灌注室。此时不需要基座，攒满 500 魔源后收走宝石。"
+				"建议先攒一小把。下一步农艺魔源通道用两颗，魔源石与每一座奥术基座也都要用。做星历算片时再留一颗。"
+			]
+			dependencies: ["584E9129820278CE"]
+			tasks: [
+				{
+					id: "6E0C2A5FAB2AE059"
+					type: "advancement"
+					title: "曾取得魔源宝石"
+					advancement: "underneathtime:astral/source_gem"
+					icon: "ars_nouveau:source_gem"
+				}
+			]
+			rewards: [
+				{
+					id: "3970DF6AF975BFC9"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+				}
+				{
+					id: "6D938BB22F87C334"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "18DF315F4142A9D3"
+			title: "把长势存进罐子"
+			icon: "ars_nouveau:agronomic_sourcelink"
+			x: -2.0d
+			y: -1.9d
+			description: [
+				"两枚魔源宝石、两块金锭和小麦做农艺魔源通道。把它放到种植区，五格内放魔源罐。让灌注室离罐子至多两格。"
+				"先用小麦、魔源浆果丛和至高木树苗观察自然生长带来的收益。骨粉催熟不供魔源。可以接比较器看储量，别光盯着玻璃。"
+			]
+			dependencies: ["27EF98602B517289"]
+			tasks: [
+				{
+					id: "3DBCCA98BF94ECF4"
+					type: "advancement"
+					title: "曾取得农艺魔源通道"
+					advancement: "underneathtime:astral/agronomic_sourcelink"
+					icon: "ars_nouveau:agronomic_sourcelink"
+				}
+				{
+					id: "1CA73A28A9E02D13"
+					type: "advancement"
+					title: "曾取得魔源罐"
+					advancement: "underneathtime:astral/source_jar"
+					icon: "ars_nouveau:agronomic_sourcelink"
+				}
+			]
+			rewards: [
+				{
+					id: "625B9E12ECD621CF"
+					type: "item"
+					item: "minecraft:wheat_seeds"
+					count: 5
+				}
+				{
+					id: "72286E0D6B8FDA6E"
+					type: "xp"
+					xp: 22
+				}
+			]
+		}
+		{
+			id: "79995DAD02442838"
+			title: "一颗宝石砌八块石"
+			icon: "ars_nouveau:sourcestone"
+			x: -2.0d
+			y: 1.9d
+			description: [
+				"中心放魔源宝石，围八块可用石材，一次出八块魔源石。JEI 能轮播可用的石种。"
+				"一座奥术基座用四块魔源石，做满八座至少要备三十二块。中央设备和底座另算，先做够五批会轻松些。"
+			]
+			dependencies: ["27EF98602B517289"]
+			tasks: [
+				{
+					id: "185DE58EB6906753"
+					type: "advancement"
+					title: "曾取得魔源石"
+					advancement: "underneathtime:astral/sourcestone"
+					icon: "ars_nouveau:sourcestone"
+				}
+			]
+			rewards: [
+				{
+					id: "431A5465E1C05EDE"
+					type: "item"
+					item: "minecraft:andesite"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "68623AF3D42F4142"
+			title: "先搭三座，再补到八座"
+			icon: "ars_nouveau:arcane_pedestal"
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"每座基座要一枚魔源宝石、四块魔源石和四颗金粒。先做三座，紧挨灌注室摆放，格与格之间不要留空。"
+				"灌注时把三种辅助物分开放上基座，再投中心原料。要换精华就把上次的辅助物收好，尤其别让那块泥土混进下一轮。"
+			]
+			dependencies: ["79995DAD02442838"]
+			tasks: [
+				{
+					id: "7A4CA3882AB21639"
+					type: "advancement"
+					title: "曾取得奥术基座"
+					advancement: "underneathtime:astral/arcane_pedestal"
+					icon: "ars_nouveau:arcane_pedestal"
+				}
+			]
+			rewards: [
+				{
+					id: "5BF5D0FD1DA48071"
+					type: "item"
+					item: "minecraft:gold_nugget"
+					count: 5
+				}
+				{
+					id: "7DF9BB55AE7C756C"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7022C5A826092FDA"
+			title: "一撮土里的四季"
+			icon: "ars_nouveau:earth_essence"
+			x: 2.0d
+			y: -1.9d
+			description: [
+				"普通路线把铁锭、小麦种子、泥土分放在紧邻灌注室的三座基座上。星圃路线用铁锭、有机肥料、晨露花。中心放魔源宝石，需 2000 魔源。"
+				"土之精华会进入四季种核，也能做收获与繁茂的仪式之板。打算做自动田就多制备几枚。"
+			]
+			dependencies: [
+				"68623AF3D42F4142"
+				"18DF315F4142A9D3"
+			]
+			tasks: [
+				{
+					id: "7E9FA93E4E348A01"
+					type: "advancement"
+					title: "曾取得土之精华"
+					advancement: "underneathtime:astral/earth_essence"
+					icon: "ars_nouveau:earth_essence"
+				}
+			]
+			rewards: [
+				{
+					id: "5FBDE249DA74A409"
+					type: "item"
+					item: "minecraft:iron_nugget"
+					count: 6
+				}
+				{
+					id: "3350B9C9DD723A19"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "7B9585280ECEA2F1"
+			title: "把核心放在装置正下方"
+			icon: "ars_nouveau:enchanting_apparatus"
+			x: 2.0d
+			y: 1.9d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"另找一块空地，底层放奥术核心，上面放附魔装置。把八座奥术基座摆在装置三格内，每座只放一种材料，周围清空闲置的配料。"
+				"先摆外围，后拿中心试剂右击装置。附魔装置的外围材料&6会被消耗&r。把有储量的魔源罐也搬到旁边。"
+			]
+			dependencies: ["68623AF3D42F4142"]
+			tasks: [
+				{
+					id: "7603584A54B5116C"
+					type: "advancement"
+					title: "曾取得奥术核心"
+					advancement: "underneathtime:astral/arcane_core"
+					icon: "ars_nouveau:enchanting_apparatus"
+				}
+				{
+					id: "25ADFFF026C7C3F6"
+					type: "advancement"
+					title: "曾取得附魔装置"
+					advancement: "underneathtime:astral/enchanting_apparatus"
+					icon: "ars_nouveau:enchanting_apparatus"
+				}
+			]
+			rewards: [
+				{
+					id: "4153977BD79F1DD9"
+					type: "item"
+					item: "minecraft:gold_nugget"
+					count: 6
+				}
+				{
+					id: "389EFA9F4AE2CA5B"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "3C7608FBA12A8598"
+			title: "法师也要亲手锄地"
+			icon: "ars_nouveau:magebloom_crop"
+			x: 4.0d
+			y: 1.9d
+			description: [
+				"在附魔装置周围的四座基座上各放一颗魔源宝石。其余基座清空。手持小麦种子右击装置，制得法师之花种子。"
+				"播种后留下一朵完整的法师之花给种核，第二朵拆成四根纤维。把花田靠近农艺魔源通道，等它慢慢长。"
+			]
+			dependencies: ["7B9585280ECEA2F1"]
+			tasks: [
+				{
+					id: "7C303B129D0C2A8A"
+					type: "advancement"
+					title: "曾取得法师之花种子"
+					advancement: "underneathtime:astral/magebloom_crop"
+					icon: "ars_nouveau:magebloom_crop"
+				}
+				{
+					id: "5851B27DF79918C8"
+					type: "advancement"
+					title: "曾取得法师之花纤维"
+					advancement: "underneathtime:astral/magebloom_fiber"
+					icon: "ars_nouveau:magebloom_crop"
+				}
+			]
+			rewards: [
+				{
+					id: "08F68D296AD2151F"
+					type: "item"
+					item: "minecraft:string"
+					count: 5
+				}
+				{
+					id: "49639FDEF02C38D5"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "274182599EBECA38"
+			title: "两种魔法共用一根线"
+			icon: "kubejs:astral_dawn_thread"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"将线投入植物魔法的魔力池，得到蕴魔丝线。回到灌注室，旁边摆法师之花纤维、星露晶滴、时之砂，中心放蕴魔丝线，1800 魔源得两根晨光纱。"
+				"另一条路走符文祭坛。两根蕴魔丝线、两根纤维、一滴晶滴和一份时之砂，加 6300 魔力和收尾的活石，正好得三根。"
+				"做一张天幕需要三根，种核用一根，织网用两根。"
+			]
+			dependencies: ["3C7608FBA12A8598"]
+			tasks: [
+				{
+					id: "271C512FB3667196"
+					type: "advancement"
+					title: "曾取得晨光纱"
+					advancement: "underneathtime:astral/dawn_thread"
+					icon: "kubejs:astral_dawn_thread"
+				}
+			]
+			rewards: [
+				{
+					id: "45F02BADB7673DCE"
+					type: "item"
+					item: "minecraft:honeycomb"
+					count: 2
+				}
+				{
+					id: "47F995261A0B4C82"
+					type: "xp"
+					xp: 28
+				}
+			]
+		}
+		{
+			id: "6A82919D5067EA8A"
+			title: "沃土记得每一次播种"
+			icon: "kubejs:astral_verdant_core"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"在符文祭坛做地之符文。除了原方，也能用魔力尘、魔力钢锭、有机肥料、煤炭块、晨露花制成一对。"
+				"回附魔装置，外围八座各放一件。&a土之精华、地之符文、时间碎片、潮汐符印、晨光纱、晨露花、月珠米、法师之花&r。备 4200 魔源，最后手持&6沃土&r右击中心。"
+				"拿种核右击星圃作物，能读到同高度 3×3 内的总株数、成熟数和间作数。试试中心水田旁的四角，读数取决于点中的那一株。"
+			]
+			dependencies: [
+				"274182599EBECA38"
+				"7022C5A826092FDA"
+				"5DEE1CB43B73D885"
+				"61CC8E81A96E5DCF"
+			]
+			tasks: [
+				{
+					id: "1D426146CE7204B3"
+					type: "advancement"
+					title: "曾取得四季种核"
+					advancement: "underneathtime:astral/verdant_core"
+					icon: "kubejs:astral_verdant_core"
+				}
+			]
+			rewards: [
+				{
+					id: "69DBD86D4B78A6F7"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "448B82624371D68B"
+			title: "把钟藏进精华里"
+			icon: "ars_nouveau:manipulation_essence"
+			x: 2.0d
+			y: -4.2d
+			description: [
+				"三座辅助基座换成石按钮、红石粉、钟，中央的灌注室仍放魔源宝石。2000 魔源完成一枚操纵之精华。"
+				"如果钟已经用去做月相透镜，另一套摆法是红石粉、时间碎片、晨光纱，需 2200 魔源。"
+			]
+			dependencies: ["7022C5A826092FDA"]
+			tasks: [
+				{
+					id: "3F7ECC3CADA8D78A"
+					type: "advancement"
+					title: "曾取得操纵之精华"
+					advancement: "underneathtime:astral/manipulation_essence"
+					icon: "ars_nouveau:manipulation_essence"
+				}
+			]
+			rewards: [
+				{
+					id: "525023F20BC67F4E"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "172EDA72CFC8721E"
+			title: "高处的静夜"
+			icon: "underneathtime:star_core"
+			x: 6.0d
+			y: -4.2d
+			shape: "diamond"
+			size: 1.18d
+			description: [
+				"在主世界找能看到天空、&b高度至少 96&r 的位置，手持星盘校准静夜。这里看高度，不用特意等到天黑。"
+				"给时流祭坛四周的时砂基座各放一份时锭、光线轴、时间钻石、月相透镜。手持虚空珠右击中心，完成“长夜星核”。"
+				"先确认时之书里的余额。没有同调优惠时成本为 1200 秒，另留一秒，给回程再多攒一点。"
+			]
+			dependencies: ["448B82624371D68B"]
+			tasks: [
+				{
+					id: "7F9E0644ADE07641"
+					type: "advancement"
+					title: "曾取得星核"
+					advancement: "underneathtime:astral/star_core"
+					icon: "underneathtime:star_core"
+				}
+			]
+			rewards: [
+				{
+					id: "6BE22554E05AF24F"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "609A736BA6A559FF"
+			title: "一张网，三座世界"
+			icon: "kubejs:astral_orbit_weave"
+			x: 8.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 1.45d
+			description: [
+				"在附魔装置周围放星历算片、四季种核、晨光纱两根、潮汐符印、操纵之精华、魔力钻石、共振线。&6两根纱要占两座&r。备 7500 魔源，最后用星核点中心。"
+				"右击月晷稻或晨露花丛，织网会读出同层 5×5 内的成熟、间作、沃土与缺光株数。先用织网找哪一片出问题，再用算片查到具体一格。"
+				"&6车站的备料单&r　若要做三、四、六号部件各一件，连同四份白昼底本，合计做四炉算片、五枚种核和三张织网。中间件已计入，还余一片算片巡田。"
+				"从潮汐符印和晨光纱开始备货，分别是十二枚、十一根。想试个正好？符文祭坛织一次三根，灌注室做四次八根。"
+			]
+			dependencies: [
+				"6A82919D5067EA8A"
+				"172EDA72CFC8721E"
+				"28A4881DB8F848F9"
+			]
+			tasks: [
+				{
+					id: "117D1BE51AA4E0BE"
+					type: "advancement"
+					title: "曾取得天幕织网"
+					advancement: "underneathtime:astral/orbit_weave"
+					icon: "kubejs:astral_orbit_weave"
+				}
+			]
+			rewards: [
+				{
+					id: "52AEF07E8291278C"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 1
+				}
+				{
+					id: "197B6A88C0F1598A"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "7C161C4BE45245C2"
+			title: "值夜的火盆"
+			icon: "ars_nouveau:ritual_brazier"
+			x: -2.0d
+			y: 4.1d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"用额外一座奥术基座、一块魔源宝石块和三块金锭合成火盆。建议建在一小片试验田边，旁边摆箱子，六格内摆魔源罐。"
+				"手持仪式之板右击火盆，确认配置再空手右击激活。激活会消耗材料，红石信号能叫停正在运行的仪式。"
+			]
+			dependencies: ["79995DAD02442838"]
+			tasks: [
+				{
+					id: "20663D55F76BBA9C"
+					type: "advancement"
+					title: "曾取得仪式火盆"
+					advancement: "underneathtime:astral/ritual_brazier"
+					icon: "ars_nouveau:ritual_brazier"
+				}
+			]
+			rewards: [
+				{
+					id: "7B83F551A76E6E15"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "754FC7ACE0F15A89"
+			title: "一箱收成等你回来"
+			icon: "ars_nouveau:ritual_harvest"
+			x: 0.0d
+			y: 4.1d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"繁茂至高木原木、土之精华、铁锄合出收获仪式之板。想做四份就用四季种核作中心，走附魔装置里的批量路线。"
+				"先在小麦田试运行。收获时会消耗魔源，产物进入相邻容器。看见掉了一地，先查箱子是否紧贴火盆、有没有空位。"
+			]
+			dependencies: ["7C161C4BE45245C2"]
+			tasks: [
+				{
+					id: "02165517B923AD1F"
+					type: "advancement"
+					title: "曾取得收获仪式之板"
+					advancement: "underneathtime:astral/ritual_harvest"
+					icon: "ars_nouveau:ritual_harvest"
+				}
+			]
+			rewards: [
+				{
+					id: "0950C56EFBE2C0DE"
+					type: "item"
+					item: "minecraft:chest"
+					count: 1
+				}
+				{
+					id: "4287982D4278C2E1"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "112F608F0B9FAD4F"
+			title: "繁茂也有代价"
+			icon: "ars_nouveau:ritual_overgrowth"
+			x: 2.0d
+			y: 4.1d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"一段繁茂至高木、三朵法师之花和两枚土之精华合出繁茂仪式之板。有多余的四季种核时，附魔装置一次可做三份。"
+				"它会用魔源催熟周围植物。单独留一条自然生长的魔源浆果带，对比开关仪式前后的魔源罐读数。催熟那部分不能指望农艺魔源通道把消耗全补回来。"
+			]
+			dependencies: ["754FC7ACE0F15A89"]
+			tasks: [
+				{
+					id: "7B6ADB5F732238D6"
+					type: "advancement"
+					title: "曾取得繁茂仪式之板"
+					advancement: "underneathtime:astral/ritual_overgrowth"
+					icon: "ars_nouveau:ritual_overgrowth"
+				}
+			]
+			rewards: [
+				{
+					id: "26A62A1DE9AB7FF8"
+					type: "item"
+					item: "minecraft:comparator"
+					count: 1
+				}
+				{
+					id: "62D12D6085C05A79"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "60D9A2DCEE73A5D0"
+			title: "会议室最后一份宵夜"
+			icon: "kubejs:astral_watch_supper"
+			x: 8.0d
+			y: 2.1d
+			shape: "heart"
+			size: 1.15d
+			optional: true
+			description: [
+				"翻到 1.9.4 留下的那张小地图，只有一个坐标还写着名字。去三世界东门内的轨道站，从主舱换乘，找&b 411，13，176 &r附近的会议室，读一读旧牌。"
+				"窗外早已没有列车了，门边那把椅子还歪着。夜班厨师端来一份守夜团子，正好三颗。每经过一个世界，吃一颗。"
+				"&7已经读过旧影的旅客，只需确认自己也做过一份守夜团子。"
+			]
+			dependencies: ["609A736BA6A559FF"]
+			tasks: [
+				{
+					id: "0F8C32D655C0359B"
+					type: "advancement"
+					title: "读过空间站会议室的旧影"
+					advancement: "underneathtime:memory/old_station"
+					icon: "kubejs:astral_watch_supper"
+				}
+				{
+					id: "02286702851B5352"
+					type: "advancement"
+					title: "曾取得守夜团子"
+					advancement: "underneathtime:astral/watch_supper"
+					icon: "kubejs:astral_watch_supper"
+				}
+			]
+			rewards: [
+				{
+					id: "23A408DDBCD523E5"
+					type: "item"
+					item: "minecraft:glow_item_frame"
+					count: 1
+				}
+				{
+					id: "54169E399D20887F"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+	]
+}

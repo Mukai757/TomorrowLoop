@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "entry_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_sword"
+            ],
+            "nbt": "{UTAbyssDial:{Pulse:1b}}"
+          }
+        ]
+      }
+    }
+  }
+}

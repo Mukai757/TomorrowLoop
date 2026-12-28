@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "entry_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "underneathtime:gear_sword",
+              "underneathtime:gear_rift_dagger",
+              "underneathtime:gear_void_dagger"
+            ],
+            "nbt": "{UTAbyssDial:{Inlays:[{id:\"underneathtime:module_rift\"},{id:\"underneathtime:module_stability\"},{id:\"underneathtime:module_aura\"}]}}"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,790 @@
+{
+	id: "1DA9F28FE2ADDE71"
+	filename: "freight"
+	group: "1BCCBA9270F5B516"
+	order_index: 1
+	title: "三城联运局"
+	subtitle: ["三座城市有二十四张长期订单。每城完成两种，就能在本篇取得运营资格。"]
+	icon: "utline:timetable"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 2.75d
+			height: 1.04d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/freight.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0A461B63C79815D1"
+			title: "翻开调度手册"
+			icon: "utline:timetable"
+			x: -6.9d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"手持调度手册右击，或在聊天里输入&6/ring&r。每个站点下面有八张小票，选一张就能看到两类货物。"
+				"丢了手册也能用命令。工作台用书、铜、纸和两个红石可补做。不要对着任务书交货。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "5982BC9FD65C3257"
+					type: "advancement"
+					title: "曾获得 · 翻开调度手册"
+					advancement: "utline:practice/freight_start"
+					icon: "utline:timetable"
+				}
+			]
+			rewards: [
+				{
+					id: "2C2A8D96C4B36FF1"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+				}
+				{
+					id: "3CC83946D5D5EFF0"
+					type: "item"
+					item: "minecraft:torch"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "4526A0D0EF54DC62"
+			title: "第一笔生意"
+			icon: "minecraft:bread"
+			x: -6.9d
+			y: -2.25d
+			shape: "rsquare"
+			size: 1.0d
+			optional: true
+			description: [
+				"准备&612 个面包和 32 根普通火把&r，放在人物背包里。主城收货员不取背包道具和副手中的货，也不收改过名的货。"
+				"你可以选择其他第一单。如果还没备货，下面的练习不会影响已取得的站印。"
+			]
+			dependencies: ["0A461B63C79815D1"]
+			tasks: [
+				{
+					id: "574D1A43569E58BD"
+					type: "advancement"
+					title: "曾获得 · 第一笔生意"
+					advancement: "utline:practice/freight_bags"
+					icon: "minecraft:bread"
+				}
+			]
+			rewards: [
+				{
+					id: "1206ABB14AD95AC8"
+					type: "item"
+					item: "minecraft:wheat"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "55E51261BC1762AE"
+			title: "给清晨六点的柜台"
+			icon: "utline:punch"
+			x: -4.6d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"站在一世界时砂矿港落点&613，109，364&r附近，用 /ring 选择矿港的第一张小票。按两次交付键，材料会被扣除，报酬打进你的时钟。"
+				"任意一单都能留下第一张票根。港口雾很大，想在山上远程交货时记得回到平地。"
+			]
+			dependencies: ["0A461B63C79815D1"]
+			tasks: [
+				{
+					id: "5BD01B11723B3854"
+					type: "advancement"
+					title: "给清晨六点的柜台"
+					advancement: "utline:line/first"
+					icon: "utline:punch"
+				}
+			]
+			rewards: [
+				{
+					id: "15CAE0D3C96315AE"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "05E97C2975304B14"
+			title: "时砂矿港的站印"
+			icon: "underneathtime:brass_plate"
+			x: -2.25d
+			y: -2.25d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在矿港交两张&6不同&r的货单。可以带 32 张纸和 8 个墨囊帮战忽局寄信。"
+				"同一张单每次要等 20 分钟才能再交。已交的单仍能赚钱，但不会增加票根种类。"
+			]
+			dependencies: ["55E51261BC1762AE"]
+			tasks: [
+				{
+					id: "688273E9A1D0B71A"
+					type: "advancement"
+					title: "时砂矿港的站印"
+					advancement: "utline:line/mine"
+					icon: "underneathtime:brass_plate"
+				}
+			]
+			rewards: [
+				{
+					id: "7450E083641FC099"
+					type: "xp"
+					xp: 55
+				}
+				{
+					id: "1C2B24BD77100D45"
+					type: "item"
+					item: "utline:punch"
+					count: 1
+				}
+			]
+		}
+		{
+			id: "06A58AE8A57F6306"
+			title: "白陶城的站印"
+			icon: "underneathtime:moon_lens"
+			x: 0.0d
+			y: -2.25d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"走通二世界航线，在&6−134，109，189&r附近交两种货。推荐 24 锭热力殷钢加 3 枚月相透镜，以及 16 块灌注合金加 8 个指南针。"
+				"也可以选先做好的其他货物。以调度室显示的模组与物品为准。"
+			]
+			dependencies: ["55E51261BC1762AE"]
+			tasks: [
+				{
+					id: "15DAC9D3E65A6BC9"
+					type: "advancement"
+					title: "白陶城的站印"
+					advancement: "utline:line/garden"
+					icon: "underneathtime:moon_lens"
+				}
+			]
+			rewards: [
+				{
+					id: "77422C2560CEEE48"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "276CE79C8D5DC8FF"
+					type: "item"
+					item: "utline:punch"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "4A863756FEC6D9CC"
+			title: "四相环城的站印"
+			icon: "underneathtime:star_core"
+			x: 2.25d
+			y: -2.25d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"三世界收货台在&6543，109，271&r一带。把 12 颗虚空晶与 6 块视界板送给失物招领处，再带 4 件精密构件和 8 件钢机械零件。"
+				"自己选两单交就够。这里的雾灯单能用一枚星历算片和两枚星核换整整一天，别误用预留给星历盘的那份。"
+			]
+			dependencies: ["55E51261BC1762AE"]
+			tasks: [
+				{
+					id: "4F64809F615CCB74"
+					type: "advancement"
+					title: "四相环城的站印"
+					advancement: "utline:line/orbit"
+					icon: "underneathtime:star_core"
+				}
+			]
+			rewards: [
+				{
+					id: "7B2D912289568610"
+					type: "xp"
+					xp: 95
+				}
+				{
+					id: "2413EFF38301F58E"
+					type: "item"
+					item: "utline:punch"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "68144B047529032A"
+			title: "三个章盖在同一面"
+			icon: "underneathtime:station_clock"
+			x: 4.6d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"三个站都留下两种不同票根。路线图底部会显示三枚站印。"
+				"这份资格由个人持有。备一枚报时钟作为始发站的第一块材料。联机时团队任务能共享，启动始发站的人仍要自己跑够六趟，并在时之书写下任一结局。"
+			]
+			dependencies: [
+				"05E97C2975304B14"
+				"06A58AE8A57F6306"
+				"4A863756FEC6D9CC"
+			]
+			tasks: [
+				{
+					id: "4B07A2CE0E5E7016"
+					type: "advancement"
+					title: "曾获得 · 三个章盖在同一面"
+					advancement: "utline:practice/freight_licence"
+					icon: "underneathtime:station_clock"
+				}
+			]
+			rewards: [
+				{
+					id: "03AB786A07536A59"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "1432943F85A56FAD"
+			title: "额外报酬写在票背"
+			icon: "utline:punch"
+			x: -4.6d
+			y: 2.25d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"把&6六枚联运戳&r叠在一起。联运戳能在工作台换原料，用 JEI 查看它的用途。"
+				"三城的基础戳数依次是一、二、三。加急单每十分钟轮换，时间报酬多一半，另加一枚戳。"
+			]
+			dependencies: ["55E51261BC1762AE"]
+			tasks: [
+				{
+					id: "5C774873BC5A5535"
+					type: "advancement"
+					title: "曾获得 · 额外报酬写在票背"
+					advancement: "utline:practice/freight_first"
+					icon: "utline:punch"
+				}
+			]
+			rewards: [
+				{
+					id: "14886506250CA57F"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "30ED38F955575985"
+			title: "员工餐"
+			icon: "farmersdelight:chicken_sandwich"
+			x: -2.3d
+			y: 2.25d
+			shape: "rsquare"
+			size: 1.0d
+			optional: true
+			description: [
+				"一枚戳、一个面包和一份熟鸡肉能换三份鸡肉三明治。想查别的便当配方可以去星圃和厨房篇。"
+				"普通方法获得同款食品也计入。"
+			]
+			dependencies: ["1432943F85A56FAD"]
+			tasks: [
+				{
+					id: "1F421753E63E9732"
+					type: "advancement"
+					title: "曾获得 · 员工餐"
+					advancement: "utline:practice/freight_rations"
+					icon: "farmersdelight:chicken_sandwich"
+				}
+			]
+			rewards: [
+				{
+					id: "500F00BFE9D8B73E"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "3E662C1D6E58C789"
+			title: "不必等一整晚"
+			icon: "minecraft:slime_ball"
+			x: 0.0d
+			y: 2.25d
+			shape: "rsquare"
+			size: 1.0d
+			optional: true
+			description: ["仙人掌、海带和一枚戳换四团黏液球。用在炉心陶片、黄铜游丝的那张垫环配方里，开局不必在沼泽等怪。"]
+			dependencies: ["30ED38F955575985"]
+			tasks: [
+				{
+					id: "7ED795DDF512807C"
+					type: "advancement"
+					title: "曾获得 · 不必等一整晚"
+					advancement: "utline:practice/freight_spores"
+					icon: "minecraft:slime_ball"
+				}
+			]
+			rewards: [
+				{
+					id: "7605CBAC11A86A93"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "2184A3309F3A381E"
+			title: "让陨石晚点到"
+			icon: "ae2:certus_quartz_crystal"
+			x: 2.3d
+			y: 2.25d
+			shape: "rsquare"
+			size: 1.0d
+			optional: true
+			description: [
+				"两枚戳配一片紫水晶碎片与两颗下界石英可换六枚赛特斯石英水晶。"
+				"它能解开最早的水晶需求。想印处理器还得去找模板。"
+			]
+			dependencies: ["3E662C1D6E58C789"]
+			tasks: [
+				{
+					id: "75848848F4C620E4"
+					type: "advancement"
+					title: "曾获得 · 让陨石晚点到"
+					advancement: "utline:practice/freight_quartz"
+					icon: "ae2:certus_quartz_crystal"
+				}
+			]
+			rewards: [
+				{
+					id: "6A56F4DD4573C061"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "5E88B04E0802EFD3"
+			title: "一个人也能跑这条线"
+			icon: "utline:punch"
+			x: 6.9d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"已有三枚站印。做完时之书七章后，翻到主线&6第八章&r。那里需要旧车黑匣与六个大型部件。"
+				"如果你还想留在这里，外圈是各地的备货练习。二十四张票根都不同，凑齐它们有独立纪念奖励。"
+			]
+			dependencies: ["68144B047529032A"]
+			tasks: [
+				{
+					id: "2F803B810891B840"
+					type: "advancement"
+					title: "一个人也能跑这条线"
+					advancement: "utline:line/licensed"
+					icon: "utline:punch"
+				}
+			]
+			rewards: [
+				{
+					id: "58425515135CD443"
+					type: "xp"
+					xp: 65
+				}
+				{
+					id: "5337DC9751D8B14A"
+					type: "item"
+					item: "utline:punch"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "6041941361A427EE"
+			title: "装进麻袋的思念"
+			icon: "minecraft:paper"
+			x: -6.9d
+			y: 2.25d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"把&632 张纸和 8 枚墨囊&r备在身上。墨囊用普通鱿鱼产物，发光墨囊的墨是另一种颜色。"
+				"材料带回矿港，选写给零世界。"
+			]
+			dependencies: ["0A461B63C79815D1"]
+			tasks: [
+				{
+					id: "6AC4FA68C876C2EF"
+					type: "advancement"
+					title: "曾获得 · 装进麻袋的思念"
+					advancement: "utline:practice/freight_sugar"
+					icon: "minecraft:paper"
+				}
+			]
+			rewards: [
+				{
+					id: "19831F073A230031"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "7559899DAD1EDB45"
+			title: "末端站台再往外十六格"
+			icon: "minecraft:rail"
+			x: -6.9d
+			y: -4.5d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["矿港的工程队需要&648 根普通铁轨和 8 支红石火把&r。原版铁轨与机械动力列车轨道分别装箱。"]
+			dependencies: ["4526A0D0EF54DC62"]
+			tasks: [
+				{
+					id: "544EFBAFEAA6C0F7"
+					type: "advancement"
+					title: "曾获得 · 末端站台再往外十六格"
+					advancement: "utline:practice/freight_rail"
+					icon: "minecraft:rail"
+				}
+			]
+			rewards: [
+				{
+					id: "75EE624461953B82"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "214F547C385464E5"
+			title: "抬头看错了一盏矿灯"
+			icon: "thermal:tin_ingot"
+			x: -4.6d
+			y: -2.25d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"把&616 个热力锡锭和 16 份荧石粉&r带上。按 JEI 显示的模组核对锡的来源。"
+				"手头只有其他锡锭时，先挑另一张单。"
+			]
+			dependencies: ["55E51261BC1762AE"]
+			tasks: [
+				{
+					id: "3D8E945F152F89D2"
+					type: "advancement"
+					title: "曾获得 · 抬头看错了一盏矿灯"
+					advancement: "utline:practice/freight_lamp"
+					icon: "thermal:tin_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "43C69A83C70C440C"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "0AF106F951EE2D85"
+			title: "暮色进了玻璃柜"
+			icon: "twilightforest:ironwood_ingot"
+			x: -2.25d
+			y: -4.5d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"把&612 串火炬浆果和 4 枚铁木锭&r带回白陶城，在回望大橡树货单上签字。"
+				"任务书记下备齐过样品，实际交货另在 /ring。"
+			]
+			dependencies: ["05E97C2975304B14"]
+			tasks: [
+				{
+					id: "47D5F02D233FFFC0"
+					type: "advancement"
+					title: "曾获得 · 暮色进了玻璃柜"
+					advancement: "utline:practice/freight_wild"
+					icon: "twilightforest:ironwood_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "54DCD8CBDE412839"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2BF07A2F36BA1FF6"
+			title: "没有读过的电报"
+			icon: "ae2:logic_processor"
+			x: 0.0d
+			y: -4.5d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["收集&66 枚逻辑处理器和 12 枚福鲁伊克斯水晶&r。有人说白陶城收到的第一份电报是明天的天气。"]
+			dependencies: ["06A58AE8A57F6306"]
+			tasks: [
+				{
+					id: "4D7E7BEFE3A4BCF2"
+					type: "advancement"
+					title: "曾获得 · 没有读过的电报"
+					advancement: "utline:practice/freight_typed"
+					icon: "ae2:logic_processor"
+				}
+			]
+			rewards: [
+				{
+					id: "21D59EE04DE52220"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "3A3460448A79CC09"
+			title: "第九十九层"
+			icon: "thermal:signalum_gear"
+			x: 2.25d
+			y: -4.5d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["准备&612 枚工程处理器和 4 个热力信素齿轮&r。这是三世界的升降梯维修单，电路在最上层，齿轮在最下层。"]
+			dependencies: ["4A863756FEC6D9CC"]
+			tasks: [
+				{
+					id: "424EFEB14AB84C10"
+					type: "advancement"
+					title: "曾获得 · 第九十九层"
+					advancement: "utline:practice/freight_sun"
+					icon: "thermal:signalum_gear"
+				}
+			]
+			rewards: [
+				{
+					id: "7B2A86DFC0AE23CD"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "775BE2313AB58C71"
+			title: "装满二十四种声音"
+			icon: "utline:punch"
+			x: 6.9d
+			y: -2.25d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"把三城整整&6二十四张不同货单&r各交一次。图上的票根计数和累计运输次数是两笔账。"
+				"你替邮局寄过信，替旧塔送过灯，也替一个梦里的人造出船笛。请拿好这张不会过期的收据。"
+			]
+			dependencies: ["5E88B04E0802EFD3"]
+			tasks: [
+				{
+					id: "73D0935A6EC2AACA"
+					type: "advancement"
+					title: "装满二十四种声音"
+					advancement: "utline:line/all"
+					icon: "utline:punch"
+				}
+			]
+			rewards: [
+				{
+					id: "4CFEF008F901D579"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "13A9A6E8150CA40E"
+					type: "item"
+					item: "minecraft:gold_block"
+					count: 3
+				}
+				{
+					id: "228E34BF7B5ACD86"
+					type: "item"
+					item: "utline:punch"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "118D7F019ADD2935"
+			title: "跨界的邮包有多硬"
+			icon: "minecraft:shulker_shell"
+			x: 2.3d
+			y: 4.5d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"紫颂果、末地石、虚空晶和两枚戳换一片潜影壳。"
+				"记得留足联运戳。发车后若通票遗失，补办费用为十二枚。"
+			]
+			dependencies: ["2184A3309F3A381E"]
+			tasks: [
+				{
+					id: "039401969712AE6F"
+					type: "advancement"
+					title: "曾获得 · 跨界的邮包有多硬"
+					advancement: "utline:practice/freight_receipt"
+					icon: "minecraft:shulker_shell"
+				}
+			]
+			rewards: [
+				{
+					id: "2B6C8C273728BEC5"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "7879335312FC4F7B"
+			title: "港口合金兑换处"
+			icon: "thermal:invar_ingot"
+			x: 0.0d
+			y: 4.5d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["两枚戳、两份铁和一份热力镍锭能换八份殷钢。查工作台配方，把戳放在上中和下中。"]
+			dependencies: ["3E662C1D6E58C789"]
+			tasks: [
+				{
+					id: "7CBCC935623C45BB"
+					type: "advancement"
+					title: "曾获得 · 港口合金兑换处"
+					advancement: "utline:practice/freight_metal"
+					icon: "thermal:invar_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "3F70FA08E37A4835"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "123A3DFD3F3D4978"
+			title: "补齐最后四块钢"
+			icon: "mekanism:ingot_steel"
+			x: -2.3d
+			y: 4.5d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["两枚戳、两锭铁和一份木炭可换四锭通用机械钢。大量需求还是尽早建自己的钢铁生产线。"]
+			dependencies: ["30ED38F955575985"]
+			tasks: [
+				{
+					id: "04F40BC23D2400C3"
+					type: "advancement"
+					title: "曾获得 · 补齐最后四块钢"
+					advancement: "utline:practice/freight_steel"
+					icon: "mekanism:ingot_steel"
+				}
+			]
+			rewards: [
+				{
+					id: "5BF0EC25464D4FD0"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "42324423E4C10819"
+			title: "把找零留在身上"
+			icon: "utline:punch"
+			x: -4.6d
+			y: 4.5d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["将十二枚戳放在同一组。给以后补办通票、换应急材料留一份储备。"]
+			dependencies: ["1432943F85A56FAD"]
+			tasks: [
+				{
+					id: "5144C70AB294E614"
+					type: "advancement"
+					title: "曾获得 · 把找零留在身上"
+					advancement: "utline:practice/freight_room"
+					icon: "utline:punch"
+				}
+			]
+			rewards: [
+				{
+					id: "54C5CB9B81237CA2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "20EFC3CB2DD6721E"
+			title: "十分钟的月台"
+			icon: "minecraft:clock"
+			x: 4.6d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"做一只原版时钟。观察报时后 /ring 的加急倒计时，思考哪些工厂最适合在下一次发车前临时补货。"
+				"调度按世界运行刻数计算，调天色和睡觉都不能立即刷新货单。"
+			]
+			dependencies: ["68144B047529032A"]
+			tasks: [
+				{
+					id: "355C386A8A3C3039"
+					type: "advancement"
+					title: "曾获得 · 十分钟的月台"
+					advancement: "utline:practice/freight_timer"
+					icon: "minecraft:clock"
+				}
+			]
+			rewards: [
+				{
+					id: "03D4FEB3F3C90AFB"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+	]
+}

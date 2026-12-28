@@ -1,0 +1,756 @@
+{
+	id: "67F57CD6BE7E721E"
+	filename: "storage"
+	group: "14EF4D3760CC888E"
+	order_index: 9
+	title: "把仓库折进一块石英"
+	subtitle: ["从陨石坑走进 ME 网络，保留一条不依赖控制器的维修线。"]
+	icon: "ae2:drive"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/storage.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "62F51B4725F3C994"
+			title: "指针原地转圈"
+			icon: "ae2:meteorite_compass"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"在零世界找一颗陨石。跟着陨石指南针走，它在目标附近会快速转动。"
+				"带镐、食物和火把。挖到天石后，向陨石内部寻找神秘残骸或压印模板。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "1862DA286F40D858"
+					type: "advancement"
+					title: "曾获得 · 指针原地转圈"
+					advancement: "utline:practice/storage_start"
+					icon: "ae2:meteorite_compass"
+				}
+			]
+			rewards: [
+				{
+					id: "7A3D8ED0A441F16F"
+					type: "item"
+					item: "minecraft:torch"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "5A0F933FD6B33A39"
+			title: "四种凹痕"
+			icon: "ae2:logic_processor_press"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"收集逻辑、运算、工程和硅四种压印模板。砸开中心的神秘方块后把掉落物全部收好。"
+				"拿回基地后可以用铁块和原模板复制，先把母版留在安全的箱子里。"
+			]
+			dependencies: ["62F51B4725F3C994"]
+			tasks: [
+				{
+					id: "487A5A049DA9CC80"
+					type: "advancement"
+					title: "曾获得 · 四种凹痕"
+					advancement: "utline:practice/storage_press"
+					icon: "ae2:logic_processor_press"
+				}
+			]
+			rewards: [
+				{
+					id: "49C746BE82C469D6"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "021DA8C66333FF35"
+			title: "给晶簇留一面空气"
+			icon: "ae2:certus_quartz_crystal"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"赛特斯石英母岩相邻留出空气，等晶簇完全长成再挖。高品质母岩值得留在原地，先观察品质再动手。"
+				"急缺普通晶体时，本包允许用联运戳、石英和紫水晶碎片换取。"
+			]
+			dependencies: ["5A0F933FD6B33A39"]
+			tasks: [
+				{
+					id: "60F2E0F9F21DF565"
+					type: "advancement"
+					title: "曾获得 · 给晶簇留一面空气"
+					advancement: "utline:practice/storage_quartz"
+					icon: "ae2:certus_quartz_crystal"
+				}
+			]
+			rewards: [
+				{
+					id: "1AFB23BAD4DB1ED1"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "1A3BC5DC71860587"
+			title: "一块石英怎样带电"
+			icon: "ae2:charger"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"从顶部或底部接入能量。对充能器右击放入普通赛特斯石英，完成后再取回。早期也可在侧面可接处装木制曲柄。"
+				"充能器还可以给脉冲簧充相。"
+			]
+			dependencies: ["021DA8C66333FF35"]
+			tasks: [
+				{
+					id: "04B348C8E1F34BB6"
+					type: "advancement"
+					title: "曾获得 · 一块石英怎样带电"
+					advancement: "utline:practice/storage_charger"
+					icon: "ae2:charger"
+				}
+			]
+			rewards: [
+				{
+					id: "38E4945B5ABD8BDB"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "3FC6BAD8D8F7E777"
+			title: "丢进同一格水"
+			icon: "ae2:fluix_crystal"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"把充能赛特斯石英、下界石英和红石粉一起丢进水里。看到紫色晶体后再回收。"
+				"这类世界内转化也能在 JEI 看用量。先拿一颗留给脉冲簧。"
+			]
+			dependencies: ["1A3BC5DC71860587"]
+			tasks: [
+				{
+					id: "4D63C8C659A9A140"
+					type: "advancement"
+					title: "曾获得 · 丢进同一格水"
+					advancement: "utline:practice/storage_fluix"
+					icon: "ae2:fluix_crystal"
+				}
+			]
+			rewards: [
+				{
+					id: "5DAF7B8E25017F76"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "079BB76B9B4A3775"
+			title: "模板的方向"
+			icon: "ae2:inscriber"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"压印器上格放模板，中格放材料，先做印刷硅板和印刷逻辑电路。按 JEI 把两片放在红石上下完成处理器。"
+				"印制时模板会留下，最终三合一会吃掉三个材料。"
+			]
+			dependencies: ["3FC6BAD8D8F7E777"]
+			tasks: [
+				{
+					id: "6640E2EC7E59274E"
+					type: "advancement"
+					title: "曾获得 · 模板的方向"
+					advancement: "utline:practice/storage_inscriber"
+					icon: "ae2:inscriber"
+				}
+			]
+			rewards: [
+				{
+					id: "18D4110380E5CDE5"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "16A4081EB8952C34"
+			title: "把三种处理器分开放"
+			icon: "ae2:logic_processor"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"金对应逻辑，纯净的赛特斯材料对应运算，钻石对应工程。具体物料按 JEI 所示。"
+				"自动化时每种模板独占一台机器，成品压合另用一台，能省去反复换版。"
+			]
+			dependencies: ["079BB76B9B4A3775"]
+			tasks: [
+				{
+					id: "6AAE3B6668B238B3"
+					type: "advancement"
+					title: "曾获得 · 把三种处理器分开放"
+					advancement: "utline:practice/storage_logic"
+					icon: "ae2:logic_processor"
+				}
+			]
+			rewards: [
+				{
+					id: "1A3ECCA398D9032C"
+					type: "item"
+					item: "ae2:silicon"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "27825A92155B4941"
+			title: "先点亮一条短网"
+			icon: "ae2:energy_acceptor"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"用能源接收器将外部电力接入。核心的空间燃机也能供电。"
+				"先连终端、驱动器和少量总线，不放控制器的临时网络最多支持八个用频道的设备。"
+			]
+			dependencies: ["16A4081EB8952C34"]
+			tasks: [
+				{
+					id: "0E824472A46D9A19"
+					type: "advancement"
+					title: "曾获得 · 先点亮一条短网"
+					advancement: "utline:practice/storage_channel"
+					icon: "ae2:energy_acceptor"
+				}
+			]
+			rewards: [
+				{
+					id: "68048E3A7E417701"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "556A96B0109012B3"
+			title: "信号路过的地方"
+			icon: "ae2:fluix_glass_cable"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"用福鲁伊克斯玻璃线缆接上刚才的设备。终端要安在线缆裸露的一面。"
+				"普通线缆最多承载八个频道，密集线缆能带三十二个。能量不足和缺少频道是两种故障。"
+			]
+			dependencies: ["27825A92155B4941"]
+			tasks: [
+				{
+					id: "6F14998161BB08D7"
+					type: "advancement"
+					title: "曾获得 · 信号路过的地方"
+					advancement: "utline:practice/storage_glass"
+					icon: "ae2:fluix_glass_cable"
+				}
+			]
+			rewards: [
+				{
+					id: "66FBAD34C5888830"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "0E9099999594EF14"
+			title: "一只空盘柜"
+			icon: "ae2:drive"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["本包 ME 驱动器在中央额外使用一个封腔垫环。把驱动器接入网络后需要插入存储元件，空柜没有物品容量。"]
+			dependencies: ["556A96B0109012B3"]
+			tasks: [
+				{
+					id: "0FE9D33B41304276"
+					type: "advancement"
+					title: "曾获得 · 一只空盘柜"
+					advancement: "utline:practice/storage_drive"
+					icon: "ae2:drive"
+				}
+			]
+			rewards: [
+				{
+					id: "673E79E3C3E86E51"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "0B1396454E92F92F"
+			title: "从一千字节开始"
+			icon: "ae2:item_storage_cell_1k"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"做 1k 物品存储元件并插入驱动器。传统物品元件还有种类上限，先放成组的材料。"
+				"附魔书、独特装备和背包分开存，避免占满类型。"
+			]
+			dependencies: ["0E9099999594EF14"]
+			tasks: [
+				{
+					id: "1227AC26C6F806B8"
+					type: "advancement"
+					title: "曾获得 · 从一千字节开始"
+					advancement: "utline:practice/storage_cell"
+					icon: "ae2:item_storage_cell_1k"
+				}
+			]
+			rewards: [
+				{
+					id: "7DB157502475B6B3"
+					type: "xp"
+					xp: 55
+				}
+			]
+		}
+		{
+			id: "7101313D2DAD0260"
+			title: "一面会记东西的墙"
+			icon: "ae2:crafting_terminal"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"终端升级为合成终端。拿手边的一组压板测试存入和取出，再用 JEI 的配方转移完成一次合成。"
+				"停电时终端打不开。在外面留应急发电机、燃料和一套修理用线。"
+			]
+			dependencies: ["0B1396454E92F92F"]
+			tasks: [
+				{
+					id: "7037435F0CD5DF5F"
+					type: "advancement"
+					title: "曾获得 · 一面会记东西的墙"
+					advancement: "utline:practice/storage_end"
+					icon: "ae2:crafting_terminal"
+				}
+			]
+			rewards: [
+				{
+					id: "05D5F6A5D5D9C206"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "45937D222A0778B0"
+					type: "item"
+					item: "ae2:quartz_glass"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "140AC42A806C0D62"
+			title: "带回四块天石"
+			icon: "ae2:smooth_sky_stone_block"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["回到工作台前烧一批天石块。控制器的四角各用一块平滑天石，先带足一炉，省得跑回陨石坑。"]
+			dependencies: ["62F51B4725F3C994"]
+			tasks: [
+				{
+					id: "14E171893DC41F30"
+					type: "advancement"
+					title: "曾获得 · 带回四块天石"
+					advancement: "utline:practice/storage_boots"
+					icon: "ae2:smooth_sky_stone_block"
+				}
+			]
+			rewards: [
+				{
+					id: "09FAC332CD1A2BE3"
+					type: "item"
+					item: "minecraft:coal"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "6F62CA8E406C3881"
+			title: "硅板专线"
+			icon: "ae2:silicon_press"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["将硅模板留在另一台压印器。通过漏斗或物流网络按对应侧插入硅，配一个独立输出箱，看自动化是否可靠。"]
+			dependencies: ["5A0F933FD6B33A39"]
+			tasks: [
+				{
+					id: "2854BA2F4759F8FF"
+					type: "advancement"
+					title: "曾获得 · 硅板专线"
+					advancement: "utline:practice/storage_spare"
+					icon: "ae2:silicon_press"
+				}
+			]
+			rewards: [
+				{
+					id: "24E264D3A39B721F"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "1BCA0CA56C0B8DC8"
+			title: "生长不等于复制"
+			icon: "ae2:growth_accelerator"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"把生长加速器贴在母岩旁并供能。划一面作为采收口，其他面保持可生长。"
+				"不要让破坏装置对准母岩本身。"
+			]
+			dependencies: ["021DA8C66333FF35"]
+			tasks: [
+				{
+					id: "5F234DBA57B7A267"
+					type: "advancement"
+					title: "曾获得 · 生长不等于复制"
+					advancement: "utline:practice/storage_roots"
+					icon: "ae2:growth_accelerator"
+				}
+			]
+			rewards: [
+				{
+					id: "34FCC8B00D72E4F8"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "6185898EFDBC51F0"
+			title: "红石表针的另一面"
+			icon: "kubejs:line_charged"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"空之尘、游丝与福鲁伊克斯水晶做脉冲簧，充能器或富集仓把它变成蓄相簧。"
+				"蓄相簧可做定相振子，也能和方位载带、印刷硅板一起压成时序处理器。"
+			]
+			dependencies: ["1A3BC5DC71860587"]
+			tasks: [
+				{
+					id: "0A47C6222623B4F5"
+					type: "advancement"
+					title: "曾获得 · 红石表针的另一面"
+					advancement: "utline:practice/storage_charged"
+					icon: "kubejs:line_charged"
+				}
+			]
+			rewards: [
+				{
+					id: "40670F0CE28F09CF"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "6CA0DB850E68DFED"
+			title: "这条线只走一次"
+			icon: "kubejs:line_processor"
+			x: 3.375d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"压印器的&6上格&r放方位载带，&6中格&r放蓄相簧，&6下格&r放印刷硅板。三件都消耗。"
+				"这是日级集时器、ME 控制器以及合成单元的共同零件。机械手装配或通用机械组合也能生产。"
+			]
+			dependencies: ["6185898EFDBC51F0"]
+			tasks: [
+				{
+					id: "3461FA92769C24F7"
+					type: "advancement"
+					title: "曾获得 · 这条线只走一次"
+					advancement: "utline:practice/storage_time"
+					icon: "kubejs:line_processor"
+				}
+			]
+			rewards: [
+				{
+					id: "66DA737A829A6BB7"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "598144D4A15E0FFF"
+			title: "第九个频道"
+			icon: "ae2:controller"
+			x: 5.625d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"摆平滑天石四角。上下两个福鲁伊克斯水晶，左右两个时序处理器，中间工程处理器。"
+				"用控制器替代临时网络的供能入口时，先让控制器接到电。多块控制器应连成一个合法整体。"
+			]
+			dependencies: ["6CA0DB850E68DFED"]
+			tasks: [
+				{
+					id: "0DFEA935AED91549"
+					type: "advancement"
+					title: "曾获得 · 第九个频道"
+					advancement: "utline:practice/storage_controller"
+					icon: "ae2:controller"
+				}
+			]
+			rewards: [
+				{
+					id: "64FC5FE579BD4172"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "46766194ED5AC44A"
+			title: "把旧箱子保留下来"
+			icon: "ae2:storage_bus"
+			x: 5.625d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在大容量箱柜背面贴存储总线，另一端连 ME。给常用散装材料的外部库设高优先级，先用同一种物品试存取。"]
+			dependencies: ["7101313D2DAD0260"]
+			tasks: [
+				{
+					id: "5DB6BAEBE7095802"
+					type: "advancement"
+					title: "曾获得 · 把旧箱子保留下来"
+					advancement: "utline:practice/storage_outside"
+					icon: "ae2:storage_bus"
+				}
+			]
+			rewards: [
+				{
+					id: "44C6D5E144E8E56E"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "6CA970F87C4570ED"
+			title: "把类型留给它该存的东西"
+			icon: "ae2:cell_workbench"
+			x: 3.375d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["在元件工作台中对空存储元件做分区。先固定一种时砂的仓位，再决定是否让其他元件也接收它。"]
+			dependencies: ["0B1396454E92F92F"]
+			tasks: [
+				{
+					id: "593C05C778F68CFE"
+					type: "advancement"
+					title: "曾获得 · 把类型留给它该存的东西"
+					advancement: "utline:practice/storage_filter"
+					icon: "ae2:cell_workbench"
+				}
+			]
+			rewards: [
+				{
+					id: "77B1C1389C10067B"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "50ACFE65C3E242E3"
+			title: "给时流留个液体盘"
+			icon: "ae2:fluid_storage_cell_1k"
+			x: 1.125d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"流体盘只接收流体。先用少量时流验证导入，再从终端取一桶试试。"
+				"工业储罐往往比小盘更省空间，优先把 ME 作为调度层。"
+			]
+			dependencies: ["0E9099999594EF14"]
+			tasks: [
+				{
+					id: "68E14E06FF24B905"
+					type: "advancement"
+					title: "曾获得 · 给时流留个液体盘"
+					advancement: "utline:practice/storage_water"
+					icon: "ae2:fluid_storage_cell_1k"
+				}
+			]
+			rewards: [
+				{
+					id: "0E2D4B48E1133A55"
+					type: "item"
+					item: "minecraft:bucket"
+					count: 1
+				}
+			]
+		}
+		{
+			id: "055AF356AD4A5AE3"
+			title: "一条线上的灯数"
+			icon: "ae2:fluix_smart_cable"
+			x: -1.125d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["在主干和支路的连接处换上智能线缆，看当前占用了几个频道。石英纤维可以只传电能，在两张子网间隔开数据。"]
+			dependencies: ["556A96B0109012B3"]
+			tasks: [
+				{
+					id: "2A92CAF5C61FF0D7"
+					type: "advancement"
+					title: "曾获得 · 一条线上的灯数"
+					advancement: "utline:practice/storage_meter"
+					icon: "ae2:fluix_smart_cable"
+				}
+			]
+			rewards: [
+				{
+					id: "4759513FDD031665"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "30D79066935B1E3B"
+			title: "夜间断电预案"
+			icon: "ae2:energy_cell"
+			x: -3.375d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"在主网接一块能源元件，蓄满后短暂断开外界供电，记录终端还能工作多久。"
+				"跨维和无线设备都要额外用电，建立之前先留冗余。"
+			]
+			dependencies: ["27825A92155B4941"]
+			tasks: [
+				{
+					id: "63FCE0C48CC0D3CA"
+					type: "advancement"
+					title: "曾获得 · 夜间断电预案"
+					advancement: "utline:practice/storage_cellpower"
+					icon: "ae2:energy_cell"
+				}
+			]
+			rewards: [
+				{
+					id: "576A27BEB79720B4"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "6043CBDB9B6E7271"
+			title: "取出和送出常常反着想"
+			icon: "ae2:import_bus"
+			x: -5.625d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["输入总线把箱中东西送进 ME，输出总线把 ME 中的东西送给设备。先挑一个常用零件设过滤，避免全仓误送入炉。"]
+			dependencies: ["16A4081EB8952C34"]
+			tasks: [
+				{
+					id: "501EBF7729CCC425"
+					type: "advancement"
+					title: "曾获得 · 取出和送出常常反着想"
+					advancement: "utline:practice/storage_copper"
+					icon: "ae2:import_bus"
+				}
+			]
+			rewards: [
+				{
+					id: "411379923139579A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+	]
+}

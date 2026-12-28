@@ -1,0 +1,20 @@
+{
+	version: 13
+	title: "&6时空深渊 &7· &b明日环线"
+	icon: "ftbquests:book"
+	default_autoclaim_rewards: "disabled"
+	default_consume_items: false
+	default_quest_disable_jei: false
+	default_reward_team: false
+	default_quest_shape: "circle"
+	detection_delay: 20
+	disable_gui: false
+	drop_loot_crates: false
+	drop_book_on_death: false
+	emergency_items_cooldown: 300
+	grid_scale: 0.5d
+	lock_message: ""
+	pause_game: false
+	progression_mode: "flexible"
+	show_lock_icons: true
+}

@@ -1,0 +1,744 @@
+{
+	id: "55FD8DC94F452492"
+	filename: "rotary"
+	group: "14EF4D3760CC888E"
+	order_index: 6
+	title: "一列会掉头的车"
+	subtitle: ["从水车与游丝开始，最终让一列车按表出发。"]
+	icon: "create:track_station"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/rotary.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0AEFD6415C08DDB3"
+			title: "一条不用电的线"
+			icon: "create:andesite_alloy"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"安山岩和铁粒或锌粒构成机械动力的早期材料。准备一块去皮原木，拿安山合金右击它。"
+				"先看传动方向和应力。轴传递转速，两个相互啮合的轮会反向转。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "1309551016EB75C5"
+					type: "advancement"
+					title: "曾获得 · 一条不用电的线"
+					advancement: "utline:practice/rotary_start"
+					icon: "create:andesite_alloy"
+				}
+			]
+			rewards: [
+				{
+					id: "24F0EAE7D5F9E6BB"
+					type: "item"
+					item: "minecraft:andesite"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "2ED72AFB0BE88519"
+			title: "把力送到桌边"
+			icon: "create:shaft"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"把轴接在动力输出面，潜行对准侧面摆放可控制方向。小齿轮传到大齿轮时降速。反过来提速。"
+				"先准备可以拆掉的练习台。"
+			]
+			dependencies: ["0AEFD6415C08DDB3"]
+			tasks: [
+				{
+					id: "395B4408887CFCF3"
+					type: "advancement"
+					title: "曾获得 · 把力送到桌边"
+					advancement: "utline:practice/rotary_axle"
+					icon: "create:shaft"
+				}
+			]
+			rewards: [
+				{
+					id: "147589F06800BF63"
+					type: "item"
+					item: "minecraft:oak_log"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "79879364AA4A9A73"
+			title: "顺水推舟"
+			icon: "create:water_wheel"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"把水车侧面接上轴，让流动的水沿轮边流过。用工程师护目镜查看应力情况。"
+				"方向不对就换水流，或用一对齿轮给下一台机器反向。"
+			]
+			dependencies: ["2ED72AFB0BE88519"]
+			tasks: [
+				{
+					id: "3B338D4E13EB6B32"
+					type: "advancement"
+					title: "曾获得 · 顺水推舟"
+					advancement: "utline:practice/rotary_flow"
+					icon: "create:water_wheel"
+				}
+			]
+			rewards: [
+				{
+					id: "193E12B464A6F5C1"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "532220F493899E6C"
+			title: "木头穿上金属外衣"
+			icon: "create:andesite_casing"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["在去皮原木上使用安山合金，取回安山机壳。给动力辊压机、搅拌器和工作盆各留一份。"]
+			dependencies: ["79879364AA4A9A73"]
+			tasks: [
+				{
+					id: "015903B94630BB61"
+					type: "advancement"
+					title: "曾获得 · 木头穿上金属外衣"
+					advancement: "utline:practice/rotary_case"
+					icon: "create:andesite_casing"
+				}
+			]
+			rewards: [
+				{
+					id: "1C9C89642D80DE97"
+					type: "item"
+					item: "create:andesite_alloy"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "6D4570C4242F0FCA"
+			title: "压一匝游丝"
+			icon: "create:mechanical_press"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在辊压机下留一格空间，再放置置物台或传送带。传动轴接在机器侧面。"
+				"用一片黄铜压板试压，等它收回后取走三枚游丝。"
+			]
+			dependencies: ["532220F493899E6C"]
+			tasks: [
+				{
+					id: "5A1CC3028606A2C4"
+					type: "advancement"
+					title: "曾获得 · 压一匝游丝"
+					advancement: "utline:practice/rotary_press"
+					icon: "create:mechanical_press"
+				}
+			]
+			rewards: [
+				{
+					id: "3CFAFD08601922B6"
+					type: "item"
+					item: "underneathtime:brass_plate"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "4A14094A2EC9361C"
+			title: "转动一盆海水"
+			icon: "create:basin"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["在工作盆上方留出搅拌头伸展的位置，再装搅拌器。投一枚游丝、一片陶片与两份干海带，能省下黏液球。"]
+			dependencies: ["6D4570C4242F0FCA"]
+			tasks: [
+				{
+					id: "3F2C06B65DB53E30"
+					type: "advancement"
+					title: "曾获得 · 转动一盆海水"
+					advancement: "utline:practice/rotary_basin"
+					icon: "create:basin"
+				}
+			]
+			rewards: [
+				{
+					id: "3962775EB804AC0F"
+					type: "item"
+					item: "minecraft:dried_kelp"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7753F2B59342A95E"
+			title: "让齿轮快一倍"
+			icon: "create:mechanical_mixer"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"顶部自带小齿轮，侧面啮合接入，速度过低就串联大小齿轮提速。"
+				"检查工作盆是否有多余物品。后面可以用时流、蓝冰和虚空晶调制黑冰时晶。"
+			]
+			dependencies: ["4A14094A2EC9361C"]
+			tasks: [
+				{
+					id: "5938E0F70FC5C29F"
+					type: "advancement"
+					title: "曾获得 · 让齿轮快一倍"
+					advancement: "utline:practice/rotary_mixer"
+					icon: "create:mechanical_mixer"
+				}
+			]
+			rewards: [
+				{
+					id: "701B3921B854E84A"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "13EA2F7F3E6C840C"
+			title: "从下界带回火焰"
+			icon: "create:blaze_burner"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["带空的烈焰人燃烧室去下界要塞，靠近烈焰人或对应刷怪笼时右击捕捉。将装好的燃烧室放在盆下，右击喂燃料。"]
+			dependencies: ["7753F2B59342A95E"]
+			tasks: [
+				{
+					id: "4DAB383F4536DDA1"
+					type: "advancement"
+					title: "曾获得 · 从下界带回火焰"
+					advancement: "utline:practice/rotary_burner"
+					icon: "create:blaze_burner"
+				}
+			]
+			rewards: [
+				{
+					id: "28BCACDCD0F88090"
+					type: "item"
+					item: "minecraft:coal"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "0A5B5CDDBAA93714"
+			title: "同名异路"
+			icon: "create:brass_ingot"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在加热的盆中搅拌铜锭和锌锭，得到机械动力黄铜。它和港口的黄铜压板用途不同。"
+				"右击去皮原木可做黄铜机壳，压成黄铜板可做机械手。"
+			]
+			dependencies: ["13EA2F7F3E6C840C"]
+			tasks: [
+				{
+					id: "712C80FBC80D7B12"
+					type: "advancement"
+					title: "曾获得 · 同名异路"
+					advancement: "utline:practice/rotary_brass"
+					icon: "create:brass_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "319F482577B442A7"
+					type: "item"
+					item: "create:zinc_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "397B66D81FCE375B"
+			title: "替手掌跑一圈"
+			icon: "create:deployer"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"机械手可以把放在手中的部件装上输送带上的工件。拿扳手调整使用或攻击模式。"
+				"用游丝作底、齿轮作装配件，试制擒纵器。"
+			]
+			dependencies: ["0A5B5CDDBAA93714"]
+			tasks: [
+				{
+					id: "7FE4242B4B3A47D5"
+					type: "advancement"
+					title: "曾获得 · 替手掌跑一圈"
+					advancement: "utline:practice/rotary_hand"
+					icon: "create:deployer"
+				}
+			]
+			rewards: [
+				{
+					id: "0D8A73D8D1D3DB29"
+					type: "item"
+					item: "kubejs:line_strip"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "43E859B51AFDD792"
+			title: "精密需要重复"
+			icon: "create:precision_mechanism"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在 JEI 查精密构件的序列组装。按顺序准备机械手，让半成品走回入口，成品和失败产物分流。"
+				"先让单件完整跑完，再向带上批量投料。"
+			]
+			dependencies: ["397B66D81FCE375B"]
+			tasks: [
+				{
+					id: "158AD7DC3B8D2849"
+					type: "advancement"
+					title: "曾获得 · 精密需要重复"
+					advancement: "utline:practice/rotary_mech"
+					icon: "create:precision_mechanism"
+				}
+			]
+			rewards: [
+				{
+					id: "6DA9F770C51CD62C"
+					type: "item"
+					item: "minecraft:gold_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1A9B177BBC03A5E0"
+			title: "起步时比世界慢一秒"
+			icon: "kubejs:line_engine"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"时差引擎会用到沉浸工程的钢机械零件、精密构件和定相振子。工作台能做一台，五乘五动力合成的配方能做两台。"
+				"为转向架、子午换向器和后续扩展备货。"
+			]
+			dependencies: ["43E859B51AFDD792"]
+			tasks: [
+				{
+					id: "595D92504AAEBC6B"
+					type: "advancement"
+					title: "曾获得 · 起步时比世界慢一秒"
+					advancement: "utline:practice/rotary_end"
+					icon: "kubejs:line_engine"
+				}
+			]
+			rewards: [
+				{
+					id: "2A34DC7B27673C99"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "38A00CD42F7E4523"
+					type: "item"
+					item: "create:track"
+					count: 16
+				}
+			]
+		}
+		{
+			id: "01C504D0247254F5"
+			title: "扳手不是镐"
+			icon: "create:wrench"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["遇到轴向装反、漏斗反向，先试着用扳手调整。潜行右击可快速取回多种机械动力方块。"]
+			dependencies: ["0AEFD6415C08DDB3"]
+			tasks: [
+				{
+					id: "0372F5CF9AD4FD0B"
+					type: "advancement"
+					title: "曾获得 · 扳手不是镐"
+					advancement: "utline:practice/rotary_tools"
+					icon: "create:wrench"
+				}
+			]
+			rewards: [
+				{
+					id: "5AF0FA5683277552"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "150A9F6F048A782A"
+			title: "看见看不见的压力"
+			icon: "create:goggles"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["戴上工程师护目镜，在水车、搅拌器和轴之间来回观察。整线停转时，先区分应力过载和方向冲突。"]
+			dependencies: ["2ED72AFB0BE88519"]
+			tasks: [
+				{
+					id: "2A4C5F9FC650CCF8"
+					type: "advancement"
+					title: "曾获得 · 看见看不见的压力"
+					advancement: "utline:practice/rotary_eyes"
+					icon: "create:goggles"
+				}
+			]
+			rewards: [
+				{
+					id: "5F99E7C3F907D586"
+					type: "item"
+					item: "minecraft:glass"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "7132CAF9BE9BD921"
+			title: "两根平行的轴"
+			icon: "create:belt_connector"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["用传送带连接两根平行传动轴，拿漏斗把物品送上带。先试两端同高的最短路径。"]
+			dependencies: ["79879364AA4A9A73"]
+			tasks: [
+				{
+					id: "2B7C8C35D7CCEB77"
+					type: "advancement"
+					title: "曾获得 · 两根平行的轴"
+					advancement: "utline:practice/rotary_link"
+					icon: "create:belt_connector"
+				}
+			]
+			rewards: [
+				{
+					id: "474BCCC2B113FB0E"
+					type: "item"
+					item: "minecraft:dried_kelp"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "011FF6491D02B5E1"
+			title: "从晶体切出刻度"
+			icon: "create:mechanical_saw"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["把云母时晶送进动力锯。一块能切三把十三格尺。用输出过滤避免带有多种切割结果的材料跑错产线。"]
+			dependencies: ["532220F493899E6C"]
+			tasks: [
+				{
+					id: "302C9B3B45D021E2"
+					type: "advancement"
+					title: "曾获得 · 从晶体切出刻度"
+					advancement: "utline:practice/rotary_trim"
+					icon: "create:mechanical_saw"
+				}
+			]
+			rewards: [
+				{
+					id: "70122735348769AA"
+					type: "item"
+					item: "kubejs:line_mica"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "07655B8E84D30A7A"
+			title: "第一声擒纵"
+			icon: "kubejs:line_escapement"
+			x: 3.375d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在工作台装配三枚游丝、一锭铁和红石，做出第一对机械擒纵器。织星机和动力合成器都要用。"]
+			dependencies: ["6D4570C4242F0FCA"]
+			tasks: [
+				{
+					id: "0F79B1F885A3D755"
+					type: "advancement"
+					title: "曾获得 · 第一声擒纵"
+					advancement: "utline:practice/rotary_rod"
+					icon: "kubejs:line_escapement"
+				}
+			]
+			rewards: [
+				{
+					id: "4024CE20A8E411B1"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7D02BFE8B0431C23"
+			title: "二十五个朝向"
+			icon: "create:mechanical_crafter"
+			x: 5.625d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["本包动力合成器还要用两只擒纵器。拼装五乘五阵列，把箭头指向统一的出口，配方留空处用盖板处理。"]
+			dependencies: ["4A14094A2EC9361C"]
+			tasks: [
+				{
+					id: "45442E12169EC694"
+					type: "advancement"
+					title: "曾获得 · 二十五个朝向"
+					advancement: "utline:practice/rotary_cast"
+					icon: "create:mechanical_crafter"
+				}
+			]
+			rewards: [
+				{
+					id: "11A8213C4290D129"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "070BC49B1D0CDD4B"
+			title: "铺到海边"
+			icon: "create:track"
+			x: -3.375d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"先铺直线，留出掉头的曲线半径。车站停靠段不要放坡道和急弯。"
+				"三世界有 128 格铁轨的长单，提交前留足自用轨道。"
+			]
+			dependencies: ["43E859B51AFDD792"]
+			tasks: [
+				{
+					id: "6EF1EE9BC4429F5C"
+					type: "advancement"
+					title: "曾获得 · 铺到海边"
+					advancement: "utline:practice/rotary_rails"
+					icon: "create:track"
+				}
+			]
+			rewards: [
+				{
+					id: "14E0BBEE46391B0F"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "194DD6E6F2C4E315"
+			title: "把站名写在牌上"
+			icon: "create:track_station"
+			x: -3.375d
+			y: 5.7d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["在轨道上选定目标再放置车站。组装模式中装转向架和控制器，给司机留座。要跑双向折返，记得安排反向驾驶。"]
+			dependencies: ["070BC49B1D0CDD4B"]
+			tasks: [
+				{
+					id: "5B70FC228B3B253A"
+					type: "advancement"
+					title: "曾获得 · 把站名写在牌上"
+					advancement: "utline:practice/rotary_stop"
+					icon: "create:track_station"
+				}
+			]
+			rewards: [
+				{
+					id: "6A4CE221516A446D"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "5C7C34DA136CB585"
+			title: "汽笛在催人"
+			icon: "create:controls"
+			x: -1.125d
+			y: 5.7d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["把列车控制器安装在已经粘好的车体上。补好粘合后再组装，上车试开一段短途。"]
+			dependencies: ["194DD6E6F2C4E315"]
+			tasks: [
+				{
+					id: "644D923E733D862F"
+					type: "advancement"
+					title: "曾获得 · 汽笛在催人"
+					advancement: "utline:practice/rotary_pilot"
+					icon: "create:controls"
+				}
+			]
+			rewards: [
+				{
+					id: "67053983BD35AE71"
+					type: "xp"
+					xp: 55
+				}
+			]
+		}
+		{
+			id: "6B9930BF15534D04"
+			title: "乘客请不要下车"
+			icon: "create:schedule"
+			x: 1.125d
+			y: 5.7d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"写一张列车时刻表，列出两个车站，设停靠时间。交给坐在驾驶位、能接触控制器的乘务员。"
+				"真实列车是运输工具。终局始发站会单独投射一列微缩列车。"
+			]
+			dependencies: ["5C7C34DA136CB585"]
+			tasks: [
+				{
+					id: "6D01133F36CF8F09"
+					type: "advancement"
+					title: "曾获得 · 乘客请不要下车"
+					advancement: "utline:practice/rotary_clock"
+					icon: "create:schedule"
+				}
+			]
+			rewards: [
+				{
+					id: "06D1D903C4F21B18"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "682DD66706068F99"
+			title: "同时开第二列"
+			icon: "create:track_signal"
+			x: -5.625d
+			y: 5.7d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在重要交汇口布置列车信号机，把长轨道拆成几个互不冲突的区段。列车卡住时检查停车段能否容纳整列。"]
+			dependencies: ["194DD6E6F2C4E315"]
+			tasks: [
+				{
+					id: "06C0162FAAA459C3"
+					type: "advancement"
+					title: "曾获得 · 同时开第二列"
+					advancement: "utline:practice/rotary_signal"
+					icon: "create:track_signal"
+				}
+			]
+			rewards: [
+				{
+					id: "569CBEC11DC06FF6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "75B4BE6AD355E4A9"
+			title: "锅炉工的仪式"
+			icon: "create:steam_engine"
+			x: 5.625d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"给储液罐持续供水，罐底布置热源，侧面装蒸汽引擎并接好传动轴。"
+				"工程师护目镜会告诉你现在缺水、热量还是引擎数量。"
+			]
+			dependencies: ["7753F2B59342A95E"]
+			tasks: [
+				{
+					id: "318A4248C3AB2915"
+					type: "advancement"
+					title: "曾获得 · 锅炉工的仪式"
+					advancement: "utline:practice/rotary_proud"
+					icon: "create:steam_engine"
+				}
+			]
+			rewards: [
+				{
+					id: "43447B6C5475E37A"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+	]
+}

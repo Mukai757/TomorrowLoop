@@ -1,0 +1,749 @@
+{
+	id: "704A56954AFCA986"
+	filename: "twilight"
+	group: "1BCCBA9270F5B516"
+	order_index: 3
+	title: "落日以西的加班车"
+	subtitle: ["去另一个永远停在黄昏的世界。主线只取一锭铁木，后面的冒险可以慢慢来。"]
+	icon: "twilightforest:magic_map"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: -3.3d
+			y: 1.65d
+			width: 5.0d
+			height: 1.875d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/twilight.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "14A247D84C6DC602"
+			title: "出现了没有夜晚的森林"
+			icon: "twilightforest:torchberries"
+			x: -7.35d
+			y: -0.9d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"在零世界草地挖二乘二的浅池，装满水，周遭一圈铺满花草。向池中投一颗钻石，退后，等雷声过去再下水。"
+				"记好回程坐标，去洞顶采一串&6火炬浆果&r。四号部件只要一锭铁木，赶工可看外圈的兑换路线。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "0E6B9E0AD5CF64D2"
+					type: "advancement"
+					title: "曾获得 · 出现了没有夜晚的森林"
+					advancement: "utline:practice/twilight_start"
+					icon: "twilightforest:torchberries"
+				}
+			]
+			rewards: [
+				{
+					id: "1A7316B97FB04E3F"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+			]
+		}
+		{
+			id: "69E6E6016A69E2DB"
+			title: "乌鸦也认识路"
+			icon: "twilightforest:magic_map_focus"
+			x: -5.369999999999999d
+			y: -0.9d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["在暮色森林找乌鸦羽毛，混合荧石粉与火炬浆果。记得先留下一颗浆果，白陶城的收货员也在找它。"]
+			dependencies: ["14A247D84C6DC602"]
+			tasks: [
+				{
+					id: "3E15C00A948CFEB9"
+					type: "advancement"
+					title: "曾获得 · 乌鸦也认识路"
+					advancement: "utline:practice/twilight_focus"
+					icon: "twilightforest:magic_map_focus"
+				}
+			]
+			rewards: [
+				{
+					id: "6236E0FB8B51BB98"
+					type: "item"
+					item: "minecraft:paper"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "61B37C0AAEFD2E2B"
+			title: "铺开第一张魔法地图"
+			icon: "twilightforest:filled_magic_map"
+			x: -3.3899999999999997d
+			y: -0.9d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"用八张纸围着地图核心做空白魔法地图。进入暮色森林后右击展开，图上不同标记指向地标。"
+				"遇到刺眼特效和保护区就退回。先走蛇与高塔，再走三条分支。"
+			]
+			dependencies: ["69E6E6016A69E2DB"]
+			tasks: [
+				{
+					id: "39CDDE9B5FEAC872"
+					type: "advancement"
+					title: "曾获得 · 铺开第一张魔法地图"
+					advancement: "utline:practice/twilight_chart"
+					icon: "twilightforest:filled_magic_map"
+				}
+			]
+			rewards: [
+				{
+					id: "0A3F889BD680B839"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1692E7DD422EAA25"
+			title: "庭院里追着尾巴跑"
+			icon: "twilightforest:naga_trophy"
+			x: -1.4100000000000001d
+			y: -0.9d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["找娜迦庭院。利用石柱和盾挡开正面冲锋，等它折返再打头。拾起战利品，检查暮色森林本身的进度。"]
+			dependencies: ["61B37C0AAEFD2E2B"]
+			tasks: [
+				{
+					id: "40029E1FB3EE3156"
+					type: "advancement"
+					title: "庭院里追着尾巴跑"
+					advancement: "twilightforest:progress_naga"
+					icon: "twilightforest:naga_trophy"
+				}
+			]
+			rewards: [
+				{
+					id: "0F328662F6EEC73A"
+					type: "item"
+					item: "minecraft:golden_apple"
+					count: 1
+				}
+			]
+		}
+		{
+			id: "06C046F9942973A9"
+			title: "三个人里只有一个有影子"
+			icon: "twilightforest:lich_trophy"
+			x: 0.5700000000000003d
+			y: -0.9d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"登上巫妖塔。把能反弹的弹丸打回有盾的本体，解除护盾后再追击。别站在楼梯缺口。"
+				"此后湿地、黑森林与雪地三路可任意调换。每条路都带上魔法地图。"
+			]
+			dependencies: ["1692E7DD422EAA25"]
+			tasks: [
+				{
+					id: "3CBE6A229C939FE9"
+					type: "advancement"
+					title: "三个人里只有一个有影子"
+					advancement: "twilightforest:progress_lich"
+					icon: "twilightforest:lich_trophy"
+				}
+			]
+			rewards: [
+				{
+					id: "20603BC88AF5BBE6"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 20
+				}
+			]
+		}
+		{
+			id: "1568F6860A9DE16A"
+			title: "湿地线 · 热汤"
+			icon: "twilightforest:meef_stroganoff"
+			x: 2.68d
+			y: -2.94d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"从沼泽地表的遗迹下到迷宫第二层，沿一边插火把，给楼梯留路标。找到米诺菇，留一点饥饿值吃掉牛头人沙拉酱肉。"
+				"若已经饱了，跑几步再吃。确认暮色进度完成再进火焰沼泽。"
+			]
+			dependencies: ["06C046F9942973A9"]
+			tasks: [
+				{
+					id: "5420AAB88652B9EC"
+					type: "advancement"
+					title: "湿地线 · 热汤"
+					advancement: "twilightforest:progress_labyrinth"
+					icon: "twilightforest:meef_stroganoff"
+				}
+			]
+			rewards: [
+				{
+					id: "202D11931638E66C"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "545EB111F8879240"
+			title: "黑森林线 · 亮出战利品"
+			icon: "twilightforest:trophy_pedestal"
+			x: 2.68d
+			y: -0.8999999999999999d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在黑森林地下骑士要塞的入口寻找战利品台座。放上一枚战利品解锁，等屏障消失。"
+				"保护区还在时别硬挖，从地表另一侧找入口。"
+			]
+			dependencies: ["06C046F9942973A9"]
+			tasks: [
+				{
+					id: "643E9EE4C40EB6F8"
+					type: "advancement"
+					title: "黑森林线 · 亮出战利品"
+					advancement: "twilightforest:progress_trophy_pedestal"
+					icon: "twilightforest:trophy_pedestal"
+				}
+			]
+			rewards: [
+				{
+					id: "621855F8BCC97D45"
+					type: "item"
+					item: "minecraft:torch"
+					count: 24
+				}
+			]
+		}
+		{
+			id: "7916F05E7DE2386D"
+			title: "冰原线 · 被抛起来的那个人"
+			icon: "twilightforest:alpha_yeti_fur"
+			x: 2.68d
+			y: 1.1400000000000001d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["去雪地中央的洞穴，躲开首领抛掷和坠冰。击败雪怪首领取毛皮，等进度生效再登冰川。"]
+			dependencies: ["06C046F9942973A9"]
+			tasks: [
+				{
+					id: "74F81FB9DCBBEDE5"
+					type: "advancement"
+					title: "冰原线 · 被抛起来的那个人"
+					advancement: "twilightforest:progress_yeti"
+					icon: "twilightforest:alpha_yeti_fur"
+				}
+			]
+			rewards: [
+				{
+					id: "24F3EC7722497CB8"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "3881469989EA2C3E"
+			title: "火焰沼泽的三副牙齿"
+			icon: "twilightforest:hydra_trophy"
+			x: 4.8d
+			y: -2.94d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"走完湿地线，在火焰沼泽找九头蛇。保持视野，等头部张口再输出，躲开爆炸落点。"
+				"拾起炽热的血，做一枚适合当站灯的炽铁锭。"
+			]
+			dependencies: ["1568F6860A9DE16A"]
+			tasks: [
+				{
+					id: "6387069E88F36271"
+					type: "advancement"
+					title: "火焰沼泽的三副牙齿"
+					advancement: "twilightforest:progress_hydra"
+					icon: "twilightforest:hydra_trophy"
+				}
+			]
+			rewards: [
+				{
+					id: "370F3F559EAE904F"
+					type: "xp"
+					xp: 95
+				}
+			]
+		}
+		{
+			id: "499288BCFFF53352"
+			title: "黑塔顶上的回声"
+			icon: "twilightforest:ur_ghast_trophy"
+			x: 4.8d
+			y: -0.8999999999999999d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["在要塞清除整队幻影骑士再去黑暗高塔。塔顶利用陷阱和小恶魂创造攻击窗口，提醒队友别从平台摔下去。"]
+			dependencies: ["545EB111F8879240"]
+			tasks: [
+				{
+					id: "4E03A626015C7EAA"
+					type: "advancement"
+					title: "黑塔顶上的回声"
+					advancement: "twilightforest:progress_ur_ghast"
+					icon: "twilightforest:ur_ghast_trophy"
+				}
+			]
+			rewards: [
+				{
+					id: "5F2A74AE2F13DEB0"
+					type: "xp"
+					xp: 110
+				}
+			]
+		}
+		{
+			id: "353AA3CCB4085590"
+			title: "零下四度的王座"
+			icon: "twilightforest:snow_queen_trophy"
+			x: 4.8d
+			y: 1.1400000000000001d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"沿冰川往极光宫殿上层走。雪后会用冰盾挡住下方进攻，趁她俯冲或平视时找侧面空隙。"
+				"三地战利品已齐的话，暮色自己的进度会指向高原。"
+			]
+			dependencies: ["7916F05E7DE2386D"]
+			tasks: [
+				{
+					id: "34058FB37E39E064"
+					type: "advancement"
+					title: "零下四度的王座"
+					advancement: "twilightforest:progress_glacier"
+					icon: "twilightforest:snow_queen_trophy"
+				}
+			]
+			rewards: [
+				{
+					id: "4CA6D866A8ABA986"
+					type: "xp"
+					xp: 95
+				}
+			]
+		}
+		{
+			id: "2B877B4769146A83"
+			title: "把火借给荆棘"
+			icon: "twilightforest:lamp_of_cinders"
+			x: 6.95d
+			y: -0.9d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"三条线汇合后进入高原。在巨魔洞窟取魔豆，种在肥沃土壤上，沿豆茎上云取巨人镐。回洞窟打开巨型黑曜石宝库，拿到灰烬之灯。"
+				"旅客簿停在荆棘之后的城堡。把城堡坐标记下来，在车站挂一盏灯。"
+			]
+			dependencies: [
+				"3881469989EA2C3E"
+				"499288BCFFF53352"
+				"353AA3CCB4085590"
+			]
+			tasks: [
+				{
+					id: "44BDABEFFB692EC4"
+					type: "advancement"
+					title: "把火借给荆棘"
+					advancement: "twilightforest:progress_troll"
+					icon: "twilightforest:lamp_of_cinders"
+				}
+			]
+			rewards: [
+				{
+					id: "66407A75D15F00CD"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "23F0ADA7FF7C8792"
+					type: "item"
+					item: "utline:punch"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3359E77FA85B05E9"
+			title: "给列车长带一锭铁木"
+			icon: "twilightforest:ironwood_ingot"
+			x: -7.35d
+			y: -3.32d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"把活根、粗铁和金粒合成粗铁木后冶炼。另一种做法是两枚联运戳加一串火炬浆果与一锭铁，换四锭铁木。"
+				"留一锭给四号部件。白陶城的回望大橡树货单另外要四锭。"
+			]
+			dependencies: ["14A247D84C6DC602"]
+			tasks: [
+				{
+					id: "25169C8FFC515248"
+					type: "advancement"
+					title: "曾获得 · 给列车长带一锭铁木"
+					advancement: "utline:practice/twilight_wood"
+					icon: "twilightforest:ironwood_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "6E5EFCAFAF48C7A0"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "02AB9FCB8184C339"
+			title: "洞壁里会冒绿的根"
+			icon: "twilightforest:liveroot"
+			x: -5.369999999999999d
+			y: -3.32d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"在地下观察树根的颜色，带斧头或其他合适工具取出活根。"
+				"森林中的材料也可以带回零世界，就在工厂旁处理。"
+			]
+			dependencies: ["14A247D84C6DC602"]
+			tasks: [
+				{
+					id: "17AAC7B3F909ECE1"
+					type: "advancement"
+					title: "曾获得 · 洞壁里会冒绿的根"
+					advancement: "utline:practice/twilight_roots"
+					icon: "twilightforest:liveroot"
+				}
+			]
+			rewards: [
+				{
+					id: "4AE061E8404FABDB"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "4E3F4622467E612B"
+			title: "十二盏活的灯"
+			icon: "twilightforest:torchberries"
+			x: -3.3899999999999997d
+			y: -3.32d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["随身放够一组&612 串火炬浆果&r，留给白陶城的博物学者。不要先全做成地图核心。"]
+			dependencies: ["61B37C0AAEFD2E2B"]
+			tasks: [
+				{
+					id: "229EEFCE09EB5562"
+					type: "advancement"
+					title: "曾获得 · 十二盏活的灯"
+					advancement: "utline:practice/twilight_berries"
+					icon: "twilightforest:torchberries"
+				}
+			]
+			rewards: [
+				{
+					id: "4CD9A4AD162CD767"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "59A93345A9F9A557"
+			title: "留一块旧鳞片"
+			icon: "twilightforest:naga_scale"
+			x: -1.4100000000000001d
+			y: -3.32d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["带回一片娜迦鳞片。做成盔甲之前先试穿比较，别忘了身上其他模组的套装效果。"]
+			dependencies: ["1692E7DD422EAA25"]
+			tasks: [
+				{
+					id: "3A89EC6C2769CA2D"
+					type: "advancement"
+					title: "曾获得 · 留一块旧鳞片"
+					advancement: "utline:practice/twilight_coat"
+					icon: "twilightforest:naga_scale"
+				}
+			]
+			rewards: [
+				{
+					id: "35FE9338DEF0B371"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "13672C8A0E756017"
+			title: "巫妖的黄昏权杖"
+			icon: "twilightforest:twilight_scepter"
+			x: 0.5700000000000003d
+			y: -3.32d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["收一把黄昏权杖。不同巫妖可能掉不同装备，跨过一道森林边界寻找下一座塔。"]
+			dependencies: ["06C046F9942973A9"]
+			tasks: [
+				{
+					id: "3B1A89233F8E3269"
+					type: "advancement"
+					title: "曾获得 · 巫妖的黄昏权杖"
+					advancement: "utline:practice/twilight_wand"
+					icon: "twilightforest:twilight_scepter"
+				}
+			]
+			rewards: [
+				{
+					id: "69168294C9A98E05"
+					type: "xp"
+					xp: 85
+				}
+			]
+		}
+		{
+			id: "5435A75DF2BF90DB"
+			title: "迷宫里的口粮"
+			icon: "twilightforest:maze_wafer"
+			x: 2.68d
+			y: -5.1d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["找到迷宫薄饼，朝来时的方向回看一次。若火把和墙壁看不出差异，趁早用特殊方块补路标。"]
+			dependencies: ["1568F6860A9DE16A"]
+			tasks: [
+				{
+					id: "36E75CC31EF9F56E"
+					type: "advancement"
+					title: "曾获得 · 迷宫里的口粮"
+					advancement: "utline:practice/twilight_wafer"
+					icon: "twilightforest:maze_wafer"
+				}
+			]
+			rewards: [
+				{
+					id: "2FDC9FFD373E73A8"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "6050272E2D4F9C1E"
+			title: "种一条登天的路"
+			icon: "twilightforest:magic_beans"
+			x: 4.8d
+			y: 3.37d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			hide_dependency_lines: true
+			description: ["在高原洞穴找魔豆。提前清理正上方的阻挡，爬豆茎时备一桶水或防摔装备。"]
+			dependencies: [
+				"3881469989EA2C3E"
+				"499288BCFFF53352"
+				"353AA3CCB4085590"
+			]
+			tasks: [
+				{
+					id: "5C7BC83A7A962AF4"
+					type: "advancement"
+					title: "曾获得 · 种一条登天的路"
+					advancement: "utline:practice/twilight_gem"
+					icon: "twilightforest:magic_beans"
+				}
+			]
+			rewards: [
+				{
+					id: "651FF8685B91ECD3"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "2E3B0B1332685E34"
+			title: "比矿道还宽的镐"
+			icon: "twilightforest:giant_pickaxe"
+			x: 6.95d
+			y: 3.37d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["上云后从巨人手中取得巨人镐。找洞内超大黑曜石方块，给巨型战利品留出背包空间。"]
+			dependencies: ["6050272E2D4F9C1E"]
+			tasks: [
+				{
+					id: "091B52815C01E8F5"
+					type: "advancement"
+					title: "曾获得 · 比矿道还宽的镐"
+					advancement: "utline:practice/twilight_giant"
+					icon: "twilightforest:giant_pickaxe"
+				}
+			]
+			rewards: [
+				{
+					id: "140D4FAED8A00361"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			id: "3253708FA2CDC14C"
+			title: "余热回收"
+			icon: "twilightforest:fiery_ingot"
+			x: 4.8d
+			y: -5.1d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["把炽热的血或可用的泪和铁锭一起处理，取到炽铁锭。选择一件你愿意留作纪念的装备。"]
+			dependencies: ["3881469989EA2C3E"]
+			tasks: [
+				{
+					id: "613A435AA3B2ABAE"
+					type: "advancement"
+					title: "曾获得 · 余热回收"
+					advancement: "utline:practice/twilight_fire"
+					icon: "twilightforest:fiery_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "7D33FCFE54038005"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2021C30F3ED41B53"
+			title: "被困在盔甲里的合唱"
+			icon: "twilightforest:knight_phantom_trophy"
+			x: 3.74d
+			y: -1.94d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			hide_dependency_lines: true
+			description: [
+				"找到要塞墓室，等所有幻影骑士现身。逐一处理，确认暮色进度完成。"
+				"这是去黑暗高塔的前置条件，整队都要留下等进度。"
+			]
+			dependencies: ["545EB111F8879240"]
+			tasks: [
+				{
+					id: "45A8AB62EDE0C406"
+					type: "advancement"
+					title: "被困在盔甲里的合唱"
+					advancement: "twilightforest:progress_knights"
+					icon: "twilightforest:knight_phantom_trophy"
+				}
+			]
+			rewards: [
+				{
+					id: "02A9F7728FC40828"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "4CBEE44B17E6AC3D"
+			title: "凑齐光的颜色"
+			icon: "twilightforest:quest_ram_trophy"
+			x: 2.68d
+			y: 3.37d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"到魔法森林寻找任务羊。用十六种颜色的羊毛补齐它身上的花纹，带回最后的战利品。"
+				"有些列车会在某一站多等五分钟，那是车长看见了彩虹。"
+			]
+			dependencies: ["7916F05E7DE2386D"]
+			tasks: [
+				{
+					id: "56368898CB66EF63"
+					type: "advancement"
+					title: "曾获得 · 凑齐光的颜色"
+					advancement: "utline:practice/twilight_yarn"
+					icon: "twilightforest:quest_ram_trophy"
+				}
+			]
+			rewards: [
+				{
+					id: "56897FFA7FD37A7B"
+					type: "xp"
+					xp: 160
+				}
+			]
+		}
+		{
+			id: "231BD1FC85EB8958"
+			title: "最后一站没有售票口"
+			icon: "twilightforest:lamp_of_cinders"
+			x: 6.95d
+			y: -3.32d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"穿过荆棘去看雪白的城堡，给它选一个站名，在自己的车站立一块路牌。"
+				"这一站留给你自己的故事，不要求击败额外首领。"
+				"&7完成这项练习后手动确认。"
+			]
+			dependencies: ["2B877B4769146A83"]
+			tasks: [
+				{
+					id: "034689404BCCBA48"
+					type: "checkmark"
+					title: "已完成这项实践"
+				}
+			]
+			rewards: [
+				{
+					id: "2967610C3A34113E"
+					type: "item"
+					item: "minecraft:oak_sign"
+					count: 3
+				}
+			]
+		}
+	]
+}

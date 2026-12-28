@@ -1,0 +1,32 @@
+{
+	chapter_groups: [
+		{
+			id: "3CB78FCC8B2610CC"
+			title: "&6明日环线 &r· 主线"
+		}
+		{
+			id: "14EF4D3760CC888E"
+			title: "&b发条车间 &r· 工业"
+		}
+		{
+			id: "1D2C5A1FE1415435"
+			title: "&d星光书房 &r· 魔法"
+		}
+		{
+			id: "78AD23D6B8E27A1D"
+			title: "&e时序刻盘 &r· 装备"
+		}
+		{
+			id: "1BCCBA9270F5B516"
+			title: "&a未标地点 &r· 探索"
+		}
+		{
+			id: "4B25260C5073F0F1"
+			title: "&2列车沿途 &r· 生活"
+		}
+		{
+			id: "60468A49F5E49D9A"
+			title: "&3旧日底片 &r· 回忆"
+		}
+	]
+}

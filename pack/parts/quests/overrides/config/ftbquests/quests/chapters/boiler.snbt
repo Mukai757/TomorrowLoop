@@ -1,0 +1,725 @@
+{
+	id: "486D626218AB74DF"
+	filename: "boiler"
+	group: "14EF4D3760CC888E"
+	order_index: 5
+	title: "炉火点亮的码头"
+	subtitle: ["用最早一批铜锭造出能反哺主线的热力工厂。"]
+	icon: "thermal:machine_smelter"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/boiler.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3651EE6AFD7A6BD2"
+			title: "补给单上的第一枚铜片"
+			icon: "underneathtime:brass_plate"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"打第一批黄铜压板。主线辊压机要空间合金前后的材料，开局直接在工作台用铜和金粒。"
+				"&6本章&r会做红石通量线圈、机器框架、感应炉和流明导丝。中途缺电可以改用核心模组的空间燃机。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "065023937D185824"
+					type: "advancement"
+					title: "曾获得 · 补给单上的第一枚铜片"
+					advancement: "utline:practice/boiler_start"
+					icon: "underneathtime:brass_plate"
+				}
+			]
+			rewards: [
+				{
+					id: "134402925AF815CF"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "0C1BC17AF4E01080"
+			title: "铜有弹性"
+			icon: "kubejs:line_strip"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"游丝最少只要两铜一板。手工大批量用四片板和三铜换四枚，压床一片板能压出三枚。"
+				"早期先留两枚做第一台机器的线圈。"
+			]
+			dependencies: ["3651EE6AFD7A6BD2"]
+			tasks: [
+				{
+					id: "3E819F79BF2F7DA7"
+					type: "advancement"
+					title: "曾获得 · 铜有弹性"
+					advancement: "utline:practice/boiler_wire"
+					icon: "kubejs:line_strip"
+				}
+			]
+			rewards: [
+				{
+					id: "0EB75C98914A7BB5"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "47B49966F9C0A5D1"
+			title: "一根斜线"
+			icon: "thermal:rf_coil"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["本包线圈在工作台用红石、黄铜游丝、红石沿斜线摆。再找一根游丝，下一台动力炉也要用。"]
+			dependencies: ["0C1BC17AF4E01080"]
+			tasks: [
+				{
+					id: "13447C5816A7BDA5"
+					type: "advancement"
+					title: "曾获得 · 一根斜线"
+					advancement: "utline:practice/boiler_coil"
+					icon: "thermal:rf_coil"
+				}
+			]
+			rewards: [
+				{
+					id: "3F3230D7E272ADE4"
+					type: "item"
+					item: "minecraft:coal"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "11EBD44FBCA986FD"
+			title: "把热量送出去"
+			icon: "thermal:dynamo_stirling"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"斯特林能源炉吃可燃物。先紧贴耗电机器，让红色线圈那面朝着用电器，用新月锤调方向。"
+				"也可以让管道从发电机抽出 FE。机器只在区块加载时工作。"
+			]
+			dependencies: ["47B49966F9C0A5D1"]
+			tasks: [
+				{
+					id: "0D0356E50647E08A"
+					type: "advancement"
+					title: "曾获得 · 把热量送出去"
+					advancement: "utline:practice/boiler_power"
+					icon: "thermal:dynamo_stirling"
+				}
+			]
+			rewards: [
+				{
+					id: "7CE7FDDDF0C9DC2A"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "396EAB5FB7F95F7A"
+			title: "炉下捡来的第一分钟"
+			icon: "kubejs:line_cinder"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["木炭、时之砂、红砖和红石做余烬砂。普通熔炉、高炉都能烧成云母时晶。挖黏土时多留半组黏土球。"]
+			dependencies: ["11EBD44FBCA986FD"]
+			tasks: [
+				{
+					id: "0808EB3420A68D1B"
+					type: "advancement"
+					title: "曾获得 · 炉下捡来的第一分钟"
+					advancement: "utline:practice/boiler_ash"
+					icon: "kubejs:line_cinder"
+				}
+			]
+			rewards: [
+				{
+					id: "730A808FE6A43062"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "04CF6CA3AF4A37E2"
+			title: "会隔热的刻度"
+			icon: "kubejs:line_ceramic"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["烧好的云母时晶配红砖和黏土球做炉心陶片。第一次手工一批四片，感应炉投两砖、一份云母和一团黏土可做八片。"]
+			dependencies: ["396EAB5FB7F95F7A"]
+			tasks: [
+				{
+					id: "3A69701795549BE5"
+					type: "advancement"
+					title: "曾获得 · 会隔热的刻度"
+					advancement: "utline:practice/boiler_shell"
+					icon: "kubejs:line_ceramic"
+				}
+			]
+			rewards: [
+				{
+					id: "04898DCE86BB4419"
+					type: "item"
+					item: "thermal:tin_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "0CF522A1A2915B93"
+			title: "机器框架改造"
+			icon: "thermal:machine_frame"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"这个包把机器框架腰部的两块玻璃换成了炉心陶片。中央是锡齿轮，顶底是玻璃，角上四铁。"
+				"做两到三台框架。先造磨粉机和感应炉，其余留给时流车间。"
+			]
+			dependencies: ["04CF6CA3AF4A37E2"]
+			tasks: [
+				{
+					id: "73238A8AD66378A1"
+					type: "advancement"
+					title: "曾获得 · 机器框架改造"
+					advancement: "utline:practice/boiler_frame"
+					icon: "thermal:machine_frame"
+				}
+			]
+			rewards: [
+				{
+					id: "31E184CED2047927"
+					type: "item"
+					item: "minecraft:flint"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "790222184C3EC1B8"
+			title: "挑出灰里的金属"
+			icon: "thermal:machine_pulverizer"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"将原矿送入磨粉机，看见副产物后再接管道。主产物和副产物都要有去处。"
+				"一块时砂矿可磨出五份时之砂。要搬运整块矿石，用精准采集。"
+			]
+			dependencies: ["0CF522A1A2915B93"]
+			tasks: [
+				{
+					id: "068E892F3F9ED3D5"
+					type: "advancement"
+					title: "曾获得 · 挑出灰里的金属"
+					advancement: "utline:practice/boiler_grind"
+					icon: "thermal:machine_pulverizer"
+				}
+			]
+			rewards: [
+				{
+					id: "60AB7A0CBEAD6012"
+					type: "item"
+					item: "thermal:nickel_ingot"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "6D313E104F578E43"
+			title: "殷钢的第一炉"
+			icon: "thermal:invar_ingot"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"没有感应炉时，先用两份铁粉和一份镍粉调成殷钢粉，再烧成锭。或者在交货后用联运戳加铁镍锭小批量换取。"
+				"接下来要做两个殷钢齿轮。"
+			]
+			dependencies: ["790222184C3EC1B8"]
+			tasks: [
+				{
+					id: "76CD44DC60F72B27"
+					type: "advancement"
+					title: "曾获得 · 殷钢的第一炉"
+					advancement: "utline:practice/boiler_steel"
+					icon: "thermal:invar_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "276289A84995A80E"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "27027042CB2263E9"
+			title: "一炉三口"
+			icon: "thermal:machine_smelter"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"感应炉能同时接收多种输入。先用铁和镍做殷钢。然后试试两份铜、一粒金和一份时之砂的压板配方。"
+				"不要把所有输入都设成没有限制的整组，给第三样材料留槽位。"
+			]
+			dependencies: ["6D313E104F578E43"]
+			tasks: [
+				{
+					id: "77B13AB6FB77B15B"
+					type: "advancement"
+					title: "曾获得 · 一炉三口"
+					advancement: "utline:practice/boiler_mix"
+					icon: "thermal:machine_smelter"
+				}
+			]
+			rewards: [
+				{
+					id: "2A54D5E6F389440D"
+					type: "item"
+					item: "minecraft:glowstone_dust"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "18D6DB53A131B3C1"
+			title: "车灯有点暗"
+			icon: "thermal:lumium_ingot"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在 JEI 点开流明锭的合金配方，按需要准备锡、银和荧石。暂时缺荧石就先去下界。"
+				"白陶城也有关于流明的委托。为自己留四枚再交货。"
+			]
+			dependencies: ["27027042CB2263E9"]
+			tasks: [
+				{
+					id: "373DD9418D947EFE"
+					type: "advancement"
+					title: "曾获得 · 车灯有点暗"
+					advancement: "utline:practice/boiler_lum"
+					icon: "thermal:lumium_ingot"
+				}
+			]
+			rewards: [
+				{
+					id: "50376892A5AF180F"
+					type: "item"
+					item: "underneathtime:resonant_wire"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "68E1D1CBB76B011A"
+			title: "灯火沿铁轨流动"
+			icon: "kubejs:line_filament"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"用两份共振线夹一枚流明锭可得六份流明导丝。在感应炉补一份荧石粉，数量翻倍。"
+				"给下一站的换线背板留足供料。这条主生产线也会把材料送去始发站。"
+			]
+			dependencies: ["18D6DB53A131B3C1"]
+			tasks: [
+				{
+					id: "5534C626E5742EC0"
+					type: "advancement"
+					title: "曾获得 · 灯火沿铁轨流动"
+					advancement: "utline:practice/boiler_end"
+					icon: "kubejs:line_filament"
+				}
+			]
+			rewards: [
+				{
+					id: "4B7EB0FB626B40A0"
+					type: "xp"
+					xp: 85
+				}
+				{
+					id: "559F4FB843FC0B21"
+					type: "item"
+					item: "thermal:invar_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "2FFC77F04CBBAE7C"
+			title: "别把矿石都敲碎"
+			icon: "underneathtime:time_sand"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"开局直接挖足够好用。解锁精准采集之后，时砂矿、深层时间矿、虚空矿都有多条机器处理路线。"
+				"按 U 看矿石用途，按 R 从目标倒推。"
+			]
+			dependencies: ["3651EE6AFD7A6BD2"]
+			tasks: [
+				{
+					id: "0A3981AE6E1C880A"
+					type: "advancement"
+					title: "曾获得 · 别把矿石都敲碎"
+					advancement: "utline:practice/boiler_extra"
+					icon: "underneathtime:time_sand"
+				}
+			]
+			rewards: [
+				{
+					id: "3F9AF1C50EC322A3"
+					type: "item"
+					item: "minecraft:bread"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "018B656740BC306D"
+			title: "一枚模具能用多久"
+			icon: "thermal:machine_press"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"多驱冲压机的压板配方不加模具。做齿轮再放齿轮模具。"
+				"用黄铜压板测试游丝配方，做一整组送到零件箱。"
+			]
+			dependencies: ["0C1BC17AF4E01080"]
+			tasks: [
+				{
+					id: "67260CA7D819AE01"
+					type: "advancement"
+					title: "曾获得 · 一枚模具能用多久"
+					advancement: "utline:practice/boiler_press"
+					icon: "thermal:machine_press"
+				}
+			]
+			rewards: [
+				{
+					id: "4A36838F958A095A"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "7B327F3D7A5CF7BD"
+			title: "让机器自己退料"
+			icon: "thermal:redstone_servo"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["红石伺服器是常用零件。热力机器的侧面配置能定义输入、输出和自动推送，先用一只紧贴的空箱验证。"]
+			dependencies: ["47B49966F9C0A5D1"]
+			tasks: [
+				{
+					id: "441AD08BF2359EF1"
+					type: "advancement"
+					title: "曾获得 · 让机器自己退料"
+					advancement: "utline:practice/boiler_servo"
+					icon: "thermal:redstone_servo"
+				}
+			]
+			rewards: [
+				{
+					id: "65F26D9F5E97A54A"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "0B6294A710CC6575"
+			title: "看清是哪头在抽"
+			icon: "pipez:energy_pipe"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"Pipez 能量管必须设置抽取端。把管子铺到两台机器之间，使用管道扳手在发电端对应的管口潜行右击。"
+				"接收器已满时没有流量，先让耗电器工作。"
+			]
+			dependencies: ["11EBD44FBCA986FD"]
+			tasks: [
+				{
+					id: "5D28F0309F590D3A"
+					type: "advancement"
+					title: "曾获得 · 看清是哪头在抽"
+					advancement: "utline:practice/boiler_pipe"
+					icon: "pipez:energy_pipe"
+				}
+			]
+			rewards: [
+				{
+					id: "3DD86863CCA61B3D"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "378E97CDF322F3C1"
+			title: "下雨也能烧瓷"
+			icon: "kubejs:line_mica"
+			x: 3.375d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["烧一炉带刻度的云母。手头有通用机械富集仓后，也可以直接精炼余烬砂。"]
+			dependencies: ["396EAB5FB7F95F7A"]
+			tasks: [
+				{
+					id: "0F2D89D26A4A5B1A"
+					type: "advancement"
+					title: "曾获得 · 下雨也能烧瓷"
+					advancement: "utline:practice/boiler_cured"
+					icon: "kubejs:line_mica"
+				}
+			]
+			rewards: [
+				{
+					id: "2AA46B2FBCED6FA7"
+					type: "item"
+					item: "minecraft:brick"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "4328D7869931DFAD"
+			title: "密封比耐热更难"
+			icon: "kubejs:line_seal"
+			x: 5.625d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"用陶片、游丝和黏液球做封腔垫环。没有黏液球时，机械动力的搅拌盆可以用干海带替代黏合剂。"
+				"通用机械钢制机壳和 ME 驱动器都要留。"
+			]
+			dependencies: ["04CF6CA3AF4A37E2"]
+			tasks: [
+				{
+					id: "6360B48A85E71ED1"
+					type: "advancement"
+					title: "曾获得 · 密封比耐热更难"
+					advancement: "utline:practice/boiler_seal"
+					icon: "kubejs:line_seal"
+				}
+			]
+			rewards: [
+				{
+					id: "7AB6831AF086CE27"
+					type: "item"
+					item: "minecraft:dried_kelp"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "270369789CA7686F"
+			title: "停机前的余电"
+			icon: "thermal:energy_cell"
+			x: -5.625d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在发电与生产之间加能量单元。试关两边电源，空转五分钟后看余量。持续缺电应优先扩大供给。"]
+			dependencies: ["68E1D1CBB76B011A"]
+			tasks: [
+				{
+					id: "093FE0E195011E81"
+					type: "advancement"
+					title: "曾获得 · 停机前的余电"
+					advancement: "utline:practice/boiler_buffer"
+					icon: "thermal:energy_cell"
+				}
+			]
+			rewards: [
+				{
+					id: "3EEDE47C4D48FEF7"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "144AF87906EF2588"
+			title: "灌进昨天"
+			icon: "thermal:machine_bottler"
+			x: -1.125d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["流体灌装机可以把 500 mB 时流灌进方位载带，得到冻结底片。脉冲簧灌入 900 mB 就能充相。用能识别 Forge 流体的管道进料。"]
+			dependencies: ["27027042CB2263E9"]
+			tasks: [
+				{
+					id: "3D8D755922E1012C"
+					type: "advancement"
+					title: "曾获得 · 灌进昨天"
+					advancement: "utline:practice/boiler_bottle"
+					icon: "thermal:machine_bottler"
+				}
+			]
+			rewards: [
+				{
+					id: "3599DD61C240247E"
+					type: "item"
+					item: "kubejs:line_band"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "082F67659BA87976"
+			title: "冷却一段过去"
+			icon: "thermal:machine_chiller"
+			x: 1.125d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["急速冷冻机每次从 3,600 mB 时流结出一块黑冰时晶。用时级集时器供给，别拿身上的生命去填工业罐。"]
+			dependencies: ["6D313E104F578E43"]
+			tasks: [
+				{
+					id: "41DBB636608ADACA"
+					type: "advancement"
+					title: "曾获得 · 冷却一段过去"
+					advancement: "utline:practice/boiler_ice"
+					icon: "thermal:machine_chiller"
+				}
+			]
+			rewards: [
+				{
+					id: "60C03B7F2F8E958F"
+					type: "xp"
+					xp: 55
+				}
+			]
+		}
+		{
+			id: "14310F9BC28F3E3D"
+			title: "将固体时间还给河流"
+			icon: "thermal:machine_crucible"
+			x: 3.375d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"熔岩炉可以熔化时间碎片、时间钻石和时之晶体。后方先接储罐，再选配方。"
+				"这条路线用于处理闲置物资。早期续命前，记得给自己留几枚碎片。"
+			]
+			dependencies: ["790222184C3EC1B8"]
+			tasks: [
+				{
+					id: "2CCA7B49E76E5ACE"
+					type: "advancement"
+					title: "曾获得 · 将固体时间还给河流"
+					advancement: "utline:practice/boiler_mag"
+					icon: "thermal:machine_crucible"
+				}
+			]
+			rewards: [
+				{
+					id: "713EC024ED36F35B"
+					type: "item"
+					item: "minecraft:glass_bottle"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "336ADFF13199E42E"
+			title: "先扩产哪一台"
+			icon: "thermal:upgrade_augment_1"
+			x: 5.625d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在热力机器的升级槽放入第一级整合组件，再测试单批耗时和耗电。优先给一直排队的那台机器。"]
+			dependencies: ["0CF522A1A2915B93"]
+			tasks: [
+				{
+					id: "6B89D76CACDE8AAA"
+					type: "advancement"
+					title: "曾获得 · 先扩产哪一台"
+					advancement: "utline:practice/boiler_augment"
+					icon: "thermal:upgrade_augment_1"
+				}
+			]
+			rewards: [
+				{
+					id: "26FB2138BCFAD112"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+	]
+}

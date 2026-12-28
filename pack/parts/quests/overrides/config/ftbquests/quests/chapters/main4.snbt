@@ -1,0 +1,593 @@
+{
+	id: "40F5789897E6D596"
+	filename: "main4"
+	group: "3CB78FCC8B2610CC"
+	order_index: 4
+	title: "&6Ⅳ &r六小时的车票"
+	subtitle: [
+		"&7第四站  改造你的第一把剑，去城外追赶一张过期的车票。"
+		"&6菱形 &7始末站  &b六边形 &7行程  &a外侧 &7自选实践"
+	]
+	icon: "underneathtime:gear_sword"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.25d
+			height: 1.125d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/main4.png"
+			alpha: 228
+		}
+	]
+	quest_links: [
+		{
+			id: "4BA99C4C56F1198F"
+			linked_quest: "711FB191EBCE4FE3"
+			x: -5.625d
+			y: -1.25d
+			size: 1.05d
+			shape: "rsquare"
+		}
+	]
+	quests: [
+		{
+			id: "29204B9FA85DF786"
+			title: "放大镜下的附魔"
+			subtitle: "&64-01  &7拆开附魔"
+			icon: "underneathtime:gear_socket"
+			x: -3.375d
+			y: -1.25d
+			shape: "diamond"
+			size: 1.5d
+			description: [
+				"先做一批&6刻盘基板&r。每批两块。第一块给断时长剑，另一块可以用来修理装备，或做探隙镐和初级模块。"
+				""
+				"不要一次耗尽时间钻石。这里有三处需求，长剑、初响仪式和后续工具各要一枚。用时之书图录或 JEI 对照清单，再开工。"
+				""
+				"&7时之书自动发放  &b10分 &7· 时间碎片 ×4"
+			]
+			dependencies: ["711FB191EBCE4FE3"]
+			tasks: [
+				{
+					id: "38DE95C2817813A3"
+					type: "advancement"
+					title: "时之书 · 拆开附魔"
+					advancement: "underneathtime:story/gear_socket"
+					icon: "underneathtime:gear_socket"
+				}
+			]
+			rewards: [
+				{
+					id: "1597B8FEF4777FC1"
+					type: "xp"
+					xp: 34
+				}
+			]
+		}
+		{
+			id: "5095E1914F9D6933"
+			title: "一把剑有两只钟"
+			subtitle: "&64-02  &7断时"
+			icon: "underneathtime:gear_sword"
+			x: -1.125d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"制成&b断时长剑&r。主手持剑，潜行右击空气打开时序刻盘。剑上的时间与生命余额分开结算。先存入十分钟，账户必须再留一分钟。"
+				""
+				"时之书会送一枚贪婪模块。拿到它后再打开刻盘。若只收到上一步奖励，等时之书自动追认下一条。"
+				""
+				"&7时之书自动发放  &b10分 &7· 贪婪 ×1"
+			]
+			dependencies: ["29204B9FA85DF786"]
+			tasks: [
+				{
+					id: "38F4EFDFCAB9B8AD"
+					type: "advancement"
+					title: "时之书 · 断时"
+					advancement: "underneathtime:story/gear_sword"
+					icon: "underneathtime:gear_sword"
+				}
+			]
+			rewards: [
+				{
+					id: "5723C918ED60C89A"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "5305A1F9F8C6D143"
+			title: "第一道刻痕"
+			subtitle: "&64-03  &7第一道刻痕"
+			icon: "underneathtime:module_greed"
+			x: 1.125d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"在刻盘的背包区左击贪婪。它进入最左侧，攻击敌怪时会按实际伤害为剑蓄时。装入任意兼容模块都能触发本次记录。"
+				""
+				"左击两个槽位交换顺序，右击已装模块拆下。开加速后基础伤害增加 40%，并按秒扣器内时间。先试算热负荷，再去装备篇练习反转。"
+				""
+				"&7时之书自动发放  &b15分 &7· 稳定 ×1"
+			]
+			dependencies: ["5095E1914F9D6933"]
+			tasks: [
+				{
+					id: "0B45C853A3180175"
+					type: "advancement"
+					title: "时之书 · 第一道刻痕"
+					advancement: "underneathtime:story/socket"
+					icon: "underneathtime:module_greed"
+				}
+			]
+			rewards: [
+				{
+					id: "6FBBFB485DF2BAC6"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "26BA40D0AA5F1507"
+			title: "别吃掉最后一枚钻石"
+			subtitle: "&64-04  &7龙息之下"
+			icon: "underneathtime:time_diamond"
+			x: 3.375d
+			y: -1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"取得时间钻石。两条稳定的准备路线是收集八枚时间碎片围一颗钻石，或等第三章末的赠品。普通右击会把它换成一小时，请先收好。"
+				""
+				"还有一条碰运气的路。用不带精准采集的合适工具开采钻石矿石，有八分之一机会找到时间钻石。这也会唤醒旧日手记。"
+				""
+				"&7时之书自动发放  &b20分 &7· 钻石 ×2"
+			]
+			dependencies: ["5305A1F9F8C6D143"]
+			tasks: [
+				{
+					id: "57745E26B4159555"
+					type: "advancement"
+					title: "时之书 · 龙息之下"
+					advancement: "underneathtime:story/time_diamond"
+					icon: "underneathtime:time_diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "3092EBB399537D9D"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "553CF0B9E172C63D"
+			title: "钥匙握在右手"
+			subtitle: "&64-05  &7是谁还在站台"
+			icon: "underneathtime:rift_key"
+			x: 3.375d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"制成&6裂隙钥匙&r。到简单或更高难度的一世界野外，备好盾、远程武器和食物。建议先开银行，把暂时不用的时间存走。"
+				""
+				"主手拿钥匙，副手放本世界的封印。成功召唤会消耗封印，钥匙可再用。附近 96 格已有裂隙时请换地方，或先结束上一战。"
+				""
+				"&7时之书自动发放  &b20分 &7· 月相透镜 ×1"
+			]
+			dependencies: ["26BA40D0AA5F1507"]
+			tasks: [
+				{
+					id: "0B912B7C430D592E"
+					type: "advancement"
+					title: "时之书 · 是谁还在站台"
+					advancement: "underneathtime:story/rift_key"
+					icon: "underneathtime:rift_key"
+				}
+			]
+			rewards: [
+				{
+					id: "29FFF07EFC78EF6B"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "355A2F554633D3A2"
+			title: "在钟声外画一个圈"
+			subtitle: "&64-06  &7初响"
+			icon: "underneathtime:echo_seal"
+			x: 1.125d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"做&b初响&r仪式。两份空间合金、一枚时间钻石和一枚时之晶体置于四方，中央用月相透镜。需要曙光记录，原价 300 秒。"
+				""
+				"从矿港中心 &eX 13，Z 364&r 向外走至少 112 格。寻找露天、干燥、能站稳的空地，清出约半径 6 格的召唤位置和更大的闪避区。"
+				""
+				"&7时之书自动发放  &b15分 &7· 金苹果 ×2"
+			]
+			dependencies: ["553CF0B9E172C63D"]
+			tasks: [
+				{
+					id: "3F7AF17EBD218745"
+					type: "advancement"
+					title: "时之书 · 初响"
+					advancement: "underneathtime:story/echo_seal"
+					icon: "underneathtime:echo_seal"
+				}
+			]
+			rewards: [
+				{
+					id: "067E255D028EDC55"
+					type: "xp"
+					xp: 24
+				}
+			]
+		}
+		{
+			id: "5C7141FC3C4B32F7"
+			title: "不要追那道红光"
+			subtitle: "&64-07  &7回声卫士"
+			icon: "underneathtime:echo_seal"
+			x: -1.125d
+			y: 1.25d
+			shape: "hexagon"
+			size: 1.1d
+			description: [
+				"在一世界用钥匙和初响封印唤醒&c回声卫士&r。它有 96 点生命。红圈锁定你刚才的位置，快步离开。蓝圈以卫士为心，尽快贴近。"
+				""
+				"刚出现的一秒内先走位。单次命中最多削去 18% 最大生命，连贯输出比一击爆发可靠。首次胜利另得 7 小时和两枚时锭，请为跨界保留至少 6 小时零 1 秒。"
+				""
+				"&7时之书自动发放  &b10分 &7· 烈焰棒 ×1"
+			]
+			dependencies: ["355A2F554633D3A2"]
+			tasks: [
+				{
+					id: "2BBFC2BC37BDAC1B"
+					type: "advancement"
+					title: "时之书 · 回声卫士"
+					advancement: "underneathtime:story/echo"
+					icon: "underneathtime:echo_seal"
+				}
+			]
+			rewards: [
+				{
+					id: "6477BCEB3489ED26"
+					type: "xp"
+					xp: 24
+				}
+				{
+					id: "064F8D7CC818D745"
+					type: "item"
+					item: "minecraft:cooked_beef"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "6B2440F28AA800A9"
+			title: "白陶高台"
+			subtitle: "&64-08  &7白陶高台"
+			icon: "underneathtime:station_clock"
+			x: -3.375d
+			y: 1.25d
+			shape: "diamond"
+			size: 1.5d
+			description: [
+				"通过时之书的航线，或矿港的旧渡口前往&b二世界&r。普通跨界车费是 6 小时，支付后至少要保留一秒。保护刚结束的生存者有三分钟免票窗口。"
+				""
+				"白陶城落点是 &e−134 109 189&r。先在城内看看商馆，免费出城牌在 &e−138 110 193&r。返回零世界免票，下一站要从那里准备下界远行。"
+				""
+				"&7时之书自动发放  &b30分 &7· 末影珍珠 ×4"
+			]
+			dependencies: ["5C7141FC3C4B32F7"]
+			tasks: [
+				{
+					id: "669D0F4A2FB464B7"
+					type: "advancement"
+					title: "时之书 · 白陶高台"
+					advancement: "underneathtime:story/city2"
+					icon: "underneathtime:station_clock"
+				}
+			]
+			rewards: [
+				{
+					id: "36C9793886B660F3"
+					type: "xp"
+					xp: 34
+				}
+				{
+					id: "6CD1CB9FDD328AD2"
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+				}
+			]
+		}
+		{
+			id: "4757F8697A599193"
+			title: "给矿工留一块"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:gear_pickaxe"
+			x: -3.375d
+			y: -3.45d
+			shape: "gear"
+			optional: true
+			description: [
+				"用基板、两块空间合金、一枚时间钻石和一只空间线圈做探隙镐。它和长剑用相同的刻盘操作。"
+				""
+				"先把粉碎用在石头上，记录器内时间变化。若想保留建筑石材，关掉加速。详见「时序刻盘」分组。"
+			]
+			dependencies: ["29204B9FA85DF786"]
+			tasks: [
+				{
+					id: "04C902B0445855D9"
+					type: "advancement"
+					title: "持有过探隙镐"
+					advancement: "underneathtime:line/pick"
+					icon: "underneathtime:gear_pickaxe"
+				}
+			]
+			rewards: [
+				{
+					id: "1400EF34E98ECB54"
+					type: "xp"
+					xp: 42
+				}
+			]
+		}
+		{
+			id: "25082C69A864470A"
+			title: "上弦练习"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:gear_sword"
+			x: -1.125d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"给长剑转入至少一分钟。按下开启加速，关掉界面后在背包中挪动一次长剑。这里检测剑上真实的加速状态。"
+				""
+				"原版附魔会把基础秒耗从 1 提到 2。不开战时关掉加速，取回多余时间。"
+			]
+			dependencies: ["5095E1914F9D6933"]
+			tasks: [
+				{
+					id: "53CC23D8FE1A089F"
+					type: "advancement"
+					title: "让断时长剑处于加速状态"
+					advancement: "underneathtime:line/blade_pulse"
+					icon: "underneathtime:gear_sword"
+				}
+			]
+			rewards: [
+				{
+					id: "3261536D6BD5931E"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "4703F230B356526C"
+			title: "试刀对象"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:rotten_flesh"
+			x: 1.125d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"在野外击败 3 只普通僵尸。尝试带着贪婪完成，打完对照刻盘余额。这里只统计击杀，不限定武器。"
+				""
+				"贪婪是被动模块。第一级按单次最多 20 点实际伤害储时，伤害打在友善生物身上没有收益。"
+			]
+			dependencies: ["5305A1F9F8C6D143"]
+			tasks: [
+				{
+					id: "676707707C3CD164"
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "0E7E91844572A725"
+					type: "xp"
+					xp: 48
+				}
+			]
+		}
+		{
+			id: "13D9D362C7CEED94"
+			title: "六小时装多大的瓶子"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:hourglass_3"
+			x: 3.375d
+			y: -3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"先做一只容量一小时的锁时沙漏，再升级到精致沙漏。它能存六小时，刚好是一张跨界票的面额。升级前把旧容器取空。"
+				""
+				"普通右击能取回整笔。过检时系统查的是账户，不会替你从沙漏取钱。"
+			]
+			dependencies: ["26BA40D0AA5F1507"]
+			tasks: [
+				{
+					id: "4869C460047453A8"
+					type: "advancement"
+					title: "持有过精致沙漏"
+					advancement: "underneathtime:line/locker"
+					icon: "underneathtime:hourglass_3"
+				}
+			]
+			rewards: [
+				{
+					id: "60F06D2372A7537A"
+					type: "item"
+					item: "minecraft:glass"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "2F4DB2CB709460C2"
+			title: "给返程留一道门"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:anchor"
+			x: 3.375d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"拿坐标锚定器在基地安全处潜行右击。再普通右击，或按航线页的归家查看费用。别在悬崖边和危险地面绑定。"
+				""
+				"跨界归家通常为 10 分钟。每次航行之前核对报价，原点路线始终免票。"
+			]
+			dependencies: ["553CF0B9E172C63D"]
+			tasks: [
+				{
+					id: "1D593B37F95BC53B"
+					type: "advancement"
+					title: "持有过坐标锚定器"
+					advancement: "underneathtime:line/anchor"
+					icon: "underneathtime:anchor"
+				}
+			]
+			rewards: [
+				{
+					id: "04DF3835C3BA4E5C"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "5EE46FC0C3D5DF37"
+			title: "留一组远射"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:bow"
+			x: 1.125d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"备好一把弓和 16 支箭。召唤前把弓的快捷栏放在钥匙旁，副手的封印消失后换盾。"
+				""
+				"卫士回到场地中心时别盲追。战斗中保留充足饥饿值，红圈与蓝圈都需要短时间冲刺。"
+			]
+			dependencies: ["355A2F554633D3A2"]
+			tasks: [
+				{
+					id: "5338BD620984BAE7"
+					type: "item"
+					item: "minecraft:bow"
+					count: 1L
+					consume_items: false
+					match_nbt: false
+				}
+				{
+					id: "7110F5E3AC1E1DFD"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 16L
+					consume_items: false
+					match_nbt: false
+				}
+			]
+			rewards: [
+				{
+					id: "4FE01BEF3216EB65"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 12
+				}
+			]
+		}
+		{
+			id: "03D257A27E8CF3FA"
+			title: "那张旧票到底去哪"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "underneathtime:dispatch"
+			x: -1.125d
+			y: 3.45d
+			shape: "circle"
+			optional: true
+			description: [
+				"曙光仪式「旧站来信」。四方用空间合金、时之晶体、红石粉和青金石，主手拿纸。也可用辊压机把铁锭和时锭压成车票。"
+				""
+				"战忽局车票的目的地是&a一世界&r，原本需要收费的旅程会消耗一张。去白陶城用航线页或渡口。"
+			]
+			dependencies: ["5C7141FC3C4B32F7"]
+			tasks: [
+				{
+					id: "78A2AC7380BD0E63"
+					type: "advancement"
+					title: "获得战忽局车票"
+					advancement: "underneathtime:line/dispatch"
+					icon: "underneathtime:dispatch"
+				}
+			]
+			rewards: [
+				{
+					id: "3B1740AF1C407D15"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "3C3D3A95E262AF83"
+			title: "两扇橙色的门"
+			subtitle: "&a沿途实践  &7可选"
+			icon: "minecraft:orange_terracotta"
+			x: -3.375d
+			y: 3.45d
+			shape: "rsquare"
+			optional: true
+			description: [
+				"沿路向南，经过青金廊市，找到 &e−135 110 275&r 附近的西厅购买柜台。东厅是交货处。"
+				""
+				"这里只需抵达。骨头的整批报价是 1 天 1 小时，松开右键后等几秒让报价失效。想看其他旧价，可翻到旧日底片。"
+			]
+			dependencies: ["6B2440F28AA800A9"]
+			tasks: [
+				{
+					id: "360EEC713664952F"
+					type: "location"
+					title: "抵达白陶城橙顶商馆西厅"
+					dimension: "underneathtime:world_normal"
+					ignore_dimension: false
+					position: [I; -140, 106, 268]
+					size: [I; 11, 7, 15]
+				}
+			]
+			rewards: [
+				{
+					id: "19421F2210E7A164"
+					type: "item"
+					item: "minecraft:flower_pot"
+					count: 2
+				}
+			]
+		}
+	]
+}

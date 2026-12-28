@@ -1,0 +1,1273 @@
+{
+	id: "752C614833BD7C13"
+	filename: "legacy"
+	group: "60468A49F5E49D9A"
+	order_index: 1
+	title: "&3旧日底片 &r· 三城与二十个瞬间"
+	subtitle: [
+		"沿中间一排走回旧截图，遇见二十张底片。"
+		"最下排只为挑战者保留，其他身份不影响主线。"
+	]
+	icon: "minecraft:filled_map"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: -4.15d
+			width: 3.25d
+			height: 1.125d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/legacy.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "18929C5402DAA3F1"
+			title: "一张没有作废的纸"
+			subtitle: "&6三城散步  &7只需靠近，坐标按 X Y Z 排列"
+			icon: "minecraft:paper"
+			x: -8.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.22d
+			description: [
+				"2018 年，矿港有块写着六小时的牌。今天站在 &e13 110 357&r 附近，你仍能读到那段旧价。新城里的钟楼、船和温室是后来修的。沿着旧坐标，找找当年的路。"
+				""
+				"中间一排是人人都能走的路线。上下两排收录二十条回忆与九项挑战。身份限定的记录不会拦住你去下一站。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "34D4B1FEA9F5A964"
+					type: "location"
+					title: "一世界 · 旧渡口"
+					dimension: "underneathtime:world"
+					ignore_dimension: false
+					position: [I; 10, 106, 354]
+					size: [I; 7, 7, 7]
+				}
+			]
+			rewards: [
+				{
+					id: "05A70C856B2C264A"
+					type: "item"
+					item: "minecraft:paper"
+					count: 6
+				}
+				{
+					id: "29FA3E08E1DF4239"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "2F3802DB3CB460C0"
+			title: "一组圆石的分量"
+			subtitle: "&6三城散步  &7只需靠近，坐标按 X Y Z 排列"
+			icon: "minecraft:cobblestone"
+			x: -6.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.22d
+			description: [
+				"一世界 &e26 110 378&r。旧回执里，一组 64 块圆石总共花掉 &612 分 12 秒&r。站在柜台旁对比时之书的 32 块回收价，算一次来回能剩多少。"
+				""
+				"只看价就好。第一次右击只报价，松开一小会再于六秒内右击同一块牌才会成交。看完报价别急着连点。"
+			]
+			dependencies: ["18929C5402DAA3F1"]
+			tasks: [
+				{
+					id: "66A69D8AFF761503"
+					type: "location"
+					title: "矿港 · 补给行"
+					dimension: "underneathtime:world"
+					ignore_dimension: false
+					position: [I; 22, 106, 374]
+					size: [I; 9, 7, 9]
+				}
+			]
+			rewards: [
+				{
+					id: "2C004B671CF3F306"
+					type: "item"
+					item: "minecraft:stone_bricks"
+					count: 16
+				}
+				{
+					id: "220724223F5AAF1B"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "426A4A363604ACEB"
+			title: "两种木纹，同一张收据"
+			subtitle: "&6三城散步  &7只需靠近，坐标按 X Y Z 排列"
+			icon: "minecraft:acacia_log"
+			x: -4.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.22d
+			description: [
+				"二世界西厅，靠近 &e−135 110 269&r 和 &e−135 110 272&r 两块柜牌。旧回执留下的只有 LOG_2，没写清木种。"
+				""
+				"因此两种候选木材都上了架。64 根深色橡木或金合欢原木，每批同为 &615 小时&r。旧名里留下的那一个空格，留给你决定。"
+			]
+			dependencies: ["2F3802DB3CB460C0"]
+			tasks: [
+				{
+					id: "35150FC6D9FB2DA5"
+					type: "location"
+					title: "白陶城 · 原木柜"
+					dimension: "underneathtime:world_normal"
+					ignore_dimension: false
+					position: [I; -140, 106, 266]
+					size: [I; 11, 7, 9]
+				}
+			]
+			rewards: [
+				{
+					id: "3C1C0ECE29BADC3C"
+					type: "item"
+					item: "minecraft:acacia_sapling"
+					count: 2
+				}
+				{
+					id: "330E84CE4F1C2119"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "264AE0623D48ABE1"
+			title: "比一天多一小时"
+			subtitle: "&6三城散步  &7只需靠近，坐标按 X Y Z 排列"
+			icon: "minecraft:bone"
+			x: -2.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.22d
+			description: [
+				"在 &e−135 110 275&r 找到骨头柜。旧价 64 根骨头共 &61 天 1 小时&r。回头看看磨粉机里一根骨头能出多少骨粉。"
+				""
+				"重制版的回收价另行平衡。这条路线展示的是有回执可核对的购买价，逛店无需真的消费。"
+			]
+			dependencies: ["426A4A363604ACEB"]
+			tasks: [
+				{
+					id: "281861DF27905F6A"
+					type: "location"
+					title: "白陶城 · 骨头柜"
+					dimension: "underneathtime:world_normal"
+					ignore_dimension: false
+					position: [I; -139, 106, 272]
+					size: [I; 9, 7, 7]
+				}
+			]
+			rewards: [
+				{
+					id: "671EB0647D243CB0"
+					type: "item"
+					item: "minecraft:bone_meal"
+					count: 12
+				}
+				{
+					id: "2E3733DE01020185"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "6B93DFA0212DDA2A"
+			title: "五天的路，十六颗珍珠"
+			subtitle: "&6三城散步  &7只需靠近，坐标按 X Y Z 排列"
+			icon: "minecraft:ender_pearl"
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.22d
+			description: [
+				"到三世界，沿金道进入北侧商行。&e517 110 260&r 那块牌的旧价是 &616 颗末影珍珠共五天&r。在白陶城西厅也能看到同一笔价格。"
+				""
+				"回收柜与购买柜分开。木牌回收额度最多累计两小时，生存在线每秒恢复五秒，同时受通用回收额度限制。"
+			]
+			dependencies: ["264AE0623D48ABE1"]
+			tasks: [
+				{
+					id: "18C1992B301E757A"
+					type: "location"
+					title: "环城 · 西边商行"
+					dimension: "underneathtime:world_dev"
+					ignore_dimension: false
+					position: [I; 513, 106, 256]
+					size: [I; 9, 7, 9]
+				}
+			]
+			rewards: [
+				{
+					id: "4B67253CA700D4B7"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 2
+				}
+				{
+					id: "67AE150DA945497E"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "06A855BAE6FA5DB3"
+			title: "往蓝色的门走"
+			subtitle: "&6三城散步  &7只需靠近，坐标按 X Y Z 排列"
+			icon: "minecraft:blue_concrete"
+			x: 2.0d
+			y: 0.0d
+			shape: "rsquare"
+			size: 1.22d
+			description: [
+				"回到白色圆盘，沿蓝路向东，走到 &e611 110 278&r 附近。这里往北通向一块金踏板，往南两步可见两条免费接驳线路。"
+				""
+				"三张旧影都从这扇门出发。记录来自截图、当年的牌文和小地图。室内散落的生活痕迹，留给今天的旅客续写。"
+			]
+			dependencies: ["6B93DFA0212DDA2A"]
+			tasks: [
+				{
+					id: "66F8819756BE6C3F"
+					type: "location"
+					title: "环城 · 东门接驳处"
+					dimension: "underneathtime:world_dev"
+					ignore_dimension: false
+					position: [I; 606, 106, 272]
+					size: [I; 11, 7, 13]
+				}
+			]
+			rewards: [
+				{
+					id: "63C848DA3EC63B55"
+					type: "item"
+					item: "minecraft:glow_ink_sac"
+					count: 4
+				}
+				{
+					id: "15C68CB5F94B9B99"
+					type: "xp"
+					xp: 18
+				}
+			]
+		}
+		{
+			id: "1D27FFD96106FF41"
+			title: "要不要踩呢"
+			subtitle: "&d底片 01  &7三张旧影"
+			icon: "minecraft:light_weighted_pressure_plate"
+			x: 4.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.48d
+			description: [
+				"2018 年 7 月 9 日，14:24:45。有人停在 &e615 66 263&r，手里拿着木牌。后来重建时，环城的路面升高了。"
+				""
+				"现在去 &e616 109 263&r，黑曜石边上的金质测重压力板。先读「要不要踩呢」，再决定。要留下旧影，请真的踩下去。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b2时&7。"
+			]
+			dependencies: ["06A855BAE6FA5DB3"]
+			tasks: [
+				{
+					id: "0A84561726D23140"
+					type: "advancement"
+					title: "旧日手记 · 要不要踩呢"
+					advancement: "underneathtime:memory/old_plate"
+					icon: "minecraft:light_weighted_pressure_plate"
+				}
+			]
+			rewards: [
+				{
+					id: "69B3845AA22D9DF3"
+					type: "xp"
+					xp: 72
+				}
+				{
+					id: "0ED6EA3392F3684D"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "15091548BFEDF133"
+			title: "空间站会议室"
+			subtitle: "&d底片 02  &7三张旧影"
+			icon: "minecraft:oak_stairs"
+			x: 6.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.48d
+			description: [
+				"在 &e611 110 278&r 搭轨道站快线，到 &e779 194 198&r。面朝南，点击 &e777 195 200&r 的接驳牌。连续换乘请间隔一秒。"
+				""
+				"会议室的小地图标记仍是 &e411 13 176&r。环顾四周，猜猜那张没有归位的椅子曾属于谁。北面返回主舱，西面可直接回城。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b2时&7。"
+			]
+			dependencies: ["1D27FFD96106FF41"]
+			tasks: [
+				{
+					id: "4EA6EF7A0DFBE306"
+					type: "advancement"
+					title: "旧日手记 · 空间站会议室"
+					advancement: "underneathtime:memory/old_station"
+					icon: "minecraft:oak_stairs"
+				}
+			]
+			rewards: [
+				{
+					id: "50B8AE8C4AC72AD2"
+					type: "xp"
+					xp: 72
+				}
+				{
+					id: "58B274D186DB7F1D"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "7E760A918F4125C0"
+			title: "黑紫伞下的矿车"
+			subtitle: "&d底片 03  &7三张旧影"
+			icon: "minecraft:minecart"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.48d
+			description: [
+				"2018 年 7 月 8 日，22:34:20。海晶灯下有一把黑紫格子伞，矿车一直没等到合适的轨道。回东门，在 &e611 110 283&r 改乘沙庭东农庄线。"
+				""
+				"背对瓜田，右击 &e855 110 417&r 的留影牌。站到四格外，亲手截一张今天的照片。东侧 &e860 110 417&r 可回环城。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b2时&7。"
+			]
+			dependencies: ["15091548BFEDF133"]
+			tasks: [
+				{
+					id: "064478E9223C5448"
+					type: "advancement"
+					title: "旧日手记 · 黑紫伞下的矿车"
+					advancement: "underneathtime:memory/old_balloon"
+					icon: "minecraft:minecart"
+				}
+			]
+			rewards: [
+				{
+					id: "01DDB3C6109C65F5"
+					type: "xp"
+					xp: 72
+				}
+				{
+					id: "1F2CB421F400F017"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "0C4A02B1A32253F2"
+			title: "再见，零世界"
+			subtitle: "&d底片 04  &7觉醒者限定"
+			icon: "minecraft:stone_pickaxe"
+			x: -8.0d
+			y: -2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"&d觉醒者专属&r。签约后留在零世界，开局 20 分钟。挖 32 块石头，或击败三只敌怪。做完任一项再从时之书航线进入一世界。"
+				""
+				"你有足够时间从一棵树开始。其他身份不用改档，也不用为这张底片放弃已有行程。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b3时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "1AE85A1FCE5298D2"
+					type: "advancement"
+					title: "旧日手记 · 再见，零世界"
+					advancement: "underneathtime:memory/awaken"
+					icon: "minecraft:stone_pickaxe"
+				}
+			]
+			rewards: [
+				{
+					id: "0E927BFEB338ADBC"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "53908187C9700B47"
+			title: "三分钟之约"
+			subtitle: "&d底片 05  &7生存者限定"
+			icon: "minecraft:clock"
+			x: -8.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"&a生存者限时机会&r。三小时保护结束后，三分钟内用 &e/enter&r，或从航线页免费前往二世界。护期内先准备好背包，看到提醒再走。"
+				""
+				"确认愿意放弃剩余保护，才考虑 /skipprotect。错过仍可用六小时旧票前往二世界。免票未能替代一世界的试炼。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "3F3A7DDADB763B12"
+					type: "advancement"
+					title: "旧日手记 · 三分钟之约"
+					advancement: "underneathtime:memory/free_pass"
+					icon: "minecraft:clock"
+				}
+			]
+			rewards: [
+				{
+					id: "28B0EA295F587A21"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "153A46BC38E1A79C"
+			title: "别怕，来得及"
+			subtitle: "&d底片 06  &7旅途偶遇"
+			icon: "minecraft:golden_apple"
+			x: -6.0d
+			y: -2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"时之书银行里可以投保。死亡险在预计损失大于保费两倍时承接损失。时尽险花一小时，在生命归零时自动回拨 30 分钟。"
+				""
+				"真正赔付才会留下记录。投保后正常旅行就好，主动耗光余额并不划算。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "3F7196D6929BF076"
+					type: "advancement"
+					title: "旧日手记 · 别怕，来得及"
+					advancement: "underneathtime:memory/insured"
+					icon: "minecraft:golden_apple"
+				}
+			]
+			rewards: [
+				{
+					id: "32C84CA0F18347BD"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "3E6CBBEC9E94E553"
+			title: "走过自己的墓碑"
+			subtitle: "&d底片 07  &7旅途偶遇"
+			icon: "underneathtime:memory_locket"
+			x: -6.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"若在野外意外死亡，先读重生消息。只有留下死亡回声、存在可返还的额度时，这张底片才会显影。"
+				""
+				"回到同一维度，走近上次死亡位置六格内。普通环境死亡可取回一半损失。找不到路时，带回声吊坠并预留超过十分钟。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b30分&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "6E03E13BC0EC812A"
+					type: "advancement"
+					title: "旧日手记 · 走过自己的墓碑"
+					advancement: "underneathtime:memory/reclaim"
+					icon: "underneathtime:memory_locket"
+				}
+			]
+			rewards: [
+				{
+					id: "675E160419540817"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "0E1306FD5DF28AB1"
+			title: "复写昨日"
+			subtitle: "&d底片 08  &7旅途偶遇"
+			icon: "underneathtime:fate_pocket_watch"
+			x: -4.0d
+			y: -2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"手持宿命怀表，吃饱后潜行右击记下状态。走一段路后普通右击重现这份生命与饱食记录。"
+				""
+				"重现一次后记录会清除。永恒怀表也能触发这张底片，但会连位置一起回溯，记录前最好站在家里。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "1AFB731CF51FBBC6"
+					type: "advancement"
+					title: "旧日手记 · 复写昨日"
+					advancement: "underneathtime:memory/rewind"
+					icon: "underneathtime:fate_pocket_watch"
+				}
+			]
+			rewards: [
+				{
+					id: "20A8A84935EF4361"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "331C311DAF45827A"
+			title: "比死亡快一秒"
+			subtitle: "&d底片 09  &7旅途偶遇"
+			icon: "underneathtime:backtrack_compass"
+			x: -4.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"在可靠的安全落点潜行右击绑定回溯罗盘。普通背包里带上它，账户保留超过一小时，且罗盘不在冷却中。"
+				""
+				"致命伤真正触发回溯才有记录。刚从危险中脱身时，先吃点东西，等一分钟冷却结束。此处没有要求你冒险。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b2时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "2CEFBF102E86C366"
+					type: "advancement"
+					title: "旧日手记 · 比死亡快一秒"
+					advancement: "underneathtime:memory/last_chance"
+					icon: "underneathtime:backtrack_compass"
+				}
+			]
+			rewards: [
+				{
+					id: "573D805A25875676"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "37961DC5D1353A43"
+			title: "一指流砂"
+			subtitle: "&d底片 10  &7旅途偶遇"
+			icon: "underneathtime:chronostice_petals"
+			x: -2.0d
+			y: -2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"找到时隙花，等它盛开后右击采下一两片花瓣。别破坏花本身，留着它以后继续生长。"
+				""
+				"手持时隙花瓣右击，生命时钟短暂停留并获得五秒速度。冲过一段坡道，试着把这五秒用在看得见的地方。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b30分&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "11C669E263356746"
+					type: "advancement"
+					title: "旧日手记 · 一指流砂"
+					advancement: "underneathtime:memory/petal"
+					icon: "underneathtime:chronostice_petals"
+				}
+			]
+			rewards: [
+				{
+					id: "539001E53814844F"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "76C80111CAF3D5B5"
+			title: "八分之一"
+			subtitle: "&d底片 11  &7旅途偶遇"
+			icon: "underneathtime:time_diamond"
+			x: -2.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"用合适的工具亲自开采钻石矿石或深层钻石矿石。不要附精准采集。每次符合条件的破坏有八分之一机会落下时间钻石。"
+				""
+				"买来、合成或从宝箱取得时间钻石都不能替代这个瞬间。挖够八次也不代表必出，继续正常开矿即可。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "304C701673D2AE99"
+					type: "advancement"
+					title: "旧日手记 · 八分之一"
+					advancement: "underneathtime:memory/lucky"
+					icon: "underneathtime:time_diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "46E916E1A1B5F6AB"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "01B060D18E257F06"
+			title: "六声赋格"
+			subtitle: "&d底片 12  &7旅途偶遇"
+			icon: "underneathtime:metronome"
+			x: 0.0d
+			y: -2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"亲自轻敲赋格节拍器，尽量每秒一次。它允许相邻两拍相隔 17 至 23 个游戏刻。连续六次后，听一听最后一拍的音高。"
+				""
+				"每拍送入 250 乘当前连拍数的 FE，最多八连。若频繁掉拍，试着跟随游戏内的节拍提示。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b30分&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "4EF072FC138126E4"
+					type: "advancement"
+					title: "旧日手记 · 六声赋格"
+					advancement: "underneathtime:memory/rhythm"
+					icon: "underneathtime:metronome"
+				}
+			]
+			rewards: [
+				{
+					id: "7ACDCC9159798A2C"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "3D272A4A6826E763"
+			title: "随身的发条"
+			subtitle: "&d底片 13  &7旅途偶遇"
+			icon: "underneathtime:time_binder"
+			x: 0.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"时间同步器设为绑定。放一把普通耐久工具与一只时间容器，提供 60 mB 和 1200 FE。拿走工具后用 /ut charge 充能、/ut boost 切换加速。"
+				""
+				"刻盘装备已有专属接口，不能重复绑定。想取出原容器时选解绑，材料栏留空，并清走旧产物。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b30分&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "6E3B5552C951F9FC"
+					type: "advancement"
+					title: "旧日手记 · 随身的发条"
+					advancement: "underneathtime:memory/binding"
+					icon: "underneathtime:time_binder"
+				}
+			]
+			rewards: [
+				{
+					id: "638400E19067C09C"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "190ADDE3B9B3C153"
+			title: "一秒的火焰"
+			subtitle: "&d底片 14  &7旅途偶遇"
+			icon: "underneathtime:space_producer_1"
+			x: 2.0d
+			y: -2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"给自己放置的空间燃机送入时间流体和燃料，接一台正在耗电的设备。切到增压，让燃机实际消耗一份 mB。"
+				""
+				"只拨旋钮不会留下记录。电量已经满时先找个用电端释放缓冲，别再往里塞煤。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b30分&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "750ECAF9E2457BA3"
+					type: "advancement"
+					title: "旧日手记 · 一秒的火焰"
+					advancement: "underneathtime:memory/turbo"
+					icon: "underneathtime:space_producer_1"
+				}
+			]
+			rewards: [
+				{
+					id: "3D77B77051B0D4CA"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "203B7566892CAEA7"
+			title: "为什么是铁粒"
+			subtitle: "&d底片 15  &7旅途偶遇"
+			icon: "minecraft:iron_nugget"
+			x: 2.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"悖论熔炉的两成失败率也会留下纪念。若想低成本试验，可用一铁锭和一份时之砂，做还原铁矿石的这批加工。"
+				""
+				"失败时得到三粒铁粒。记得随时清空产物槽。留下一枚作纪念，余下的还能慢慢拼回铁锭。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b30分&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "4B604B6FC99F0715"
+					type: "advancement"
+					title: "旧日手记 · 为什么是铁粒"
+					advancement: "underneathtime:memory/paradox_loss"
+					icon: "minecraft:iron_nugget"
+				}
+			]
+			rewards: [
+				{
+					id: "4AF51CCE0B510B0E"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "06CC669A8665A81E"
+			title: "快于春天"
+			subtitle: "&d底片 16  &7旅途偶遇"
+			icon: "minecraft:wheat"
+			x: 4.0d
+			y: -2.15d
+			shape: "gear"
+			size: 1.0d
+			optional: true
+			description: [
+				"星辉时钟座设为加速。在周围六格内种一片小麦，把本模组的加工机放在旁边，准备每秒 720 mB 与 2400 FE。"
+				""
+				"加速能影响附近符合条件的核心设备，也会抽查作物。普通第三方机器按它们自己的节奏运行。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "5711B7195020195F"
+					type: "advancement"
+					title: "旧日手记 · 快于春天"
+					advancement: "underneathtime:memory/field_0"
+					icon: "minecraft:wheat"
+				}
+			]
+			rewards: [
+				{
+					id: "5D73C8C535FF25C4"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "470EF1868E20CE8B"
+			title: "向昨天寄信"
+			subtitle: "&d底片 17  &7旅途偶遇"
+			icon: "underneathtime:relay_station"
+			x: 4.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"同一玩家放两台跨界收发台，选择同号频道。一台发送纸张，一台接收。两边各准备 360 mB 和 4800 FE。"
+				""
+				"接收台完成时才会记录。收不到请检查输出、所属玩家和编号，编号范围为 1 到 8。两端区块都要保持运转。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b2时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "6F1E5A44867CD49A"
+					type: "advancement"
+					title: "旧日手记 · 向昨天寄信"
+					advancement: "underneathtime:memory/parcel"
+					icon: "underneathtime:relay_station"
+				}
+			]
+			rewards: [
+				{
+					id: "707423EA72E72E84"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "3E460D92032DAE1C"
+			title: "雪落无声"
+			subtitle: "&d底片 18  &7旅途偶遇"
+			icon: "minecraft:powder_snow_bucket"
+			x: 6.0d
+			y: -2.15d
+			shape: "gear"
+			size: 1.0d
+			optional: true
+			description: [
+				"把同一座星辉时钟座切到时停。蓝色粒子会沿边缘亮起，附近普通敌怪的行动和攻击受到抑制。"
+				""
+				"保持成型与供能，等待实际工作一秒即可。裂隙首领不吃这一套，别把召唤场直接搬进生产区。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "43DB23F84EB4F8BE"
+					type: "advancement"
+					title: "旧日手记 · 雪落无声"
+					advancement: "underneathtime:memory/field_1"
+					icon: "minecraft:powder_snow_bucket"
+				}
+			]
+			rewards: [
+				{
+					id: "76E6052B3C56024C"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "4CB9817213D4B500"
+			title: "比天空更远"
+			subtitle: "&d底片 19  &7旅途偶遇"
+			icon: "underneathtime:spacetime_wings"
+			x: 6.0d
+			y: 2.15d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"将时之翼、空之翼、虚空框架和时空合金放上四方，以午夜作引，在静夜仪式中合成时空之翼。穿在胸甲位，余额要超过四秒。"
+				""
+				"生存模式在平地等一秒再双击跳跃，保持飞行至少一秒。无论哪种结局，起飞前都要检查耐久和余额。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1天&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "0C0C5274032AE1A2"
+					type: "advancement"
+					title: "旧日手记 · 比天空更远"
+					advancement: "underneathtime:memory/soar"
+					icon: "underneathtime:spacetime_wings"
+				}
+			]
+			rewards: [
+				{
+					id: "7CA4DDAE4B17D5E2"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "4E951EFD58611674"
+			title: "不落的星"
+			subtitle: "&d底片 20  &7旅途偶遇"
+			icon: "minecraft:beacon"
+			x: 8.0d
+			y: -2.15d
+			shape: "gear"
+			size: 1.0d
+			optional: true
+			description: [
+				"把时钟座切换到庇护。留在八格内，等待再生与抗性生效。记录由运行的设备送给放置者。"
+				""
+				"庇护还会让生命时钟短暂停住。离开范围后再看余额，就知道一盏灯照得到多远。"
+				""
+				"&7首次唤醒这条手记，时之书自动存入 &b1时&7。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "4EDCD2C3D321E81D"
+					type: "advancement"
+					title: "旧日手记 · 不落的星"
+					advancement: "underneathtime:memory/field_2"
+					icon: "minecraft:beacon"
+				}
+			]
+			rewards: [
+				{
+					id: "40BFA37A4FA5192D"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "4BDB82E25B8195E0"
+			title: "持续挑战 Ⅰ"
+			subtitle: "&d挑战者专属  &72 小时"
+			icon: "underneathtime:grand_watch"
+			x: -8.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  累计在线生存 2 小时。一个小时的开局不够撑到第一站奖励。先学会出售原木、收集时间碎片，再考虑跨界。"
+				""
+				"时之书自动发放 1 小时。其他身份无需完成。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "516BA74AB1704EE4"
+					type: "advancement"
+					title: "累计在线生存 2 小时"
+					advancement: "underneathtime:challenge/survive1"
+					icon: "underneathtime:grand_watch"
+				}
+			]
+			rewards: [
+				{
+					id: "11EA381303273738"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "28BDA4A82E4BB2B6"
+			title: "持续挑战 Ⅱ"
+			subtitle: "&d挑战者专属  &750 小时"
+			icon: "underneathtime:grand_watch"
+			x: -6.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  累计在线生存 50 小时。按在线生存时间累计。把一周的积累分成几段，每次出门前给自己留足返程费用。"
+				""
+				"时之书自动发放 5 天。其他身份无需完成。"
+			]
+			dependencies: ["4BDB82E25B8195E0"]
+			tasks: [
+				{
+					id: "12484A237C90F41F"
+					type: "advancement"
+					title: "累计在线生存 50 小时"
+					advancement: "underneathtime:challenge/survive2"
+					icon: "underneathtime:grand_watch"
+				}
+			]
+			rewards: [
+				{
+					id: "541C63F69B7DAB67"
+					type: "xp"
+					xp: 64
+				}
+			]
+		}
+		{
+			id: "1AAFA26046BE9148"
+			title: "持续挑战 Ⅲ"
+			subtitle: "&d挑战者专属  &7300 小时"
+			icon: "underneathtime:grand_watch"
+			x: -4.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  累计在线生存 300 小时。只在想继续玩的日子里回来。停下脚步不会清除已累计的时间。"
+				""
+				"时之书自动发放 30 天及一枚永恒之心。其他身份无需完成。"
+			]
+			dependencies: ["28BDA4A82E4BB2B6"]
+			tasks: [
+				{
+					id: "73F6671E8AF52EC9"
+					type: "advancement"
+					title: "累计在线生存 300 小时"
+					advancement: "underneathtime:challenge/survive3"
+					icon: "underneathtime:grand_watch"
+				}
+			]
+			rewards: [
+				{
+					id: "5411E0218AA2255A"
+					type: "xp"
+					xp: 128
+				}
+			]
+		}
+		{
+			id: "59F17BA0E2C7765F"
+			title: "生存保障 Ⅰ"
+			subtitle: "&d挑战者专属  &73 天"
+			icon: "minecraft:diamond"
+			x: -2.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  身上生命余额峰值达到 3 天。看的是账户曾达到的最高余额。沙漏、银行和装备里的时间不算在手上。"
+				""
+				"时之书自动发放 15 颗钻石。其他身份无需完成。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "59282C4D2C99CF4D"
+					type: "advancement"
+					title: "身上生命余额峰值达到 3 天"
+					advancement: "underneathtime:challenge/rich1"
+					icon: "minecraft:diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "2894DC5E95D5691E"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "50BCB180408666C8"
+			title: "生存保障 Ⅱ"
+			subtitle: "&d挑战者专属  &730 天"
+			icon: "minecraft:diamond"
+			x: 0.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  身上生命余额峰值达到 30 天。大型工厂稳定后，给回收柜和供电留独立库存，避免为冲余额卖掉下一批原料。"
+				""
+				"时之书自动发放 64 颗钻石。其他身份无需完成。"
+			]
+			dependencies: ["59F17BA0E2C7765F"]
+			tasks: [
+				{
+					id: "1836B1DA7183C17F"
+					type: "advancement"
+					title: "身上生命余额峰值达到 30 天"
+					advancement: "underneathtime:challenge/rich2"
+					icon: "minecraft:diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "44825589125780EE"
+					type: "xp"
+					xp: 64
+				}
+			]
+		}
+		{
+			id: "030E08EF615C8D91"
+			title: "生存保障 Ⅲ"
+			subtitle: "&d挑战者专属  &7180 天"
+			icon: "minecraft:diamond"
+			x: 2.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  身上生命余额峰值达到 180 天。这是一条长线收藏。历史峰值达到目标即可，之后仍然可以正常消费。"
+				""
+				"时之书自动发放 128 颗钻石。其他身份无需完成。"
+			]
+			dependencies: ["50BCB180408666C8"]
+			tasks: [
+				{
+					id: "5A0468A0D6D79511"
+					type: "advancement"
+					title: "身上生命余额峰值达到 180 天"
+					advancement: "underneathtime:challenge/rich3"
+					icon: "minecraft:diamond"
+				}
+			]
+			rewards: [
+				{
+					id: "75EF55E383264735"
+					type: "xp"
+					xp: 128
+				}
+			]
+		}
+		{
+			id: "0268AEEF3B95904A"
+			title: "矿产狂魔 Ⅰ"
+			subtitle: "&d挑战者专属  &71000 次"
+			icon: "underneathtime:gear_pickaxe"
+			x: 4.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  亲手挖石 1000 次。开一个真正用得上的地下车间。亲手挖石头、深板岩或圆石都能积累。"
+				""
+				"时之书自动发放 64 块牛排。其他身份无需完成。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "1C414C538DC3597C"
+					type: "advancement"
+					title: "亲手挖石 1000 次"
+					advancement: "underneathtime:challenge/stone1"
+					icon: "underneathtime:gear_pickaxe"
+				}
+			]
+			rewards: [
+				{
+					id: "226A3CCDC73467BA"
+					type: "xp"
+					xp: 32
+				}
+			]
+		}
+		{
+			id: "09F52F167C149CB6"
+			title: "矿产狂魔 Ⅱ"
+			subtitle: "&d挑战者专属  &710000 次"
+			icon: "underneathtime:gear_pickaxe"
+			x: 6.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  亲手挖石 10000 次。扩建仓库和隧道时可以带上增广。把探隙镐的热负荷控制在可负担范围内。"
+				""
+				"时之书自动发放 192 块牛排。其他身份无需完成。"
+			]
+			dependencies: ["0268AEEF3B95904A"]
+			tasks: [
+				{
+					id: "1E754FF5E32A4325"
+					type: "advancement"
+					title: "亲手挖石 10000 次"
+					advancement: "underneathtime:challenge/stone2"
+					icon: "underneathtime:gear_pickaxe"
+				}
+			]
+			rewards: [
+				{
+					id: "10477D39B80E4F62"
+					type: "xp"
+					xp: 64
+				}
+			]
+		}
+		{
+			id: "6DBEA5A4504A4AD0"
+			title: "矿产狂魔 Ⅲ"
+			subtitle: "&d挑战者专属  &750000 次"
+			icon: "underneathtime:gear_pickaxe"
+			x: 8.0d
+			y: 4.3d
+			shape: "octagon"
+			optional: true
+			description: [
+				"&6仅挑战者身份&r  亲手挖石 50000 次。设备产出矿物不会替你挥镐。把这条漫长的地下铁路，修到最后一盏灯亮起来。"
+				""
+				"时之书自动发放 384 块牛排。其他身份无需完成。"
+			]
+			dependencies: ["09F52F167C149CB6"]
+			tasks: [
+				{
+					id: "1CA63678C4595BF3"
+					type: "advancement"
+					title: "亲手挖石 50000 次"
+					advancement: "underneathtime:challenge/stone3"
+					icon: "underneathtime:gear_pickaxe"
+				}
+			]
+			rewards: [
+				{
+					id: "48BAFBD5AF0D2BED"
+					type: "xp"
+					xp: 128
+				}
+			]
+		}
+	]
+}

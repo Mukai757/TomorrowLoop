@@ -1,0 +1,1308 @@
+{
+	id: "5A5D0B83E30EBA5A"
+	filename: "gear"
+	group: "78AD23D6B8E27A1D"
+	order_index: 1
+	title: "&e时序刻盘 &r· 四种夜班"
+	subtitle: [
+		"检查实际装配过的组合。仅顺序建议可以自由改动。"
+		"刀剑在最上行，其下依次是通用、矿井与守时者。"
+	]
+	icon: "underneathtime:gear_ascension"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 1.325d
+			width: 3.25d
+			height: 1.125d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/gear.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7AB355BAB01F2D74"
+			title: "打开时序刻盘"
+			subtitle: "&6刻盘入门 &7· 01"
+			icon: "underneathtime:gear_socket"
+			x: -8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.25d
+			description: [
+				"主手拿剑、镐、匕首或单件护甲。&e潜行右击空气&r开刻盘，左击背包模块装入，左击两个槽位换位，右击拆下。空槽按从左到右填入。"
+				""
+				"任务检查同一件装备实际装过的组合，背包里散放的模块不算。关掉刻盘，把装备在普通背包里挪一格即可复查。只要记录已亮，就能拆下来换下一套。"
+				""
+				"&7从上到下依次是刀剑、通用、镐、护甲。四行可拆开练习。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "0044070C0C17D9EF"
+					type: "advancement"
+					title: "取得任意一件刻盘装备"
+					advancement: "underneathtime:line/device"
+					icon: "underneathtime:gear_socket"
+				}
+			]
+			rewards: [
+				{
+					id: "39F7582B1CE0D34B"
+					type: "xp"
+					xp: 24
+				}
+				{
+					id: "6B96066B8E35023A"
+					type: "item"
+					item: "minecraft:lapis_lazuli"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "33CA08FA1283D26B"
+			title: "先让它发烫"
+			subtitle: "&6刻盘入门 &7· 02"
+			icon: "underneathtime:module_overclock"
+			x: -6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			description: [
+				"给任一装备安装超频。把刻盘上的热负荷与每秒耗时记下来。加速时，空白未附魔装备每秒耗 1 秒，超频另添 4 点热。"
+				""
+				"装在剑上一级加 20% 伤害，在镐上加 45% 挖速，护甲则多抵消 2.5% 的可防伤害。未开加速时高热不会自行耗尽储时。"
+				""
+				"&7建议顺序  超频。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["7AB355BAB01F2D74"]
+			tasks: [
+				{
+					id: "00301F96E34D584F"
+					type: "advancement"
+					title: "同件实装 · 超频"
+					advancement: "underneathtime:line/inlay_overclock"
+					icon: "underneathtime:module_overclock"
+				}
+			]
+			rewards: [
+				{
+					id: "46DA46C329CC05CE"
+					type: "xp"
+					xp: 27
+				}
+			]
+		}
+		{
+			id: "4EFE1FAFA7846105"
+			title: "副作用也能发电吗"
+			subtitle: "&6刻盘入门 &7· 03"
+			icon: "underneathtime:module_inversion"
+			x: -4.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			description: [
+				"把反转放在超频之后。前面至多 4 点热会变成收益，每点分别能为刀剑增加 8% 伤害、为镐增加 14% 挖速，或为护甲多抵消 1% 伤害。"
+				""
+				"交换两者再看一次。先反转时没有前置热源，后来的超频仍会发烫。这是研究刻盘顺序最便宜的对照实验。"
+				""
+				"&7建议顺序  超频 → 反转。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["33CA08FA1283D26B"]
+			tasks: [
+				{
+					id: "1483F651EC6F23C3"
+					type: "advancement"
+					title: "同件实装 · 超频 + 反转"
+					advancement: "underneathtime:line/inlay_inversion"
+					icon: "underneathtime:module_inversion"
+				}
+			]
+			rewards: [
+				{
+					id: "5929A925C4C5491D"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "498A95BA23323CCC"
+			title: "一枚换成两枚"
+			subtitle: "&6刻盘入门 &7· 04"
+			icon: "underneathtime:module_copy"
+			x: -2.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			description: [
+				"同一型号不能直接装两枚。把复制放到超频后面，让刻盘再执行一遍上一槽。你会看到 8 点热，也会得到两次完整的超频。"
+				""
+				"再把反转接在末尾，观察剩余的 4 点热。复制会连同副作用一起重放。比较它与下一格的续航差异。"
+				""
+				"&7建议顺序  超频 → 复制。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["4EFE1FAFA7846105"]
+			tasks: [
+				{
+					id: "5A95E13396D94062"
+					type: "advancement"
+					title: "同件实装 · 超频 + 复制"
+					advancement: "underneathtime:line/inlay_copy"
+					icon: "underneathtime:module_copy"
+				}
+			]
+			rewards: [
+				{
+					id: "253C8B54DB5FA5B3"
+					type: "xp"
+					xp: 33
+				}
+			]
+		}
+		{
+			id: "7644F28A1C76AEBC"
+			title: "断尾再生"
+			subtitle: "&6刻盘入门 &7· 05"
+			icon: "underneathtime:module_regrow"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			description: [
+				"取下复制，换成断尾再生。它重放上一槽 34% 的强度，不复制热负荷。总热仍是 4 点，一级超频变成了 1.34 级。"
+				""
+				"伤害、挖速等连续效果能吃到小数。状态等级和范围等离散效果按整阶结算。别指望 1.34 级增广直接挖出 3×3。"
+				""
+				"&7建议顺序  超频 → 断尾再生。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["498A95BA23323CCC"]
+			tasks: [
+				{
+					id: "004CC52F6456E9FC"
+					type: "advancement"
+					title: "同件实装 · 超频 + 断尾再生"
+					advancement: "underneathtime:line/inlay_regrow"
+					icon: "underneathtime:module_regrow"
+				}
+			]
+			rewards: [
+				{
+					id: "26792C88C38FD847"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "3220D2E45CD1C835"
+			title: "把第一小节再演一次"
+			subtitle: "&6刻盘入门 &7· 06"
+			icon: "underneathtime:module_loop"
+			x: 2.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.0d
+			description: [
+				"把「超频 → 反转」写在循环之前。循环会按原顺序重放前面的整段一次。两个反转各自找到了热源，末尾不再积热。"
+				""
+				"试着调成「反转 → 超频 → 循环」。第二次反转能接住第一轮末尾的热，但最后仍留下 4 点热。一般效果最多按三级计，反转收益最多按八点计。"
+				""
+				"&7建议顺序  超频 → 反转 → 循环。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["7644F28A1C76AEBC"]
+			tasks: [
+				{
+					id: "3130733353C046B3"
+					type: "advancement"
+					title: "同件实装 · 超频 + 反转 + 循环"
+					advancement: "underneathtime:line/inlay_loop"
+					icon: "underneathtime:module_loop"
+				}
+			]
+			rewards: [
+				{
+					id: "139F1BE473A161A3"
+					type: "xp"
+					xp: 39
+				}
+			]
+		}
+		{
+			id: "3C13857B46681D14"
+			title: "给刻盘加一圈"
+			subtitle: "&6刻盘入门 &7· 07"
+			icon: "underneathtime:gear_extension"
+			x: 4.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"做一枚六槽扩环。开刻盘，左击背包中的扩环，四槽就能升为六槽。扩环会被消耗，升级常驻这件装备。"
+				""
+				"装备选择要慎重，模块可以完整拆回，槽位升级无法在两把武器之间搬家。先扩最常用的一件。"
+			]
+			dependencies: ["3220D2E45CD1C835"]
+			tasks: [
+				{
+					id: "66744A51B0A26E57"
+					type: "advancement"
+					title: "取得六槽扩环"
+					advancement: "underneathtime:line/extender"
+					icon: "underneathtime:gear_extension"
+				}
+			]
+			rewards: [
+				{
+					id: "13C26B713FFACABA"
+					type: "xp"
+					xp: 42
+				}
+			]
+		}
+		{
+			id: "6B3DD03C2E8AA1DF"
+			title: "八槽星轨"
+			subtitle: "&6刻盘入门 &7· 08"
+			icon: "underneathtime:gear_ascension"
+			x: 6.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"把八槽星轨安装到刚才的六槽装备上。关掉刻盘，把装备移到背包另一格。这里看的是写进装备的硬件等级。"
+				""
+				"八槽能容纳一套完整的跨段构筑。若已经装了强化，面板只显示四个可用槽，这也是正常的。"
+			]
+			dependencies: ["3C13857B46681D14"]
+			tasks: [
+				{
+					id: "56870D6CDB25F712"
+					type: "advancement"
+					title: "把一件刻盘装备升到八槽"
+					advancement: "underneathtime:line/orbit_gear"
+					icon: "underneathtime:gear_ascension"
+				}
+			]
+			rewards: [
+				{
+					id: "6F43E3C5D745DADE"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "4A59C388E516D713"
+			title: "四槽里的三倍赌局"
+			subtitle: "&6刻盘入门 &7· 09"
+			icon: "underneathtime:module_amplify"
+			x: 8.0d
+			y: 0.0d
+			shape: "diamond"
+			size: 1.25d
+			optional: true
+			description: [
+				"强化先把可用槽位减半，再让收益和热负荷都变为三倍。八槽装备剩四格，强化本身也占一格。请先拆空多余模块。"
+				""
+				"试装超频、反转、强化，最后一格可以留给修复。强化是硬件设定，复制它不会生成第四倍收益。更换前记得取回器内时间。"
+				""
+				"&7建议顺序  超频 → 反转 → 强化。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["6B3DD03C2E8AA1DF"]
+			tasks: [
+				{
+					id: "053AF0BAA2F80946"
+					type: "advancement"
+					title: "同件实装 · 超频 + 反转 + 强化"
+					advancement: "underneathtime:line/inlay_amplify"
+					icon: "underneathtime:module_amplify"
+				}
+			]
+			rewards: [
+				{
+					id: "3A081C4C9A196B10"
+					type: "xp"
+					xp: 48
+				}
+				{
+					id: "5A0FBC06880A4110"
+					type: "item"
+					item: "minecraft:amethyst_shard"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "384B4E4AA5B86C18"
+			title: "收时流派"
+			subtitle: "&c刀剑流派 &7· 01"
+			icon: "underneathtime:module_execution"
+			x: -8.0d
+			y: -2.25d
+			shape: "diamond"
+			size: 1.25d
+			optional: true
+			description: [
+				"刀剑装贪婪和斩杀。单次实际伤害给剑充时，一级斩杀另给每次击败的敌怪 20 秒。两枚都无需先开加速。"
+				""
+				"拿一把空剑去打几只普通敌怪，先赚时间再开加速。和平生物、玩家和自动攻击装置不能用来收这笔收益。"
+				""
+				"&7建议顺序  贪婪 → 斩杀。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["7AB355BAB01F2D74"]
+			tasks: [
+				{
+					id: "2999E79B53517B24"
+					type: "advancement"
+					title: "同件实装 · 贪婪 + 斩杀"
+					advancement: "underneathtime:line/inlay_income"
+					icon: "underneathtime:module_execution"
+				}
+			]
+			rewards: [
+				{
+					id: "7EEA04941B139640"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "6BA83E6348B987C5"
+			title: "三秒内，再来一剑"
+			subtitle: "&c刀剑流派 &7· 02"
+			icon: "underneathtime:module_combo"
+			x: -6.0d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"连击的首段只有基础倍率的 70%，在三秒内持续命中敌怪会逐渐抬高倍率，最多十层。每次消耗按连击阶数计算。"
+				""
+				"贴近时先让贪婪补足储备，再找节奏。连击主要看连续命中，攻击间隔太短不会立刻堆满。"
+				""
+				"&7建议顺序  贪婪 → 连击。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["384B4E4AA5B86C18"]
+			tasks: [
+				{
+					id: "2DDE6370D7ADD9AD"
+					type: "advancement"
+					title: "同件实装 · 贪婪 + 连击"
+					advancement: "underneathtime:line/inlay_combo"
+					icon: "underneathtime:module_combo"
+				}
+			]
+			rewards: [
+				{
+					id: "6785E7491D6F9278"
+					type: "xp"
+					xp: 39
+				}
+			]
+		}
+		{
+			id: "1C7D36F66A508F9E"
+			title: "打断追赶"
+			subtitle: "&c刀剑流派 &7· 03"
+			icon: "underneathtime:module_corrosion"
+			x: -4.0d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"击飞把敌怪弹到空中，腐蚀让它虚弱。一级同时触发要花 25 秒。把怪群引到开阔地试试，别站在低矮洞顶下面。"
+				""
+				"这套偏控制。猎物退开时保持盾牌防御，走近后再出下一刀。副作用是额外热负荷，可以留一格给稳定。"
+				""
+				"&7建议顺序  击飞 → 腐蚀。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["6BA83E6348B987C5"]
+			tasks: [
+				{
+					id: "50304101252CAA94"
+					type: "advancement"
+					title: "同件实装 · 击飞 + 腐蚀"
+					advancement: "underneathtime:line/inlay_juggle"
+					icon: "underneathtime:module_corrosion"
+				}
+			]
+			rewards: [
+				{
+					id: "5749981B35DC933A"
+					type: "xp"
+					xp: 42
+				}
+			]
+		}
+		{
+			id: "543ECBC14BC40B7E"
+			title: "十二刻之后"
+			subtitle: "&c刀剑流派 &7· 04"
+			icon: "underneathtime:module_copy"
+			x: -2.0d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"时空裂缝在命中后延迟 12 刻追击。复制到二级后，触发概率约三分之二，追击伤害为本次的 50%，每次触发扣 16 秒。"
+				""
+				"保持武器在手，别马上切到弓。跨界、换武器或离得太远会让追击失去目标。追击本身不会无限复制。"
+				""
+				"&7建议顺序  时空裂缝 → 复制。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["1C7D36F66A508F9E"]
+			tasks: [
+				{
+					id: "5DC703577944CC26"
+					type: "advancement"
+					title: "同件实装 · 时空裂缝 + 复制"
+					advancement: "underneathtime:line/inlay_echo"
+					icon: "underneathtime:module_copy"
+				}
+			]
+			rewards: [
+				{
+					id: "4367DF8270709017"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "60374698CE078DEF"
+			title: "人群之外"
+			subtitle: "&c刀剑流派 &7· 05"
+			icon: "underneathtime:module_inversion"
+			x: 0.0d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"力场会向附近视线内的敌怪扩散，至多波及五只。一级对每个次要目标扣两秒，继承 40% 实际伤害。"
+				""
+				"反转可以接住力场带来的热。你仍需为实际波及的目标付费。把机器和农场隔开，去野外对照单体与群攻的续航。"
+				""
+				"&7建议顺序  力场 → 反转。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["543ECBC14BC40B7E"]
+			tasks: [
+				{
+					id: "75C8BF40B3CDD308"
+					type: "advancement"
+					title: "同件实装 · 力场 + 反转"
+					advancement: "underneathtime:line/inlay_aura"
+					icon: "underneathtime:module_inversion"
+				}
+			]
+			rewards: [
+				{
+					id: "41D743FD8544A648"
+					type: "xp"
+					xp: 48
+				}
+			]
+		}
+		{
+			id: "4F2921F4598EBC4C"
+			title: "隔开两组相斥指令"
+			subtitle: "&c刀剑流派 &7· 06"
+			icon: "underneathtime:module_aura"
+			x: 2.0d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"时空裂缝与力场同段相斥，只有靠前的一枚生效。先拿掉稳定试试，记下哪一个槽出现警告，再把稳定插回中间。"
+				""
+				"稳定能消去前方至多三点热并隔开冲突段。每段可以拥有不同的主攻方式，末尾加循环还能重放整条链。"
+				""
+				"&7建议顺序  时空裂缝 → 稳定 → 力场。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["60374698CE078DEF"]
+			tasks: [
+				{
+					id: "06E0C0B9C04E8369"
+					type: "advancement"
+					title: "同件实装 · 时空裂缝 + 稳定 + 力场"
+					advancement: "underneathtime:line/inlay_bridge"
+					icon: "underneathtime:module_aura"
+				}
+			]
+			rewards: [
+				{
+					id: "7465ADB00CC94560"
+					type: "xp"
+					xp: 51
+				}
+			]
+		}
+		{
+			id: "364B10601F090B0D"
+			title: "给巨兽开的赏单"
+			subtitle: "&c刀剑流派 &7· 07"
+			icon: "underneathtime:module_challenge"
+			x: 4.0d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"贪婪和挑战同样相斥。两者之间放稳定，既能靠日常攻击供时，又能在少数击杀时得到挑战赏金。"
+				""
+				"凋灵和末影龙会触发赏金，其他敌怪触发概率只有 0.8%。别按必定中奖来规划车费。"
+				""
+				"&7建议顺序  贪婪 → 稳定 → 挑战。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["4F2921F4598EBC4C"]
+			tasks: [
+				{
+					id: "08B3F679B5AD2110"
+					type: "advancement"
+					title: "同件实装 · 贪婪 + 稳定 + 挑战"
+					advancement: "underneathtime:line/inlay_challenge"
+					icon: "underneathtime:module_challenge"
+				}
+			]
+			rewards: [
+				{
+					id: "285A7F250A65EA1C"
+					type: "xp"
+					xp: 54
+				}
+			]
+		}
+		{
+			id: "0102288D5AB824F9"
+			title: "一步之遥"
+			subtitle: "&c刀剑流派 &7· 08"
+			icon: "underneathtime:gear_void_dagger"
+			x: 6.0d
+			y: -2.25d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"虚空匕首普通右击，可以向视线内不超过 20 格的安全落点跃迁，冷却五秒。使用刻盘仍是主手潜行右击。"
+				""
+				"准备一组贴身连击，先在平地练习。墙后、液体里或没有安全支撑的位置会拒绝跃迁。"
+				""
+				"&7建议顺序  贪婪 → 连击。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["364B10601F090B0D"]
+			tasks: [
+				{
+					id: "076B4F950DFD9B34"
+					type: "advancement"
+					title: "同件实装 · 贪婪 + 连击"
+					advancement: "underneathtime:line/inlay_void"
+					icon: "underneathtime:gear_void_dagger"
+				}
+			]
+			rewards: [
+				{
+					id: "0074C1E1C9F868B2"
+					type: "xp"
+					xp: 57
+				}
+			]
+		}
+		{
+			id: "7207DA8B116BD735"
+			title: "把追兵留在昨日"
+			subtitle: "&c刀剑流派 &7· 09"
+			icon: "underneathtime:gear_rift_dagger"
+			x: 8.0d
+			y: -2.25d
+			shape: "diamond"
+			size: 1.25d
+			optional: true
+			description: [
+				"时隙匕首直接命中敌怪会让其陷入三秒缓慢与挖掘疲劳。加速后再用腐蚀叠加虚弱，靠斩杀补回储时。"
+				""
+				"一个人负责限制行动，另一个人远射。确认近战武器真的留在手中，别把盾牌和匕首都塞进副手。"
+				""
+				"&7建议顺序  腐蚀 → 斩杀。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["0102288D5AB824F9"]
+			tasks: [
+				{
+					id: "2A60E5B4477C04B2"
+					type: "advancement"
+					title: "同件实装 · 腐蚀 + 斩杀"
+					advancement: "underneathtime:line/inlay_rift_dagger"
+					icon: "underneathtime:gear_rift_dagger"
+				}
+			]
+			rewards: [
+				{
+					id: "25D8DA5E3698560F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "01FCCC50CE07E393"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "0A8C396D6CF6FCB0"
+			title: "不想再捡圆石"
+			subtitle: "&b矿井流派 &7· 01"
+			icon: "underneathtime:module_crush"
+			x: -8.0d
+			y: 2.65d
+			shape: "diamond"
+			size: 1.25d
+			optional: true
+			description: [
+				"给探隙镐装粉碎，存入一分钟并开启加速。寻常石头、圆石、深板岩及其圆石、下界岩和末地石的常规掉落会被转成储时。"
+				""
+				"一级每次成功粉碎给 1 秒。需要建筑石材或想交圆石订单时请关加速，免得挖半天只把镐充满。"
+				""
+				"&7建议顺序  粉碎。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["7AB355BAB01F2D74"]
+			tasks: [
+				{
+					id: "744BEB27C8DD486E"
+					type: "advancement"
+					title: "同件实装 · 粉碎"
+					advancement: "underneathtime:line/inlay_crush"
+					icon: "underneathtime:module_crush"
+				}
+			]
+			rewards: [
+				{
+					id: "7958BAD58951B793"
+					type: "xp"
+					xp: 36
+				}
+			]
+		}
+		{
+			id: "6131FE085BEC8640"
+			title: "手掌里的熔炉"
+			subtitle: "&b矿井流派 &7· 02"
+			icon: "underneathtime:module_heat"
+			x: -6.0d
+			y: 2.65d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"热能会把正常掉落的粗铁、粗金和粗铜转成对应锭。一级对每组转换扣 15 秒，二级 10 秒，三级 5 秒。"
+				""
+				"精准采集拿到的是矿石方块。想用自动熔炼就带上另一把不含精准采集的镐。"
+				""
+				"&7建议顺序  热能。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["0A8C396D6CF6FCB0"]
+			tasks: [
+				{
+					id: "288D044E5A20764D"
+					type: "advancement"
+					title: "同件实装 · 热能"
+					advancement: "underneathtime:line/inlay_heat"
+					icon: "underneathtime:module_heat"
+				}
+			]
+			rewards: [
+				{
+					id: "4DED2D6693BA1BA7"
+					type: "xp"
+					xp: 39
+				}
+			]
+		}
+		{
+			id: "2A97BC885A3F0AAE"
+			title: "只把矿锭带回家"
+			subtitle: "&b矿井流派 &7· 03"
+			icon: "underneathtime:module_heat"
+			x: -4.0d
+			y: 2.65d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"粉碎与热能同段相斥。把稳定放在中间，让路上的石头进入刻盘，金属则在挖下来的瞬间烧好。"
+				""
+				"需要扩大产量时，也可以先拆下热能。把粗铁直接送去磨粉机，一份能换两锭。"
+				""
+				"&7建议顺序  粉碎 → 稳定 → 热能。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["6131FE085BEC8640"]
+			tasks: [
+				{
+					id: "58220E2768B85937"
+					type: "advancement"
+					title: "同件实装 · 粉碎 + 稳定 + 热能"
+					advancement: "underneathtime:line/inlay_quarry"
+					icon: "underneathtime:module_heat"
+				}
+			]
+			rewards: [
+				{
+					id: "4D902F32A2BB5CE5"
+					type: "xp"
+					xp: 42
+				}
+			]
+		}
+		{
+			id: "24D040083F5D732E"
+			title: "九宫格隧道"
+			subtitle: "&b矿井流派 &7· 04"
+			icon: "underneathtime:module_copy"
+			x: -2.0d
+			y: 2.65d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"一级增广从中心向两端多挖两块，复制到二级变成 3×3 面。每成功额外挖一块花五秒，只挖同种、可采集且允许破坏的方块。"
+				""
+				"潜行临时改回单挖。在矿脉边缘、深水和岩浆附近请先单挖探路。保留足够耐久，扩挖也会磨损工具。"
+				""
+				"&7建议顺序  增广 → 复制。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["2A97BC885A3F0AAE"]
+			tasks: [
+				{
+					id: "4C6A7CC9E4DAD9D7"
+					type: "advancement"
+					title: "同件实装 · 增广 + 复制"
+					advancement: "underneathtime:line/inlay_width"
+					icon: "underneathtime:module_copy"
+				}
+			]
+			rewards: [
+				{
+					id: "14DD9120F62F254C"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "4A0AD2CB840D03B0"
+			title: "二十七格的代价"
+			subtitle: "&b矿井流派 &7· 05"
+			icon: "underneathtime:module_loop"
+			x: 0.0d
+			y: 2.65d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"复制和循环把增广推到三级，最多覆盖 3×3×3。整片同种石头若都能触及，中心之外最多有 26 块要按块付费。"
+				""
+				"理论上光扩挖就可能花 130 秒。先在镐里预存几分钟，余槽给冷却或粉碎。没有足够储时会提前停下。"
+				""
+				"&7建议顺序  增广 → 复制 → 循环。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["24D040083F5D732E"]
+			tasks: [
+				{
+					id: "38ADBC2255EB3BD6"
+					type: "advancement"
+					title: "同件实装 · 增广 + 复制 + 循环"
+					advancement: "underneathtime:line/inlay_deep"
+					icon: "underneathtime:module_loop"
+				}
+			]
+			rewards: [
+				{
+					id: "66F4DE0D4F480455"
+					type: "xp"
+					xp: 48
+				}
+			]
+		}
+		{
+			id: "59477098319BEB5D"
+			title: "矿脉给的零钱"
+			subtitle: "&b矿井流派 &7· 06"
+			icon: "underneathtime:module_byproduct"
+			x: 2.0d
+			y: 2.65d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"时空回溯有机会返还一点耐久和 20 秒。副产物有机会再花五秒，额外拿到铁粒或金粒。两者都靠正常采矿触发。"
+				""
+				"先收起精准采集。回溯只退还磨损与时间，不把挖走的矿石重新放回地面。"
+				""
+				"&7建议顺序  时空回溯 → 副产物。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["4A0AD2CB840D03B0"]
+			tasks: [
+				{
+					id: "3E13645C9DC93A10"
+					type: "advancement"
+					title: "同件实装 · 时空回溯 + 副产物"
+					advancement: "underneathtime:line/inlay_yield"
+					icon: "underneathtime:module_byproduct"
+				}
+			]
+			rewards: [
+				{
+					id: "63BC74FFE3FF1EE7"
+					type: "xp"
+					xp: 51
+				}
+			]
+		}
+		{
+			id: "318D459B084B7BEB"
+			title: "满箱时的最后一锭"
+			subtitle: "&b矿井流派 &7· 07"
+			icon: "underneathtime:module_transport"
+			x: 4.0d
+			y: 2.65d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"先熔炼，再送入自己的末影箱。一级传输按实际入箱数量每件花八秒。挖一份普通粗铁，留意 15 秒熔炼费与 8 秒运费。"
+				""
+				"箱满时无法装入的部分会留在原地。拾起它们再走。找一格空位核对末影箱里的数量，不能只看地上的光点。"
+				""
+				"&7建议顺序  热能 → 传输。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["59477098319BEB5D"]
+			tasks: [
+				{
+					id: "7CFA1E8AF6DD8756"
+					type: "advancement"
+					title: "同件实装 · 热能 + 传输"
+					advancement: "underneathtime:line/inlay_mail"
+					icon: "underneathtime:module_transport"
+				}
+			]
+			rewards: [
+				{
+					id: "6A1CA39DDC9242F0"
+					type: "xp"
+					xp: 54
+				}
+			]
+		}
+		{
+			id: "4C8FC111D7E69B14"
+			title: "最后一点耐久"
+			subtitle: "&b矿井流派 &7· 08"
+			icon: "underneathtime:module_inversion"
+			x: 6.0d
+			y: 2.65d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"修复在加速中定期消耗器内时间，一级每十秒花二十秒修一点耐久。反转单独放在修复后面接不到热，记得把超频放到反转前。"
+				""
+				"最后一点耐久会让设备停机。修复模块这时也不再运行，请在刻盘里点一块基板，最多恢复 512 点耐久。"
+				""
+				"&7建议顺序  修复 → 反转。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["318D459B084B7BEB"]
+			tasks: [
+				{
+					id: "63CAA247EBB39784"
+					type: "advancement"
+					title: "同件实装 · 修复 + 反转"
+					advancement: "underneathtime:line/inlay_mend"
+					icon: "underneathtime:module_inversion"
+				}
+			]
+			rewards: [
+				{
+					id: "4F1672EBCCF8AD0C"
+					type: "xp"
+					xp: 57
+				}
+			]
+		}
+		{
+			id: "67050AE511AF558F"
+			title: "夜班矿长"
+			subtitle: "&b矿井流派 &7· 09"
+			icon: "underneathtime:module_inversion"
+			x: 8.0d
+			y: 2.65d
+			shape: "diamond"
+			size: 1.25d
+			optional: true
+			description: [
+				"把八槽探隙镐装成一把夜班工具。粉碎开路，稳定隔段，热能留锭，增广与复制拓宽隧道，传输回仓，最后两格抵消超频热。"
+				""
+				"上线前看预计续航。它只能估计固定秒耗，实际采掘、传输与熔炼会另行计费。需要大量原料时及时拆换。"
+				""
+				"&7建议顺序  粉碎 → 稳定 → 热能 → 增广 → 复制 → 传输 → 超频 → 反转。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["4C8FC111D7E69B14"]
+			tasks: [
+				{
+					id: "2AFC9FFCC0CE1FAA"
+					type: "advancement"
+					title: "同件实装 · 粉碎 + 稳定 + 热能 + 增广 + 复制 + 传输 + 超频 + 反转"
+					advancement: "underneathtime:line/inlay_mine_set"
+					icon: "underneathtime:module_inversion"
+				}
+			]
+			rewards: [
+				{
+					id: "30F639553A133984"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "102E2B6F6CC82581"
+					type: "item"
+					item: "minecraft:ender_pearl"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "28957E8C35276814"
+			title: "四件守时者"
+			subtitle: "&d守时者 &7· 01"
+			icon: "underneathtime:gear_chestplate"
+			x: -8.0d
+			y: 4.9d
+			shape: "diamond"
+			size: 1.25d
+			optional: true
+			description: [
+				"把头盔、胸甲、护腿和战靴逐件收进普通背包，不必同时持有。单件装配要先脱下来拿在主手。两件完好护甲抵消一点额外热，四件抵消两点。"
+				""
+				"穿齐时生命降到 6 点或以下，已加速的胸甲可花六十秒触发「余晖」，给六秒再生与抗性。冷却 90 秒，给胸甲预留足够时间。"
+			]
+			dependencies: ["29204B9FA85DF786"]
+			tasks: [
+				{
+					id: "2BCCCCE4F1637353"
+					type: "advancement"
+					title: "分别获得守时者四件套"
+					advancement: "underneathtime:line/suit"
+					icon: "underneathtime:gear_chestplate"
+				}
+			]
+			rewards: [
+				{
+					id: "798E5AA13DBB8E08"
+					type: "xp"
+					xp: 44
+				}
+			]
+		}
+		{
+			id: "0FDDAC4684A9CF50"
+			title: "矿灯在眉心"
+			subtitle: "&d守时者 &7· 02"
+			icon: "underneathtime:module_haste"
+			x: -6.0d
+			y: 4.9d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"头盔装照明和急迫。开启加速后穿戴，潜行获得十五秒夜视，继续潜行可以刷新。急迫让清理矿道更利落。"
+				""
+				"站起来后还有一点时间补火把。夜视不会阻止敌怪生成，照明仍旧有用。"
+				""
+				"&7建议顺序  照明 → 急迫。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["28957E8C35276814"]
+			tasks: [
+				{
+					id: "6E775A5BCB9EB8E9"
+					type: "advancement"
+					title: "同件实装 · 照明 + 急迫"
+					advancement: "underneathtime:line/inlay_lamp"
+					icon: "underneathtime:module_haste"
+				}
+			]
+			rewards: [
+				{
+					id: "0264397E8DFAB395"
+					type: "xp"
+					xp: 47
+				}
+			]
+		}
+		{
+			id: "1D13BAF8027E1A0E"
+			title: "收回掉落物"
+			subtitle: "&d守时者 &7· 03"
+			icon: "underneathtime:module_repair"
+			x: -4.0d
+			y: 4.9d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"给胸甲安装磁力和修复。一级磁力牵引两格内可以拾取的物品，每次牵引耗三秒。修复会在耐久降低时按周期补回。"
+				""
+				"背包接近装满时先清出空格，避免东西就在身边却捡不起来。胸甲若还负责套装救援，记得多存一些。"
+				""
+				"&7建议顺序  磁力 → 修复。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["0FDDAC4684A9CF50"]
+			tasks: [
+				{
+					id: "54C32D1DFA7E4C3B"
+					type: "advancement"
+					title: "同件实装 · 磁力 + 修复"
+					advancement: "underneathtime:line/inlay_magnet"
+					icon: "underneathtime:module_repair"
+				}
+			]
+			rewards: [
+				{
+					id: "254F5EEB300D19EC"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "684D3675771FD8C6"
+			title: "越过箭雨"
+			subtitle: "&d守时者 &7· 04"
+			icon: "underneathtime:module_speed"
+			x: -2.0d
+			y: 4.9d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"护腿装闪避与极速。疾跑时获得速度，一级闪避对可防御弹射伤害有 15% 机会生效，成功时扣十秒。"
+				""
+				"连续避开一次箭雨不代表下次也行。盾牌和遮挡才是最稳定的防线。"
+				""
+				"&7建议顺序  闪避 → 极速。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["1D13BAF8027E1A0E"]
+			tasks: [
+				{
+					id: "11F7F190D947BCFD"
+					type: "advancement"
+					title: "同件实装 · 闪避 + 极速"
+					advancement: "underneathtime:line/inlay_evade"
+					icon: "underneathtime:module_speed"
+				}
+			]
+			rewards: [
+				{
+					id: "701E8867A9278679"
+					type: "xp"
+					xp: 53
+				}
+			]
+		}
+		{
+			id: "11D37D5FF8E38222"
+			title: "跨两层台阶"
+			subtitle: "&d守时者 &7· 05"
+			icon: "underneathtime:module_speed"
+			x: 0.0d
+			y: 4.9d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"战靴装强力跳跃与极速。加速穿戴后潜行起跳，一级花八秒换额外上升速度。它也能抵消一部分摔落距离。"
+				""
+				"先在低处熟悉落点。到达狭窄的高空走廊时记得走路，别让一次跃起把你送出边缘。"
+				""
+				"&7建议顺序  强力跳跃 → 极速。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["684D3675771FD8C6"]
+			tasks: [
+				{
+					id: "559228B7F63B1FB1"
+					type: "advancement"
+					title: "同件实装 · 强力跳跃 + 极速"
+					advancement: "underneathtime:line/inlay_jump"
+					icon: "underneathtime:module_speed"
+				}
+			]
+			rewards: [
+				{
+					id: "2A3581615C6B0016"
+					type: "xp"
+					xp: 56
+				}
+			]
+		}
+		{
+			id: "6C939EC0F0EBC2BE"
+			title: "经验也可以存起来"
+			subtitle: "&d守时者 &7· 06"
+			icon: "underneathtime:module_knowledge"
+			x: 2.0d
+			y: 4.9d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"同一件护甲装转化与知识。受到敌怪的实际伤害时，一级转化按每点伤害充两秒。潜行接收经验时，知识把每点经验转成六秒。"
+				""
+				"不想兑换经验就松开潜行。剩余容量装不下一整点时，那一点经验仍归你。升级附魔前先检查自己是不是一直蹲着。"
+				""
+				"&7建议顺序  转化 → 知识。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["11D37D5FF8E38222"]
+			tasks: [
+				{
+					id: "2D662E6049E7CD17"
+					type: "advancement"
+					title: "同件实装 · 转化 + 知识"
+					advancement: "underneathtime:line/inlay_study"
+					icon: "underneathtime:module_knowledge"
+				}
+			]
+			rewards: [
+				{
+					id: "74364F0EB5422AA7"
+					type: "xp"
+					xp: 59
+				}
+			]
+		}
+		{
+			id: "48916BD948D78431"
+			title: "活得久与损失少"
+			subtitle: "&d守时者 &7· 07"
+			icon: "underneathtime:module_static_time"
+			x: 4.0d
+			y: 4.9d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"保存每级减少 15% 的死亡时间损失，全身最多计四级。静态时间有时让生命时钟暂停一秒。两者都属于被动模块。"
+				""
+				"静态时间只影响自然流逝，买货、旅行和仪式照常扣费。保存也不能让背包物品免于普通掉落。"
+				""
+				"&7建议顺序  保存 → 静态时间。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["6C939EC0F0EBC2BE"]
+			tasks: [
+				{
+					id: "2F495B757B701FE5"
+					type: "advancement"
+					title: "同件实装 · 保存 + 静态时间"
+					advancement: "underneathtime:line/inlay_savings"
+					icon: "underneathtime:module_static_time"
+				}
+			]
+			rewards: [
+				{
+					id: "4DD2E70FF266BAD5"
+					type: "xp"
+					xp: 62
+				}
+			]
+		}
+		{
+			id: "07E3A25783300AEB"
+			title: "护盾之后的余量"
+			subtitle: "&d守时者 &7· 08"
+			icon: "underneathtime:module_shield"
+			x: 6.0d
+			y: 4.9d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"转化和时空护盾会相斥。把稳定放在中间，先让护盾尝试抵消伤害，再由实际承受的伤害给这件护甲补时。"
+				""
+				"一级护盾有 3% 机会抵消一次可防御伤害，成功消耗 20 秒。被免去的伤害不能再兑换时间。"
+				""
+				"&7建议顺序  转化 → 稳定 → 时空护盾。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["48916BD948D78431"]
+			tasks: [
+				{
+					id: "7C5DFF771A86239C"
+					type: "advancement"
+					title: "同件实装 · 转化 + 稳定 + 时空护盾"
+					advancement: "underneathtime:line/inlay_shield"
+					icon: "underneathtime:module_shield"
+				}
+			]
+			rewards: [
+				{
+					id: "46D76D9DD9E29D07"
+					type: "xp"
+					xp: 65
+				}
+			]
+		}
+		{
+			id: "07F2804EFE64514D"
+			title: "不带回营地的东西"
+			subtitle: "&d守时者 &7· 09"
+			icon: "underneathtime:module_repair"
+			x: 8.0d
+			y: 4.9d
+			shape: "diamond"
+			size: 1.25d
+			optional: true
+			description: [
+				"一级净化每秒有 8% 机会移除一种负面效果，成功时花九秒。把它和护盾、修复装在一起，给一件远征装备单独留出续航。"
+				""
+				"药水和牛奶仍然值得随身带。模块可以让冒险更宽裕，最后决定往哪走的人是你。"
+				""
+				"&7建议顺序  净化 → 时空护盾 → 修复。检测同一件装备里的模块，顺序留给你。"
+			]
+			dependencies: ["07E3A25783300AEB"]
+			tasks: [
+				{
+					id: "1B1D543C49C7595C"
+					type: "advancement"
+					title: "同件实装 · 净化 + 时空护盾 + 修复"
+					advancement: "underneathtime:line/inlay_purge"
+					icon: "underneathtime:module_repair"
+				}
+			]
+			rewards: [
+				{
+					id: "70D12F28C6DBF6A4"
+					type: "xp"
+					xp: 68
+				}
+				{
+					id: "01BFAF543CF02801"
+					type: "item"
+					item: "minecraft:golden_carrot"
+					count: 6
+				}
+			]
+		}
+	]
+}

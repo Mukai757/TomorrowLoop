@@ -1,0 +1,748 @@
+{
+	id: "24F9448B49847E96"
+	filename: "calibration"
+	group: "14EF4D3760CC888E"
+	order_index: 8
+	title: "刻度与底片"
+	subtitle: ["一张车票从哪来。把时之砂、印刷电路和观测台的产品接到同一条线上。"]
+	icon: "kubejs:line_index"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/calibration.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7CA3A30F5BDA66D4"
+			title: "多出来的一格"
+			icon: "kubejs:line_scale"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"石英、金粒、石英排在三片黄铜压板上，一次得到三把十三格尺。有机械锯时，切开一枚云母时晶也能得到三把。"
+				"&6工序图&r上排从左向右，下排从右向左。任一取得方式都能记下样品。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "4DB983FE12E7475E"
+					type: "advancement"
+					title: "曾获得 · 多出来的一格"
+					advancement: "utline:practice/calibration_start"
+					icon: "kubejs:line_scale"
+				}
+			]
+			rewards: [
+				{
+					id: "5C6733C333B596C7"
+					type: "item"
+					item: "minecraft:quartz"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "030852FA32621225"
+			title: "把坐标压平"
+			icon: "kubejs:line_band"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"廉价方案是夹着时之晶体的两张纸，下铺三锭锡。另一条路把十三格尺放进充能器。"
+				"后期用金属冲压机和板模加工记忆箔，一次能出五片载带。"
+			]
+			dependencies: ["7CA3A30F5BDA66D4"]
+			tasks: [
+				{
+					id: "231FF77010232681"
+					type: "advancement"
+					title: "曾获得 · 把坐标压平"
+					advancement: "utline:practice/calibration_band"
+					icon: "kubejs:line_band"
+				}
+			]
+			rewards: [
+				{
+					id: "2DDCCDC348E3465E"
+					type: "item"
+					item: "minecraft:paper"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "76B31B89944A2986"
+			title: "第一次脉冲"
+			icon: "kubejs:line_pulse"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"福鲁伊克斯水晶居中，左右黄铜游丝，上下空之尘，合成两枚脉冲簧。富集仓处理方位载带也能得到。"
+				"有时流可用动力搅拌器混入水晶与两根游丝，500 mB 得三枚。"
+			]
+			dependencies: ["030852FA32621225"]
+			tasks: [
+				{
+					id: "573210ED43574F1A"
+					type: "advancement"
+					title: "曾获得 · 第一次脉冲"
+					advancement: "utline:practice/calibration_pulse"
+					icon: "kubejs:line_pulse"
+				}
+			]
+			rewards: [
+				{
+					id: "49BE9B1C04FF1EDE"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "79B79DCC37E96C67"
+			title: "正反两种读法"
+			icon: "kubejs:line_charged"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"让脉冲簧走一遍充能器、富集仓或带 900 mB 时流的流体灌装机。得到蓝紫色的蓄相簧。"
+				"给下一道压印机留几枚，余下的才送去做振子。"
+			]
+			dependencies: ["76B31B89944A2986"]
+			tasks: [
+				{
+					id: "1622E5EFABDFB747"
+					type: "advancement"
+					title: "曾获得 · 正反两种读法"
+					advancement: "utline:practice/calibration_charged"
+					icon: "kubejs:line_charged"
+				}
+			]
+			rewards: [
+				{
+					id: "5877ED63563A5231"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "2EDBB89D3BB9190E"
+			title: "把误差锁在一拍以内"
+			icon: "kubejs:line_resonator"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"蓄相簧左右接共振线，上下放红石。另一条路是让蓄相簧再走一遍富集仓。"
+				"时级集时器和分子装配室都要这件零件。"
+			]
+			dependencies: ["79B79DCC37E96C67"]
+			tasks: [
+				{
+					id: "7DBDCB37E84A30A3"
+					type: "advancement"
+					title: "曾获得 · 把误差锁在一拍以内"
+					advancement: "utline:practice/calibration_resonator"
+					icon: "kubejs:line_resonator"
+				}
+			]
+			rewards: [
+				{
+					id: "176866FE75FDD9FF"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "503C4B0311389A48"
+			title: "三层芯片"
+			icon: "kubejs:line_processor"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"压印器上中下分别放方位载带、蓄相簧、印刷硅板。每一片都会消耗。"
+				"如果你有机械手，让它拿着逻辑处理器按压方位载带。组合机还可以用流明导丝与逻辑处理器批量生产。"
+			]
+			dependencies: ["2EDBB89D3BB9190E"]
+			tasks: [
+				{
+					id: "53B3D7EB9BA4AC7A"
+					type: "advancement"
+					title: "曾获得 · 三层芯片"
+					advancement: "utline:practice/calibration_processor"
+					icon: "kubejs:line_processor"
+				}
+			]
+			rewards: [
+				{
+					id: "383B7A4ABC24DE0A"
+					type: "xp"
+					xp: 55
+				}
+			]
+		}
+		{
+			id: "0C53B3FEF51E72A7"
+			title: "切换列车所在的轨道"
+			icon: "kubejs:line_matrix"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"以时序处理器为中心，上下放流明导丝，左右放逻辑处理器。也能让机械手把定相振子装在时序处理器上。"
+				"旧车黑匣和时差引擎都会吃掉背板，预留五片省得来回开机。"
+			]
+			dependencies: ["503C4B0311389A48"]
+			tasks: [
+				{
+					id: "54E5C85814C0DF51"
+					type: "advancement"
+					title: "曾获得 · 切换列车所在的轨道"
+					advancement: "utline:practice/calibration_matrix"
+					icon: "kubejs:line_matrix"
+				}
+			]
+			rewards: [
+				{
+					id: "1BAC0B70FD302498"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3B743380EDAFCAC1"
+			title: "冰面里有一张纸"
+			icon: "kubejs:line_snapshot"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"两块浮冰中间夹一片方位载带，载带下方放虚空珠，一次两张冻结底片。"
+				"工厂也能直接给载带灌入 500 mB 时流。用底片存记忆，比记忆箔多了一道显影。"
+			]
+			dependencies: ["0C53B3FEF51E72A7"]
+			tasks: [
+				{
+					id: "2F28AF5BB69E5840"
+					type: "advancement"
+					title: "曾获得 · 冰面里有一张纸"
+					advancement: "utline:practice/calibration_snapshot"
+					icon: "kubejs:line_snapshot"
+				}
+			]
+			rewards: [
+				{
+					id: "2F932E991C90CD70"
+					type: "item"
+					item: "minecraft:packed_ice"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "76A3FA2BEF006959"
+			title: "在同一面镜子里看两座城"
+			icon: "kubejs:line_prism"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"裂隙玻璃左右两张底片，上面月相透镜，下面虚空晶。也可在组合机用一张底片配一颗虚空晶。"
+				"第一副镜片给裂隙采矿机，其他可做数字采矿机和子午换向器。"
+			]
+			dependencies: ["3B743380EDAFCAC1"]
+			tasks: [
+				{
+					id: "5F2EF877E6109120"
+					type: "advancement"
+					title: "曾获得 · 在同一面镜子里看两座城"
+					advancement: "utline:practice/calibration_prism"
+					icon: "kubejs:line_prism"
+				}
+			]
+			rewards: [
+				{
+					id: "41B6AF4FE9ED7181"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "47ECD9A6F7EC81A6"
+			title: "隐藏磁极"
+			icon: "kubejs:line_magnet"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"两块灌注合金夹一份悖论尘，下放殷钢。沉浸工程合金窑也能用殷钢和余烬砂慢慢熔成磁极。"
+				"有足够的流体供应时，感应炉能用黑冰时晶走另一条路。"
+			]
+			dependencies: ["76A3FA2BEF006959"]
+			tasks: [
+				{
+					id: "4E373B692A830A3D"
+					type: "advancement"
+					title: "曾获得 · 隐藏磁极"
+					advancement: "utline:practice/calibration_magnet"
+					icon: "kubejs:line_magnet"
+				}
+			]
+			rewards: [
+				{
+					id: "65F80F463E5F591D"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "6CC33D870DD1D7C7"
+			title: "让两端反向转动"
+			icon: "kubejs:line_bearing"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"轨道齿轮上下无影磁极，两侧殷钢齿轮，一次得到两个双相轴承。锻压或金属冲压也行。"
+				"这一步连着空间燃机第三档和岁月蒸馏塔。"
+			]
+			dependencies: ["47ECD9A6F7EC81A6"]
+			tasks: [
+				{
+					id: "597DC0B9B8082DDF"
+					type: "advancement"
+					title: "曾获得 · 让两端反向转动"
+					advancement: "utline:practice/calibration_bearing"
+					icon: "kubejs:line_bearing"
+				}
+			]
+			rewards: [
+				{
+					id: "23523B5FDC71A0D7"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "1A6B537DAB510A41"
+			title: "列车动起来之前"
+			icon: "kubejs:line_engine"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"轴承、背板、定相振子、精密构件、轨道齿轮和钢机械零件，按 JEI 摆成第一台时差引擎。"
+				"有五乘五动力合成墙时查第二张配方，一轮能做两台，耗材结构不同。始发站的转向架和两只换向器共需三台。"
+			]
+			dependencies: ["6CC33D870DD1D7C7"]
+			tasks: [
+				{
+					id: "3BE3CD76D18BDF1C"
+					type: "advancement"
+					title: "曾获得 · 列车动起来之前"
+					advancement: "utline:practice/calibration_end"
+					icon: "kubejs:line_engine"
+				}
+			]
+			rewards: [
+				{
+					id: "50C7A584D5DC1CD5"
+					type: "xp"
+					xp: 130
+				}
+			]
+		}
+		{
+			id: "2A420820028A973F"
+			title: "一场雨换来一天"
+			icon: "kubejs:mm_hourglass"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"观测站篇先建雨滴塔，取到时间玻片。它嵌在日级集时器上边的正中。"
+				"所有时流管路都要预留回收口，别把最后一桶封在机器里。"
+			]
+			dependencies: ["7CA3A30F5BDA66D4"]
+			tasks: [
+				{
+					id: "3A0C530656F05034"
+					type: "advancement"
+					title: "曾获得 · 一场雨换来一天"
+					advancement: "utline:practice/calibration_glass"
+					icon: "kubejs:mm_hourglass"
+				}
+			]
+			rewards: [
+				{
+					id: "6D11ADC83EE5AB33"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "13020B33A10CC2B4"
+			title: "经纬相交的地方"
+			icon: "underneathtime:spindle"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["做出时轴耦合器。先在观测站篇推进到织机，核对配方中心的相位丝。导管分网接线，等供给稳定再连下一座站。"]
+			dependencies: ["030852FA32621225"]
+			tasks: [
+				{
+					id: "3ED36E58DBCF9CF6"
+					type: "advancement"
+					title: "曾获得 · 经纬相交的地方"
+					advancement: "utline:practice/calibration_binder"
+					icon: "underneathtime:spindle"
+				}
+			]
+			rewards: [
+				{
+					id: "38A10122A2EE987D"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "3CD64A00E1922485"
+			title: "把脆弱的光拉成长丝"
+			icon: "kubejs:line_filament"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["共振线、流明锭、共振线手工做六枚流明导丝。动力机械手配流明粒也可以，适合消化仓库零头。"]
+			dependencies: ["76B31B89944A2986"]
+			tasks: [
+				{
+					id: "19F77F43B393A17B"
+					type: "advancement"
+					title: "曾获得 · 把脆弱的光拉成长丝"
+					advancement: "utline:practice/calibration_wire"
+					icon: "kubejs:line_filament"
+				}
+			]
+			rewards: [
+				{
+					id: "290F26D459A786C8"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "08F3D544AFD6FBEF"
+			title: "冻住的时针"
+			icon: "kubejs:line_dark_ice"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["急速冷冻机投 3600 mB 时流可以冻出一枚黑冰时晶。蓝冰、虚空晶和 750 mB 时流在动力盆里搅拌，一次得三枚。"]
+			dependencies: ["79B79DCC37E96C67"]
+			tasks: [
+				{
+					id: "52B97E5DCDC86ECE"
+					type: "advancement"
+					title: "曾获得 · 冻住的时针"
+					advancement: "utline:practice/calibration_ice"
+					icon: "kubejs:line_dark_ice"
+				}
+			]
+			rewards: [
+				{
+					id: "7DFD1497166B300C"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1BC6B684A3D2AEB6"
+			title: "把站名写回来"
+			icon: "kubejs:line_index"
+			x: 5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"先在记忆蚀刻室拿到记忆矩阵。压印器上中下依次放冻结底片、记忆矩阵、时序处理器，可得一枚站点索引。"
+				"工作台配方额外需要 1k 存储组件，但一次给两枚。它关系到月级集时器和第六档空间燃机。"
+			]
+			dependencies: ["503C4B0311389A48"]
+			tasks: [
+				{
+					id: "0908071A9ECE3B36"
+					type: "advancement"
+					title: "曾获得 · 把站名写回来"
+					advancement: "utline:practice/calibration_index"
+					icon: "kubejs:line_index"
+				}
+			]
+			rewards: [
+				{
+					id: "209F92BADEAFEB4D"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			id: "6C9BBB95C1A03D74"
+			title: "星光落在旧年那一面"
+			icon: "kubejs:mm_parallax_lens"
+			x: -1.125d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"在观测站路线拿到视差透镜。年级集时器、渡口钟鸣和第三号部件消耗的是这种镜片。"
+				"远星折光镜和月相透镜各有自己的用途，三种不可混放。"
+			]
+			dependencies: ["76A3FA2BEF006959"]
+			tasks: [
+				{
+					id: "7742611FC156832B"
+					type: "advancement"
+					title: "曾获得 · 星光落在旧年那一面"
+					advancement: "utline:practice/calibration_year"
+					icon: "kubejs:mm_parallax_lens"
+				}
+			]
+			rewards: [
+				{
+					id: "784E6368A97509F7"
+					type: "xp"
+					xp: 95
+				}
+			]
+		}
+		{
+			id: "0469AC07E19A0137"
+			title: "换向器要做两只"
+			icon: "kubejs:line_relay"
+			x: -5.625d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"视界核居上、时差引擎居中、传送核心居下，左右配折光镜、折跃梭和蓄相簧。"
+				"五号阵列和最后的发车令各消耗一个换向器。"
+			]
+			dependencies: ["1A6B537DAB510A41"]
+			tasks: [
+				{
+					id: "6BDE491B89A997CD"
+					type: "advancement"
+					title: "曾获得 · 换向器要做两只"
+					advancement: "utline:practice/calibration_relay"
+					icon: "kubejs:line_relay"
+				}
+			]
+			rewards: [
+				{
+					id: "1415ED269497AAD2"
+					type: "xp"
+					xp: 105
+				}
+			]
+		}
+		{
+			id: "0CE7024AF693EDCE"
+			title: "是谁先按响了一声铃"
+			icon: "kubejs:line_echo"
+			x: -3.375d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["村庄的钟是渡口钟鸣的中心。上放视差透镜，左右时锭，底排两团光线轴夹定相振子。带它去四号车间。"]
+			dependencies: ["6CC33D870DD1D7C7"]
+			tasks: [
+				{
+					id: "02DF47EAEFC88C4C"
+					type: "advancement"
+					title: "曾获得 · 是谁先按响了一声铃"
+					advancement: "utline:practice/calibration_echo"
+					icon: "kubejs:line_echo"
+				}
+			]
+			rewards: [
+				{
+					id: "0C8082932E9C1BD1"
+					type: "xp"
+					xp: 85
+				}
+			]
+		}
+		{
+			id: "310EA98CBBAC53C5"
+			title: "一页装得下四季"
+			icon: "kubejs:line_almanac"
+			x: 3.375d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"星历算片、流明导丝、冻结底片和时序处理器抄进一本书。总计&6四本&r，三号和六号各两本。"
+				"请先在星圃篇排好晨露花与月晷稻的种植。"
+			]
+			dependencies: ["3B743380EDAFCAC1"]
+			tasks: [
+				{
+					id: "67000ACCBBA3B3C1"
+					type: "advancement"
+					title: "曾获得 · 一页装得下四季"
+					advancement: "utline:practice/calibration_manual"
+					icon: "kubejs:line_almanac"
+				}
+			]
+			rewards: [
+				{
+					id: "38C306C643686FE2"
+					type: "xp"
+					xp: 75
+				}
+			]
+		}
+		{
+			id: "7F8FE7D9D3DD4EB2"
+			title: "请留下两份录音"
+			icon: "kubejs:line_blackbox"
+			x: 1.125d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"工程处理器、两块换线背板、站点索引和 16k 存储组件，加末影锭与空间合金，装一只旧车黑匣。"
+				"一只埋进始发站，另一只随五号部件上车。"
+			]
+			dependencies: ["47ECD9A6F7EC81A6"]
+			tasks: [
+				{
+					id: "1CB058F584B89EF0"
+					type: "advancement"
+					title: "曾获得 · 请留下两份录音"
+					advancement: "utline:practice/calibration_box"
+					icon: "kubejs:line_blackbox"
+				}
+			]
+			rewards: [
+				{
+					id: "6AC8E88032F67689"
+					type: "xp"
+					xp: 95
+				}
+			]
+		}
+		{
+			id: "4DF06105EE550F4D"
+			title: "工厂跨过第一条河"
+			icon: "fluxnetworks:flux_core"
+			x: 5.625d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"通量核心中排左右两格改用时序处理器，中间仍是末影之眼。"
+				"插头从电源取电，通量点给机器供电。留一组本地备用电源，检修时不用拆主网。"
+			]
+			dependencies: ["0C53B3FEF51E72A7"]
+			tasks: [
+				{
+					id: "2E8B137359625AE1"
+					type: "advancement"
+					title: "曾获得 · 工厂跨过第一条河"
+					advancement: "utline:practice/calibration_power"
+					icon: "fluxnetworks:flux_core"
+				}
+			]
+			rewards: [
+				{
+					id: "158333897A094D09"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "5C18639E1026C1DA"
+			title: "你手腕上也有一列车"
+			icon: "underneathtime:grand_watch"
+			x: 3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["精密怀表除了常规路线还有动力合成墙的配方。中央是机械手表，两边夹蓄相簧，外面是殷钢与流明导丝。"]
+			dependencies: ["2EDBB89D3BB9190E"]
+			tasks: [
+				{
+					id: "22C05A0BCB62396A"
+					type: "advancement"
+					title: "曾获得 · 你手腕上也有一列车"
+					advancement: "utline:practice/calibration_watch"
+					icon: "underneathtime:grand_watch"
+				}
+			]
+			rewards: [
+				{
+					id: "3A2611BA84005C25"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+	]
+}

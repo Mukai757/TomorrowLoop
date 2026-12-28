@@ -1,0 +1,746 @@
+{
+	id: "3A5CB7593F0B5647"
+	filename: "electric"
+	group: "14EF4D3760CC888E"
+	order_index: 7
+	title: "配电间夜班"
+	subtitle: ["把几种电力标准接到一起，练习从锇到原子合金的生产。"]
+	icon: "mekanism:metallurgic_infuser"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	progression_mode: "flexible"
+	consume_items: false
+	images: [
+		{
+			x: 0.0d
+			y: 0.0d
+			width: 3.6d
+			height: 1.35d
+			rotation: 0.0d
+			image: "underneathtime:textures/quests/electric.png"
+			alpha: 228
+		}
+	]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "543CB9404BFEB4FC"
+			title: "比铁更白的金属"
+			icon: "mekanism:ingot_osmium"
+			x: -5.625d
+			y: -1.45d
+			shape: "diamond"
+			size: 1.35d
+			description: [
+				"挖掘锇矿后先烧几锭。通用机械的机器、导线和基础电路都要用它。"
+				"时间工业的空间燃机提供 FE，通用机械会按自身单位换算。两边显示的数字不一定相同。"
+			]
+			dependencies: ["704C7DF88E98CFEA"]
+			tasks: [
+				{
+					id: "6F8692C4144E5828"
+					type: "advancement"
+					title: "曾获得 · 比铁更白的金属"
+					advancement: "utline:practice/electric_start"
+					icon: "mekanism:ingot_osmium"
+				}
+			]
+			rewards: [
+				{
+					id: "7DB28261D20624FB"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1B0126223821A705"
+			title: "地热井"
+			icon: "mekanismgenerators:heat_generator"
+			x: -3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"热力发电机可以消耗燃料，也可利用附近的熔岩。给没有被岩浆覆盖的一面留出引线位置。"
+				"若已接上空间燃机，保留这台作停机时的备用电源。"
+			]
+			dependencies: ["543CB9404BFEB4FC"]
+			tasks: [
+				{
+					id: "6051A8D3A7DC532B"
+					type: "advancement"
+					title: "曾获得 · 地热井"
+					advancement: "utline:practice/electric_heat"
+					icon: "mekanismgenerators:heat_generator"
+				}
+			]
+			rewards: [
+				{
+					id: "025B677CB08A8171"
+					type: "item"
+					item: "minecraft:coal"
+					count: 5
+				}
+			]
+		}
+		{
+			id: "45CB67098E25A4F5"
+			title: "同一根母线"
+			icon: "mekanism:basic_universal_cable"
+			x: -1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"基础通用线缆可以向许多 FE 机器送电。用配置器查看机器侧面的输出与输入，接线前先看能量端。"
+				"时流属于流体，另铺机械管道或时流网络。"
+			]
+			dependencies: ["1B0126223821A705"]
+			tasks: [
+				{
+					id: "12FCA6B09C84FB93"
+					type: "advancement"
+					title: "曾获得 · 同一根母线"
+					advancement: "utline:practice/electric_cables"
+					icon: "mekanism:basic_universal_cable"
+				}
+			]
+			rewards: [
+				{
+					id: "12D86719F028DB8B"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 4
+				}
+			]
+		}
+		{
+			id: "4F3B709738A26E31"
+			title: "第一次灌注"
+			icon: "mekanism:metallurgic_infuser"
+			x: 1.125d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"在冶金灌注机放入红石与锇锭，取基础控制电路。改用铁锭和红石得到灌注合金。"
+				"一个储槽里只放一种灌注材料，切换前先用完剩余介质。"
+			]
+			dependencies: ["45CB67098E25A4F5"]
+			tasks: [
+				{
+					id: "3682F2730DF21F2F"
+					type: "advancement"
+					title: "曾获得 · 第一次灌注"
+					advancement: "utline:practice/electric_infuser"
+					icon: "mekanism:metallurgic_infuser"
+				}
+			]
+			rewards: [
+				{
+					id: "682EA43D29BAC5FF"
+					type: "item"
+					item: "mekanism:ingot_osmium"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "726F78B897205811"
+			title: "红色骨架"
+			icon: "mekanism:alloy_infused"
+			x: 3.375d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["造出灌注合金。它会用于合成进阶电路和无影磁极。不要把刚出炉的所有合金都升级，给低阶零件单独留一箱。"]
+			dependencies: ["4F3B709738A26E31"]
+			tasks: [
+				{
+					id: "642EE14F7741DE02"
+					type: "advancement"
+					title: "曾获得 · 红色骨架"
+					advancement: "utline:practice/electric_infused"
+					icon: "mekanism:alloy_infused"
+				}
+			]
+			rewards: [
+				{
+					id: "0090E3C9B0409D0B"
+					type: "item"
+					item: "minecraft:redstone"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "48D3BBC673B52C13"
+			title: "两遍加碳"
+			icon: "mekanism:ingot_steel"
+			x: 5.625d
+			y: -1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"铁锭加碳变为富集铁，富集铁再加碳变成钢粉，最后冶炼为钢锭。按配方确认输出属于哪一套模组。"
+				"整合包的钢制机壳接受钢锭标签。"
+			]
+			dependencies: ["726F78B897205811"]
+			tasks: [
+				{
+					id: "0345A5CB27CCCF50"
+					type: "advancement"
+					title: "曾获得 · 两遍加碳"
+					advancement: "utline:practice/electric_ingot"
+					icon: "mekanism:ingot_steel"
+				}
+			]
+			rewards: [
+				{
+					id: "3F98041088969FF7"
+					type: "item"
+					item: "minecraft:coal"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "2CE17DFF4422FAE1"
+			title: "给机壳封边"
+			icon: "mekanism:steel_casing"
+			x: 5.625d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["四角填钢，中央为锇。上下两块玻璃，左右两个封腔垫环。缺垫环可以用动力盆里的干海带路线，也可以用沉浸工程合金窑。"]
+			dependencies: ["48D3BBC673B52C13"]
+			tasks: [
+				{
+					id: "2C1832B05F20E9EA"
+					type: "advancement"
+					title: "曾获得 · 给机壳封边"
+					advancement: "utline:practice/electric_casing"
+					icon: "mekanism:steel_casing"
+				}
+			]
+			rewards: [
+				{
+					id: "7124370B6D87B9E7"
+					type: "item"
+					item: "kubejs:line_ceramic"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "0315A52F50A13576"
+			title: "少用钻石的办法"
+			icon: "mekanism:enrichment_chamber"
+			x: 3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: [
+				"将钻石、红石等先送入富集仓，所得富集物能提供更多对应的灌注材料。"
+				"本包还能把脉冲簧直接充成蓄相簧，再送入第二次可制成定相振子。注意不要让循环输入吃掉全部在制品。"
+			]
+			dependencies: ["2CE17DFF4422FAE1"]
+			tasks: [
+				{
+					id: "44948CDAF180388A"
+					type: "advancement"
+					title: "曾获得 · 少用钻石的办法"
+					advancement: "utline:practice/electric_enrich"
+					icon: "mekanism:enrichment_chamber"
+				}
+			]
+			rewards: [
+				{
+					id: "3C41D9A3DB2010A7"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 1
+				}
+			]
+		}
+		{
+			id: "56688ED030616EB2"
+			title: "给第一批合金镀钻"
+			icon: "mekanism:alloy_reinforced"
+			x: 1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["用钻石介质继续灌注红色合金。工作台升级电路要留两种材料，完全升级再拆回去很麻烦。"]
+			dependencies: ["0315A52F50A13576"]
+			tasks: [
+				{
+					id: "09B6D9F9D0064BC9"
+					type: "advancement"
+					title: "曾获得 · 给第一批合金镀钻"
+					advancement: "utline:practice/electric_reinforce"
+					icon: "mekanism:alloy_reinforced"
+				}
+			]
+			rewards: [
+				{
+					id: "5D24757449CF21D8"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+		{
+			id: "327104080B8AB4AF"
+			title: "来自熔岩深处的粉"
+			icon: "mekanism:dust_refined_obsidian"
+			x: -1.125d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["粉碎黑曜石，再用钻石介质灌注黑曜石粉。强化黑曜石粉可以送进锇压缩机，也可以继续做下一阶段灌注材料。"]
+			dependencies: ["56688ED030616EB2"]
+			tasks: [
+				{
+					id: "375C690864BAABED"
+					type: "advancement"
+					title: "曾获得 · 来自熔岩深处的粉"
+					advancement: "utline:practice/electric_obsidian"
+					icon: "mekanism:dust_refined_obsidian"
+				}
+			]
+			rewards: [
+				{
+					id: "0F501C64223609E4"
+					type: "item"
+					item: "minecraft:obsidian"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "63F1B605555D5364"
+			title: "黑曜石的第二次用途"
+			icon: "mekanism:alloy_atomic"
+			x: -3.375d
+			y: 1.45d
+			shape: "rsquare"
+			size: 1.0d
+			description: ["用强化黑曜石介质灌注强化合金。原子合金是转向架的一部分，也是终极控制电路最贵的一条边。"]
+			dependencies: ["327104080B8AB4AF"]
+			tasks: [
+				{
+					id: "049C7A3A76BF1C10"
+					type: "advancement"
+					title: "曾获得 · 黑曜石的第二次用途"
+					advancement: "utline:practice/electric_atomic"
+					icon: "mekanism:alloy_atomic"
+				}
+			]
+			rewards: [
+				{
+					id: "60D2E0E4D84F3C02"
+					type: "xp"
+					xp: 90
+				}
+			]
+		}
+		{
+			id: "7947FD8E73108B41"
+			title: "深紫色的回执"
+			icon: "mekanism:ultimate_control_circuit"
+			x: -5.625d
+			y: 1.45d
+			shape: "hexagon"
+			size: 1.35d
+			description: [
+				"用对应阶段的合金围着上一档控制电路逐级升级。终局的子午线阵列总共需要两枚终极控制电路。"
+				"把一份成品先放到成品库并给普通过滤器加白名单，避免又送回前一层机器。"
+			]
+			dependencies: ["63F1B605555D5364"]
+			tasks: [
+				{
+					id: "6D5D04FE70075E77"
+					type: "advancement"
+					title: "曾获得 · 深紫色的回执"
+					advancement: "utline:practice/electric_end"
+					icon: "mekanism:ultimate_control_circuit"
+				}
+			]
+			rewards: [
+				{
+					id: "5B83BB936D2DB8FE"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "6FE057AC0D1B57A7"
+					type: "item"
+					item: "mekanism:alloy_infused"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "5AED84BE092E84FE"
+			title: "工程师的锤子"
+			icon: "immersiveengineering:hammer"
+			x: -5.625d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["用工程师锤制作金属板，并用它在沉浸工程的指定面上组装多方块。工程师手册能显示结构和最后要点的位置。"]
+			dependencies: ["543CB9404BFEB4FC"]
+			tasks: [
+				{
+					id: "6C6AE16143564179"
+					type: "advancement"
+					title: "曾获得 · 工程师的锤子"
+					advancement: "utline:practice/electric_wires"
+					icon: "immersiveengineering:hammer"
+				}
+			]
+			rewards: [
+				{
+					id: "61BA706E4C3BCC1E"
+					type: "item"
+					item: "minecraft:iron_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "6FF05BA43E0CDE7C"
+			title: "焦炉还出液体"
+			icon: "immersiveengineering:cokebrick"
+			x: -3.375d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"焦炉是三乘三乘三的实心结构。用工程师锤敲正中央，投入煤。"
+				"杂酚油罐满会停产。先准备容器，把油送去做防腐木。"
+			]
+			dependencies: ["5AED84BE092E84FE"]
+			tasks: [
+				{
+					id: "5E1D92D06B6D72BF"
+					type: "advancement"
+					title: "曾获得 · 焦炉还出液体"
+					advancement: "utline:practice/electric_kiln"
+					icon: "immersiveengineering:cokebrick"
+				}
+			]
+			rewards: [
+				{
+					id: "08AC5CC902C6C17F"
+					type: "item"
+					item: "minecraft:clay_ball"
+					count: 8
+				}
+			]
+		}
+		{
+			id: "064C9EC08943A450"
+			title: "高炉里的炉渣"
+			icon: "immersiveengineering:blastbrick"
+			x: -1.125d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["按手册拼高炉，用焦煤将铁炼成钢。记得给炉渣留出口。若想更早投产，可以先走通用机械的加碳法。"]
+			dependencies: ["6FF05BA43E0CDE7C"]
+			tasks: [
+				{
+					id: "760C2EFCD537917F"
+					type: "advancement"
+					title: "曾获得 · 高炉里的炉渣"
+					advancement: "utline:practice/electric_blast"
+					icon: "immersiveengineering:blastbrick"
+				}
+			]
+			rewards: [
+				{
+					id: "76A549CC19745B8D"
+					type: "item"
+					item: "minecraft:netherrack"
+					count: 6
+				}
+			]
+		}
+		{
+			id: "0641CA47BA98ECF6"
+			title: "薄板的公差"
+			icon: "immersiveengineering:plate_steel"
+			x: 1.125d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"用锤和钢锭加工钢板。批量生产可用金属冲压机。"
+				"冲压机还能用线模从黄铜压板压出四枚游丝。模具不同，产物也不同。"
+			]
+			dependencies: ["064C9EC08943A450"]
+			tasks: [
+				{
+					id: "4DCADD7FE43A803F"
+					type: "advancement"
+					title: "曾获得 · 薄板的公差"
+					advancement: "utline:practice/electric_cut"
+					icon: "immersiveengineering:plate_steel"
+				}
+			]
+			rewards: [
+				{
+					id: "0EE9C9EAD773F643"
+					type: "item"
+					item: "minecraft:copper_ingot"
+					count: 3
+				}
+			]
+		}
+		{
+			id: "258CD3970599A044"
+			title: "将钢留给轮轴"
+			icon: "immersiveengineering:component_steel"
+			x: 3.375d
+			y: -3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["钢机械零件是时差引擎和转向架的用料。多做几组，留给四相环城的斜阳报站货单。"]
+			dependencies: ["0641CA47BA98ECF6"]
+			tasks: [
+				{
+					id: "0629177C2DD4A138"
+					type: "advancement"
+					title: "曾获得 · 将钢留给轮轴"
+					advancement: "utline:practice/electric_wheel"
+					icon: "immersiveengineering:component_steel"
+				}
+			]
+			rewards: [
+				{
+					id: "333F85322D7FDE81"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "353B4FF6C45159DE"
+			title: "给配电室留一盏灯"
+			icon: "immersiveengineering:capacitor_mv"
+			x: 5.625d
+			y: -3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"把中压蓄电器当成临时电池。工程师锤切换输入输出面，配相同电压等级的接线器和线圈。"
+				"先建低压或中压试验台，通电后不要站进裸露架空线。"
+			]
+			dependencies: ["258CD3970599A044"]
+			tasks: [
+				{
+					id: "62F5520AE2749734"
+					type: "advancement"
+					title: "曾获得 · 给配电室留一盏灯"
+					advancement: "utline:practice/electric_motor"
+					icon: "immersiveengineering:capacitor_mv"
+				}
+			]
+			rewards: [
+				{
+					id: "6FDDD1F8806078B9"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2E81CD8A12CEE036"
+			title: "先限定矿层"
+			icon: "mekanism:digital_miner"
+			x: 5.625d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"本包数字采矿机的上边中点改用远星折光镜。先设小半径、上下界和矿物过滤，确认预览数量再启动。"
+				"挖掉矿床后无法靠原地重启再生。要长期供应基础矿，回主线看裂隙采矿机。"
+			]
+			dependencies: ["7947FD8E73108B41"]
+			tasks: [
+				{
+					id: "7E963151624D3755"
+					type: "advancement"
+					title: "曾获得 · 先限定矿层"
+					advancement: "utline:practice/electric_miner"
+					icon: "mekanism:digital_miner"
+				}
+			]
+			rewards: [
+				{
+					id: "019527956AE2E85D"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "1E0B3D1C77EED4E9"
+			title: "在两个点同时读秒"
+			icon: "mekanism:teleportation_core"
+			x: 3.375d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["传送核心会装进子午换向器。粒子运输看似省了路程，工厂却仍要给两端留足能量。"]
+			dependencies: ["63F1B605555D5364"]
+			tasks: [
+				{
+					id: "7057E388EF992E5D"
+					type: "advancement"
+					title: "曾获得 · 在两个点同时读秒"
+					advancement: "utline:practice/electric_tele"
+					icon: "mekanism:teleportation_core"
+				}
+			]
+			rewards: [
+				{
+					id: "250B150CDAF28B7C"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "3BC771B3B2E97A4F"
+			title: "另一根输入管线"
+			icon: "mekanism:osmium_compressor"
+			x: 1.125d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: [
+				"锇压缩机既用主材料也消耗锇，先用一小份强化黑曜石粉试车。"
+				"液体和气体的管道在通用机械中是不同种类，接线时先看配置界面的槽位颜色。"
+			]
+			dependencies: ["327104080B8AB4AF"]
+			tasks: [
+				{
+					id: "7CACEF28A7A92DC2"
+					type: "advancement"
+					title: "曾获得 · 另一根输入管线"
+					advancement: "utline:practice/electric_gas"
+					icon: "mekanism:osmium_compressor"
+				}
+			]
+			rewards: [
+				{
+					id: "68876FE5C0E35D66"
+					type: "item"
+					item: "mekanism:ingot_osmium"
+					count: 2
+				}
+			]
+		}
+		{
+			id: "701AB90372549E4A"
+			title: "把不该进炉的挡在外面"
+			icon: "mekanism:logistical_sorter"
+			x: -1.125d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: [
+				"物流分拣机要贴着容器，输出接物流管。先加一条精确物品过滤器，再考虑标签筛选。"
+				"分色时给机器端设同色输入。"
+			]
+			dependencies: ["56688ED030616EB2"]
+			tasks: [
+				{
+					id: "1398BAFA4CE58AF2"
+					type: "advancement"
+					title: "曾获得 · 把不该进炉的挡在外面"
+					advancement: "utline:practice/electric_sort"
+					icon: "mekanism:logistical_sorter"
+				}
+			]
+			rewards: [
+				{
+					id: "62E2E10D196793BF"
+					type: "xp"
+					xp: 35
+				}
+			]
+		}
+		{
+			id: "459DD5A645688DFD"
+			title: "一条蓝色支线"
+			icon: "mekanism:basic_mechanical_pipe"
+			x: -3.375d
+			y: 3.85d
+			shape: "octagon"
+			size: 1.0d
+			optional: true
+			description: ["在管道端口设置抽取，把少量时流送入测试罐。确认介质正确再连接大型液体仓。不要让水流进空仓占位。"]
+			dependencies: ["0315A52F50A13576"]
+			tasks: [
+				{
+					id: "16F3E44C7EBF8364"
+					type: "advancement"
+					title: "曾获得 · 一条蓝色支线"
+					advancement: "utline:practice/electric_moving"
+					icon: "mekanism:basic_mechanical_pipe"
+				}
+			]
+			rewards: [
+				{
+					id: "73F6597B89C6CDD7"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "3742755CEEF53489"
+			title: "不占锅炉的风"
+			icon: "mekanismgenerators:wind_generator"
+			x: -5.625d
+			y: 3.85d
+			shape: "circle"
+			size: 1.0d
+			optional: true
+			description: ["在空旷高处架设风力发电机，先试接一只储能方块。它可以维持观测台的低负载昼夜运行。"]
+			dependencies: ["2CE17DFF4422FAE1"]
+			tasks: [
+				{
+					id: "5A6CBD6CDD293183"
+					type: "advancement"
+					title: "曾获得 · 不占锅炉的风"
+					advancement: "utline:practice/electric_wind"
+					icon: "mekanismgenerators:wind_generator"
+				}
+			]
+			rewards: [
+				{
+					id: "383A41AB2CEA6E69"
+					type: "xp"
+					xp: 45
+				}
+			]
+		}
+	]
+}
