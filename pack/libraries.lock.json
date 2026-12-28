@@ -1,0 +1,2205 @@
+[
+ {
+  "name": "ftb-quests-forge-2001.4.14.jar",
+  "mods": [
+   "ftbquests"
+  ],
+  "category": "任务导览",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/289412/files/6829212",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6829/212/ftb-quests-forge-2001.4.14.jar",
+   "https://mediafilez.forgecdn.net/files/6829/212/ftb-quests-forge-2001.4.14.jar",
+   "https://media.forgecdn.net/files/6829/212/ftb-quests-forge-2001.4.14.jar"
+  ],
+  "sha256": "0986ef763a3255f01d34c0b863e7323420744e9c7186677e61782b9ad91f2743",
+  "sha512": "91a442d7f4929f216b7c572ae02f032119d61dfaf9cd366114f27ae77fb2656f6a3fcfe64d4ac4ec47d5893179aa2d3d3906cc277710be79882eade54c4c1d8a",
+  "size": 1222711
+ },
+ {
+  "name": "ftb-library-forge-2001.2.10.jar",
+  "mods": [
+   "ftblibrary"
+  ],
+  "category": "任务导览",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/404465/files/6807424",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6807/424/ftb-library-forge-2001.2.10.jar",
+   "https://mediafilez.forgecdn.net/files/6807/424/ftb-library-forge-2001.2.10.jar",
+   "https://media.forgecdn.net/files/6807/424/ftb-library-forge-2001.2.10.jar"
+  ],
+  "sha256": "c721880edd4f3a78965a350b2f12c6fe05f74dba4037a2a08fd792f9cbb1db97",
+  "sha512": "4238fab05d4fd6406f77e4b032e3a38d7d29e08681d4082538acc33a885ef51e7443c45e120cd48b86f830ca28dae928b0199bd79590d231fc9bda172bcb3d05",
+  "size": 791875
+ },
+ {
+  "name": "ftb-teams-forge-2001.3.1.jar",
+  "mods": [
+   "ftbteams"
+  ],
+  "category": "任务导览",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/404468/files/6130786",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6130/786/ftb-teams-forge-2001.3.1.jar",
+   "https://mediafilez.forgecdn.net/files/6130/786/ftb-teams-forge-2001.3.1.jar",
+   "https://media.forgecdn.net/files/6130/786/ftb-teams-forge-2001.3.1.jar"
+  ],
+  "sha256": "d6e3cf8d0bdae7f848764428c613ae2528aecf9d275b4169eb8e15da87b41863",
+  "sha512": "2cb200d5197e5baafa9e13e5c594a717c4f90aa17134e33207139f2280be5d2703e56139d24c96df643633c527c69d5bc5c9162ee929291ddd070b5e06a60003",
+  "size": 248592
+ },
+ {
+  "name": "ftb-ultimine-forge-2001.1.7.jar",
+  "mods": [
+   "ftbultimine"
+  ],
+  "category": "任务导览",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/386134/files/6899418",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6899/418/ftb-ultimine-forge-2001.1.7.jar",
+   "https://mediafilez.forgecdn.net/files/6899/418/ftb-ultimine-forge-2001.1.7.jar",
+   "https://media.forgecdn.net/files/6899/418/ftb-ultimine-forge-2001.1.7.jar"
+  ],
+  "sha256": "317c94a8ad011907932b7f0eec875b1b0233bc9164e8920c702186570da74d69",
+  "sha512": "838d140d567be41948713c98e6850d12209ed2ca75a1de079c0f2eb5a8b50eddedec66d220b6f99ed66286d7e331db0b2bf83b4798be1e91ce349157caad77f8",
+  "size": 114945
+ },
+ {
+  "name": "ftb-xmod-compat-forge-2.1.3.jar",
+  "mods": [
+   "ftbxmodcompat"
+  ],
+  "category": "任务导览",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/889915/files/6402486",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6402/486/ftb-xmod-compat-forge-2.1.3.jar",
+   "https://mediafilez.forgecdn.net/files/6402/486/ftb-xmod-compat-forge-2.1.3.jar",
+   "https://media.forgecdn.net/files/6402/486/ftb-xmod-compat-forge-2.1.3.jar"
+  ],
+  "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72",
+  "sha512": "4eb5aba1aff66721d19e54ceb40863684d0caab0735a9dcc04df86804ffcc19454f88ff89eb000db166aae2c1ef53ddbdadf61a62814db227638a8e86d37f2b9",
+  "size": 129725
+ },
+ {
+  "name": "item-filters-forge-2001.1.0-build.59.jar",
+  "mods": [
+   "itemfilters"
+  ],
+  "category": "任务导览",
+  "license": "GNU LGPLv3",
+  "source": "https://www.curseforge.com/projects/309674/files/4838266",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4838/266/item-filters-forge-2001.1.0-build.59.jar",
+   "https://mediafilez.forgecdn.net/files/4838/266/item-filters-forge-2001.1.0-build.59.jar",
+   "https://media.forgecdn.net/files/4838/266/item-filters-forge-2001.1.0-build.59.jar"
+  ],
+  "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49",
+  "sha512": "b11730067f1ed58347966cbaf1373bb3b0f762754517192e5f57577cf3d0c5ddc8107d20b69020c5e0fddeab0bc21138935181b102686675672302c6529ba61c",
+  "size": 110191
+ },
+ {
+  "name": "architectury-9.2.14-forge.jar",
+  "mods": [
+   "architectury"
+  ],
+  "category": "任务导览",
+  "license": "GNU LGPLv3",
+  "source": "https://www.curseforge.com/projects/419699/files/5137938",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar",
+   "https://mediafilez.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar",
+   "https://media.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar"
+  ],
+  "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+  "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
+  "size": 580602
+ },
+ {
+  "name": "kubejs-forge-2001.6.5-build.16.jar",
+  "mods": [
+   "kubejs"
+  ],
+  "category": "任务导览",
+  "license": "GNU LGPLv3",
+  "source": "https://www.curseforge.com/projects/238086/files/5853326",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5853/326/kubejs-forge-2001.6.5-build.16.jar",
+   "https://mediafilez.forgecdn.net/files/5853/326/kubejs-forge-2001.6.5-build.16.jar",
+   "https://media.forgecdn.net/files/5853/326/kubejs-forge-2001.6.5-build.16.jar"
+  ],
+  "sha256": "3de6b7267d3aab981848ed54d3afe7edf20532fa4060631fd6fffcd99ac5f3d5",
+  "sha512": "819f730d2a9d980bb246d30d67793f06f6a1608381c7ce3577cf25e70dd3d595271f8fcfbf3ae037168842f660e79e49846756bd18c79793b310ff18ab826cbd",
+  "size": 1654660
+ },
+ {
+  "name": "rhino-forge-2001.2.3-build.10.jar",
+  "mods": [
+   "rhino"
+  ],
+  "category": "任务导览",
+  "license": "MPL-2.0",
+  "source": "https://www.curseforge.com/projects/416294/files/6186971",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6186/971/rhino-forge-2001.2.3-build.10.jar",
+   "https://mediafilez.forgecdn.net/files/6186/971/rhino-forge-2001.2.3-build.10.jar",
+   "https://media.forgecdn.net/files/6186/971/rhino-forge-2001.2.3-build.10.jar"
+  ],
+  "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6",
+  "sha512": "4eb6a635f3eff3baa158539bd55344421cf69b15e28f7da8bf55f370a11c071f3525063a6f81b67fbfca550ad8aaab7e6208df87f65ca6ed2851edd46f032b58",
+  "size": 1798244
+ },
+ {
+  "name": "Jade-1.20.1-Forge-11.13.2.jar",
+  "mods": [
+   "jade"
+  ],
+  "category": "任务导览",
+  "license": "CC BY-NC-SA 4.0",
+  "source": "https://www.curseforge.com/projects/324717/files/6855440",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6855/440/Jade-1.20.1-Forge-11.13.2.jar",
+   "https://mediafilez.forgecdn.net/files/6855/440/Jade-1.20.1-Forge-11.13.2.jar",
+   "https://media.forgecdn.net/files/6855/440/Jade-1.20.1-Forge-11.13.2.jar"
+  ],
+  "sha256": "31949971a7a8d5a5bc95ad9d400cbedfd2d65ffbfb3cea7c0b2fa3b47431a0a5",
+  "sha512": "612c7535d28ae0cb336f31b790770b3dcb5173d496fb74eabcb28d06e3b88e72733128060cefc4ae4147cce528a8e8c09688a36d8f9e11dbf77e93d89b743560",
+  "size": 552486
+ },
+ {
+  "name": "JadeAddons-1.20.1-Forge-5.5.0.jar",
+  "mods": [
+   "jadeaddons"
+  ],
+  "category": "任务导览",
+  "license": "ARR",
+  "source": "https://www.curseforge.com/projects/583345/files/6274674",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6274/674/JadeAddons-1.20.1-Forge-5.5.0.jar",
+   "https://mediafilez.forgecdn.net/files/6274/674/JadeAddons-1.20.1-Forge-5.5.0.jar",
+   "https://media.forgecdn.net/files/6274/674/JadeAddons-1.20.1-Forge-5.5.0.jar"
+  ],
+  "sha256": "3fa00b2ee33ee154ef155997fc7e12fb0e4d7f4f06d1bfd47dd6ee3c6a1549d4",
+  "sha512": "a11d4604453f7aa7cbeafcd2b399c7e39e66a5b38cccdbc7ad7dbce3f79f0a632568d28665ffb22a29676c78ad2089d9bf13793518fc453270a0bbbbbcfd91fd",
+  "size": 91771
+ },
+ {
+  "name": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+  "mods": [
+   "jeresources"
+  ],
+  "category": "任务导览",
+  "license": "'Don't Be a Jerk' non-commercial care-free license",
+  "source": "https://www.curseforge.com/projects/240630/files/5057220",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5057/220/JustEnoughResources-1.20.1-1.4.0.247.jar",
+   "https://mediafilez.forgecdn.net/files/5057/220/JustEnoughResources-1.20.1-1.4.0.247.jar",
+   "https://media.forgecdn.net/files/5057/220/JustEnoughResources-1.20.1-1.4.0.247.jar"
+  ],
+  "sha256": "311d3a83db489d27b96cd15deb690ce64c78cffb552c25c3dff85956a14ec09e",
+  "sha512": "4e26378531cab5b96440106c26ba28811fc309e91067dbead0e2929f5f7aad0ee0a7c9293efa7425f86417d718a282906e8c7e477f97e4e94135fd33fb59fcb0",
+  "size": 276231
+ },
+ {
+  "name": "JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
+  "mods": [
+   "justenoughprofessions"
+  ],
+  "category": "任务导览",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/417645/files/4587024",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4587/24/JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
+   "https://mediafilez.forgecdn.net/files/4587/24/JustEnoughProfessions-forge-1.20.1-3.0.1.jar",
+   "https://media.forgecdn.net/files/4587/24/JustEnoughProfessions-forge-1.20.1-3.0.1.jar"
+  ],
+  "sha256": "13e2012375d16663192cf67f5e4139335e5dcbeaf2adf7e8a4816b013802f96a",
+  "sha512": "579510a20aae60c20b1577482a8b07bc626711d1227aec0f79eff2f761cd30974fe92232cef2692428db97063953233e9847babdafdd36c6b4cf3bb45e1c4a33",
+  "size": 24607
+ },
+ {
+  "name": "BetterAdvancements-Forge-1.20.1-0.4.2.25.jar",
+  "mods": [
+   "betteradvancements"
+  ],
+  "category": "任务导览",
+  "license": "\"Don't Be a Jerk\" non-commercial care-free license",
+  "source": "https://www.curseforge.com/projects/272515/files/6010300",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6010/300/BetterAdvancements-Forge-1.20.1-0.4.2.25.jar",
+   "https://mediafilez.forgecdn.net/files/6010/300/BetterAdvancements-Forge-1.20.1-0.4.2.25.jar",
+   "https://media.forgecdn.net/files/6010/300/BetterAdvancements-Forge-1.20.1-0.4.2.25.jar"
+  ],
+  "sha256": "7932d80b8cce7854d0c7b5a42a629a2d2237adb6faec004bf78e4e4920f5f2e0",
+  "sha512": "e3791b9be003a25a432f4d68ca8c63e1d4a0fc855ab82d7ce426ecbf3a2f9a5f390ce130e6a2838ea66fdee6216f41a9dd6138156cee89740cc0ebf100e1b8fe",
+  "size": 98124
+ },
+ {
+  "name": "appliedenergistics2-forge-15.4.9.jar",
+  "mods": [
+   "ae2"
+  ],
+  "category": "仓库与物流",
+  "license": "See GitHub repository for details",
+  "source": "https://www.curseforge.com/projects/223794/files/7096071",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7096/71/appliedenergistics2-forge-15.4.9.jar",
+   "https://mediafilez.forgecdn.net/files/7096/71/appliedenergistics2-forge-15.4.9.jar",
+   "https://media.forgecdn.net/files/7096/71/appliedenergistics2-forge-15.4.9.jar"
+  ],
+  "sha256": "52c85b33e483f1ebaca1ff9c81040e6d178dfd571ece96f6fd0d4dc76f682e42",
+  "sha512": "1b611afd74cfd0302142cdd365f1124b42a4e7891ec4026996f1b6169462f3937762de9a00095bc2feffe10d126dd51d83845d30cdbf3fbd743c78e7289bc902",
+  "size": 8423957
+ },
+ {
+  "name": "guideme-20.1.13.jar",
+  "mods": [
+   "guideme"
+  ],
+  "category": "仓库与物流",
+  "license": "See GitHub repository for details",
+  "source": "https://www.curseforge.com/projects/1173950/files/7013686",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7013/686/guideme-20.1.13.jar",
+   "https://mediafilez.forgecdn.net/files/7013/686/guideme-20.1.13.jar",
+   "https://media.forgecdn.net/files/7013/686/guideme-20.1.13.jar"
+  ],
+  "sha256": "b51fa954815a0a0998235fb607de0cc926268886946e1b6ab93f15274fc7322d",
+  "sha512": "1983c44e7ab1110096929eb49f3e1eeeced97719140ff1b732fce5646744c2b0a971060a3d4289b79ff339ffc9d582f8f2afff5bd88e7cd61e43fb5a1ccc760d",
+  "size": 9413127
+ },
+ {
+  "name": "applied-botanics-forge-1.5.1.jar",
+  "mods": [
+   "appbot"
+  ],
+  "category": "仓库与物流",
+  "license": "See GitHub repository for details",
+  "source": "https://www.curseforge.com/projects/610632/files/7024180",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7024/180/applied-botanics-forge-1.5.1.jar",
+   "https://mediafilez.forgecdn.net/files/7024/180/applied-botanics-forge-1.5.1.jar",
+   "https://media.forgecdn.net/files/7024/180/applied-botanics-forge-1.5.1.jar"
+  ],
+  "sha256": "48d40bfcec913b2732b24c3c2152cb2fc0084c255c00490630837ea0988fe4dd",
+  "sha512": "839515fd273dc21f0ae343c24e052d59f227265dd6ff432641c4df4fa52bc56140e11cfdcdd349398e7c4c17d877dca955a6a2ec970abdf8e4025e7cabe9b969",
+  "size": 247239
+ },
+ {
+  "name": "Applied-Mekanistics-1.4.2.jar",
+  "mods": [
+   "appmek"
+  ],
+  "category": "仓库与物流",
+  "license": "See GitHub repository for details",
+  "source": "https://www.curseforge.com/projects/574300/files/4842281",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4842/281/Applied-Mekanistics-1.4.2.jar",
+   "https://mediafilez.forgecdn.net/files/4842/281/Applied-Mekanistics-1.4.2.jar",
+   "https://media.forgecdn.net/files/4842/281/Applied-Mekanistics-1.4.2.jar"
+  ],
+  "sha256": "957e59989cc8388bcc10c42c8f68c0f1e3afce8a066a02bb2b6d0f4d641cce55",
+  "sha512": "ea5ce898888da123405a676fe1dc0a6a15e0eb5cfa1cc8bcda50de50e559ff92434c391e88c6bf5bc8c46e864518ae4ebdade8da47fe1f48b5c77135d0f6052e",
+  "size": 178447
+ },
+ {
+  "name": "AppliedFlux-1.20-1.3.4-forge.jar",
+  "mods": [
+   "appflux"
+  ],
+  "category": "仓库与物流",
+  "license": "LGPL-3.0",
+  "source": "https://www.curseforge.com/projects/965012/files/7072853",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7072/853/AppliedFlux-1.20-1.3.4-forge.jar",
+   "https://mediafilez.forgecdn.net/files/7072/853/AppliedFlux-1.20-1.3.4-forge.jar",
+   "https://media.forgecdn.net/files/7072/853/AppliedFlux-1.20-1.3.4-forge.jar"
+  ],
+  "sha256": "55891c5fa24835061dcc469fae310e71e71514f0216dc7dbd2d12ed3d62c9e60",
+  "sha512": "d6df758b1816d853ecd49d07daed1ecfcd00c9f8b0cd38018217009a481ab4693921ab7ef1c9b1c5ff1a904254e390c453b336ef66d70dced44d49e8ca5d7551",
+  "size": 250446
+ },
+ {
+  "name": "arseng-1.2.0.jar",
+  "mods": [
+   "arseng"
+  ],
+  "category": "仓库与物流",
+  "license": "LGPLv3.0",
+  "source": "https://www.curseforge.com/projects/905641/files/5504444",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5504/444/arseng-1.2.0.jar",
+   "https://mediafilez.forgecdn.net/files/5504/444/arseng-1.2.0.jar",
+   "https://media.forgecdn.net/files/5504/444/arseng-1.2.0.jar"
+  ],
+  "sha256": "02850730d3535afeb19d94311c31693ee1986d07795934e4dc50282f7956e827",
+  "sha512": "38a04730a9761664d765ad7ac32f41047827da7fd7569696187bc2e2205408ad8cba1aadf6c19e376cac411e42d02a106cec641c502bd6df67a5e19cde868a80",
+  "size": 147418
+ },
+ {
+  "name": "ae2wtlib-15.3.0-forge.jar",
+  "mods": [
+   "ae2wtlib"
+  ],
+  "category": "仓库与物流",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/459929/files/7014805",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7014/805/ae2wtlib-15.3.0-forge.jar",
+   "https://mediafilez.forgecdn.net/files/7014/805/ae2wtlib-15.3.0-forge.jar",
+   "https://media.forgecdn.net/files/7014/805/ae2wtlib-15.3.0-forge.jar"
+  ],
+  "sha256": "db94a11d203cc09732cf7f4053fe2712ced1cfa753d4131eeb85e91b354ac6d6",
+  "sha512": "9e26b25e180f4f2368415ef8c96fd59df7a8911516a4601ecaa37177db3e1042c92d7ec8a2c8e760f99b46498689f72164cdf69b6aeab6f20765b77d4ce0507b",
+  "size": 227891
+ },
+ {
+  "name": "megacells-forge-2.4.6-1.20.1.jar",
+  "mods": [
+   "megacells"
+  ],
+  "category": "仓库与物流",
+  "license": "LGPLv3.0",
+  "source": "https://www.curseforge.com/projects/622112/files/6175008",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6175/8/megacells-forge-2.4.6-1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6175/8/megacells-forge-2.4.6-1.20.1.jar",
+   "https://media.forgecdn.net/files/6175/8/megacells-forge-2.4.6-1.20.1.jar"
+  ],
+  "sha256": "19f59cc793950a3fa80dc1b29ef3bdad587344cd5efe25c5e010f4db1ea4a79c",
+  "sha512": "a4fe5ee459310785e3bfb2ec7ceab5fb817e2faa26397599cbb6a114147a0199254df2e35d110aa31b07379ac36a246fa4d5dac07020384316eb47ba6b322e25",
+  "size": 387196
+ },
+ {
+  "name": "ExtendedAE-1.20-1.4.7-forge.jar",
+  "mods": [
+   "expatternprovider"
+  ],
+  "category": "仓库与物流",
+  "license": "LGPL-3.0",
+  "source": "https://www.curseforge.com/projects/892005/files/7064210",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7064/210/ExtendedAE-1.20-1.4.7-forge.jar",
+   "https://mediafilez.forgecdn.net/files/7064/210/ExtendedAE-1.20-1.4.7-forge.jar",
+   "https://media.forgecdn.net/files/7064/210/ExtendedAE-1.20-1.4.7-forge.jar"
+  ],
+  "sha256": "1d5129b4aad3fb471ccc1682073072e20f7ea3c273500c1934721c52ab3045b8",
+  "sha512": "57772dd656c3d3db83cb47223bef577fa9133c9357f1a1f12dd3ca53386c14f8b48fe202de84c6bf127ea15fa37b9f97f5509ab47931b6e0f5e881fabe74b9d5",
+  "size": 2667217
+ },
+ {
+  "name": "sophisticatedbackpacks-1.20.1-3.24.9.1391.jar",
+  "mods": [
+   "sophisticatedbackpacks"
+  ],
+  "category": "仓库与物流",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/422301/files/7057665",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7057/665/sophisticatedbackpacks-1.20.1-3.24.9.1391.jar",
+   "https://mediafilez.forgecdn.net/files/7057/665/sophisticatedbackpacks-1.20.1-3.24.9.1391.jar",
+   "https://media.forgecdn.net/files/7057/665/sophisticatedbackpacks-1.20.1-3.24.9.1391.jar"
+  ],
+  "sha256": "fd7464b56e96d24c509da7d701ef7704876476b19dcf7145719cd6435771be4b",
+  "sha512": "cb8dad3926a88bb193b1069b06acfa4e675b5a35917235bbfcff953b5642665d5ccffca33fad370e8fb3f4573b9423d8a038abd3dcac32eeecb6adae2b9a5136",
+  "size": 970980
+ },
+ {
+  "name": "sophisticatedstorage-1.20.1-1.4.11.1344.jar",
+  "mods": [
+   "sophisticatedstorage"
+  ],
+  "category": "仓库与物流",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/619320/files/7057723",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7057/723/sophisticatedstorage-1.20.1-1.4.11.1344.jar",
+   "https://mediafilez.forgecdn.net/files/7057/723/sophisticatedstorage-1.20.1-1.4.11.1344.jar",
+   "https://media.forgecdn.net/files/7057/723/sophisticatedstorage-1.20.1-1.4.11.1344.jar"
+  ],
+  "sha256": "33a288e2d5ad2975ec4e9f9fbc4abc18a0a26720fc78ae00408c2af3b50f2620",
+  "sha512": "a5aa4930e64da1cf61a28d5cd32aefee2a20013f1b62200751714be4fe8ddee95db9a31b67f3e731f7a22ba7616b0050374c9ca81a83ef2e3d4a32f552fb857a",
+  "size": 1672144
+ },
+ {
+  "name": "pipez-forge-1.20.1-1.2.26.jar",
+  "mods": [
+   "pipez"
+  ],
+  "category": "仓库与物流",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/443900/files/6945379",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6945/379/pipez-forge-1.20.1-1.2.26.jar",
+   "https://mediafilez.forgecdn.net/files/6945/379/pipez-forge-1.20.1-1.2.26.jar",
+   "https://media.forgecdn.net/files/6945/379/pipez-forge-1.20.1-1.2.26.jar"
+  ],
+  "sha256": "f692b0a24c46c954358db8535248021deaf3399973c4e746ba1e3e115a8a48c9",
+  "sha512": "2d72cfd7dc19cda80a02189c560dca6629a40ddb4f47172f53f5d89eeedb5b1b9229ca1cec6d2f0533350415ba62b3a268eba384c0bc17051b6f861b33fdd8bd",
+  "size": 431615
+ },
+ {
+  "name": "modular-routers-12.1.1+mc1.20.1.jar",
+  "mods": [
+   "modularrouters"
+  ],
+  "category": "仓库与物流",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/250294/files/5056687",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5056/687/modular-routers-12.1.1%2Bmc1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/5056/687/modular-routers-12.1.1%2Bmc1.20.1.jar",
+   "https://media.forgecdn.net/files/5056/687/modular-routers-12.1.1%2Bmc1.20.1.jar"
+  ],
+  "sha256": "73927003853e062806916ce6cb009203bd083d0169de7380e114835a1fb8659d",
+  "sha512": "9b8e00b86abe0c6f94a4359ba28898f5f4125466a281be6d2797eade1901a4b49ac5a1b1ec8be04a0d62d30dbb71a0bb7162f3f9a54b67f361e5157d759dbd41",
+  "size": 1163834
+ },
+ {
+  "name": "Super Factory Manager (SFM)-MC1.20.1-4.26.0.jar",
+  "mods": [
+   "sfm"
+  ],
+  "category": "仓库与物流",
+  "license": "Mozilla Public License Version 2.0",
+  "source": "https://www.curseforge.com/projects/306935/files/7021189",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7021/189/Super%20Factory%20Manager%20%28SFM%29-MC1.20.1-4.26.0.jar",
+   "https://mediafilez.forgecdn.net/files/7021/189/Super%20Factory%20Manager%20%28SFM%29-MC1.20.1-4.26.0.jar",
+   "https://media.forgecdn.net/files/7021/189/Super%20Factory%20Manager%20%28SFM%29-MC1.20.1-4.26.0.jar"
+  ],
+  "sha256": "bbbb40b1c2a7f077b5ccffcceb7d105d114b88485427f9882639224b9f709995",
+  "sha512": "62d5812760ac0d825f7b48677acd64323f33be473ab83c30274a72bf501826d2dede496a395cdd489937b9eb64a8a8da7b4dbd780d54a513c44a9b0b4567faea",
+  "size": 1424824
+ },
+ {
+  "name": "cofh_core-1.20.1-11.0.2.56.jar",
+  "mods": [
+   "cofh_core"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/69162/files/5374122",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5374/122/cofh_core-1.20.1-11.0.2.56.jar",
+   "https://mediafilez.forgecdn.net/files/5374/122/cofh_core-1.20.1-11.0.2.56.jar",
+   "https://media.forgecdn.net/files/5374/122/cofh_core-1.20.1-11.0.2.56.jar"
+  ],
+  "sha256": "d7cd3ec8083e294e17cb50fe607b416c1dc83ce885e53ba3995d86e028f790e0",
+  "sha512": "5a62bc6dcaaf3cf77234f3e0559eb6d2ec7db05b39feeba56dbdd46f3378aec6d97bd2078e220fe33891384abc40e1a705affe9d77ae4e35cf60185e07c11a73",
+  "size": 1509649
+ },
+ {
+  "name": "thermal_foundation-1.20.1-11.0.6.70.jar",
+  "mods": [
+   "thermal_foundation"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/222880/files/5443583",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5443/583/thermal_foundation-1.20.1-11.0.6.70.jar",
+   "https://mediafilez.forgecdn.net/files/5443/583/thermal_foundation-1.20.1-11.0.6.70.jar",
+   "https://media.forgecdn.net/files/5443/583/thermal_foundation-1.20.1-11.0.6.70.jar"
+  ],
+  "sha256": "8cb610abb3c835b47f9b4ec19be6a54104d1f61230b67a9d5bfd097c5ac45823",
+  "sha512": "721908e776fa037c6b4e7a229f453b7e50efb62a935bfa67d4ee3ac68fbdf860e615b5cf54b0d2221504dd7c736e3d70659c3ea4a0abaa7e688ce5acdb98f87f",
+  "size": 4549423
+ },
+ {
+  "name": "thermal_expansion-1.20.1-11.0.1.29.jar",
+  "mods": [
+   "thermal_expansion"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/69163/files/5372749",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5372/749/thermal_expansion-1.20.1-11.0.1.29.jar",
+   "https://mediafilez.forgecdn.net/files/5372/749/thermal_expansion-1.20.1-11.0.1.29.jar",
+   "https://media.forgecdn.net/files/5372/749/thermal_expansion-1.20.1-11.0.1.29.jar"
+  ],
+  "sha256": "f44d9e2476deb0ce2700c3837aa6e99c6a6bc95bc2d89d69ebe34b6c3a612633",
+  "sha512": "cce9e05126064aa60d8c10955c8bcfef92b4080d042dfb663054565fefc9de8268c28b4cb025ed8e3bc9c3da1a9f1266e640c9ea9b799868b6ab4b758de6f3d0",
+  "size": 574141
+ },
+ {
+  "name": "thermal_dynamics-1.20.1-11.0.1.23.jar",
+  "mods": [
+   "thermal_dynamics"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/227443/files/5372747",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5372/747/thermal_dynamics-1.20.1-11.0.1.23.jar",
+   "https://mediafilez.forgecdn.net/files/5372/747/thermal_dynamics-1.20.1-11.0.1.23.jar",
+   "https://media.forgecdn.net/files/5372/747/thermal_dynamics-1.20.1-11.0.1.23.jar"
+  ],
+  "sha256": "1eb755e77b8bbdf5fef16c1b725002d2b47520b544e49f1274724986ab677ca0",
+  "sha512": "c670bd8ca004342561b40eefa9f7b35232c6fa725c5d4b23eafc3ba5dd9980f71debad1bb02f1d551a6d42011ab693d62796402d0630542a8a68455105d3224c",
+  "size": 622948
+ },
+ {
+  "name": "thermal_innovation-1.20.1-11.0.1.23.jar",
+  "mods": [
+   "thermal_innovation"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/291737/files/5372751",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5372/751/thermal_innovation-1.20.1-11.0.1.23.jar",
+   "https://mediafilez.forgecdn.net/files/5372/751/thermal_innovation-1.20.1-11.0.1.23.jar",
+   "https://media.forgecdn.net/files/5372/751/thermal_innovation-1.20.1-11.0.1.23.jar"
+  ],
+  "sha256": "cb9ae2b7184b01441687a9fd7ca534d861b37b46934003dc14f2675bc844150f",
+  "sha512": "e1a02ec48678b4a6fc23621e6e379d6451312214eee3655efd5d3eec9c8cb7a95023e156c7d66042da26178de644df724a0b41839739abf1ecebc01285658501",
+  "size": 225344
+ },
+ {
+  "name": "thermal_integration-1.20.1-11.0.1.27.jar",
+  "mods": [
+   "thermal_integration"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/626708/files/5374210",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5374/210/thermal_integration-1.20.1-11.0.1.27.jar",
+   "https://mediafilez.forgecdn.net/files/5374/210/thermal_integration-1.20.1-11.0.1.27.jar",
+   "https://media.forgecdn.net/files/5374/210/thermal_integration-1.20.1-11.0.1.27.jar"
+  ],
+  "sha256": "c0b8004499a5c4f8cb42abad96c6be1f8ee49af6f756a72cef7c828199c570d4",
+  "sha512": "955d6820b0e73f860e6aab805c2e169e3a17c3b5939d48b656740a62758418340d08d34e815de5f3d4d6f9bfa49b4047b8abdd3b3f153adeb5e9037ea32164f0",
+  "size": 333350
+ },
+ {
+  "name": "thermal_cultivation-1.20.1-11.0.1.24.jar",
+  "mods": [
+   "thermal_cultivation"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/271835/files/5372746",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5372/746/thermal_cultivation-1.20.1-11.0.1.24.jar",
+   "https://mediafilez.forgecdn.net/files/5372/746/thermal_cultivation-1.20.1-11.0.1.24.jar",
+   "https://media.forgecdn.net/files/5372/746/thermal_cultivation-1.20.1-11.0.1.24.jar"
+  ],
+  "sha256": "6d8fb94fab048954144a81d14b95a5917ac5bfc5d277695dc4dda3bcecd6c03a",
+  "sha512": "da46fffa1b76ba0c3eb6e8ec527fa8c48123970d648033f59dbfa004823cff53181d1dd57f2227e3dac2f02afbba2e1286211ff0e5110a19a83a085fbe61a346",
+  "size": 622032
+ },
+ {
+  "name": "thermal_locomotion-1.20.1-11.0.1.19.jar",
+  "mods": [
+   "thermal_locomotion"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/406959/files/5372752",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5372/752/thermal_locomotion-1.20.1-11.0.1.19.jar",
+   "https://mediafilez.forgecdn.net/files/5372/752/thermal_locomotion-1.20.1-11.0.1.19.jar",
+   "https://media.forgecdn.net/files/5372/752/thermal_locomotion-1.20.1-11.0.1.19.jar"
+  ],
+  "sha256": "45565603b45eeac7df4a1c6dd36afb600a52f2c334be336260c357d7563e0682",
+  "sha512": "7a48b43fd7d7cc02d331d3ffefe5c96543a688ebc847c8d1b64c6d3ec3799bb0881675d3a5d17ddb0983ef60808bb175fc516fbb72a1edbf9e6bc70421a9297f",
+  "size": 235698
+ },
+ {
+  "name": "create-1.20.1-6.0.6.jar",
+  "mods": [
+   "create"
+  ],
+  "category": "空间工坊",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/328085/files/6641603",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6641/603/create-1.20.1-6.0.6.jar",
+   "https://mediafilez.forgecdn.net/files/6641/603/create-1.20.1-6.0.6.jar",
+   "https://media.forgecdn.net/files/6641/603/create-1.20.1-6.0.6.jar"
+  ],
+  "sha256": "6cb1e5b25e7d5fb670ef0713ca6da17525a1b9658e2a523fd76c2a32bbc0b2ed",
+  "sha512": "efc7097430ff2e7fe5e54478efbefc52d0017762b59372878a03f79f4eb0446572290bf377e8aba8374f3a9932fdf1cefd4a4650a9a5f3cf6ab0ad9fd05cc30b",
+  "size": 18764522
+ },
+ {
+  "name": "createaddition-1.20.1-1.3.2.jar",
+  "mods": [
+   "createaddition"
+  ],
+  "category": "空间工坊",
+  "license": "MIT License, Copyright 2022 MRH0",
+  "source": "https://www.curseforge.com/projects/439890/files/6901922",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6901/922/createaddition-1.20.1-1.3.2.jar",
+   "https://mediafilez.forgecdn.net/files/6901/922/createaddition-1.20.1-1.3.2.jar",
+   "https://media.forgecdn.net/files/6901/922/createaddition-1.20.1-1.3.2.jar"
+  ],
+  "sha256": "944a617e3cf9d0d4965c7816050e3f317a52d74e7563d5325ccebece2cbc3eaa",
+  "sha512": "6233e2a097557f425b3689a584a3d33df665b2217b201a4b2de7aaa88074a01156f9959c5a704bcbe9c17284bd7e97274b13b32bfa579413089796b4bcc67f13",
+  "size": 1583476
+ },
+ {
+  "name": "ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+  "mods": [
+   "immersiveengineering"
+  ],
+  "category": "空间工坊",
+  "license": "Blu's License of Common Sense",
+  "source": "https://www.curseforge.com/projects/231951/files/6206989",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6206/989/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+   "https://mediafilez.forgecdn.net/files/6206/989/ImmersiveEngineering-1.20.1-10.2.0-183.jar",
+   "https://media.forgecdn.net/files/6206/989/ImmersiveEngineering-1.20.1-10.2.0-183.jar"
+  ],
+  "sha256": "061dd0e8e066dc39277736d5607a47a18fee4aff428de3363882f96e5c405aaa",
+  "sha512": "fdb52fb1faf5522c97820480e436216114c931672d3b0ff1c26c64a5bfd350d3599df31dcb14a5dba49236d8fac3d99b4bb96b0a84d55443e282754d687536f7",
+  "size": 12129396
+ },
+ {
+  "name": "Mekanism-1.20.1-10.4.15.75.jar",
+  "mods": [
+   "mekanism"
+  ],
+  "category": "空间工坊",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/268560/files/6258796",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6258/796/Mekanism-1.20.1-10.4.15.75.jar",
+   "https://mediafilez.forgecdn.net/files/6258/796/Mekanism-1.20.1-10.4.15.75.jar",
+   "https://media.forgecdn.net/files/6258/796/Mekanism-1.20.1-10.4.15.75.jar"
+  ],
+  "sha256": "5ad0efe29f32524be436e0843f930b03702678703b82a6bf66d3cb987369671e",
+  "sha512": "bc5d0892e690e649214a1b44733bee39f32295cecb00afe994170b422dc9a076d62818cb3d987f0951095ac8976b2d311bc39700e666d9d0410b46c37f771a35",
+  "size": 12554112
+ },
+ {
+  "name": "MekanismGenerators-1.20.1-10.4.15.75.jar",
+  "mods": [
+   "mekanismgenerators"
+  ],
+  "category": "空间工坊",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/268566/files/6258799",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6258/799/MekanismGenerators-1.20.1-10.4.15.75.jar",
+   "https://mediafilez.forgecdn.net/files/6258/799/MekanismGenerators-1.20.1-10.4.15.75.jar",
+   "https://media.forgecdn.net/files/6258/799/MekanismGenerators-1.20.1-10.4.15.75.jar"
+  ],
+  "sha256": "ad0b69d932922b55d4f76e8be8ff41e04a0ff8988d60ebedd0ffba591a155d78",
+  "sha512": "4f72a200aa676a5dff9a65cc728f88dd2f8d7f3a7537188e03298d19aead185a160410e703919a5c598470f2cd070904f579f32f65a7a84a8206ada964ac5235",
+  "size": 1054585
+ },
+ {
+  "name": "energymeter-forge-1.20.1-1.0.0.jar",
+  "mods": [
+   "energymeter"
+  ],
+  "category": "空间工坊",
+  "license": "GNU Lesser General Public License v3.0",
+  "source": "https://www.curseforge.com/projects/532169/files/4813550",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4813/550/energymeter-forge-1.20.1-1.0.0.jar",
+   "https://mediafilez.forgecdn.net/files/4813/550/energymeter-forge-1.20.1-1.0.0.jar",
+   "https://media.forgecdn.net/files/4813/550/energymeter-forge-1.20.1-1.0.0.jar"
+  ],
+  "sha256": "ecf77af9b6b1abdc439152d8bfe34795f9681a55c74bb2aed76c161275580969",
+  "sha512": "e599493c47e3f5ea24aae9cc1e67c335085c088ac6149e23eb2a3c2d25cc9f51dd015f9ef5e3b68c8b2971db5151aad99534d33bec8b70902ddca64db6e67ac7",
+  "size": 127878
+ },
+ {
+  "name": "FluxNetworks-1.20.1-7.2.1.15.jar",
+  "mods": [
+   "fluxnetworks"
+  ],
+  "category": "空间工坊",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/248020/files/5234697",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5234/697/FluxNetworks-1.20.1-7.2.1.15.jar",
+   "https://mediafilez.forgecdn.net/files/5234/697/FluxNetworks-1.20.1-7.2.1.15.jar",
+   "https://media.forgecdn.net/files/5234/697/FluxNetworks-1.20.1-7.2.1.15.jar"
+  ],
+  "sha256": "8d24f39b6e1b2d83426a28a62ae0b65294b7e6e925e39a26b62f8ae077f54a89",
+  "sha512": "d8bba4f929cc7a167a97541c42c5085e0a239a5fe8386611cfd7775ad9b6bac4c27e775d00858068279b466f54e7b3c37271373931976f9bbdb28bf6382111be",
+  "size": 515573
+ },
+ {
+  "name": "redstone_arsenal-1.20.1-8.0.1.24.jar",
+  "mods": [
+   "redstone_arsenal"
+  ],
+  "category": "空间工坊",
+  "license": "CoFH - Don't Be A Jerk (Learn, Don't Steal)",
+  "source": "https://www.curseforge.com/projects/70631/files/5372745",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5372/745/redstone_arsenal-1.20.1-8.0.1.24.jar",
+   "https://mediafilez.forgecdn.net/files/5372/745/redstone_arsenal-1.20.1-8.0.1.24.jar",
+   "https://media.forgecdn.net/files/5372/745/redstone_arsenal-1.20.1-8.0.1.24.jar"
+  ],
+  "sha256": "bf44e5c1a5a2a03db62b1820d573c09839019f85d90d279e92da6600be7d6b32",
+  "sha512": "778ee3599f3e45297d0dede4508c87fdd3c349b1597c2eb760d4067eb1070edf018dd180259390aac1295a616c711ecd667a3c49cf52c17c3f0fbbb339d56909",
+  "size": 489748
+ },
+ {
+  "name": "Botania-1.20.1-450-FORGE.jar",
+  "mods": [
+   "botania"
+  ],
+  "category": "时间与星术",
+  "license": "Botania License",
+  "source": "https://www.curseforge.com/projects/225643/files/6870713",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6870/713/Botania-1.20.1-450-FORGE.jar",
+   "https://mediafilez.forgecdn.net/files/6870/713/Botania-1.20.1-450-FORGE.jar",
+   "https://media.forgecdn.net/files/6870/713/Botania-1.20.1-450-FORGE.jar"
+  ],
+  "sha256": "e17581a032cc84823d567adc02550059b1686ef2a974652b09795bdb99b1005c",
+  "sha512": "a19581dbab10c93266418c7a2713454f8d5266fec03316252804be8829180cac535cb8cceeb37febe7e28a57b3ada4aa261164b821d3e48f2669cf8ae73716db",
+  "size": 12195508
+ },
+ {
+  "name": "ars_nouveau-1.20.1-4.12.7-all.jar",
+  "mods": [
+   "ars_nouveau"
+  ],
+  "category": "时间与星术",
+  "license": "GNU GENERAL PUBLIC LICENSE",
+  "source": "https://www.curseforge.com/projects/401955/files/6688854",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6688/854/ars_nouveau-1.20.1-4.12.7-all.jar",
+   "https://mediafilez.forgecdn.net/files/6688/854/ars_nouveau-1.20.1-4.12.7-all.jar",
+   "https://media.forgecdn.net/files/6688/854/ars_nouveau-1.20.1-4.12.7-all.jar"
+  ],
+  "sha256": "1f1debc282a0c379c1141f2840ea294eede6f6b544c589663f40bbe17b59a1af",
+  "sha512": "f3e3abf260fb3ef4c5b6b7324c055802135f82f4c550986f4e93b1a186c9b495cd8b6396ed89ab088b95e6176c0b9e290ccc69a528c521cd1bff19935ac36836",
+  "size": 12430237
+ },
+ {
+  "name": "ars_creo-1.20.1-4.3.0.jar",
+  "mods": [
+   "ars_creo"
+  ],
+  "category": "时间与星术",
+  "license": "GNU Lesser General Public License v3.0",
+  "source": "https://www.curseforge.com/projects/575698/files/6265696",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6265/696/ars_creo-1.20.1-4.3.0.jar",
+   "https://mediafilez.forgecdn.net/files/6265/696/ars_creo-1.20.1-4.3.0.jar",
+   "https://media.forgecdn.net/files/6265/696/ars_creo-1.20.1-4.3.0.jar"
+  ],
+  "sha256": "31964f41303ee2265ac4dbed66c6af20c11bd01637016d13e8de091e87fb78f7",
+  "sha512": "129eb19573d2aadc778c06694a754ff587fc2a519f94296442d327584f4526186730008ee9c4e80dbba6df57a6737f5e5f05f4da3bc76e197e19e395867450b0",
+  "size": 71944
+ },
+ {
+  "name": "ars_elemental-1.20.1-0.6.7.8.jar",
+  "mods": [
+   "ars_elemental"
+  ],
+  "category": "时间与星术",
+  "license": "GNU Lesser General Public License v3.0",
+  "source": "https://www.curseforge.com/projects/561470/files/6390889",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6390/889/ars_elemental-1.20.1-0.6.7.8.jar",
+   "https://mediafilez.forgecdn.net/files/6390/889/ars_elemental-1.20.1-0.6.7.8.jar",
+   "https://media.forgecdn.net/files/6390/889/ars_elemental-1.20.1-0.6.7.8.jar"
+  ],
+  "sha256": "34a338b42b7050d41053c2681e0e9f4fcbc822af3ac40abd1691b79d29395e0d",
+  "sha512": "10a0ed2129495cd40ba4225e0fc4a8f55144d6a7699e1f241486c1ef915057873155b7c77a17fce99ce0b7604e442be1b1587c6ad408a8e917f848a652e8cd85",
+  "size": 1584071
+ },
+ {
+  "name": "Patchouli-1.20.1-84.1-FORGE.jar",
+  "mods": [
+   "patchouli"
+  ],
+  "category": "时间与星术",
+  "license": "CC BY-NC-SA 3.0",
+  "source": "https://www.curseforge.com/projects/306770/files/6164575",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6164/575/Patchouli-1.20.1-84.1-FORGE.jar",
+   "https://mediafilez.forgecdn.net/files/6164/575/Patchouli-1.20.1-84.1-FORGE.jar",
+   "https://media.forgecdn.net/files/6164/575/Patchouli-1.20.1-84.1-FORGE.jar"
+  ],
+  "sha256": "9cc38ebb5e29b350222e337b7a5a2ba238c802230a89434ce00e90ee3026d056",
+  "sha512": "d87143ae5dc979e8d65dd35ff0916077a355c503c4a906bed0d9dbe600ff0602e5296800cbdf2260d47033f664691b54e1b18a1b9835339c4e13d69fc4251f1b",
+  "size": 642711
+ },
+ {
+  "name": "curios-forge-5.14.1+1.20.1.jar",
+  "mods": [
+   "curios"
+  ],
+  "category": "时间与星术",
+  "license": "LGPL-3.0-or-later",
+  "source": "https://www.curseforge.com/projects/309927/files/6418456",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6418/456/curios-forge-5.14.1%2B1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6418/456/curios-forge-5.14.1%2B1.20.1.jar",
+   "https://media.forgecdn.net/files/6418/456/curios-forge-5.14.1%2B1.20.1.jar"
+  ],
+  "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+  "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87",
+  "size": 398066
+ },
+ {
+  "name": "artifacts-forge-9.5.16.jar",
+  "mods": [
+   "artifacts"
+  ],
+  "category": "时间与星术",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/312353/files/6399828",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6399/828/artifacts-forge-9.5.16.jar",
+   "https://mediafilez.forgecdn.net/files/6399/828/artifacts-forge-9.5.16.jar",
+   "https://media.forgecdn.net/files/6399/828/artifacts-forge-9.5.16.jar"
+  ],
+  "sha256": "b39b1aa5882b81f4a53710f841232e25c2eecb577bbde2f399c34bba5fee6e04",
+  "sha512": "17890934dd62a8a3434208b534c6eca10df62d65a8f6c47a51eff9c7b821ebdd4d7b8519235072a357bbbedf78725d9ab438e6a388e29c899b1b8584cf6149ec",
+  "size": 850457
+ },
+ {
+  "name": "FarmersDelight-1.20.1-1.2.9.jar",
+  "mods": [
+   "farmersdelight"
+  ],
+  "category": "集市与庄园",
+  "license": "MIT License",
+  "source": "https://www.curseforge.com/projects/398521/files/6917255",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6917/255/FarmersDelight-1.20.1-1.2.9.jar",
+   "https://mediafilez.forgecdn.net/files/6917/255/FarmersDelight-1.20.1-1.2.9.jar",
+   "https://media.forgecdn.net/files/6917/255/FarmersDelight-1.20.1-1.2.9.jar"
+  ],
+  "sha256": "45e8e4daf04283fc5a7fec955e6a1e622ee0e9d4e1b5e79dbcf5b095bb510082",
+  "sha512": "b628f9818301788dfba535615dde964e1727b8b3b22884f26df1f8a2b5a11a063f3803de00bc6eb8d148440286d43a29b98352afb33bd447b847c21b870442cb",
+  "size": 2978080
+ },
+ {
+  "name": "cookingforblockheads-forge-1.20.1-16.0.14.jar",
+  "mods": [
+   "cookingforblockheads"
+  ],
+  "category": "集市与庄园",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/231484/files/6975915",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6975/915/cookingforblockheads-forge-1.20.1-16.0.14.jar",
+   "https://mediafilez.forgecdn.net/files/6975/915/cookingforblockheads-forge-1.20.1-16.0.14.jar",
+   "https://media.forgecdn.net/files/6975/915/cookingforblockheads-forge-1.20.1-16.0.14.jar"
+  ],
+  "sha256": "d67a02ed22deced215e5062ad14112732f082da356f82a6c6133f66987aa7cf8",
+  "sha512": "387e565ed0e5dc2966b1788a5701985dbcdae1257ef741ff7375d163622562afbcd8bb0d8edfe0bf65763840faea52fc3a6c2545b9553f903c7dbb6445945c4c",
+  "size": 837805
+ },
+ {
+  "name": "farmingforblockheads-forge-1.20.1-14.0.4.jar",
+  "mods": [
+   "farmingforblockheads"
+  ],
+  "category": "集市与庄园",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/261924/files/7048376",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7048/376/farmingforblockheads-forge-1.20.1-14.0.4.jar",
+   "https://mediafilez.forgecdn.net/files/7048/376/farmingforblockheads-forge-1.20.1-14.0.4.jar",
+   "https://media.forgecdn.net/files/7048/376/farmingforblockheads-forge-1.20.1-14.0.4.jar"
+  ],
+  "sha256": "dfa3c4e54bc68a2251f11f127dc057528d55ea4725734b881a9e0c25e80c6ddb",
+  "sha512": "0c9d0554889a7742b02e6342fe0d67d3a086f3d43f513fd4514049ccc5547b6612433e060de6858a32bb81ae9722d3d4fd18d090df8d7e6310cd45a6bcbd5b08",
+  "size": 569427
+ },
+ {
+  "name": "nethersdelight-1.20.1-4.0.jar",
+  "mods": [
+   "nethersdelight"
+  ],
+  "category": "集市与庄园",
+  "license": "MIT License",
+  "source": "https://www.curseforge.com/projects/496394/files/4736227",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4736/227/nethersdelight-1.20.1-4.0.jar",
+   "https://mediafilez.forgecdn.net/files/4736/227/nethersdelight-1.20.1-4.0.jar",
+   "https://media.forgecdn.net/files/4736/227/nethersdelight-1.20.1-4.0.jar"
+  ],
+  "sha256": "28b072bc5c09ee889468546676c9bf0268eaa415865704bbeeb33f6a37005a30",
+  "sha512": "3146b9438caac5e148748beed7e7f1a5e446c40ca826e476e46fb623175b2bd58c1f4a74cab4a08dd1749add5d088440217ad68dd0b800d1ac8938582d2e81b9",
+  "size": 366047
+ },
+ {
+  "name": "sliceanddice-forge-3.5.2.jar",
+  "mods": [
+   "sliceanddice"
+  ],
+  "category": "集市与庄园",
+  "license": "https://github.com/pssbletrngle/sliceanddice/blob/1.20.x/LICENSE.txt",
+  "source": "https://www.curseforge.com/projects/659674/files/7070808",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7070/808/sliceanddice-forge-3.5.2.jar",
+   "https://mediafilez.forgecdn.net/files/7070/808/sliceanddice-forge-3.5.2.jar",
+   "https://media.forgecdn.net/files/7070/808/sliceanddice-forge-3.5.2.jar"
+  ],
+  "sha256": "d4113d2eebd82d1464fae3a2ce9c63a2c792b65a94a921799a6ed5720c683585",
+  "sha512": "7c8cf6a10eb99b06fd69d8ab570db1a4490eda3de9c756ff74b9888ecee380652c7f24d1b0c2002823c5cecbbb91d25e08a2a20879b4019e5d14bd67b0ac7509",
+  "size": 587624
+ },
+ {
+  "name": "BotanyPots-Forge-1.20.1-13.0.41.jar",
+  "mods": [
+   "botanypots"
+  ],
+  "category": "集市与庄园",
+  "license": "LGPL V2.1",
+  "source": "https://www.curseforge.com/projects/353928/files/6348581",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6348/581/BotanyPots-Forge-1.20.1-13.0.41.jar",
+   "https://mediafilez.forgecdn.net/files/6348/581/BotanyPots-Forge-1.20.1-13.0.41.jar",
+   "https://media.forgecdn.net/files/6348/581/BotanyPots-Forge-1.20.1-13.0.41.jar"
+  ],
+  "sha256": "1d65b688af6cfc70bf0b4e8ccf3d9542e6d6fb0f82083c130c1b9673d402b0de",
+  "sha512": "8b6afabb57b2d5d07d8440bbd8bf5846530cbd18a520c25d030c2d1b742c71342aa6a8133c24346a45c530b15613aa5e88d7d5e6af553e0291603e06fe241741",
+  "size": 1056776
+ },
+ {
+  "name": "BotanyTrees-Forge-1.20.1-9.0.19.jar",
+  "mods": [
+   "botanytrees"
+  ],
+  "category": "集市与庄园",
+  "license": "LGPL V2.1",
+  "source": "https://www.curseforge.com/projects/411357/files/7083881",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7083/881/BotanyTrees-Forge-1.20.1-9.0.19.jar",
+   "https://mediafilez.forgecdn.net/files/7083/881/BotanyTrees-Forge-1.20.1-9.0.19.jar",
+   "https://media.forgecdn.net/files/7083/881/BotanyTrees-Forge-1.20.1-9.0.19.jar"
+  ],
+  "sha256": "58eea7644166853d5ffbfd4cd94eb4f28bbaf40ad0de6479ecc8ee96d03f83fe",
+  "sha512": "966dc1f8ed04805459108ef9889e4ef0d958478cdd88f84b0fe90cc9c4f0e1bfa3dad2579660998c96bf318a5ad17576c6b0043eb17f656eb69723dd353a9cf5",
+  "size": 261756
+ },
+ {
+  "name": "harvestwithease-1.20.1-8.0.1.0-forge.jar",
+  "mods": [
+   "harvestwithease"
+  ],
+  "category": "集市与庄园",
+  "license": "GPL-3.0-or-later",
+  "source": "https://www.curseforge.com/projects/602171/files/5030334",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5030/334/harvestwithease-1.20.1-8.0.1.0-forge.jar",
+   "https://mediafilez.forgecdn.net/files/5030/334/harvestwithease-1.20.1-8.0.1.0-forge.jar",
+   "https://media.forgecdn.net/files/5030/334/harvestwithease-1.20.1-8.0.1.0-forge.jar"
+  ],
+  "sha256": "88fefc412a77d26b919e854c843666b75a211edeba8ba7591056663da60485af",
+  "sha512": "ea3645209e84cda9d9d44b06037e627e36d1e4efa32fd215e47dc09a1fd70008275306c1ac07e73134dc8dce09190d32757ad8e386ee468406cd157099849570",
+  "size": 478298
+ },
+ {
+  "name": "Aquaculture-1.20.1-2.5.5.jar",
+  "mods": [
+   "aquaculture"
+  ],
+  "category": "集市与庄园",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/60028/files/6296111",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6296/111/Aquaculture-1.20.1-2.5.5.jar",
+   "https://mediafilez.forgecdn.net/files/6296/111/Aquaculture-1.20.1-2.5.5.jar",
+   "https://media.forgecdn.net/files/6296/111/Aquaculture-1.20.1-2.5.5.jar"
+  ],
+  "sha256": "8189d09adde558cd2ef97627e9480e4b620c3fa1de7ed064d1c20346288841e5",
+  "sha512": "596aea0bdbcb5d79c0371165c972965aeb3a2cfbf87daee350a4b711f2f1136e2f91b3489db3ad15d0c74096fc8c04b0eb18410dfde28ddac5200443f2136da3",
+  "size": 601173
+ },
+ {
+  "name": "comforts-forge-6.4.0+1.20.1.jar",
+  "mods": [
+   "comforts"
+  ],
+  "category": "集市与庄园",
+  "license": "LGPL-3.0-or-later",
+  "source": "https://www.curseforge.com/projects/276951/files/5503516",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5503/516/comforts-forge-6.4.0%2B1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/5503/516/comforts-forge-6.4.0%2B1.20.1.jar",
+   "https://media.forgecdn.net/files/5503/516/comforts-forge-6.4.0%2B1.20.1.jar"
+  ],
+  "sha256": "56398103e0e3821c98f21a5b556d57deb0686b9f50868b4278ecb73cc9d2f42c",
+  "sha512": "5f8bc01de36814bbea454ad306efd6b7ae9de933117fe8c1197a13454804e4b71ddd0685a24ace45b81527a8489d4081f7e75b6c5d3f7d7c8f791520407fac09",
+  "size": 382083
+ },
+ {
+  "name": "twilightforest-1.20.1-4.3.2508-universal.jar",
+  "mods": [
+   "twilightforest"
+  ],
+  "category": "旧域与冒险",
+  "license": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1",
+  "source": "https://www.curseforge.com/projects/227639/files/5468648",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "https://mediafilez.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "https://media.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar"
+  ],
+  "sha256": "0bdc89263616d1b35c32ef82c5e9c14cbd20368e2fe8b468c72a28320be7a778",
+  "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c",
+  "size": 23332091
+ },
+ {
+  "name": "NaturesCompass-1.20.1-1.11.2-forge.jar",
+  "mods": [
+   "naturescompass"
+  ],
+  "category": "旧域与冒险",
+  "license": "CC BY-NC-SA 4.0",
+  "source": "https://www.curseforge.com/projects/252848/files/4712189",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4712/189/NaturesCompass-1.20.1-1.11.2-forge.jar",
+   "https://mediafilez.forgecdn.net/files/4712/189/NaturesCompass-1.20.1-1.11.2-forge.jar",
+   "https://media.forgecdn.net/files/4712/189/NaturesCompass-1.20.1-1.11.2-forge.jar"
+  ],
+  "sha256": "28e05589c9e4021d9504c9eea387ed4e80adcdcd0626a9623a53754cfa69f7bf",
+  "sha512": "7a2a9e9e91f9d2093d94c42ed056bca4048f39ba45b233415b6d1874986b5848a82826873ccc2b38abccbdf5652f2e217482354c66434ed1b93df8971cb0bea3",
+  "size": 215119
+ },
+ {
+  "name": "StructureCompass-1.20.1-2.2.0.jar",
+  "mods": [
+   "structurecompass"
+  ],
+  "category": "旧域与冒险",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/319598/files/7095790",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7095/790/StructureCompass-1.20.1-2.2.0.jar",
+   "https://mediafilez.forgecdn.net/files/7095/790/StructureCompass-1.20.1-2.2.0.jar",
+   "https://media.forgecdn.net/files/7095/790/StructureCompass-1.20.1-2.2.0.jar"
+  ],
+  "sha256": "503b0fe992aaeae355572b13010996c7a1c6d6264e52e5d7d4e7ccf8e5fa9430",
+  "sha512": "e6c1bf96198151eee1d1c57240263f0184e797f385e1ec80e7c88b71464ba441cd7dfc025a709e32f441bbf4488ae31f280e801862a4b3ca1921a45a2e1080e7",
+  "size": 69986
+ },
+ {
+  "name": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+  "mods": [
+   "bettermineshafts"
+  ],
+  "category": "旧域与冒险",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/389665/files/4769063",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4769/63/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "https://mediafilez.forgecdn.net/files/4769/63/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "https://media.forgecdn.net/files/4769/63/YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+  ],
+  "sha256": "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc",
+  "sha512": "1e8237e0fc4dd7e00a3ad30c5c02a82eeed63aed4544310cfdee863ac95b626874773f599779b985e6e460869804c036e1336c2720fbb34a3b09445434c063c8",
+  "size": 492998
+ },
+ {
+  "name": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+  "mods": [
+   "betterstrongholds"
+  ],
+  "category": "旧域与冒险",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/465575/files/4769083",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4769/83/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "https://mediafilez.forgecdn.net/files/4769/83/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "https://media.forgecdn.net/files/4769/83/YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
+  ],
+  "sha256": "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4",
+  "sha512": "7fbb51f761ca1a514ce95e9967bcc93c09766a8929f19029390d46b18d7e876c4354d11350a5f8410dc28e485680f4eaf1019e4bd074cff34e8cfc5b232480d4",
+  "size": 473564
+ },
+ {
+  "name": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+  "mods": [
+   "betterendisland"
+  ],
+  "category": "旧域与冒险",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/901344/files/5193815",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5193/815/YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+   "https://mediafilez.forgecdn.net/files/5193/815/YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+   "https://media.forgecdn.net/files/5193/815/YungsBetterEndIsland-1.20-Forge-2.0.6.jar"
+  ],
+  "sha256": "05c2f43a67116f0bbca32d903b55ce1655b9319ed6554080de02bd1d0c232a83",
+  "sha512": "a51b76fc41d19276bea2ebe081b153d3be53c502ef9de93593990f8b7bf644e3e4fd4cff17477abce16692f23aff3077be1762606f10ca1058771741ad652e2e",
+  "size": 387111
+ },
+ {
+  "name": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+  "mods": [
+   "betterfortresses"
+  ],
+  "category": "旧域与冒险",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/817651/files/5193465",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5193/465/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "https://mediafilez.forgecdn.net/files/5193/465/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "https://media.forgecdn.net/files/5193/465/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar"
+  ],
+  "sha256": "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51",
+  "sha512": "bceefeaf84dffd7386a61118d6b1c6c2107e17e7a8f4340eff2c1f0234dba0e6d8f43903521d5a70334362ab6e4069788e5b29cf42d8ee9cd4f2a98feb64112b",
+  "size": 619255
+ },
+ {
+  "name": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+  "mods": [
+   "betterdungeons"
+  ],
+  "category": "旧域与冒险",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/510089/files/5271360",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5271/360/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "https://mediafilez.forgecdn.net/files/5271/360/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "https://media.forgecdn.net/files/5271/360/YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+  ],
+  "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+  "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8",
+  "size": 792381
+ },
+ {
+  "name": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+  "mods": [
+   "betterdeserttemples"
+  ],
+  "category": "旧域与冒险",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/631016/files/4769439",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4769/439/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+   "https://mediafilez.forgecdn.net/files/4769/439/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+   "https://media.forgecdn.net/files/4769/439/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar"
+  ],
+  "sha256": "5a74294725232c665b908af6e25224d111550cf69d74613e415b9f48ff150d16",
+  "sha512": "30ce20533c9a2cc11608120dd7d5fb0f9b48e11873eb1a653d2d88022d351f2c25b316b63df0dbc693de598e0f1c768a36865e0759dbab23e2f2e36a3918470a",
+  "size": 918012
+ },
+ {
+  "name": "Dungeon Crawl-1.20.1-2.3.15.jar",
+  "mods": [
+   "dungeoncrawl"
+  ],
+  "category": "旧域与冒险",
+  "license": "GNU General Public License v3",
+  "source": "https://www.curseforge.com/projects/324973/files/6047153",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6047/153/Dungeon%20Crawl-1.20.1-2.3.15.jar",
+   "https://mediafilez.forgecdn.net/files/6047/153/Dungeon%20Crawl-1.20.1-2.3.15.jar",
+   "https://media.forgecdn.net/files/6047/153/Dungeon%20Crawl-1.20.1-2.3.15.jar"
+  ],
+  "sha256": "71e1b8ceaf20c3102ae42ef2761ca47f30fe4cbd20ecbb687df2ce75d1785514",
+  "sha512": "90a9d1fb91a90bd3cb65a392df6f2482e7f45c8fbb60adb8d15b2400ef3d5932a555a36a94ab37e32fd1fa9463ff9931251585021528f98d62e9df527b65e4d8",
+  "size": 758123
+ },
+ {
+  "name": "chipped-forge-1.20.1-3.0.7.jar",
+  "mods": [
+   "chipped"
+  ],
+  "category": "建筑与城轨",
+  "license": "Terrarium License",
+  "source": "https://www.curseforge.com/projects/456956/files/5813138",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5813/138/chipped-forge-1.20.1-3.0.7.jar",
+   "https://mediafilez.forgecdn.net/files/5813/138/chipped-forge-1.20.1-3.0.7.jar",
+   "https://media.forgecdn.net/files/5813/138/chipped-forge-1.20.1-3.0.7.jar"
+  ],
+  "sha256": "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63",
+  "sha512": "be1871655e213cf488d5049058200e03655f63b5922b6031af142d79d8958dca6653e7fa501f1aa2fda5544ad44a4f593521a7927a516e99579406a23a187045",
+  "size": 15060263
+ },
+ {
+  "name": "FramedBlocks-9.4.2.jar",
+  "mods": [
+   "framedblocks"
+  ],
+  "category": "建筑与城轨",
+  "license": "LGPL v3",
+  "source": "https://www.curseforge.com/projects/441647/files/6685443",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6685/443/FramedBlocks-9.4.2.jar",
+   "https://mediafilez.forgecdn.net/files/6685/443/FramedBlocks-9.4.2.jar",
+   "https://media.forgecdn.net/files/6685/443/FramedBlocks-9.4.2.jar"
+  ],
+  "sha256": "497d66d71952adf5851b5e14d2df636b5933df8c0ab8799c33db1d9cfb82e66d",
+  "sha512": "51229b5b63a2b631682a0702a8525bdf54e53a1ecb6410331086073aa058040cde9724304cf29bce08583bebdd0c2eb6f103cd192fc10b2f246d19af05701fc5",
+  "size": 4251277
+ },
+ {
+  "name": "constructionwand-1.20.1-2.11.jar",
+  "mods": [
+   "constructionwand"
+  ],
+  "category": "建筑与城轨",
+  "license": "MIT License",
+  "source": "https://www.curseforge.com/projects/399558/files/4684054",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4684/54/constructionwand-1.20.1-2.11.jar",
+   "https://mediafilez.forgecdn.net/files/4684/54/constructionwand-1.20.1-2.11.jar",
+   "https://media.forgecdn.net/files/4684/54/constructionwand-1.20.1-2.11.jar"
+  ],
+  "sha256": "b55ca6f0e734bad848adb06949675136f1d05cb4fb3efdde084c9842c40e1eec",
+  "sha512": "a029f801dbcfacd230650fd018f7424535454fb2062d796cbe9cd622a9fe4ae80cb0d7883faa2775c27ed73a21dffbadb44ddc32ce1293ec098654393e7b1c95",
+  "size": 210312
+ },
+ {
+  "name": "simplylight-1.20.1-1.4.6-build.50.jar",
+  "mods": [
+   "simplylight"
+  ],
+  "category": "建筑与城轨",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/300331/files/4832944",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4832/944/simplylight-1.20.1-1.4.6-build.50.jar",
+   "https://mediafilez.forgecdn.net/files/4832/944/simplylight-1.20.1-1.4.6-build.50.jar",
+   "https://media.forgecdn.net/files/4832/944/simplylight-1.20.1-1.4.6-build.50.jar"
+  ],
+  "sha256": "893c67fb4bbafee6e3208ba34bf60e2d6f17f4f9efdb6d1f12baa4052d8ddd10",
+  "sha512": "88ded2ae3e27851790c74c441df8e4a62b70edb50c6e4a11ab8770cff6eb7831b1c31bb007b87c96c67df1e9e134aa34701b62d5a1d6bd68512f374e805621e6",
+  "size": 555625
+ },
+ {
+  "name": "handcrafted-forge-1.20.1-3.0.6.jar",
+  "mods": [
+   "handcrafted"
+  ],
+  "category": "建筑与城轨",
+  "license": "Terrarium Licence",
+  "source": "https://www.curseforge.com/projects/538214/files/5118729",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5118/729/handcrafted-forge-1.20.1-3.0.6.jar",
+   "https://mediafilez.forgecdn.net/files/5118/729/handcrafted-forge-1.20.1-3.0.6.jar",
+   "https://media.forgecdn.net/files/5118/729/handcrafted-forge-1.20.1-3.0.6.jar"
+  ],
+  "sha256": "1da3c7c524bfb656bb370757af55f08f1678e8e1cb934e1c4c04aa773ed64a79",
+  "sha512": "d3c2eb6fad0c274d4ce9e121749252bcbc19a1b0ff5b619255a08f22e3aade51d3f3fd454712de5b1cb8242e78c2f320ab99d2c94f96f372b4089dbc66a8d78e",
+  "size": 7111059
+ },
+ {
+  "name": "mcw-bridges-3.1.0-mc1.20.1forge.jar",
+  "mods": [
+   "mcwbridges"
+  ],
+  "category": "建筑与城轨",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/351725/files/6528751",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6528/751/mcw-bridges-3.1.0-mc1.20.1forge.jar",
+   "https://mediafilez.forgecdn.net/files/6528/751/mcw-bridges-3.1.0-mc1.20.1forge.jar",
+   "https://media.forgecdn.net/files/6528/751/mcw-bridges-3.1.0-mc1.20.1forge.jar"
+  ],
+  "sha256": "beaefe9bf9ce1b28d2e6a9957d31ad0c7c0d047b856eecd29ffc2731824fd926",
+  "sha512": "830c2c31d00b9aa170570ae0b6959d086c3bccfdb40575f94d40c0411b051978ecd82da0e8c07c8d4b3753f9b88c0e6e06426934c6f97cd7a113d6acb358a02e",
+  "size": 684392
+ },
+ {
+  "name": "mcw-doors-1.1.2-mc1.20.1forge.jar",
+  "mods": [
+   "mcwdoors"
+  ],
+  "category": "建筑与城轨",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/378646/files/6146379",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6146/379/mcw-doors-1.1.2-mc1.20.1forge.jar",
+   "https://mediafilez.forgecdn.net/files/6146/379/mcw-doors-1.1.2-mc1.20.1forge.jar",
+   "https://media.forgecdn.net/files/6146/379/mcw-doors-1.1.2-mc1.20.1forge.jar"
+  ],
+  "sha256": "ca3f93a513f692b28456d1df0bb562ff27564539307618602462ef0d262384a0",
+  "sha512": "447b00a2d0a2721af4a36c4330b0b0e7c04a8c9b2f003cb3121015969d2f41cd3b4839eb300d125f52d9db30dea3333bb4e23c9f2f13f3a869453e854a370404",
+  "size": 1250199
+ },
+ {
+  "name": "mcw-roofs-2.3.2-mc1.20.1forge.jar",
+  "mods": [
+   "mcwroofs"
+  ],
+  "category": "建筑与城轨",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/352039/files/6494466",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6494/466/mcw-roofs-2.3.2-mc1.20.1forge.jar",
+   "https://mediafilez.forgecdn.net/files/6494/466/mcw-roofs-2.3.2-mc1.20.1forge.jar",
+   "https://media.forgecdn.net/files/6494/466/mcw-roofs-2.3.2-mc1.20.1forge.jar"
+  ],
+  "sha256": "3554317ad8d082a3d9fb5d8b387f5206e545323b4387ed1b93b7b3bf889def3f",
+  "sha512": "ff7d8be7efb2c427dba8898ed181804b93d2d7523227a190a4c100370f485e5e734c83930b6888652c9469bf01b89a3c7fd2cd00e37c5b6021ec9bd3aa6ea3e3",
+  "size": 1864023
+ },
+ {
+  "name": "mcw-fences-1.2.0-1.20.1forge.jar",
+  "mods": [
+   "mcwfences"
+  ],
+  "category": "建筑与城轨",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/453925/files/6363155",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6363/155/mcw-fences-1.2.0-1.20.1forge.jar",
+   "https://mediafilez.forgecdn.net/files/6363/155/mcw-fences-1.2.0-1.20.1forge.jar",
+   "https://media.forgecdn.net/files/6363/155/mcw-fences-1.2.0-1.20.1forge.jar"
+  ],
+  "sha256": "6fe3bc1e2bb26854e2f0f62bacbaea518b4681b342fca52d2ce6c595775c4c88",
+  "sha512": "0c34a3919bdfeebe8e57f8b1e8097e0532a7710b91ff3ed0c18603e424c166ef65fee7cbb62f37113cadc6ad6b25ca9bb897e78465649e82128eb0b79d8f36f0",
+  "size": 695815
+ },
+ {
+  "name": "mcw-mcwwindows-2.4.1-mc1.20.1forge.jar",
+  "mods": [
+   "mcwwindows"
+  ],
+  "category": "建筑与城轨",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/363569/files/7025435",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7025/435/mcw-mcwwindows-2.4.1-mc1.20.1forge.jar",
+   "https://mediafilez.forgecdn.net/files/7025/435/mcw-mcwwindows-2.4.1-mc1.20.1forge.jar",
+   "https://media.forgecdn.net/files/7025/435/mcw-mcwwindows-2.4.1-mc1.20.1forge.jar"
+  ],
+  "sha256": "438344fb202a594f47bf490a638a80bf70f4a74c0f1afcec7aa896a753235710",
+  "sha512": "3fec283b95915996399fe839e7feb26a82c6531548316978e061302983dae410b33e2289ab6c0c1fad441523b8f40e6abb1968d409855a8c32e02796b1925349",
+  "size": 1320952
+ },
+ {
+  "name": "mcw-lights-1.1.2-mc1.20.1forge.jar",
+  "mods": [
+   "mcwlights"
+  ],
+  "category": "建筑与城轨",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/502372/files/6502689",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6502/689/mcw-lights-1.1.2-mc1.20.1forge.jar",
+   "https://mediafilez.forgecdn.net/files/6502/689/mcw-lights-1.1.2-mc1.20.1forge.jar",
+   "https://media.forgecdn.net/files/6502/689/mcw-lights-1.1.2-mc1.20.1forge.jar"
+  ],
+  "sha256": "c729c555e5635aeea17ab90acf1532488f96ed409b937ac1a71b40b61d46c1b1",
+  "sha512": "2ee82b5ca8d964cff83ea41d38bfa5e4c9a9bedb7bccf891ce269d25238bfeb3f46b428a4d6ff6695a69907046cec22b356f3feefe94564bfa4cc081df8fcb72",
+  "size": 539623
+ },
+ {
+  "name": "connectedglass-1.1.14-forge-mc1.20.1.jar",
+  "mods": [
+   "connectedglass"
+  ],
+  "category": "建筑与城轨",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/383129/files/6811804",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6811/804/connectedglass-1.1.14-forge-mc1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6811/804/connectedglass-1.1.14-forge-mc1.20.1.jar",
+   "https://media.forgecdn.net/files/6811/804/connectedglass-1.1.14-forge-mc1.20.1.jar"
+  ],
+  "sha256": "a00e37b978c6d73110157879373fe3e97784bbf0c8d4e5fc8dbd9f00e1113fc0",
+  "sha512": "9dee35f38a90c983c1b8812bf2a4eb13e58331697af36b5ddb3467d3115b5d2be601f5b323c88cfddc51014aaa524b2b1d93d674ffd3db55a16e369cb3232e82",
+  "size": 873714
+ },
+ {
+  "name": "elevatorid-1.20.1-1.9.1-forge.jar",
+  "mods": [
+   "elevatorid"
+  ],
+  "category": "建筑与城轨",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/250832/files/6602224",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6602/224/elevatorid-1.20.1-1.9.1-forge.jar",
+   "https://mediafilez.forgecdn.net/files/6602/224/elevatorid-1.20.1-1.9.1-forge.jar",
+   "https://media.forgecdn.net/files/6602/224/elevatorid-1.20.1-1.9.1-forge.jar"
+  ],
+  "sha256": "7487c091bc8e6ae7b83c61471c97258b380fab2a0f421ed84df78f92ba630f75",
+  "sha512": "66e4381574f8b53360ccbc30f3c794ec48085f885ae9ab18970c7e75b7330286535f8ba446bf51c87f7ec271f8256433f492356e2d6f9ca978e1acdbc0806374",
+  "size": 187868
+ },
+ {
+  "name": "journeymap-1.20.1-5.10.3-forge.jar",
+  "mods": [
+   "journeymap"
+  ],
+  "category": "出行与操作",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/32274/files/5789363",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5789/363/journeymap-1.20.1-5.10.3-forge.jar",
+   "https://mediafilez.forgecdn.net/files/5789/363/journeymap-1.20.1-5.10.3-forge.jar",
+   "https://media.forgecdn.net/files/5789/363/journeymap-1.20.1-5.10.3-forge.jar"
+  ],
+  "sha256": "8b2679b7b4881e0aa430fd24345ea446de919faf8a45bd2a71d37c7e8ff6ae1e",
+  "sha512": "0d9489efe0f19ef12d2f87f258c975f7525ce92b821eb0bbe6f0ab69a3c9605bce6b65a9c4b10e6520622b1950c94f982cb07b259aaf397faa6c77aa90618444",
+  "size": 7160405
+ },
+ {
+  "name": "appleskin-forge-mc1.20.1-2.5.1.jar",
+  "mods": [
+   "appleskin"
+  ],
+  "category": "出行与操作",
+  "license": "The Unlicense",
+  "source": "https://www.curseforge.com/projects/248787/files/4770828",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4770/828/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "https://mediafilez.forgecdn.net/files/4770/828/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "https://media.forgecdn.net/files/4770/828/appleskin-forge-mc1.20.1-2.5.1.jar"
+  ],
+  "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+  "sha512": "3176f928fb6c60d27f5edb610ca4ab0236175404eebf32797a1ec6cdd794bb294a260231579578536d03571377e43c6181adc75d8dd2c0733f17fce4f7e636b9",
+  "size": 47428
+ },
+ {
+  "name": "craftingtweaks-forge-1.20.1-18.2.6.jar",
+  "mods": [
+   "craftingtweaks"
+  ],
+  "category": "出行与操作",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/233071/files/6784525",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6784/525/craftingtweaks-forge-1.20.1-18.2.6.jar",
+   "https://mediafilez.forgecdn.net/files/6784/525/craftingtweaks-forge-1.20.1-18.2.6.jar",
+   "https://media.forgecdn.net/files/6784/525/craftingtweaks-forge-1.20.1-18.2.6.jar"
+  ],
+  "sha256": "b612e3ae2152504085f7d1ac96a39db64e9e80b61e10f376ca11e2bb9c17ae5f",
+  "sha512": "fab8321747688211e5e686fc40b8e0a6629006b04dd723145d980acc65b71b2c5fa3125321243049aac5bd65e12d4fa652b51a6e03f4af319d8290bc08c69104",
+  "size": 230973
+ },
+ {
+  "name": "inventoryessentials-forge-1.20.1-8.2.12.jar",
+  "mods": [
+   "inventoryessentials"
+  ],
+  "category": "出行与操作",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/368825/files/6977231",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6977/231/inventoryessentials-forge-1.20.1-8.2.12.jar",
+   "https://mediafilez.forgecdn.net/files/6977/231/inventoryessentials-forge-1.20.1-8.2.12.jar",
+   "https://media.forgecdn.net/files/6977/231/inventoryessentials-forge-1.20.1-8.2.12.jar"
+  ],
+  "sha256": "2cb47c9b40e214194783922f1d45c628ac0608aa77e25e737b03ebcc700ece65",
+  "sha512": "4ac8ea9d674e9c84c54f493be7052a5fdb2c0e118f614ce58d15a259ce1a5d53245405aece865000a45a8a8fa1ca5be4833254809949e72039ac49b419bccf66",
+  "size": 154259
+ },
+ {
+  "name": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+  "mods": [
+   "mousetweaks"
+  ],
+  "category": "出行与操作",
+  "license": "BSD-3-Clause",
+  "source": "https://www.curseforge.com/projects/60089/files/5338457",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "https://mediafilez.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "https://media.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+  ],
+  "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+  "sha512": "a3bb0272c0a1a3be9250dfee030bb8f86217fa6a32bd534be8c940fdd8c466c800c2df85874877983ced36ecfc28c8ced6c0d42107c1ab621385b4be9a7c65eb",
+  "size": 76237
+ },
+ {
+  "name": "Controlling-forge-1.20.1-12.0.2.jar",
+  "mods": [
+   "controlling"
+  ],
+  "category": "出行与操作",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/250398/files/4646682",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4646/682/Controlling-forge-1.20.1-12.0.2.jar",
+   "https://mediafilez.forgecdn.net/files/4646/682/Controlling-forge-1.20.1-12.0.2.jar",
+   "https://media.forgecdn.net/files/4646/682/Controlling-forge-1.20.1-12.0.2.jar"
+  ],
+  "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944",
+  "sha512": "622aaf07a0f0f0fb7a96bd68fc52716b67e3e06547674207e7af4a26afebbfe5379b5553feef8b3258964ecd288844f0018be7848a5cb4b86de375a24470cac6",
+  "size": 115280
+ },
+ {
+  "name": "Searchables-forge-1.20.1-1.0.3.jar",
+  "mods": [
+   "searchables"
+  ],
+  "category": "出行与操作",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/858542/files/5284015",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5284/15/Searchables-forge-1.20.1-1.0.3.jar",
+   "https://mediafilez.forgecdn.net/files/5284/15/Searchables-forge-1.20.1-1.0.3.jar",
+   "https://media.forgecdn.net/files/5284/15/Searchables-forge-1.20.1-1.0.3.jar"
+  ],
+  "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576",
+  "sha512": "35ca37665b72dce28b76406441a2040cda96fb2945fa1473d0373806fdbaeedf877ea55957768224d23de199649f8b5ed1f66a314fdc86be462369bdeac4a267",
+  "size": 77732
+ },
+ {
+  "name": "BetterF3-7.0.2-Forge-1.20.1.jar",
+  "mods": [
+   "betterf3"
+  ],
+  "category": "出行与操作",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/401648/files/4863626",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4863/626/BetterF3-7.0.2-Forge-1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/4863/626/BetterF3-7.0.2-Forge-1.20.1.jar",
+   "https://media.forgecdn.net/files/4863/626/BetterF3-7.0.2-Forge-1.20.1.jar"
+  ],
+  "sha256": "e46ced73bdf78a59573a7188cfbe7256353f21a67eef752dc39b5e5816fc61c0",
+  "sha512": "e88ce04d601a5953de909edaabb49dad9eea2c3a9ccccb1247fd041554b30794d4d4c315be065c90b1017cbd798199e644fe8d905125f4c431ddb8eaf170dd15",
+  "size": 468517
+ },
+ {
+  "name": "trashslot-forge-1.20-15.1.2.jar",
+  "mods": [
+   "trashslot"
+  ],
+  "category": "出行与操作",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/235577/files/6319121",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6319/121/trashslot-forge-1.20-15.1.2.jar",
+   "https://mediafilez.forgecdn.net/files/6319/121/trashslot-forge-1.20-15.1.2.jar",
+   "https://media.forgecdn.net/files/6319/121/trashslot-forge-1.20-15.1.2.jar"
+  ],
+  "sha256": "9cc15728f84a0af0be0efa537cf897c0d98f3c706eb5dd5264c9cd58dc322411",
+  "sha512": "0aa53be1d56e32c597e5dc81770d57dd31def9a545bff29aae4f075af9d5824a9262092b1756f304c855807e31b8b744ec88fc5797b735834eef1e4235074b7d",
+  "size": 117791
+ },
+ {
+  "name": "durabilitytooltip-1.1.6-forge-mc1.20.jar",
+  "mods": [
+   "durabilitytooltip"
+  ],
+  "category": "出行与操作",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/511040/files/6833215",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6833/215/durabilitytooltip-1.1.6-forge-mc1.20.jar",
+   "https://mediafilez.forgecdn.net/files/6833/215/durabilitytooltip-1.1.6-forge-mc1.20.jar",
+   "https://media.forgecdn.net/files/6833/215/durabilitytooltip-1.1.6-forge-mc1.20.jar"
+  ],
+  "sha256": "52ea663852860eef04fc55268dd3890b338c9968f8b7f3ef504fd013a05b28f0",
+  "sha512": "33ddddc33246a789f3b148f7d5fe0adf17fe96f4d4566195f77fdc4b7e0f15a6e63ca3810b004a58645c22ba62d364ea40307c2fce7e75c206d3e9db72201adc",
+  "size": 22344
+ },
+ {
+  "name": "polymorph-forge-0.49.10+1.20.1.jar",
+  "mods": [
+   "polymorph"
+  ],
+  "category": "出行与操作",
+  "license": "LGPL-3.0-or-later",
+  "source": "https://www.curseforge.com/projects/388800/files/6450982",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6450/982/polymorph-forge-0.49.10%2B1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6450/982/polymorph-forge-0.49.10%2B1.20.1.jar",
+   "https://media.forgecdn.net/files/6450/982/polymorph-forge-0.49.10%2B1.20.1.jar"
+  ],
+  "sha256": "cbe63a0a1cb6ae8dbc0e29bb96d149a137cd4e714b295fa49d230994091d157f",
+  "sha512": "c36b4c3b893fa01619cf03750878913f37b59854282cd25ff61a8a81da59f0d8f0cb42da8da1e2ab20d0d86f8e0ad6e9bdf69925d1336a03fd23dbf9b232fe87",
+  "size": 299601
+ },
+ {
+  "name": "torchmaster-20.1.9.jar",
+  "mods": [
+   "torchmaster"
+  ],
+  "category": "出行与操作",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/254268/files/5849456",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5849/456/torchmaster-20.1.9.jar",
+   "https://mediafilez.forgecdn.net/files/5849/456/torchmaster-20.1.9.jar",
+   "https://media.forgecdn.net/files/5849/456/torchmaster-20.1.9.jar"
+  ],
+  "sha256": "7c8984a2dc11c29147d0677958e9146a18578068bc00fbfcb1cddbaa60557682",
+  "sha512": "9d813c615bd084d7115d542aab5394911e0c403c6ef0a986aa7cbe25a887d59c5f0145c91997b4a1c025c2c790889e0a1b19f9814fc3e7c4312c5433a7976e0f",
+  "size": 119348
+ },
+ {
+  "name": "elytraslot-forge-6.4.4+1.20.1.jar",
+  "mods": [
+   "elytraslot"
+  ],
+  "category": "出行与操作",
+  "license": "LGPL-3.0-or-later",
+  "source": "https://www.curseforge.com/projects/317716/files/5778734",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5778/734/elytraslot-forge-6.4.4%2B1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/5778/734/elytraslot-forge-6.4.4%2B1.20.1.jar",
+   "https://media.forgecdn.net/files/5778/734/elytraslot-forge-6.4.4%2B1.20.1.jar"
+  ],
+  "sha256": "f96c26e7ac9e2dade0aa04f71b9f8708a2b7af92b9cc691103ae32c62764e6ab",
+  "sha512": "0fc4adb7e3b7469eb925ebde8e9364524595187f9b15791ac6ff009d07d44d562b17c58d6e3b0a40fe3c40fdbd57b64343a8fe942d4b6c7022aa9cd34f7a8cef",
+  "size": 100660
+ },
+ {
+  "name": "findme-3.2.3-forge.jar",
+  "mods": [
+   "findme"
+  ],
+  "category": "出行与操作",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/291936/files/7069249",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7069/249/findme-3.2.3-forge.jar",
+   "https://mediafilez.forgecdn.net/files/7069/249/findme-3.2.3-forge.jar",
+   "https://media.forgecdn.net/files/7069/249/findme-3.2.3-forge.jar"
+  ],
+  "sha256": "e76860618564a4e7b3c44ea15e30bce9441bb04259477891633523e186ed77bb",
+  "sha512": "99ec2055022dc58ed17547ca6ffea0694cfa9692f5703d3113f3821892c130661dfa6466e6a6f69e5f9bf22aa6b8165a0e87bdbfdf11635a960af6815c5cf201",
+  "size": 38674
+ },
+ {
+  "name": "FastLeafDecay-32.jar",
+  "mods": [
+   "fastleafdecay"
+  ],
+  "category": "出行与操作",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/230976/files/5375681",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5375/681/FastLeafDecay-32.jar",
+   "https://mediafilez.forgecdn.net/files/5375/681/FastLeafDecay-32.jar",
+   "https://media.forgecdn.net/files/5375/681/FastLeafDecay-32.jar"
+  ],
+  "sha256": "ce48db06bfb5830c147969793771a8f8b5a5774b182543b906bc439efd4e9469",
+  "sha512": "77d0702385672b6e26e0c605555e096973f712584e10a80271e76efffd4660d4a5eb766e8f64a3ee9a46a8fc87585e0ad8b9a7be42282c493370f1ad9e9b64a1",
+  "size": 9835
+ },
+ {
+  "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+  "mods": [
+   "clumps"
+  ],
+  "category": "出行与操作",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/256717/files/5278538",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5278/538/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "https://mediafilez.forgecdn.net/files/5278/538/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "https://media.forgecdn.net/files/5278/538/Clumps-forge-1.20.1-12.0.0.4.jar"
+  ],
+  "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a",
+  "sha512": "8519f95133e1bab4163b44d39fb5c7bf5968be340961df428d9b98ab92f6f75641d76c81f632e5f86e244b429321758957d6e8c5d0e0007f498259697bfc7018",
+  "size": 20299
+ },
+ {
+  "name": "getittogetherdrops-forge-1.20-1.3.jar",
+  "mods": [
+   "getittogetherdrops"
+  ],
+  "category": "出行与操作",
+  "license": "MIT License http://github.com/bl4ckscor3/GetItTogetherDrops/blob/1.20/LICENSE",
+  "source": "https://www.curseforge.com/projects/411045/files/4578649",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4578/649/getittogetherdrops-forge-1.20-1.3.jar",
+   "https://mediafilez.forgecdn.net/files/4578/649/getittogetherdrops-forge-1.20-1.3.jar",
+   "https://media.forgecdn.net/files/4578/649/getittogetherdrops-forge-1.20-1.3.jar"
+  ],
+  "sha256": "01e07848b9f741c713bc5b96469a4fbacf950c1285a65de2b153c32474dbdd1f",
+  "sha512": "65ccbff7c6726392e3767305cbab643dab9a8a7cbb4b11e5a8f19de32e7c4e7ac63ff707ca0ae39ed6e6c699832910362b74dbbacb403ef78b524156f29f2b14",
+  "size": 7863
+ },
+ {
+  "name": "embeddium-0.3.31+mc1.20.1.jar",
+  "mods": [
+   "embeddium",
+   "rubidium"
+  ],
+  "category": "画面与优化",
+  "license": "LGPL-3.0-only",
+  "source": "https://www.curseforge.com/projects/908741/files/5681725",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/5681/725/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "https://media.forgecdn.net/files/5681/725/embeddium-0.3.31%2Bmc1.20.1.jar"
+  ],
+  "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+  "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+  "size": 1320675
+ },
+ {
+  "name": "oculus-mc1.20.1-1.8.0.jar",
+  "mods": [
+   "oculus"
+  ],
+  "category": "画面与优化",
+  "license": "LGPL-3.0-only",
+  "source": "https://www.curseforge.com/projects/581495/files/6020952",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar",
+   "https://mediafilez.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar",
+   "https://media.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar"
+  ],
+  "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+  "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+  "size": 2851119
+ },
+ {
+  "name": "ferritecore-6.0.1-forge.jar",
+  "mods": [
+   "ferritecore"
+  ],
+  "category": "画面与优化",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/429235/files/4810975",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar",
+   "https://mediafilez.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar",
+   "https://media.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar"
+  ],
+  "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+  "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+  "size": 123034
+ },
+ {
+  "name": "modernfix-forge-5.24.4+mc1.20.1.jar",
+  "mods": [
+   "modernfix"
+  ],
+  "category": "画面与优化",
+  "license": "GNU LGPL 3.0",
+  "source": "https://www.curseforge.com/projects/790626/files/6837713",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6837/713/modernfix-forge-5.24.4%2Bmc1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6837/713/modernfix-forge-5.24.4%2Bmc1.20.1.jar",
+   "https://media.forgecdn.net/files/6837/713/modernfix-forge-5.24.4%2Bmc1.20.1.jar"
+  ],
+  "sha256": "98d77cb29c718934b1d5d465d3725a0de4284bf3c8033d6553a7dd3b15956fe4",
+  "sha512": "8feb0282084196571489b6c1005c32ce4a3f03a6bff05c2cfe448677e4e36d6580f5f0eb428ef839de1dd9c307bfbd15567fd508fb405d2ae7eaec90796e9b14",
+  "size": 880557
+ },
+ {
+  "name": "entityculling-forge-1.9.0-mc1.20.1.jar",
+  "mods": [
+   "entityculling"
+  ],
+  "category": "画面与优化",
+  "license": "tr7zw Protective License",
+  "source": "https://www.curseforge.com/projects/448233/files/7078979",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7078/979/entityculling-forge-1.9.0-mc1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/7078/979/entityculling-forge-1.9.0-mc1.20.1.jar",
+   "https://media.forgecdn.net/files/7078/979/entityculling-forge-1.9.0-mc1.20.1.jar"
+  ],
+  "sha256": "f901d827b156e5c5201b665e20047a028a997f2bef740b2e623a1ced243bac6c",
+  "sha512": "9fe3535a49e52f8a348260825d9dbb8007f940042d9baab5dc1139ad3f28bc4b4b7d61e7c4126ddb5e1e571013491f9c0a4cb09f65585e7b56692e65afd05a8b",
+  "size": 476106
+ },
+ {
+  "name": "modelfix-1.15.jar",
+  "mods": [
+   "modelfix"
+  ],
+  "category": "画面与优化",
+  "license": "GPL-3",
+  "source": "https://www.curseforge.com/projects/676136/files/5200949",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5200/949/modelfix-1.15.jar",
+   "https://mediafilez.forgecdn.net/files/5200/949/modelfix-1.15.jar",
+   "https://media.forgecdn.net/files/5200/949/modelfix-1.15.jar"
+  ],
+  "sha256": "35f27982242a3ea58c526204a28704ddf355d19bb2e9b0ff10f9585c255a4f16",
+  "sha512": "b46d6b507b12c63a6fa96ca0571c1b94fc6525e48fdfdbcaa018aa3c4a4801da5c4bb80a173f7cca04b1591854147260163716e25041363b8640f20ff1c736d4",
+  "size": 45246
+ },
+ {
+  "name": "AI-Improvements-1.20-0.5.2.jar",
+  "mods": [
+   "aiimprovements"
+  ],
+  "category": "画面与优化",
+  "license": "MIT License https://github.com/BuiltBrokenModding/AI-Improvements/blob/1.20/LICENSE",
+  "source": "https://www.curseforge.com/projects/233019/files/4578262",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4578/262/AI-Improvements-1.20-0.5.2.jar",
+   "https://mediafilez.forgecdn.net/files/4578/262/AI-Improvements-1.20-0.5.2.jar",
+   "https://media.forgecdn.net/files/4578/262/AI-Improvements-1.20-0.5.2.jar"
+  ],
+  "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a",
+  "sha512": "eb932308aceb30f5157e967f1bd4b57eb1a1b2093886cbfaef6524b780337b8b0e2bd41c5103694c3a275827ceb7d63e7c55637a7a46f8e21f0a6770346b757d",
+  "size": 29553
+ },
+ {
+  "name": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+  "mods": [
+   "sodiumdynamiclights"
+  ],
+  "category": "画面与优化",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/551736/files/6044481",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6044/481/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6044/481/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+   "https://media.forgecdn.net/files/6044/481/sodiumdynamiclights-forge-1.0.10-1.20.1.jar"
+  ],
+  "sha256": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4",
+  "sha512": "b8527199be5a8b4bc758a4f320586b5886e6ff657718f52d464386b1e3c695d7bfe644e2ef9487a869c93c0866818995ecd47b9e1a19054929242682e37f58b7",
+  "size": 511601
+ },
+ {
+  "name": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+  "mods": [
+   "sodiumoptionsapi"
+  ],
+  "category": "画面与优化",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/1103431/files/6100812",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6100/812/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6100/812/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+   "https://media.forgecdn.net/files/6100/812/sodiumoptionsapi-forge-1.0.10-1.20.1.jar"
+  ],
+  "sha256": "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415",
+  "sha512": "20b11f1582df3df3d351e0cffcfc8b97453e2d73164fbad46d3f4eb960cab57d8f708d84b818782ef019d5cd9494ce001161f753623680516a191d6f510ebb79",
+  "size": 443978
+ },
+ {
+  "name": "AttributeFix-Forge-1.20.1-21.0.4.jar",
+  "mods": [
+   "attributefix"
+  ],
+  "category": "画面与优化",
+  "license": "LGPL V2.1",
+  "source": "https://www.curseforge.com/projects/280510/files/4911084",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4911/84/AttributeFix-Forge-1.20.1-21.0.4.jar",
+   "https://mediafilez.forgecdn.net/files/4911/84/AttributeFix-Forge-1.20.1-21.0.4.jar",
+   "https://media.forgecdn.net/files/4911/84/AttributeFix-Forge-1.20.1-21.0.4.jar"
+  ],
+  "sha256": "5d8cc8928ce480288d5b504663bb13104df56ac72ce5bf36f2743ec27c701112",
+  "sha512": "a4f1431c3abb23d97ae6d742721fcc2d1d97b6f9e72e492cc13f2471b608614b8cbbde513fa0a6f8d002f27168130850bf358d405cd2120c979927d7e88fe3d3",
+  "size": 19471
+ },
+ {
+  "name": "packetfixer-3.3.0-1.18-1.20.4-merged.jar",
+  "mods": [
+   "packetfixer"
+  ],
+  "category": "画面与优化",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/689467/files/6940439",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6940/439/packetfixer-3.3.0-1.18-1.20.4-merged.jar",
+   "https://mediafilez.forgecdn.net/files/6940/439/packetfixer-3.3.0-1.18-1.20.4-merged.jar",
+   "https://media.forgecdn.net/files/6940/439/packetfixer-3.3.0-1.18-1.20.4-merged.jar"
+  ],
+  "sha256": "8d100216aa5679c4ab73b3ca7fdd1fa165286fd9a77f9ca344c7212b378b8a77",
+  "sha512": "0f86b9b03672e67e5eac23146bfc56a536f8985daecaec3bf089ee489240b5afec1571c733fc058c335fdd9e8ace94796c257e4c59a33be7cf1dcba32009c2a1",
+  "size": 190422
+ },
+ {
+  "name": "kotlinforforge-4.11.0-all.jar",
+  "mods": [
+   "kotlinforforge"
+  ],
+  "category": "基础库",
+  "license": "LGPL",
+  "source": "https://www.curseforge.com/projects/351264/files/5402061",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5402/61/kotlinforforge-4.11.0-all.jar",
+   "https://mediafilez.forgecdn.net/files/5402/61/kotlinforforge-4.11.0-all.jar",
+   "https://media.forgecdn.net/files/5402/61/kotlinforforge-4.11.0-all.jar"
+  ],
+  "sha256": "ef988f86d170af499d147ea8a5c34c99dbd6d8f4a5ad236a4b43818dc4470a10",
+  "sha512": "d72707078f0c4fde78981c638ca976722f22a64ce74bdb489258790fe9886d763a7b1e0dfbc5429ddd3105d8a65d177f06242dfb1457e219e56c70dd3e8cbf2c",
+  "size": 7193768
+ },
+ {
+  "name": "athena-forge-1.20.1-3.1.2.jar",
+  "mods": [
+   "athena"
+  ],
+  "category": "基础库",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/841890/files/5176879",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5176/879/athena-forge-1.20.1-3.1.2.jar",
+   "https://mediafilez.forgecdn.net/files/5176/879/athena-forge-1.20.1-3.1.2.jar",
+   "https://media.forgecdn.net/files/5176/879/athena-forge-1.20.1-3.1.2.jar"
+  ],
+  "sha256": "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab",
+  "sha512": "5a71a1c220eafbfbdb570fa204454352b48d55f238db1a5b398a8c40f6b0fbd8c09a2f6c10def330abdf3daadaa24dfa52471f8de931a93fd99dc7d85b60960b",
+  "size": 91808
+ },
+ {
+  "name": "balm-forge-1.20.1-7.3.37-all.jar",
+  "mods": [
+   "balm"
+  ],
+  "category": "基础库",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/531761/files/7087245",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7087/245/balm-forge-1.20.1-7.3.37-all.jar",
+   "https://mediafilez.forgecdn.net/files/7087/245/balm-forge-1.20.1-7.3.37-all.jar",
+   "https://media.forgecdn.net/files/7087/245/balm-forge-1.20.1-7.3.37-all.jar"
+  ],
+  "sha256": "7f10f01866c8316edfc1ffbc49baf1154923beac637e2d7b5399d26508fdd914",
+  "sha512": "fdd486149e393156ad423e8eaf4abbb041d26b79a7aadc220dfd3554fbd71c646de629949264a76a2abcca98103051151ab6581862bed97945e87ef7fbf5bd5f",
+  "size": 590486
+ },
+ {
+  "name": "Bookshelf-Forge-1.20.1-20.2.13.jar",
+  "mods": [
+   "bookshelf"
+  ],
+  "category": "基础库",
+  "license": "LGPL V2.1",
+  "source": "https://www.curseforge.com/projects/228525/files/5423987",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5423/987/Bookshelf-Forge-1.20.1-20.2.13.jar",
+   "https://mediafilez.forgecdn.net/files/5423/987/Bookshelf-Forge-1.20.1-20.2.13.jar",
+   "https://media.forgecdn.net/files/5423/987/Bookshelf-Forge-1.20.1-20.2.13.jar"
+  ],
+  "sha256": "c31fed2c1a1c0d72d3ef996bb84521b7d6a8fbd3115c89c001f13a7ffd56f64b",
+  "sha512": "1143753a001bccb3fc84c699cc93343f1941da9b7a63d3a3b8078808262b42962f8b10a2c16ed97a49c058865a6dbaa7e85a1e8842b95039d222f06ab4ee9509",
+  "size": 343962
+ },
+ {
+  "name": "caelus-forge-3.2.0+1.20.1.jar",
+  "mods": [
+   "caelus"
+  ],
+  "category": "基础库",
+  "license": "LGPL-3.0-or-later",
+  "source": "https://www.curseforge.com/projects/308989/files/5281700",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5281/700/caelus-forge-3.2.0%2B1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/5281/700/caelus-forge-3.2.0%2B1.20.1.jar",
+   "https://media.forgecdn.net/files/5281/700/caelus-forge-3.2.0%2B1.20.1.jar"
+  ],
+  "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+  "sha512": "c2cd101a569fc124a3c25b692cce5825ebfce908985532dba6cb694407da09404654c7c9877ac0295327eb3351fca1d3a6088ca23ef98f76d3eabf7ad4d7d5ff",
+  "size": 40125
+ },
+ {
+  "name": "cloth-config-11.1.136-forge.jar",
+  "mods": [
+   "cloth_config"
+  ],
+  "category": "基础库",
+  "license": "GNU LGPLv3",
+  "source": "https://www.curseforge.com/projects/348521/files/5729105",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar",
+   "https://mediafilez.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar",
+   "https://media.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar"
+  ],
+  "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+  "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef",
+  "size": 1181413
+ },
+ {
+  "name": "fusion-1.2.11a-forge-mc1.20.1.jar",
+  "mods": [
+   "fusion"
+  ],
+  "category": "基础库",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/854949/files/6923652",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6923/652/fusion-1.2.11a-forge-mc1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6923/652/fusion-1.2.11a-forge-mc1.20.1.jar",
+   "https://media.forgecdn.net/files/6923/652/fusion-1.2.11a-forge-mc1.20.1.jar"
+  ],
+  "sha256": "992b954322943e3ce9eeb16b327f8f1500a7840c62ad03fd279d4a7daa41c4c2",
+  "sha512": "825a5e40cbef69f2b346d6b15a9bdd1bd6129bd9ea165651326826e37d9ca54c073d5c4da090cb76c043bd15de8fa37ca26076a99f0f22a511f954a22d792f81",
+  "size": 544250
+ },
+ {
+  "name": "Glodium-1.20-1.5-forge.jar",
+  "mods": [
+   "glodium"
+  ],
+  "category": "基础库",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/957920/files/5226922",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5226/922/Glodium-1.20-1.5-forge.jar",
+   "https://mediafilez.forgecdn.net/files/5226/922/Glodium-1.20-1.5-forge.jar",
+   "https://media.forgecdn.net/files/5226/922/Glodium-1.20-1.5-forge.jar"
+  ],
+  "sha256": "fc419cb5bf511750c0a2da498b925f5122ac4f78617aca6630fe80abf0b6f460",
+  "sha512": "57ba996845f588191b12f5e4c578b6f33a2b431facd54176dc61abba0f08f86cbc03c39cf795c7d5dea4926a923ec88e646a25d1a9a3a5bb9508fcb79a661a5e",
+  "size": 60550
+ },
+ {
+  "name": "resourcefullib-forge-1.20.1-2.1.29.jar",
+  "mods": [
+   "resourcefullib"
+  ],
+  "category": "基础库",
+  "license": "MIT",
+  "source": "https://www.curseforge.com/projects/570073/files/5659871",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "https://mediafilez.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "https://media.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar"
+  ],
+  "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+  "sha512": "8dbe951d431545a7d18081a8b11a52a248e6d8ff9862ae6462b0f5a6f57ff523af12704c3adb071ae99a7c5c1dd895bd7875dea59f9c4956c1597a668b6e8820",
+  "size": 432753
+ },
+ {
+  "name": "sophisticatedcore-1.20.1-1.2.105.1230.jar",
+  "mods": [
+   "sophisticatedcore"
+  ],
+  "category": "基础库",
+  "license": "All Rights Reserved",
+  "source": "https://www.curseforge.com/projects/618298/files/7077001",
+  "downloads": [
+   "https://edge.forgecdn.net/files/7077/1/sophisticatedcore-1.20.1-1.2.105.1230.jar",
+   "https://mediafilez.forgecdn.net/files/7077/1/sophisticatedcore-1.20.1-1.2.105.1230.jar",
+   "https://media.forgecdn.net/files/7077/1/sophisticatedcore-1.20.1-1.2.105.1230.jar"
+  ],
+  "sha256": "3a9aea835f7a4162681d5cf58199c4b1ad735d0c26cc8e903abc4c8254c6cf68",
+  "sha512": "32e511722263dd22e689c13787118e63b1aa929cabbd74ca3301e538c1c6a91a6f6f4361c086cca8c16c30e56163c3b7cae2c6aa4bb9122de3d4cfb47ba135cd",
+  "size": 1438971
+ },
+ {
+  "name": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+  "mods": [
+   "supermartijn642configlib"
+  ],
+  "category": "基础库",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/438332/files/4715408",
+  "downloads": [
+   "https://edge.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "https://mediafilez.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "https://media.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+  ],
+  "sha256": "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3",
+  "sha512": "476595aacc7c66a0cf7bcd56143975122ea54ae4c5b61a232d3b0b9b1e3c013575efcc05de31a5d2c4e129542bfd8ae255a25d1486a4e08961cc4a303940fd19",
+  "size": 206584
+ },
+ {
+  "name": "supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+  "mods": [
+   "supermartijn642corelib"
+  ],
+  "category": "基础库",
+  "license": "All rights reserved",
+  "source": "https://www.curseforge.com/projects/454372/files/6034718",
+  "downloads": [
+   "https://edge.forgecdn.net/files/6034/718/supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+   "https://mediafilez.forgecdn.net/files/6034/718/supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+   "https://media.forgecdn.net/files/6034/718/supermartijn642corelib-1.1.18-forge-mc1.20.1.jar"
+  ],
+  "sha256": "b89c7703f909c75bff8981be7a3c7219138e01549666bd5cd5c47a1d6330489e",
+  "sha512": "dedde27b0e1cd24c006c840bf4d0028689670f1fe9cbde16134e7c08cce58a88f431b39346b7a6847348cafec09638b2c14b2e6dcb4c14a23127e90c5ba9d362",
+  "size": 515362
+ },
+ {
+  "name": "YungsApi-1.20-Forge-4.0.6.jar",
+  "mods": [
+   "yungsapi"
+  ],
+  "category": "基础库",
+  "license": "LGPLv3",
+  "source": "https://www.curseforge.com/projects/421850/files/5769971",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5769/971/YungsApi-1.20-Forge-4.0.6.jar",
+   "https://mediafilez.forgecdn.net/files/5769/971/YungsApi-1.20-Forge-4.0.6.jar",
+   "https://media.forgecdn.net/files/5769/971/YungsApi-1.20-Forge-4.0.6.jar"
+  ],
+  "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+  "sha512": "7d83d94a90e55a712f6508485c044ff202916e9b9b9166b75177cb8f2eb919543bbbe1547d11c41cfd4763820f934235f47c0b26dd9e89bc1030954afa9fb889",
+  "size": 370524
+ },
+ {
+  "name": "jecharacters-1.20.1-forge-4.5.11.jar",
+  "mods": [
+   "jecharacters"
+  ],
+  "category": "任务导览",
+  "license": "The MIT License (MIT)",
+  "source": "https://www.curseforge.com/projects/250702/files/5543190",
+  "downloads": [
+   "https://edge.forgecdn.net/files/5543/190/jecharacters-1.20.1-forge-4.5.11.jar",
+   "https://mediafilez.forgecdn.net/files/5543/190/jecharacters-1.20.1-forge-4.5.11.jar",
+   "https://media.forgecdn.net/files/5543/190/jecharacters-1.20.1-forge-4.5.11.jar"
+  ],
+  "sha256": "ae0b7ebc5ad61bef682694f12f11ef66b67df205acc0363fa81c84b6b9ca4ed4",
+  "sha512": "6659241b3c9040a9a7642a27878c2c0e52bbbaca1b219637b84fab3627054381378e7e05f8c0283e51196f94a0be45f36367741689e35ffe96d4029cccebe3fe",
+  "size": 261038
+ },
+ {
+  "name": "jei-1.20.1-forge-15.75.0.244.jar",
+  "mods": [
+   "jei"
+  ],
+  "category": "任务导览",
+  "license": "The MIT License (MIT)",
+  "source": "https://modrinth.com/mod/u6dRKJwZ/version/8v3RFqan",
+  "downloads": [
+   "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+  ],
+  "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+  "sha512": "dcb04b804b8bda623708f7740714ddec55d5e6bc5a657f79268c2880216f4cf2911141f61d998bb78ca5d121646a9fb5c122c686f64f2a1084ed751c3bf33910",
+  "size": 6629966
+ },
+ {
+  "name": "mezz_config-1.20.1-forge-0.7.6.jar",
+  "mods": [
+   "mezz_config"
+  ],
+  "category": "基础库",
+  "license": "The MIT License (MIT)",
+  "source": "https://modrinth.com/mod/7tEfOcA7/version/Jwr2EwNV",
+  "downloads": [
+   "https://cdn.modrinth.com/data/7tEfOcA7/versions/Jwr2EwNV/mezz_config-1.20.1-forge-0.7.6.jar"
+  ],
+  "sha256": "672d61c88330b11a1372061cec947bd2a28237e0a6acab1255d44659bc3f79c1",
+  "sha512": "332d2fc549a7a67bfa7a358f755e815fe9e4e7bfa52c905ba3f174c2a1f551d7854ce4222f0f47e7c1cf373915b859f6a78bf9e7c5295b1cbba458230db03769",
+  "size": 386918
+ },
+ {
+  "name": "modularmachinerycontinuum-2.0.3-1.20.1-all.jar",
+  "mods": [
+   "modularmachinery"
+  ],
+  "category": "空间工坊",
+  "license": "GPL-3.0-only",
+  "source": "https://github.com/MagicYiMoon/Modular-Machinery-Continuum/releases/tag/v2.0.3",
+  "downloads": [
+   "https://github.com/MagicYiMoon/Modular-Machinery-Continuum/releases/download/v2.0.3/modularmachinerycontinuum-2.0.3-1.20.1-all.jar"
+  ],
+  "sha256": "b9d784097fdb44d580c016dfb8367c3849249ac8cc674ca323c6b05d231d8192",
+  "sha512": "4eb42016cc8b5f63ceaf77bdefb1cbd18f942c77cd158a31db27a0da25efadaae2673d05e540452ae0c85b847c50551bbd6dcc4a5e10618243c1e14d924416cd",
+  "size": 12566827
+ },
+ {
+  "name": "geckolib-forge-1.20.1-4.8.6.jar",
+  "mods": [
+   "geckolib"
+  ],
+  "category": "动画兼容",
+  "license": "MIT",
+  "source": "https://modrinth.com/mod/geckolib/version/l8N3pwg6",
+  "downloads": [
+   "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+  ],
+  "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+  "sha512": "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e",
+  "size": 1045192
+ }
+]
